@@ -434,7 +434,10 @@ def check(rig, subjects, f0, f1, step=3, safe=(0.06, 0.10, 0.94, 0.90), margin=N
                     warn.append(f"frame {f}: frame corner {k} sees past the set (edge/backside visible)")
         for o in meshes:
             inv = o.matrix_world.inverted()
-            ok, p, _, _ = o.closest_point_on_mesh(inv @ cam_loc)
+            try:
+                ok, p, _, _ = o.closest_point_on_mesh(inv @ cam_loc)
+            except RuntimeError:                  # meshes without faces (points/lines) or too big for a BVH
+                continue
             if ok and (o.matrix_world @ p - cam_loc).length < margin and ("clip", o.name) not in seen:
                 seen.add(("clip", o.name))
                 warn.append(f"frame {f}: camera within {margin:.3f} of {o.name} (clipping)")

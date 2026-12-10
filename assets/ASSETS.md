@@ -65,3 +65,14 @@ Avoid: any "NonCommercial" or "NoDerivs" license; "Free Standard" only after rea
 |---|---|---|---|---|---|
 | [downloaded] Free Pack - Human Skull (PolyOne Studio) (glTF 0.7 MB) | https://sketchfab.com/3d-models/free-pack-human-skull-16c47e71dc594ae2ac81ed99a8e3f94c | CC BY, CREDIT "Free Pack - Human Skull by PolyOne Studio (Sketchfab), CC BY 4.0" | 37K | assets/anatomy/skull/ | X-ray head: skull + teeth |
 | [downloaded] Human brain, Cerebrum & Brainstem (FrankJohansson) (glTF 12 MB, textured) | https://sketchfab.com/3d-models/human-brain-cerebrum-brainstem-0aa0e33c5c854d1bab7bac9e1c7acaec | CC BY, CREDIT "Human brain, Cerebrum & Brainstem by FrankJohansson (Sketchfab), CC BY 4.0" | 45K | assets/anatomy/brain/ | X-ray head: brain that "gets confused" |
+
+## Phase 4 library additions (2026-12-10, no downloads)
+
+| Asset | Source | License | Size | Folder | Purpose |
+|---|---|---|---|---|---|
+| [made] Man: plain forest-green tee texture | derived from MakeHuman CC0 `male_casualsuit06` (logo painted out, dyed) by `tools/make_outfit.py man` | CC0 (derived) | 2 MB | assets/characters/man/ | Generic adult male (`human_male_adult`, `human_silhouette`) |
+| [made] Child: plain purple tee texture | derived from MakeHuman CC0 `male_casualsuit04` (logo painted out, dyed) by `tools/make_outfit.py child` | CC0 (derived) | 3 MB | assets/characters/child/ | Child about 8 (`human_child`) |
+| [made] Procedural bacterium, virus, DNA, neuron | `scripts/lib/bio.py` (our code) | own | - | - | Illustrative micro-biology props |
+| [made] Procedural bloodstream, cellular void, star field | `scripts/lib/worlds.py` (our code) | own | - | - | Environments `env_bloodstream`, `env_cellular`, `env_space` |
+
+Previews of every catalog id: `assets/previews/<id>.png` (`tests/asset_previews.py`). Catalog: `docs/ASSET_CATALOG.md`.

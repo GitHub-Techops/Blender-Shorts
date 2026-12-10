@@ -58,7 +58,9 @@ class Placed:
 
 # ================================================================ loaders
 def _mesh_children(root):
-    return [o for o in [root] + list(root.children_recursive) if o.type == "MESH"]
+    """Visible geometry of a model (meshes, plus curves such as flagella or DNA strands)."""
+    return [o for o in [root] + list(root.children_recursive)
+            if o.type in ("MESH", "CURVE") and not o.hide_render]
 
 
 def _world_box(objs):
@@ -72,6 +74,12 @@ def load_gltf(name, entry):
     before = set(bpy.data.objects)
     bpy.ops.import_scene.gltf(filepath=common.asset(*entry["path"].split("/")))
     new = [o for o in bpy.data.objects if o not in before]
+    keep = entry.get("keep_meshes")                # e.g. a pack with LOD copies: keep only these
+    if keep:
+        drop = [o for o in new if o.type == "MESH" and not any(o.name.startswith(k) for k in keep)]
+        for o in drop:
+            bpy.data.objects.remove(o, do_unlink=True)
+        new = [o for o in new if o not in drop]
     root = bpy.data.objects.new(name, None)
     bpy.context.scene.collection.objects.link(root)
     for o in new:
@@ -200,11 +208,29 @@ def proc_text(name, entry, spec):
     from . import fx
     p = spec.get("params", {})
     o = fx.text3d(name, p.get("text", "?"), (0, 0, p.get("size", 0.3) / 2), size=p.get("size", 0.3),
-                  color=config.color(p.get("color", "text_yellow")))
-    return Placed(name, o, [])
+                  color=config.color(p.get("color", "text_yellow")), extrude=p.get("size", 0.3) * 0.04,
+                  font=os.path.join(common.ROOT, "assets", "fonts", "Montserrat-Black.ttf"))
+    o.rotation_mode = "XYZ"                        # upright, readable from -Y (text3d's facing=-Y is degenerate)
+    o.rotation_euler = (math.pi / 2, 0, 0)
+    return Placed(name, o, [o])
 
 
-PROCEDURAL = {"bio_cell": proc_cell, "bio_red_blood_cell": proc_rbc, "fx_arrow": proc_arrow, "fx_text": proc_text}
+def _bio(builder):
+    def make(name, entry, spec):
+        from . import bio
+        kw = dict(spec.get("params", {}))
+        size = entry.get("size_m")
+        arg = {"bacterium": "length", "virus": "diameter", "dna": "length", "neuron": "size"}[builder]
+        if size and arg not in kw:
+            kw[arg] = size
+        root = getattr(bio, builder)(name, **kw)
+        return Placed(name, root, _mesh_children(root))
+    return make
+
+
+PROCEDURAL = {"bio_cell": proc_cell, "bio_red_blood_cell": proc_rbc, "fx_arrow": proc_arrow, "fx_text": proc_text,
+              "bio_bacteria": _bio("bacterium"), "bio_virus": _bio("virus"), "bio_dna": _bio("dna"),
+              "bio_neuron": _bio("neuron")}
 
 
 def load_asset(spec, cat):
@@ -227,6 +253,10 @@ def load_asset(spec, cat):
     else:
         raise ShotError(f"asset '{aid}': unknown loader '{loader}'")
     r = p.root
+    if r.rotation_mode == "QUATERNION":            # keep a builder's facing (e.g. 3D text) when switching
+        r.rotation_euler = r.rotation_quaternion.to_euler()
+    elif r.rotation_mode == "AXIS_ANGLE":
+        raise ShotError(f"asset '{aid}': axis-angle rotation not supported")
     r.rotation_mode = "XYZ"
     if "rotation" in spec:
         r.rotation_euler = (Euler([math.radians(a) for a in spec["rotation"]]).to_matrix()
@@ -235,7 +265,7 @@ def load_asset(spec, cat):
         r.scale = Vector(r.scale) * spec["scale"]
     if "location" in spec:
         r.location = Vector(r.location) + Vector(spec["location"])
-    mat = spec.get("material")
+    mat = spec.get("material") or entry.get("material")
     if mat:
         apply_material(p, mat)
     bpy.context.view_layer.update()
@@ -248,17 +278,19 @@ def apply_material(p, preset):
         m = xray.xray_skin(p.name + ".xray")
     elif preset == "bone":
         m = xray.bone(p.name + ".bone")
+    elif preset == "silhouette":                   # flat matte figure for diagrams
+        m = _mat(p.name + ".silhouette", (0.10, 0.20, 0.42), rough=0.9)
     elif preset.startswith("glow_"):
         m = xray.glow(p.name + "." + preset, preset[5:])
     else:
-        raise ShotError(f"material preset '{preset}' unknown (xray, bone, glow_magenta, glow_red, glow_blue)")
+        raise ShotError(f"material preset '{preset}' unknown (xray, bone, silhouette, glow_magenta, glow_red, glow_blue)")
     for o in p.meshes:
         o.data.materials.clear()
         o.data.materials.append(m)
 
 
 # ================================================================ environments
-def env_studio(params, centre, radius, lighting):
+def env_studio(params, centre, radius, lighting, frames):
     color = config.color(params.get("color", "light_blue"))
     stage.cyclorama(color=color)
     scale = max(radius / 0.8, 0.12) * params.get("light_scale", 1.0)
@@ -273,13 +305,22 @@ def env_studio(params, centre, radius, lighting):
     common.world_hdri(common.asset("hdri", "noon_grass", "noon_grass_2k.hdr"), strength=strength)
 
 
-def env_living(params, centre, radius, lighting):
+def env_living(params, centre, radius, lighting, frames):
     from . import room
     room.import_room()
     room.daylight()
 
 
-ENVIRONMENTS = {"env_studio_neutral": env_studio, "env_home_living": env_living}
+def _world(fn_name):
+    def make(params, centre, radius, lighting, frames):
+        from . import worlds
+        return getattr(worlds, fn_name)(params, centre, radius, lighting, frames)
+    return make
+
+
+ENVIRONMENTS = {"env_studio_neutral": env_studio, "env_home_living": env_living,
+                "env_bloodstream": _world("bloodstream"), "env_cellular": _world("cellular"),
+                "env_space": _world("space")}
 
 
 # ================================================================ people framing
@@ -348,7 +389,8 @@ def build_shot(shot, frames, quality="final", script=None):
     lighting = shot.get("lighting", "studio_soft")
     if lighting not in config.style()["lighting"]:
         raise ShotError(f"lighting '{lighting}' unknown")
-    common.asset(*envs[env]["license_key"].split("/"))
+    if envs[env].get("license_key"):
+        common.asset(*envs[env]["license_key"].split("/"))
     if env == "env_home_living":                  # seat first: the subject must be measured where it ends up
         for s in shot.get("assets", []):
             p = placed[s.get("name", s["id"])]
@@ -362,7 +404,7 @@ def build_shot(shot, frames, quality="final", script=None):
         centre, radius = (lo + hi) / 2, (hi - lo).length / 2
     else:
         centre, radius = Vector((0, 0, 1.0)), 0.8
-    ENVIRONMENTS[env](shot.get("environment_params", {}), centre, radius, lighting)
+    ENVIRONMENTS[env](shot.get("environment_params", {}), centre, radius, lighting, frames)
 
     for m in shot.get("motion", []):
         if m["target"] not in placed:
@@ -406,7 +448,7 @@ def build_shot(shot, frames, quality="final", script=None):
             target = [o for o in sub.meshes if "high-poly" in o.name or o.name.lower().endswith("eyes")] or target
         warnings = camera.check(rig, [(sub.name, target)], 1, frames, ignore=("Backdrop",),
                                 allow_crop=[sub.name] if close else [],
-                                set_edges=env == "env_studio_neutral")
+                                set_edges=env in ("env_studio_neutral", "env_bloodstream"))
     profile = shot.get("render_profile") or (script or {}).get("render_profile") or quality
     anim.shot_render_settings(frames, quality=profile)
     bpy.context.scene.frame_set(1)

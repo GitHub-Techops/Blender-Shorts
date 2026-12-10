@@ -51,5 +51,6 @@ QC with 15 checks + contact sheet from the final file + metrics; per-shot `.blen
 - Camera/motion toolkit (Phase 2): `scripts/lib/camera.py`, `motion.py`, `ease.py`; see docs/CAMERA_AND_ANIMATION.md.
 - Manifest-driven shots (Phase 3): fields in `script.json`, `scripts/lib/director.py`, `tools/validate_manifest.py`,
   `assets/catalog.json`; see docs/SHOT_MANIFEST.md. Complex hero shots stay custom code.
-- Library is small (Phase 4): one woman, one older man, two environments, a few anatomy props.
+- Library (Phase 4): 4 people + silhouette, 5 environments, anatomy models, procedural microbes/DNA/neuron;
+  organs, skeleton and lab/kitchen sets still missing (docs/ASSET_CATALOG.md). Workflow: docs/PRODUCTION_WORKFLOW.md.
 - No music bed (decision pending). Characters: woman + older man only.

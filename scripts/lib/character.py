@@ -32,6 +32,35 @@ CAST = {
         "eyes_material": "grey",
         "clothes": ["male_casualsuit03.mhclo", "shoes02.mhclo"],
     },
+    # Phase 4 (2026-12-10). MPFB age: 0 = 1 yr, 0.1875 = 11 yrs, 0.5 = 25 yrs, 1 = 90 yrs.
+    "man": {
+        "name": "Man",
+        "phenotype": {"gender": 1.0, "age": 0.56, "muscle": 0.55, "weight": 0.5, "height": 0.55,
+                      "proportions": 0.6, "cupsize": 0.5, "firmness": 0.5,
+                      "race": {"asian": 0.25, "caucasian": 0.6, "african": 0.15}},
+        "skin": "young_caucasian_male.mhmat",
+        "hair": "short04.mhclo",
+        "eyebrows": "eyebrow010.mhclo",
+        "eyelashes": "eyelashes02.mhclo",
+        "eyes_material": "brown",
+        "clothes": ["male_casualsuit06.mhclo", "shoes03.mhclo"],
+        # Our own plain forest-green tee (tools/make_outfit.py man): MakeHuman logo painted out.
+        "texture_swaps": {"male_casualsuit06_diffuse": "characters/man/man_outfit_diffuse.png"},
+    },
+    "child": {
+        "name": "Child",
+        "phenotype": {"gender": 0.7, "age": 0.15, "muscle": 0.5, "weight": 0.5, "height": 0.5,
+                      "proportions": 0.5, "cupsize": 0.5, "firmness": 0.5,
+                      "race": {"asian": 0.3, "caucasian": 0.5, "african": 0.2}},
+        "skin": "young_caucasian_male.mhmat",
+        "hair": "short02.mhclo",
+        "eyebrows": "eyebrow001.mhclo",
+        "eyelashes": "eyelashes01.mhclo",
+        "eyes_material": "brown",
+        "clothes": ["male_casualsuit04.mhclo", "shoes01.mhclo"],
+        # Our own plain purple tee (tools/make_outfit.py child): MakeHuman logo painted out.
+        "texture_swaps": {"male_casualsuit04_diffuse": "characters/child/child_outfit_diffuse.png"},
+    },
 }
 
 

@@ -1,7 +1,7 @@
 # Project audit against `improvement.md` (2026-12-10)
 
 > Status 2026-12-10: Phase 1 (steps 1-4) done and committed; decisions in section 4 taken as recommended
-> (music undecided). Phase 2 (camera + motion toolkit) and Phase 3 (manifest-driven shots) done the same day. Next: Phase 4.
+> (music undecided). Phases 2 (camera + motion), 3 (manifest-driven shots) and 4 (asset library, no downloads) done the same day. All phases complete.
 
 Scope: read-only audit. Nothing was changed, downloaded or installed. Everything below was checked on this machine.
 

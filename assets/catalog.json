@@ -55,16 +55,60 @@
       "limitations": "Older age; not a generic adult male. Shot sizes = body regions: wide full body, medium waist up, close_up head+shoulders, extreme_close_up face."
     },
     "human_male_adult": {
-      "display": "Generic adult male",
+      "display": "Adult man (forest-green tee, short dark hair)",
       "loader": "mpfb",
-      "status": "missing",
-      "note": "Phase 4: new CAST entry (MPFB, CC0, no download). Hair topics need it."
+      "cast": "man",
+      "status": "available",
+      "license_key": "characters/man",
+      "rig": "MPFB default rig",
+      "forward": "-Y",
+      "height_m": 1.78,
+      "actions": [
+        "stand",
+        "pose:<MPFB pose name>",
+        "arm_ik",
+        "curl_fingers"
+      ],
+      "expressions": [
+        "neutral",
+        "surprised",
+        "scared",
+        "confused",
+        "happy",
+        "pain"
+      ],
+      "limitations": "No body hair (hair topics: add hair cards or a texture). Shot sizes = body regions: wide full body, medium waist up, close_up head+shoulders, extreme_close_up face.",
+      "textures": [
+        "characters/man/man_outfit_diffuse.png (tools/make_outfit.py man, from MakeHuman CC0 male_casualsuit06)"
+      ]
     },
     "human_child": {
-      "display": "Generic child",
+      "display": "Child about 8 (purple tee)",
       "loader": "mpfb",
-      "status": "missing",
-      "note": "Phase 4: MPFB age 0.1-0.25, no download."
+      "cast": "child",
+      "status": "available",
+      "license_key": "characters/child",
+      "rig": "MPFB default rig",
+      "forward": "-Y",
+      "height_m": 1.28,
+      "actions": [
+        "stand",
+        "pose:<MPFB pose name>",
+        "arm_ik",
+        "curl_fingers"
+      ],
+      "expressions": [
+        "neutral",
+        "surprised",
+        "scared",
+        "confused",
+        "happy",
+        "pain"
+      ],
+      "limitations": "Adult clothes fitted to a child body (MPFB proxy fitting): check sleeves in close-ups. Shot sizes = body regions: wide full body, medium waist up, close_up head+shoulders, extreme_close_up face.",
+      "textures": [
+        "characters/child/child_outfit_diffuse.png (tools/make_outfit.py child, from MakeHuman CC0 male_casualsuit04)"
+      ]
     },
     "scientist": {
       "display": "Scientist (lab coat, goggles)",
@@ -79,9 +123,25 @@
       "note": "x-ray skin (lib/xray) on an MPFB body + organs; organs need downloads."
     },
     "human_silhouette": {
-      "display": "Simple human silhouette",
-      "loader": "procedural",
-      "status": "missing"
+      "display": "Plain matte figure for diagrams (the man, one flat colour)",
+      "loader": "mpfb",
+      "cast": "man",
+      "status": "available",
+      "license_key": "characters/man",
+      "rig": "MPFB default rig",
+      "forward": "-Y",
+      "height_m": 1.68,
+      "actions": [
+        "stand",
+        "pose:<MPFB pose name>",
+        "arm_ik",
+        "curl_fingers"
+      ],
+      "expressions": [
+        "neutral"
+      ],
+      "limitations": "Hair and clothes stay as shapes in the same colour.",
+      "material": "silhouette"
     }
   },
   "environments": {
@@ -125,16 +185,47 @@
       "status": "missing"
     },
     "env_bloodstream": {
-      "status": "missing"
+      "display": "Inside a blood vessel, drifting red blood cells",
+      "loader": "environment",
+      "status": "available",
+      "license_key": null,
+      "camera_direction": [
+        -1.0,
+        -0.12,
+        0.06
+      ],
+      "params": [
+        "cells",
+        "flow",
+        "tube",
+        "seed"
+      ],
+      "limitations": "Illustrative (not to scale). Camera looks along the vessel (X)."
     },
     "env_cellular": {
-      "status": "missing"
+      "display": "Soft coloured void with out-of-focus cells",
+      "loader": "environment",
+      "status": "available",
+      "license_key": null,
+      "params": [
+        "color",
+        "cells",
+        "seed"
+      ],
+      "limitations": "No floor: open background, set-edge check off."
     },
     "env_nature": {
       "status": "missing"
     },
     "env_space": {
-      "status": "missing"
+      "display": "Black sky with procedural stars, one hard key",
+      "loader": "environment",
+      "status": "available",
+      "license_key": null,
+      "params": [
+        "stars"
+      ],
+      "limitations": "No Earth/planets yet (needs a CC0 texture download)."
     }
   },
   "props": {
@@ -177,7 +268,8 @@
         0,
         0,
         0
-      ]
+      ],
+      "limitations": "Not used in a video yet; best viewing angle not chosen (inner layers show only when cut open)."
     },
     "anatomy_brain": {
       "display": "Brain (cerebrum + brainstem), textured",
@@ -205,7 +297,10 @@
         0,
         0
       ],
-      "limitations": "Pack holds LOD meshes; use LOD0 (Object_3)."
+      "limitations": "Pack holds LOD copies; the loader keeps LOD0 only (keep_meshes Object_3).",
+      "keep_meshes": [
+        "Object_3"
+      ]
     },
     "anatomy_skin_diagram": {
       "display": "Diagram-style skin block (hairs, follicles, vessels)",
@@ -232,7 +327,7 @@
         0,
         0
       ],
-      "limitations": "1.6M faces: heavy."
+      "limitations": "1.6M faces: heavy; one part has no faces, so the clipping check skips it."
     },
     "anatomy_hair_follicle": {
       "display": "Single hair follicle",
@@ -275,13 +370,13 @@
       "limitations": "Whiskers break up at the frame edge; keep it framed."
     },
     "bio_cell": {
-      "display": "Generic cell (membrane + nucleus), illustrative",
+      "display": "Generic cell (membrane + nucleus)",
       "loader": "procedural",
       "status": "available",
       "size_m": 1.2
     },
     "bio_red_blood_cell": {
-      "display": "Red blood cell (biconcave disc)",
+      "display": "Red blood cell (biconcave disc) (illustrative)",
       "loader": "procedural",
       "status": "available",
       "size_m": 0.3
@@ -315,13 +410,37 @@
       "status": "missing"
     },
     "bio_bacteria": {
-      "status": "missing"
+      "display": "Rod bacterium with flagella (illustrative)",
+      "loader": "procedural",
+      "status": "available",
+      "size_m": 0.6,
+      "params": [
+        "flagella",
+        "color",
+        "seed"
+      ]
     },
     "bio_virus": {
-      "status": "missing"
+      "display": "Spiked virus particle (illustrative)",
+      "loader": "procedural",
+      "status": "available",
+      "size_m": 0.5,
+      "params": [
+        "spikes",
+        "color",
+        "spike_color"
+      ]
     },
     "bio_dna": {
-      "status": "missing"
+      "display": "DNA double helix with base pairs (illustrative)",
+      "loader": "procedural",
+      "status": "available",
+      "size_m": 1.2,
+      "params": [
+        "turns",
+        "color_a",
+        "color_b"
+      ]
     },
     "prop_water_drop": {
       "status": "missing"
@@ -337,6 +456,17 @@
     },
     "lab_beaker": {
       "status": "missing"
+    },
+    "bio_neuron": {
+      "display": "Nerve cell: dendrites, myelinated axon (illustrative)",
+      "loader": "procedural",
+      "status": "available",
+      "size_m": 0.8,
+      "params": [
+        "dendrites",
+        "color",
+        "seed"
+      ]
     }
   }
 }

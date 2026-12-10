@@ -40,8 +40,9 @@ videos/     <topic>/ script.json, research.md, timeline.json, frames/, blend/, a
             qc.json, contact_sheet.png, metrics.json
 tools/      make.py (stages), voice.py, timeline.py + align.py (word timing), assemble.py, qc.py, credits.py
             validate_manifest.py, test_sheet.py
-templates/  shot_manifest.schema.json, research.md      docs/  SHOT_MANIFEST.md, CAMERA_AND_ANIMATION.md
-tests/      camera_moves.py, manifest_smoke.py (full-quality test renders into renders/tests/, never shown as videos)
+templates/  shot_manifest.schema.json, research.md
+docs/       PRODUCTION_WORKFLOW.md, SHOT_MANIFEST.md, ASSET_CATALOG.md (generated), CAMERA_AND_ANIMATION.md
+tests/      camera_moves.py, manifest_smoke.py, asset_previews.py (full-quality test renders, never shown as videos)
 ```
 
 Git (since 2026-12-10) tracks code, config, docs and the small per-video text files; frames, audio, videos and
