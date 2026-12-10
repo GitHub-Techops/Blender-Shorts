@@ -171,3 +171,17 @@ Results on brainfreeze (frames swapped in, Blender originals in frames_blender/)
 Workflow from now on: for organic and face shots, build only the Blender FIRST frame (no IK/rig animation needed),
 LTX animates it; x-ray and diagram shots stay full Blender. Biggest saving = no animation iteration on faces/hands.
 Check: LTX-2.x Community License for monetized use; YouTube altered/synthetic disclosure for realistic AI people.
+
+## Improvement Phase 1 (2026-12-10, see PROJECT_AUDIT.md)
+- Decisions (user): target 45-50 s, keep 24 fps, keep Cycles, keep the no-preview rule, dolly first (orbit only for
+  mechanism shots), one upload file, music undecided, optional caption highlight (off).
+- Done: git baseline; config/style_profile.json + render_profiles.json (pixel-neutral, verified); word timing from
+  faster-whisper (old estimate was 0.18 s off on average, 0.53 s worst); tools/qc.py (15 checks, contact sheet from
+  the final, metrics.json); per-shot blend/shotNN.blend.
+- Incident: removing a temporary git worktree followed a junction and deleted assets/. Re-downloaded the same day:
+  11 Sketchfab models (licences byte-identical), noon_grass, Montserrat; tee texture regenerated; branding copied
+  from Villageentity. Pixel check: hand skeleton, woman + room identical; clock same model (pendulum timing differs).
+  Not restored: hand_scan (unused), MakeHuman zips (packs still installed in Blender).
+- The user deleted videos/papercut, goosebumps and brainfreeze (their text records stay in git history).
+- Next: Phase 2 (camera + motion library).
+

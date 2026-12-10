@@ -32,15 +32,23 @@ copying, never by importing.
 
 ```
 assets/     characters anatomy hdri models textures mocap earth sfx   (reusable library) + ASSETS.md
+config/     style_profile.json (palette, lights, camera, finish, captions, audio, encode, 1080x1920 24 fps)
+            render_profiles.json (standard = every video so far, hero, smoke = tests only, never shown)
 scenes/     reusable .blend building blocks (character rigs, sets, x-ray materials)
-scripts/    bpy scripts: build_<topic>.py, lib/ helpers (camera, xray, lighting, character)
-videos/     <topic>/ script.json, shots, renders, audio, "<YouTube title>.mp4"
-tools/      download + asset-registry helpers
+scripts/    render_shots.py, shots/<topic>.py, lib/ helpers (config, anim, common, stage, xray, fx, skin, ...)
+videos/     <topic>/ script.json, research.md, timeline.json, frames/, blend/, audio/, "<YouTube title>.mp4",
+            qc.json, contact_sheet.png, metrics.json
+tools/      make.py (stages), voice.py, timeline.py + align.py (word timing), assemble.py, qc.py, credits.py
 ```
+
+Git (since 2026-12-10) tracks code, config, docs and the small per-video text files; frames, audio, videos and
+model files are ignored (`.gitignore`). Commit after each working step. Never link real folders (assets/,
+videos/) into temp dirs or worktrees: a junction + `git worktree remove --force` wiped assets/ once.
 
 ## Look (measured from the genre, see PLAN.md)
 
-- Camera: straight slow dolly in, hold, eased pull-out. No orbit, no sideways drift. Motion transitions
+- Camera: straight slow dolly in, hold, eased pull-out. No sideways drift; orbit/arc only when a shot must show a
+  mechanism from several sides (user, 2026-12-10). Motion transitions
   (zoom-through, whip pan); hard cuts only about 1 in 7.
 - Signature light-blue background for cutaways; bright daylight sets.
 - X-ray: skin or object turns translucent, the part that matters glows magenta, red or blue; yellow arrows.
@@ -56,23 +64,28 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
 
 0. **Review the last video** (user rule): watch the newest finished video (`videos/<topic>/<YouTube title>.mp4`) (contact sheet + key frames), read the
    latest "notes for next video" in PLAN.md, and make the new video fix them. After each video, log its own notes.
-1. **Script**: write `videos/<topic>/script.json` (25-45 s, our own words). Show it; wait for the user's approval.
+1. **Script**: write `videos/<topic>/script.json` (45-50 s from 2026-12-10, our own words) and `research.md`
+   (each claim, its source URL, what is simplified). Show both; wait for the user's approval.
    Several scripts can be approved as one batch (the channel posts 4 a day).
 2. **Shots**: write `scripts/shots/<topic>.py`. Load every asset through `common.asset()` so credits are tracked.
 3. **Stages** (one GPU job at a time; each is resumable):
-   - `python tools/make.py voice <topic> [...]`: VoxCPM2 loads once for all topics, then builds `timeline.json`.
+   - `python tools/make.py voice <topic> [...]`: VoxCPM2 loads once for all topics, then builds `timeline.json`
+     with word times aligned to the real voice (faster-whisper small, CPU, cached; falls back to an estimate).
    - Check shots at FULL quality only: render one shot with
-     `blender.exe -b --python scripts/render_shots.py -- <topic> <shot>` and look at its frames; fix and re-render
+     `blender.exe -b --python scripts/render_shots.py -- <topic> <shot> [--profile hero]` and look at its frames
+     (the built scene is saved to `blend/shotNN.blend`); fix and re-render
      that shot. **No low-quality preview stage** (removed at the user's request, 2026-12-09); never show the user
      low-quality renders.
    - `python tools/make.py final <topic> [...]`: final Cycles render, `<YouTube title>.mp4` (full quality, the file that
      gets uploaded; no separate upload copy: user, 2026-12-09),
-     `upload.txt`, then QC (duration, -14 LUFS, no black frames, size).
+     `upload.txt`, then QC (`tools/qc.py`, also `make.py qc <topic>`): size/fps/codec/audio, duration, -14 LUFS,
+     true peak, silences, black frames, decode, missing frames, caption safe area, research.md, plus
+     `contact_sheet.png` from the finished file and `metrics.json` (stage + render times, asset reuse).
 4. **Hand-off**: tell the user the file path and the `upload.txt` title + credits; the user uploads it themselves.
    (The `explainer-shorts-uploader` skill is only for when the user explicitly asks Claude to upload.)
 
-Keep: full-quality render settings in `scripts/lib/anim.py` (never trade quality for speed: user, 2026-12-09), vibrant grade and x264 in
-`tools/assemble.py`, credits from `tools/credits.py` (CC BY lines only; an unknown license stops the build).
+Keep: full-quality render settings in `config/render_profiles.json` (never trade quality for speed: user, 2026-12-09),
+vibrant grade, captions and x264 in `config/style_profile.json` (read by `tools/assemble.py`), credits from `tools/credits.py` (CC BY lines only; an unknown license stops the build).
 Free ComfyUI (`POST http://127.0.0.1:8188/free`) or stop it before voice or Blender work.
 
 ## Channel and posting

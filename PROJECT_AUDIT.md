@@ -1,5 +1,8 @@
 # Project audit against `improvement.md` (2026-12-10)
 
+> Status 2026-12-10: Phase 1 (steps 1-4) done and committed; decisions in section 4 taken as recommended
+> (music undecided). Next: Phase 2.
+
 Scope: read-only audit. Nothing was changed, downloaded or installed. Everything below was checked on this machine.
 
 ## 1. Environment (verified)

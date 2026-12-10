@@ -1,5 +1,8 @@
 # Asset register
 
+> 2026-12-10: assets/ was deleted by accident and re-downloaded from the sources below (same versions:
+> every license.txt byte-identical). hand_scan was not re-downloaded (never used).
+
 Every asset used in a video is listed here. Status: proposed -> downloaded -> used.
 Credits needed in a video description are marked CREDIT.
 
