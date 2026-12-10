@@ -22,6 +22,13 @@ ROOT = Path(__file__).resolve().parents[1]
 VOXCPM_PYTHON = Path(r"D:\nanovllm-env\Scripts\python.exe")
 HF_CACHE = Path(r"D:\hf-cache\hub")
 REFERENCE = ROOT / "voice" / "reference.wav"
+PLAIN = False
+
+
+def prompt_text() -> str:
+    """The words spoken in the reference, from <reference>.txt next to it (optional)."""
+    t = REFERENCE.with_suffix(".txt")
+    return t.read_text(encoding="utf-8").strip() if t.exists() else ""
 WORKER = Path(__file__).with_name("voxcpm_worker.py")
 SENTINEL = "@@VOXCPM@@"
 SETTINGS = {"model": "openbmb/VoxCPM2", "cfg": 2.5, "steps": 10, "seed": 20240,
@@ -67,6 +74,21 @@ def clean_voice(raw: Path, out: Path, tempo: float | None = None) -> None:
     tmp.unlink(missing_ok=True)
 
 
+def plain_voice(raw: Path, out: Path) -> None:
+    """--plain: the model's own take, untouched: no tempo, EQ, compression or levelling. Only the silence
+    before and after the line is cut (sample-exact) and short pads added. 48 kHz float32 WAV."""
+    import numpy as np
+    import soundfile as sf
+    a, sr = sf.read(str(raw), dtype="float32", always_2d=False)
+    loud = np.flatnonzero(np.abs(a) > 10 ** (-45 / 20))
+    if len(loud):
+        lo = max(0, loud[0] - int(0.02 * sr))
+        hi = min(len(a), loud[-1] + int(0.06 * sr))
+        a = a[lo:hi]
+    pad = lambda s: np.zeros(int(s * sr), dtype="float32")
+    sf.write(str(out), np.concatenate([pad(SETTINGS["head_pad"]), a, pad(SETTINGS["tail_pad"])]), sr, subtype="FLOAT")
+
+
 def video_tempo(vdir: Path) -> float:
     script = json.loads((vdir / "script.json").read_text(encoding="utf-8"))
     return float(script.get("voice_tempo", SETTINGS["tempo"]))
@@ -101,6 +123,7 @@ def retempo(vdir: Path) -> None:
 
 def line_key(text: str) -> str:
     extra = [] if REFERENCE.name == "reference.wav" else [REFERENCE.name]     # another voice = another take
+    extra += ["plain"] if PLAIN else []
     return hashlib.sha1(json.dumps([text, SETTINGS, *extra], sort_keys=True).encode()).hexdigest()[:12]
 
 
@@ -122,11 +145,15 @@ def main() -> None:
     ap.add_argument("--only", default="", help="beat numbers, only with a single video")
     ap.add_argument("--gpu-share", type=float, default=0.72)
     ap.add_argument("--reference", default="", help="voice sample to clone instead of voice/reference.wav")
+    ap.add_argument("--plain", action="store_true", help="keep the model's take as it is (no tempo or effects)")
     a = ap.parse_args()
+    global REFERENCE, PLAIN
+    PLAIN = a.plain
     if a.reference:
-        global REFERENCE
         REFERENCE = (ROOT / a.reference).resolve()
         print(f"voice: reference {REFERENCE.name}")
+    if prompt_text():
+        print("voice: continuation cloning with the reference transcript")
     vdirs = [(ROOT / d).resolve() for d in a.video_dirs]
     only = {int(x) for x in a.only.split(",") if x}
     if only and len(vdirs) > 1:
@@ -138,7 +165,7 @@ def main() -> None:
         print("voice: all lines up to date")
     else:
         speak(jobs, a.gpu_share)
-    for v in vdirs:
+    for v in vdirs if not PLAIN else []:                  # plain takes keep the speaker's own pace
         retempo(v)
     for v in vdirs:                                         # timing of shots and captions follows the voice
         subprocess.run([sys.executable, str(Path(__file__).with_name("timeline.py")), str(v.relative_to(ROOT))],
@@ -152,7 +179,8 @@ def speak(jobs, gpu_share: float) -> None:
     log = open(ROOT / "tmp" / "voice_worker.log", "w", encoding="utf-8")
     proc = subprocess.Popen([str(VOXCPM_PYTHON), str(WORKER), "--model", s["model"], "--reference", str(REFERENCE),
                              "--cfg-value", str(s["cfg"]), "--inference-timesteps", str(s["steps"]),
-                             "--seed", str(s["seed"]), "--gpu-memory-utilization", str(gpu_share)],
+                             "--seed", str(s["seed"]), "--gpu-memory-utilization", str(gpu_share),
+                             *(["--prompt-text", prompt_text()] if prompt_text() else [])],
                             env=env, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=log, text=True,
                             encoding="utf-8", errors="replace", bufsize=1, creationflags=NOWIN)
     replies: queue.Queue = queue.Queue()
@@ -186,7 +214,7 @@ def speak(jobs, gpu_share: float) -> None:
             proc.stdin.flush()
             wait(240)
             tempo = video_tempo(vdir)
-            clean_voice(raw, out, tempo)
+            (plain_voice(raw, out) if PLAIN else clean_voice(raw, out, tempo))
             d = duration(out)
             state[str(b["index"])] = {"key": line_key(text), "seconds": round(d, 3), "text": text}
             if tempo != SETTINGS["tempo"]:

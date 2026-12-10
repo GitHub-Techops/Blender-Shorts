@@ -28,6 +28,9 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="nano-vllm-voxcpm synthesis worker.")
     parser.add_argument("--model", default="openbmb/VoxCPM2")
     parser.add_argument("--reference", required=True)
+    # The exact words spoken in the reference. With it the model continues the reference recording
+    # (its pace, tone and delivery), not only its voice colour.
+    parser.add_argument("--prompt-text", default="")
     parser.add_argument("--cfg-value", type=float, default=2.5)
     # The library default is 10. The direct engine was being run at 50, which is
     # most of why it was slower; there is no evidence here that 50 buys anything.
@@ -107,12 +110,15 @@ def main() -> int:
             try:
                 # generate() streams float32 chunks; the whole utterance is the
                 # concatenation of them.
+                extra = ({"prompt_latents": reference_latents, "prompt_text": args.prompt_text}
+                         if args.prompt_text else {})
                 chunks = list(
                     pool.generate(
                         target_text=request["text"],
                         ref_audio_latents=reference_latents,
                         cfg_value=args.cfg_value,
                         seed=args.seed,
+                        **extra,
                     )
                 )
                 if not chunks:
