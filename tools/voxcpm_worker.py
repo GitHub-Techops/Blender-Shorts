@@ -87,8 +87,10 @@ def main() -> int:
 
         # Encoded once. The reference does not change between segments, and
         # re-encoding it per generation would be pure waste.
-        with open(args.reference, "rb") as handle:
-            reference_latents = pool.encode_latents(handle.read(), "wav")
+        reference_latents = None                 # "--reference none": voice design from a "(description)" in the text
+        if args.reference.lower() != "none":
+            with open(args.reference, "rb") as handle:
+                reference_latents = pool.encode_latents(handle.read(), "wav")
     except Exception as exc:
         reply({"ok": False, "fatal": True, "error": f"reference failed: {exc}"})
         return 1
@@ -111,13 +113,14 @@ def main() -> int:
                 # generate() streams float32 chunks; the whole utterance is the
                 # concatenation of them.
                 extra = ({"prompt_latents": reference_latents, "prompt_text": args.prompt_text}
-                         if args.prompt_text else {})
+                         if args.prompt_text and reference_latents is not None else {})
+                if reference_latents is not None:
+                    extra["ref_audio_latents"] = reference_latents
                 chunks = list(
                     pool.generate(
                         target_text=request["text"],
-                        ref_audio_latents=reference_latents,
                         cfg_value=args.cfg_value,
-                        seed=args.seed,
+                        seed=request.get("seed", args.seed),
                         **extra,
                     )
                 )
