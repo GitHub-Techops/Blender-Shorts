@@ -1,0 +1,173 @@
+# Plan: first Blender Short
+
+## Topic: "What Happens When You Crack Your Knuckles"
+
+Why this one first:
+- Body explainer = the genre's strongest category (his top Shorts: stitches 255M, splinters 217M, blood vessels 158M).
+- Small scope: one room, one main character, the rest is hand close-ups and x-ray cutaways. No crowds, no
+  vehicles, no outdoor world.
+- Builds the reusable core we need for almost every future video: an MPFB character, a bright interior set,
+  the x-ray material, anatomy bones, the light-blue cutaway backdrop, the dolly camera rig.
+- The narration already exists in our style (`D:\AI\Villageentity\samples\knuckles_script.json`), about 38 s.
+
+## Shot plan (13 shots) and the assets each uses
+
+| # | Narration slice | Shot | Assets |
+|---|---|---|---|
+| 1 | When you crack your knuckles, | Woman on a sofa interlaces her fingers and pushes them out; slow dolly in | MPFB woman + sitting pose, sofa, room set, HDRI |
+| 2 | that loud pop isn't your bones breaking, | Dolly into her hand; the skin turns translucent, finger bones visible | MPFB hand, BodyParts3D hand bones, x-ray material |
+| 3 | it's actually a bubble forming inside the joint. | One knuckle, capsule glows magenta, a bubble appears | bones, procedural capsule + bubble |
+| 4 | This is because each joint is wrapped in a capsule | Capsule around the joint on the light-blue backdrop, slow push | blue backdrop set |
+| 5 | filled with a slippery fluid that keeps the bones from grinding. | Blue fluid between the bone ends as the finger bends | bones, fluid material |
+| 6 | When you pull the bones apart, | Bone ends move apart, yellow arrows outward | arrows (procedural) |
+| 7 | the pressure inside drops so fast | Capsule walls suck inward | shape key on capsule |
+| 8 | that gas suddenly forms a cavity in the fluid. | A gas bubble bursts into existence | bubble + emission flash |
+| 9 | That sudden snap is the sound you hear, | Woman bends one finger back, eyes close, satisfied smile | MPFB face units (expressions) |
+| 10 | and since the gas takes time to dissolve again, | Bubble slowly shrinks and fades | bubble |
+| 11 | you have to wait around twenty minutes to crack it again. | She tries again, nothing happens, she frowns; wall clock | MPFB expression, clock (procedural) |
+| 12 | Well, despite the warnings, | Older man wags his finger at her | second MPFB character |
+| 13 | studies have found no clear link ... arthritis. | Healthy x-ray hand rotating on the light-blue backdrop | bones, x-ray material |
+
+## Build steps (one at a time, review after each)
+
+1. **Assets**: download the approved list (see `assets/ASSETS.md`), install MPFB, register licenses.
+2. **Library stills**: build the woman, the living-room set, the x-ray hand and the blue backdrop; render
+   one still of each for review. Compare EEVEE and Cycles (OptiX) look and speed.
+3. **Animate + voice**: block the 13 shots with the dolly camera rig, voice the narration (VoxCPM2), time
+   shots to the voice, render, add sound effects, captions and the camera finish, assemble `final.mp4`.
+
+## Later (not now)
+
+- NASA Blue Marble Earth (for what-if Earth topics), CMU motion capture (walk/run cycles), a sound-effects
+  library, more characters and sets as topics need them.
+
+## Genre measurements to match (from the tutorial study, 2026-12-09)
+
+- Speech about 2.77 words/s; 16 of his top 50 open "If you..."; about 1 in 7 transitions is a hard cut.
+- Camera: one axis dolly, eased; no orbit; continuous shots are common (stitches = one 31 s shot).
+- Look: light-blue background, bright daylight, matte skin with subsurface scattering, soft lens, bloom,
+  vignette, grain, motion blur.
+
+## Progress log
+
+- 2026-12-09 step 1: assets downloaded (MPFB + MakeHuman packs, noon_grass HDRI, 4 Sketchfab models).
+- 2026-12-09 step 2: stills approved: woman (coral tee, logo removed), room, x-ray hand (skin shell grown
+  from the real skeleton with Geometry Nodes). Cycles chosen (4-8 s per still vs EEVEE 14 s).
+- 2026-12-09 step 3: voice 36.9 s (5 lines, 2.8 words/s), timeline 13 shots / 886 frames, all shots built
+  in scripts/shots/knuckles.py, joint cutaways use the REAL middle-finger bones; render via
+  scripts/render_shots.py (resumable), assembly via tools/assemble.py (synth SFX, captions, bloom/vignette/grain).
+- Live building: scripts/live_bridge.py in a visible Blender; send steps with tools/send.sh.
+- 2026-12-09 video 1 finished: final.mp4 (36.9 s, -13.9 LUFS) + upload.txt. User approved it as is.
+  Notes for next video: open on a close, moving action in the first second (shot 1 here was a static wide
+  shot); people motions (hand push, finger wag) are the roughest part; bloom must blend in RGB (fixed).
+- 2026-12-09 plan: 10 explainer videos in this niche on Village Entity, scheduled at Zack D. Films' times
+  (default 7:00 PM IST = 13:30 UTC). Upload with the explainer-shorts-uploader skill.
+- 2026-12-09 video 1 scheduled on Village Entity: "Why Your Knuckles Crack 🤔", Dec 10 7:00 PM IST (3iSnwEuvem8),
+  Zack pattern: empty description, no tags, CC BY credits burned into the last 1.5 s.
+- 2026-12-09 video 2 "Why Your Fingers Wrinkle In Water" (videos/wrinkles): 13 shots / 815 frames, voice 34 s.
+  New reusable procedural kit in scripts/lib/skin.py: macro fingertip with animated wrinkles (WOOD band texture
+  aligned along the finger), skin cross-section block (epidermis/dermis/fat, vessels, nerve, pores + water
+  columns), x-ray hand nerves, tyre, glass pane, bowl. New opening = fingers plunging into a water tank.
+- 2026-12-09 assembly moved to the GPU (h264_nvenc p7/hq, user's idea): full assembly of video 2 in 32 s.
+  Bloom blur and captions stay on the CPU (no CUDA versions in FFmpeg). Video 2 final.mp4 + upload.mp4 (8.7 MB) ready.
+- 2026-12-09 video 2 scheduled: 1BPHcY_MpSU, Dec 11 7:00 PM IST. Credits now in description (CC BY only), not burned in.
+- 2026-12-09 system upgrade (user asked for improvements 1-3, vibrant colour, performance):
+  * Preview pass: `render_shots.py --preview` (25 %, 6 samples, every 2nd frame) + `assemble.py --preview`
+    -> preview.mp4 + preview_sheet.png (start/middle/end of every shot). Whole video in ~96 s (vs ~30 min final).
+  * Render speed: benchmarked (scripts/bench_render.py). Final preset = 75 % size (810x1440, Lanczos-upscaled
+    to 1080x1920 in assembly), 32 samples, adaptive 0.02, lean bounces, PNG compression 0: 2.4x faster, no visible
+    loss. Refractive caustics MUST stay on (objects under water went dark without them).
+  * Credits automatic: common.asset() records asset folders per shot -> assets_used.json; tools/credits.py reads
+    each folder's license.txt (or assets/licenses.json) and only CC BY needs a line; unknown licence = build stops.
+  * Batch: voice.py takes several videos in one model load and rebuilds timelines; tools/make.py runs
+    voice / preview / final for several videos in a row with QC (duration, -14 LUFS, black frames, size).
+  * Vibrant grade in assembly: vibrance 0.4 + saturation 1.22 + contrast 1.07 (chosen from a 4-step comparison).
+- 2026-12-09 PNG compression 0 for rendered frames (identical pixels, the GPU no longer waits on PNG saves; ~6 MB/frame on disk).
+- 2026-12-09 video 3 "Why You Get Goosebumps" (videos/goosebumps): 13 shots / 938 frames, voice 39.1 s, final.mp4 +
+  upload.mp4 (9.4 MB), QC clean (-14.0 LUFS, no black). Fixes in scripts/shots/goosebumps.py: MPFB skin BSDF sits
+  inside a node group (goose_skin now searches groups); skin_diagram hair = 5 strands stored as 4,737 loose quads
+  (weld before separate; no per-object view_layer.update: that hung the build); small hairs trimmed at the surface;
+  big hair = the strand in the cut face; follicle_at() puts the follicle tube and muscle on the tilted hair;
+  muscle emission colour set explicitly (it stayed white when glow started at 0); cold_air wave height scales with
+  length. Old frames kept in videos/goosebumps/old_frames (safe to delete).
+- 2026-12-09 review of video 3 (goosebumps), notes for video 4 (user rule: every video improves on the last):
+  * Opening still not a close moving action: shot 1 is a static mid shot, arms crossed; the scripted curtain gust
+    never shows. Open on a close shot with visible motion in frame 1.
+  * Script and picture drift apart: "furry skin cutaway" became an orange cat silhouette; "cat puffs up" is a
+    plain walk with no puff; "side by side arms" became a far wide shot (woman in A-pose + tiny cat). Check every
+    rendered shot against its visual_prompt before final.
+  * Cat model: head/whiskers break up at the frame edge, cat walks partly out of frame; keep subjects framed.
+  * Headphones oversized and toy-like; props need real-world scale next to the head.
+  * Cutaway backdrop reads deep navy, not the signature light blue, and magenta dermis is very saturated: the
+    vibrant grade pushes too far on blue/magenta. Brighten the backdrop and/or protect blues in the grade.
+  * Wide character shots look stiff (A-pose standing). Give people a pose/action in every shot.
+  * Strong: skin cutaway block, nerve pulse, muscle + hair tilt, captions placement.
+- 2026-12-09 video 4 "Why Paper Cuts Hurt So Much" (videos/papercut): voice 32.9 s, 13 shots / 790 frames,
+  scripts/shots/papercut.py. Fixes from the goosebumps review: macro opening moving from frame 1 (real hand
+  rides the paper edge); textured hand model (iGauravRajput, CC BY; the user found it; Thunk3D scan tested:
+  clay-like scanner noise) with our own fingerprint ridges (Wave rings bump) and its tiny mesh holes filled
+  (they read as black specks); hairless fingertip skin block (tip_block: ridges, dense nerve endings on the
+  cut face, ragged Boolean groove: solver MANIFOLD only, EXACT/FLOAT wreck the ridged mesh); lighter blue
+  (0.45, 0.70, 1.0) with backdrop emission 0.45; woman acts in every shot (flinch+grip, page turn, blow);
+  bone-following props use a Child Of constraint (bone parenting misplaced them). New synth SFX: swipe,
+  sting, rip, hiss, rustle (tools/assemble.py). Rule: hair topics use a male model.
+- 2026-12-09 video 4 final: final.mp4 + upload.mp4 (9.5 MB), 32.9 s, -14.0 LUFS, no black frames (47 min).
+  Review notes for video 5: blue still reads strong after the grade (protect blues in tools/assemble.py GRADE);
+  macro hand looks washed out in the opening (more key light / contrast on skin); page-turn shot 11 is busy
+  (jeans fill the frame, finger bend hard to read: tighter on the finger, plain background); pain rings in
+  shot 13 too subtle. Strong: fingerprint close-up, nerve-ending forest, blade-vs-paper, groove + air shots.
+
+## Genre study 2: faces and objects (2026-12-09, frames from 4 of his Shorts: handshake bacteria,
+## kidney donor, stomach growls, chainsaw pants). Learn the craft; never copy his scenes, wording or branding.
+
+Faces
+- Faces are BIG: extreme close-ups where the head fills the frame (forehead to chin, often cropped at the top),
+  low angle + wide lens for the hook shot (eating straight into camera). Profile / 3/4 ECUs for thoughtful beats.
+- Expressions are realistic and fairly subtle (half-closed eyes, worried brows, curious wide eyes looking DOWN at the
+  object); the strong emotions are pushed with GRAPHIC devices instead of rubber faces: the angry face turns red,
+  a cartoon burst/symbol appears next to the head. Eyes always look at the thing the narration is about.
+- Body acting sells it: hand on the stomach, hand pressed to the head, leaning in.
+- Realistic skin: pores, wrinkles, specular; characters on the light-blue gradient backdrop or in a bright set.
+- Two-character staging: over-the-shoulder, foreground person soft and cropped.
+Objects
+- Hero objects fill the frame, often cropped by the edges, tilted (dutch) or low angle; big objects in the
+  FOREGROUND with the character behind them (plate, hot dog, pants knee) for depth.
+- Isolated on saturated plain colour (cyan / light blue) or a bold coloured split background.
+- Macro on mechanisms and materials (fibres, chain teeth, fabric weave), slow, sharp, detailed.
+- Explanation graphics live IN the 3D scene: glowing chevrons (<<<) showing motion direction, a red glow behind the
+  danger spot, big 3D yellow numbers ("1/10"), glowing green fluid inside organs, floating particles (gas bubbles).
+- Anatomy is realistic and saturated (wet pink organs, red muscle), seen through a hole/cutaway in the body, with
+  the part that matters coloured (green contents, dark diseased spot).
+- Scale gags / visual metaphors (giant hand squeezing a tiny person like a sauce bottle).
+- Story sets: high-angle "dollhouse" rooms (walls removed), a big clock overlay for time passing.
+Applied from video 5 on: ECU face hook (low angle, wide lens), eyes on the object, graphic pain/emotion devices
+(red flush, our own 3D burst), foreground hero objects, in-scene chevrons and 3D numbers, saturated realistic organs.
+
+## Video 5: "Why You Get Brain Freeze 🥶" (brainfreeze), build notes 2026-12-09
+- New lib: scripts/lib/fx.py (chevron rows that light in sequence, our own jagged pain burst, red skin flush
+  through MPFB skin node groups, glowing 3D text, cold mist). Chevron thickness/depth scale with size; pass
+  `facing` (the flat side faces the viewer).
+- Face ECU: eye bones sit in the eyeball centre: lips = eye + (0.035, 0, -0.07), forehead skin = eye + (~0.02, 0, 0.06)
+  (she faces +X on the sofa). A 24 mm lens at 0.17-0.22 m fills the frame with the face. Room face shots use
+  exposure -0.6 + "AgX - Medium High Contrast" (else the skin washes out).
+- Hand on forehead: IK wrist at the temple + search the wrist.L rotation so the middle fingertip lands on the
+  forehead (bend_wrist_to); reads clearly.
+- Spoon in hand: key the spoon, put the IK target at its handle end; handle tilted down 40-45 deg, or the arm comes from above.
+- X-ray head (class Head): MPFB woman with xray skin (opacity 0), skull LOD0 (Object_3) of the PolyOne pack scaled to
+  82 % of the head-vertex-group height, see-through "ghost bone"; brain glTF must be turned with
+  matrix_world = Euler(0,-90,180) @ matrix_world (setting rotation_euler drops the import rotation).
+- Long cylinders need many rings (Array) before Displace, or the displacement streaks.
+
+## Hybrid test: LTX-2.5 image-to-video on Blender frames (2026-12-09, video 5)
+Tool: tools/ltx_i2v.py (local LTX-2.5 22B distilled GGUF via ComfyUI, already installed for What-If; no download).
+The clip starts on our own Blender frame, so the look stays ours. 88-170 s per clip (2-3 s of video) on the 4070 SUPER.
+Results on brainfreeze (frames swapped in, Blender originals in frames_blender/):
+- shot 2 hero scoop: much better than Blender: real melting drips, sparkles, push-in. USE for organic/fluid hero shots.
+- shot 1 face eating: much better: natural spoon-to-mouth motion, eyes on the spoon, face stays ours. USE for face acting.
+- shot 7 inside vessel: fluid, convincing. USE.
+- shot 13 smile: seed 7 drifted (hair bun, bowl appeared); a tighter prompt ("same short slicked-back hair, stays in
+  the same spot, chest up") + strength 0.85, seed 11 held. Face shots: always state hair/clothes/framing in the prompt.
+- Keep Blender for: x-ray/anatomy, chevrons, pain burst, glows timed to words (AI drifts and cannot hit a word).
+Workflow from now on: for organic and face shots, build only the Blender FIRST frame (no IK/rig animation needed),
+LTX animates it; x-ray and diagram shots stay full Blender. Biggest saving = no animation iteration on faces/hands.
+Check: LTX-2.x Community License for monetized use; YouTube altered/synthetic disclosure for realistic AI people.

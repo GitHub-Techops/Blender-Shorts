@@ -1,0 +1,745 @@
+{
+  "fps": 24,
+  "total_seconds": 32.928,
+  "total_frames": 790,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "When you slide your finger along a sheet of paper,",
+      "start": 0.0,
+      "end": 2.898,
+      "frame_start": 0,
+      "frame_end": 70,
+      "frames": 70
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "a tiny cut",
+      "start": 2.898,
+      "end": 3.536,
+      "frame_start": 70,
+      "frame_end": 85,
+      "frames": 15
+    },
+    {
+      "shot": 3,
+      "beat": 0,
+      "text": "can hurt more than a much bigger wound.",
+      "start": 3.536,
+      "end": 5.96,
+      "frame_start": 85,
+      "frame_end": 143,
+      "frames": 58
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "This is because your fingertips are packed",
+      "start": 5.96,
+      "end": 8.381,
+      "frame_start": 143,
+      "frame_end": 201,
+      "frames": 58
+    },
+    {
+      "shot": 5,
+      "beat": 1,
+      "text": "with more nerve endings than almost anywhere else on your body.",
+      "start": 8.381,
+      "end": 12.18,
+      "frame_start": 201,
+      "frame_end": 292,
+      "frames": 91
+    },
+    {
+      "shot": 6,
+      "beat": 2,
+      "text": "Under a microscope, the paper's edge is jagged like a saw,",
+      "start": 12.18,
+      "end": 15.718,
+      "frame_start": 292,
+      "frame_end": 377,
+      "frames": 85
+    },
+    {
+      "shot": 7,
+      "beat": 2,
+      "text": "so it rips through these nerves",
+      "start": 15.718,
+      "end": 17.559,
+      "frame_start": 377,
+      "frame_end": 421,
+      "frames": 44
+    },
+    {
+      "shot": 8,
+      "beat": 2,
+      "text": "instead of slicing cleanly.",
+      "start": 17.559,
+      "end": 19.355,
+      "frame_start": 421,
+      "frame_end": 465,
+      "frames": 44
+    },
+    {
+      "shot": 9,
+      "beat": 3,
+      "text": "And because the cut is so shallow, it barely bleeds,",
+      "start": 19.355,
+      "end": 22.992,
+      "frame_start": 465,
+      "frame_end": 552,
+      "frames": 87
+    },
+    {
+      "shot": 10,
+      "beat": 3,
+      "text": "so no clot forms to cover the exposed nerves.",
+      "start": 22.992,
+      "end": 26.244,
+      "frame_start": 552,
+      "frame_end": 630,
+      "frames": 78
+    },
+    {
+      "shot": 11,
+      "beat": 4,
+      "text": "Every time you bend your finger,",
+      "start": 26.244,
+      "end": 28.088,
+      "frame_start": 630,
+      "frame_end": 674,
+      "frames": 44
+    },
+    {
+      "shot": 12,
+      "beat": 4,
+      "text": "the cut opens again, letting air hit the raw nerves,",
+      "start": 28.088,
+      "end": 31.012,
+      "frame_start": 674,
+      "frame_end": 744,
+      "frames": 70
+    },
+    {
+      "shot": 13,
+      "beat": 4,
+      "text": "which is why it keeps stinging.",
+      "start": 31.012,
+      "end": 32.928,
+      "frame_start": 744,
+      "frame_end": 790,
+      "frames": 46
+    }
+  ],
+  "words": [
+    {
+      "word": "When",
+      "start": 0.05,
+      "end": 0.323,
+      "beat": 0
+    },
+    {
+      "word": "you",
+      "start": 0.323,
+      "end": 0.551,
+      "beat": 0
+    },
+    {
+      "word": "slide",
+      "start": 0.551,
+      "end": 0.87,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 0.87,
+      "end": 1.144,
+      "beat": 0
+    },
+    {
+      "word": "finger",
+      "start": 1.144,
+      "end": 1.508,
+      "beat": 0
+    },
+    {
+      "word": "along",
+      "start": 1.508,
+      "end": 1.827,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 1.827,
+      "end": 1.964,
+      "beat": 0
+    },
+    {
+      "word": "sheet",
+      "start": 1.964,
+      "end": 2.283,
+      "beat": 0
+    },
+    {
+      "word": "of",
+      "start": 2.283,
+      "end": 2.465,
+      "beat": 0
+    },
+    {
+      "word": "paper,",
+      "start": 2.465,
+      "end": 2.898,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 2.898,
+      "end": 3.035,
+      "beat": 0
+    },
+    {
+      "word": "tiny",
+      "start": 3.035,
+      "end": 3.308,
+      "beat": 0
+    },
+    {
+      "word": "cut",
+      "start": 3.308,
+      "end": 3.536,
+      "beat": 0
+    },
+    {
+      "word": "can",
+      "start": 3.536,
+      "end": 3.764,
+      "beat": 0
+    },
+    {
+      "word": "hurt",
+      "start": 3.764,
+      "end": 4.037,
+      "beat": 0
+    },
+    {
+      "word": "more",
+      "start": 4.037,
+      "end": 4.311,
+      "beat": 0
+    },
+    {
+      "word": "than",
+      "start": 4.311,
+      "end": 4.584,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 4.584,
+      "end": 4.721,
+      "beat": 0
+    },
+    {
+      "word": "much",
+      "start": 4.721,
+      "end": 4.994,
+      "beat": 0
+    },
+    {
+      "word": "bigger",
+      "start": 4.994,
+      "end": 5.359,
+      "beat": 0
+    },
+    {
+      "word": "wound.",
+      "start": 5.359,
+      "end": 5.86,
+      "beat": 0
+    },
+    {
+      "word": "This",
+      "start": 6.01,
+      "end": 6.295,
+      "beat": 1
+    },
+    {
+      "word": "is",
+      "start": 6.295,
+      "end": 6.484,
+      "beat": 1
+    },
+    {
+      "word": "because",
+      "start": 6.484,
+      "end": 6.911,
+      "beat": 1
+    },
+    {
+      "word": "your",
+      "start": 6.911,
+      "end": 7.196,
+      "beat": 1
+    },
+    {
+      "word": "fingertips",
+      "start": 7.196,
+      "end": 7.765,
+      "beat": 1
+    },
+    {
+      "word": "are",
+      "start": 7.765,
+      "end": 8.002,
+      "beat": 1
+    },
+    {
+      "word": "packed",
+      "start": 8.002,
+      "end": 8.381,
+      "beat": 1
+    },
+    {
+      "word": "with",
+      "start": 8.381,
+      "end": 8.666,
+      "beat": 1
+    },
+    {
+      "word": "more",
+      "start": 8.666,
+      "end": 8.95,
+      "beat": 1
+    },
+    {
+      "word": "nerve",
+      "start": 8.95,
+      "end": 9.282,
+      "beat": 1
+    },
+    {
+      "word": "endings",
+      "start": 9.282,
+      "end": 9.709,
+      "beat": 1
+    },
+    {
+      "word": "than",
+      "start": 9.709,
+      "end": 9.993,
+      "beat": 1
+    },
+    {
+      "word": "almost",
+      "start": 9.993,
+      "end": 10.373,
+      "beat": 1
+    },
+    {
+      "word": "anywhere",
+      "start": 10.373,
+      "end": 10.847,
+      "beat": 1
+    },
+    {
+      "word": "else",
+      "start": 10.847,
+      "end": 11.132,
+      "beat": 1
+    },
+    {
+      "word": "on",
+      "start": 11.132,
+      "end": 11.321,
+      "beat": 1
+    },
+    {
+      "word": "your",
+      "start": 11.321,
+      "end": 11.606,
+      "beat": 1
+    },
+    {
+      "word": "body.",
+      "start": 11.606,
+      "end": 12.08,
+      "beat": 1
+    },
+    {
+      "word": "Under",
+      "start": 12.23,
+      "end": 12.569,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 12.569,
+      "end": 12.714,
+      "beat": 2
+    },
+    {
+      "word": "microscope,",
+      "start": 12.714,
+      "end": 13.417,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 13.417,
+      "end": 13.659,
+      "beat": 2
+    },
+    {
+      "word": "paper's",
+      "start": 13.659,
+      "end": 14.047,
+      "beat": 2
+    },
+    {
+      "word": "edge",
+      "start": 14.047,
+      "end": 14.338,
+      "beat": 2
+    },
+    {
+      "word": "is",
+      "start": 14.338,
+      "end": 14.531,
+      "beat": 2
+    },
+    {
+      "word": "jagged",
+      "start": 14.531,
+      "end": 14.919,
+      "beat": 2
+    },
+    {
+      "word": "like",
+      "start": 14.919,
+      "end": 15.21,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 15.21,
+      "end": 15.355,
+      "beat": 2
+    },
+    {
+      "word": "saw,",
+      "start": 15.355,
+      "end": 15.718,
+      "beat": 2
+    },
+    {
+      "word": "so",
+      "start": 15.718,
+      "end": 15.912,
+      "beat": 2
+    },
+    {
+      "word": "it",
+      "start": 15.912,
+      "end": 16.106,
+      "beat": 2
+    },
+    {
+      "word": "rips",
+      "start": 16.106,
+      "end": 16.397,
+      "beat": 2
+    },
+    {
+      "word": "through",
+      "start": 16.397,
+      "end": 16.833,
+      "beat": 2
+    },
+    {
+      "word": "these",
+      "start": 16.833,
+      "end": 17.172,
+      "beat": 2
+    },
+    {
+      "word": "nerves",
+      "start": 17.172,
+      "end": 17.559,
+      "beat": 2
+    },
+    {
+      "word": "instead",
+      "start": 17.559,
+      "end": 17.995,
+      "beat": 2
+    },
+    {
+      "word": "of",
+      "start": 17.995,
+      "end": 18.189,
+      "beat": 2
+    },
+    {
+      "word": "slicing",
+      "start": 18.189,
+      "end": 18.625,
+      "beat": 2
+    },
+    {
+      "word": "cleanly.",
+      "start": 18.625,
+      "end": 19.255,
+      "beat": 2
+    },
+    {
+      "word": "And",
+      "start": 19.405,
+      "end": 19.677,
+      "beat": 3
+    },
+    {
+      "word": "because",
+      "start": 19.677,
+      "end": 20.166,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 20.166,
+      "end": 20.438,
+      "beat": 3
+    },
+    {
+      "word": "cut",
+      "start": 20.438,
+      "end": 20.709,
+      "beat": 3
+    },
+    {
+      "word": "is",
+      "start": 20.709,
+      "end": 20.927,
+      "beat": 3
+    },
+    {
+      "word": "so",
+      "start": 20.927,
+      "end": 21.144,
+      "beat": 3
+    },
+    {
+      "word": "shallow,",
+      "start": 21.144,
+      "end": 21.769,
+      "beat": 3
+    },
+    {
+      "word": "it",
+      "start": 21.769,
+      "end": 21.986,
+      "beat": 3
+    },
+    {
+      "word": "barely",
+      "start": 21.986,
+      "end": 22.421,
+      "beat": 3
+    },
+    {
+      "word": "bleeds,",
+      "start": 22.421,
+      "end": 22.992,
+      "beat": 3
+    },
+    {
+      "word": "so",
+      "start": 22.992,
+      "end": 23.209,
+      "beat": 3
+    },
+    {
+      "word": "no",
+      "start": 23.209,
+      "end": 23.427,
+      "beat": 3
+    },
+    {
+      "word": "clot",
+      "start": 23.427,
+      "end": 23.753,
+      "beat": 3
+    },
+    {
+      "word": "forms",
+      "start": 23.753,
+      "end": 24.133,
+      "beat": 3
+    },
+    {
+      "word": "to",
+      "start": 24.133,
+      "end": 24.351,
+      "beat": 3
+    },
+    {
+      "word": "cover",
+      "start": 24.351,
+      "end": 24.731,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 24.731,
+      "end": 25.003,
+      "beat": 3
+    },
+    {
+      "word": "exposed",
+      "start": 25.003,
+      "end": 25.492,
+      "beat": 3
+    },
+    {
+      "word": "nerves.",
+      "start": 25.492,
+      "end": 26.144,
+      "beat": 3
+    },
+    {
+      "word": "Every",
+      "start": 26.294,
+      "end": 26.604,
+      "beat": 4
+    },
+    {
+      "word": "time",
+      "start": 26.604,
+      "end": 26.87,
+      "beat": 4
+    },
+    {
+      "word": "you",
+      "start": 26.87,
+      "end": 27.091,
+      "beat": 4
+    },
+    {
+      "word": "bend",
+      "start": 27.091,
+      "end": 27.357,
+      "beat": 4
+    },
+    {
+      "word": "your",
+      "start": 27.357,
+      "end": 27.623,
+      "beat": 4
+    },
+    {
+      "word": "finger,",
+      "start": 27.623,
+      "end": 28.088,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 28.088,
+      "end": 28.31,
+      "beat": 4
+    },
+    {
+      "word": "cut",
+      "start": 28.31,
+      "end": 28.531,
+      "beat": 4
+    },
+    {
+      "word": "opens",
+      "start": 28.531,
+      "end": 28.841,
+      "beat": 4
+    },
+    {
+      "word": "again,",
+      "start": 28.841,
+      "end": 29.262,
+      "beat": 4
+    },
+    {
+      "word": "letting",
+      "start": 29.262,
+      "end": 29.661,
+      "beat": 4
+    },
+    {
+      "word": "air",
+      "start": 29.661,
+      "end": 29.882,
+      "beat": 4
+    },
+    {
+      "word": "hit",
+      "start": 29.882,
+      "end": 30.104,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 30.104,
+      "end": 30.325,
+      "beat": 4
+    },
+    {
+      "word": "raw",
+      "start": 30.325,
+      "end": 30.547,
+      "beat": 4
+    },
+    {
+      "word": "nerves,",
+      "start": 30.547,
+      "end": 31.012,
+      "beat": 4
+    },
+    {
+      "word": "which",
+      "start": 31.012,
+      "end": 31.322,
+      "beat": 4
+    },
+    {
+      "word": "is",
+      "start": 31.322,
+      "end": 31.499,
+      "beat": 4
+    },
+    {
+      "word": "why",
+      "start": 31.499,
+      "end": 31.721,
+      "beat": 4
+    },
+    {
+      "word": "it",
+      "start": 31.721,
+      "end": 31.898,
+      "beat": 4
+    },
+    {
+      "word": "keeps",
+      "start": 31.898,
+      "end": 32.208,
+      "beat": 4
+    },
+    {
+      "word": "stinging.",
+      "start": 32.208,
+      "end": 32.828,
+      "beat": 4
+    }
+  ]
+}

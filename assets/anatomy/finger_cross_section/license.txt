@@ -1,0 +1,11 @@
+Model Information:
+* title:	Human cross-section finger structure
+* source:	https://sketchfab.com/3d-models/human-cross-section-finger-structure-1b3424d22de34ca8a642d8dd026e8ff0
+* author:	arloopa (https://sketchfab.com/arloopa)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Human cross-section finger structure" (https://sketchfab.com/3d-models/human-cross-section-finger-structure-1b3424d22de34ca8a642d8dd026e8ff0) by arloopa (https://sketchfab.com/arloopa) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

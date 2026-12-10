@@ -1,0 +1,64 @@
+# Asset register
+
+Every asset used in a video is listed here. Status: proposed -> downloaded -> used.
+Credits needed in a video description are marked CREDIT.
+
+## Video 1 assets (approved 2026-12-09; status per row)
+
+| Asset | Source | License | Size | Folder | Purpose |
+|---|---|---|---|---|---|
+| [downloaded+installed in MPFB] MPFB 2.0.18 (MakeHuman Plugin for Blender) | https://extensions.blender.org/add-ons/mpfb/ | GPL-3.0 code (assets CC0) | 46 MB | Blender extension | Open-source human character system inside Blender, rigs, ARKit face units |
+| [downloaded+installed in MPFB] MakeHuman system assets | https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html | CC0 | 267 MB | assets/characters/ | Required by MPFB: base skins, eyes, teeth, hair, clothes |
+| [downloaded+installed in MPFB] Skins 01 (natural female skins) | https://static.makehumancommunity.org/assets/assetpacks/skins01.html | CC0 | 99 MB | assets/characters/ | Realistic skin for the woman |
+| [downloaded+installed in MPFB] Poses 01 (incl. sitting poses) | https://static.makehumancommunity.org/assets/assetpacks/poses01.html | CC0 | 1.1 MB | assets/characters/ | Sitting pose on the sofa |
+| [downloaded+installed in MPFB] Faceunits 01 | https://static.makehumancommunity.org/assets/assetpacks/faceunits01.html | CC0 (verified in pack json) | 0.2 MB | assets/characters/ | Expressions: satisfied smile, frown |
+| [deferred: Sketchfab hand covers video 1] BodyParts3D 4.0 OBJ (IS-A tree, 99% reduced) | https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html | CC BY 4.0, CREDIT: "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0" | 136 MB | assets/anatomy/ | Real hand bones for the x-ray shots (reusable for any body topic) |
+| [dropped: Sketchfab room] Poly Haven sofa_02 (2k) | https://polyhaven.com/a/sofa_02 | CC0 | 6 MB | assets/models/ | Sofa |
+| [dropped: Sketchfab room] Poly Haven coffee_table_round_01, side_table_01 (2k) | https://polyhaven.com | CC0 | about 15 MB | assets/models/ | Room props |
+| [downloaded] Poly Haven noon_grass HDRI (2k) | https://polyhaven.com/a/noon_grass | CC0 | 6 MB | assets/hdri/noon_grass/ | Bright daylight through the window, sky reflections |
+
+Total about 585 MB (D: has 217 GB free).
+
+## Sketchfab models for video 1 (downloaded 2026-12-09 as glTF via the user's logged-in Chrome;
+## license.txt in each folder confirms CC-BY-4.0; original zips in _downloads/sketchfab/)
+
+| Asset | Link | License | Faces | Folder | Purpose |
+|---|---|---|---|---|---|
+| [downloaded] Hand Skeleton&Skin (Novaky) (2 meshes (skin + bones), imported at 12.5 units wide: scale down) | https://sketchfab.com/3d-models/e24e96b6bc39423b871b10f098876b8f | CC BY, CREDIT "Hand Skeleton&Skin by Novaky (Sketchfab), CC BY 4.0" | 30K | assets/anatomy/hand_skeleton_skin/ | X-ray hand: matching skin and full hand bones |
+| [downloaded] Human cross-section finger structure (arloopa) (6 layered meshes, 15 cm, real scale) | https://sketchfab.com/3d-models/1b3424d22de34ca8a642d8dd026e8ff0 | CC BY, CREDIT "Human cross-section finger structure by arloopa (Sketchfab), CC BY 4.0" | 18K | assets/anatomy/finger_cross_section/ | Joint close-ups: bone, cartilage, capsule layers |
+| [downloaded] White Modern Living Room (dylanheyes) (11 separate objects (sofa, table, lamp, plant...), 11.8 m) | https://sketchfab.com/3d-models/afb8cb0cbee1488caf61471ef14041e9 | CC BY, CREDIT "White Modern Living Room by dylanheyes (Sketchfab), CC BY 4.0" | 80K | assets/models/white_living_room/ | The room: sofa, window, shelves (relit bright in Blender) |
+| [downloaded] Old wall clock (AndreiVNK) (hour/minute hands and pendulum are separate objects: animatable) | https://sketchfab.com/3d-models/8e920e8b129842718099a3f772cec024 | CC BY, CREDIT "Old wall clock by AndreiVNK (Sketchfab), CC BY 4.0" | 1.5K | assets/models/wall_clock/ | Shot 11 clock |
+
+Later candidates: "Skeleton" by diegoluga (CC BY, 379K faces) for full-body x-ray topics.
+Avoid: any "NonCommercial" or "NoDerivs" license; "Free Standard" only after reading its terms.
+
+## Later (not requested yet)
+
+| Asset | Source | License | Note |
+|---|---|---|---|
+| NASA Blue Marble Next Generation | https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/ | Free, CREDIT "NASA Earth Observatory" | Earth topics |
+| CMU motion capture (BVH conversion) | https://mocap.cs.cmu.edu/ | Free for research and commercial products, no resale | Walk/run cycles |
+| Sound effects library | to be chosen (CC0, no account) | - | Pops, whooshes, room tones |
+
+## Video 3 (goosebumps) assets (downloaded 2026-12-09 via the user's logged-in Chrome; user pre-approved model downloads)
+
+| Asset | Link | License | Faces | Folder | Purpose |
+|---|---|---|---|---|---|
+| [downloaded] Curious Cat 3d model free (iRahulRajput) (glTF 20 MB, standing tabby) | https://sketchfab.com/3d-models/c1465490a7c74d48b599e1d68ff990ef | CC BY, CREDIT "Curious Cat 3d model free by iRahulRajput (Sketchfab), CC BY 4.0" | 215K | assets/models/cat/ | Cat that puffs up its fur (goosebumps shots 9-10) |
+| [downloaded] Human Anatomy Skin_3D Model_ELT Assignment (yessyekaa) (glTF 5 MB, diagram-style skin block: hairs, follicles, vessels, glands, fat) | https://sketchfab.com/3d-models/98476537da2e451d80d7f45dc212f9eb | CC BY, CREDIT "Human Anatomy Skin_3D Model_ELT Assignment by yessyekaa (Sketchfab), CC BY 4.0" | 437K | assets/anatomy/skin_diagram/ | Goosebumps skin cutaways |
+| [downloaded] Skin Cross Section Model (iqcenter) (glTF 16 MB, detailed layered skin) | https://sketchfab.com/3d-models/2e28bcb97e0148eda7665c45b0131a39 | CC BY, CREDIT "Skin Cross Section Model by iqcenter (Sketchfab), CC BY 4.0" | 1.6M | assets/anatomy/skin_cross_section/ | Alternative skin cutaway |
+| [downloaded] Hair and Beard Follicle 3D (yagmurmedya) (glTF 0.3 MB, single follicle) | https://sketchfab.com/3d-models/fb3e6d87c9f5465c8bd82a2313fb9e93 | CC BY, CREDIT "Hair and Beard Follicle 3D by yagmurmedya (Sketchfab), CC BY 4.0" | 56K | assets/anatomy/hair_follicle/ | Follicle close-ups |
+
+## Video 4 (papercut) assets (downloaded 2026-12-09 via the user's logged-in Chrome; user approved)
+
+| Asset | Link | License | Faces | Folder | Purpose |
+|---|---|---|---|---|---|
+| [downloaded] Hand (Thunk3D 3D Scanner, @Lily.Qin1) (glTF zip 35 MB, real hand scan, untextured, handprint detail) | https://sketchfab.com/3d-models/hand-526e785e7a4c4aecb62d9182b61e67f1 | CC BY, CREDIT "Hand by Thunk3D (Sketchfab), CC BY 4.0" | 2.07M | assets/anatomy/hand_scan/ | Tested for the papercut macro; not used (scanner noise, untextured) |
+| [downloaded] Human Left hand 3d model free (iGauravRajput) (glTF zip 5 MB, textured realistic left hand, 19K faces; found by the user) | https://sketchfab.com/3d-models/human-left-hand-3d-model-free-429c60007456450c82df9b3481a79b93 | CC BY, CREDIT "Human Left hand 3d model free by iGauravRajput (Sketchfab), CC BY 4.0" | 19K | assets/anatomy/hand_textured/ | Papercut opening macro + cut close-up |
+
+## Video 5 (brainfreeze) assets (downloaded 2026-12-09 via the user's logged-in Chrome; user approved)
+
+| Asset | Link | License | Faces | Folder | Purpose |
+|---|---|---|---|---|---|
+| [downloaded] Free Pack - Human Skull (PolyOne Studio) (glTF 0.7 MB) | https://sketchfab.com/3d-models/free-pack-human-skull-16c47e71dc594ae2ac81ed99a8e3f94c | CC BY, CREDIT "Free Pack - Human Skull by PolyOne Studio (Sketchfab), CC BY 4.0" | 37K | assets/anatomy/skull/ | X-ray head: skull + teeth |
+| [downloaded] Human brain, Cerebrum & Brainstem (FrankJohansson) (glTF 12 MB, textured) | https://sketchfab.com/3d-models/human-brain-cerebrum-brainstem-0aa0e33c5c854d1bab7bac9e1c7acaec | CC BY, CREDIT "Human brain, Cerebrum & Brainstem by FrankJohansson (Sketchfab), CC BY 4.0" | 45K | assets/anatomy/brain/ | X-ray head: brain that "gets confused" |

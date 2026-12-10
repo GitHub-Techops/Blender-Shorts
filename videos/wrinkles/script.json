@@ -1,0 +1,120 @@
+{
+ "idea_id": 0,
+ "style_prefix": "",
+ "cast": "the coral-tee woman from video 1",
+ "beats": [
+  {
+   "index": 0,
+   "label": "",
+   "narration": "When your hands stay in water for a few minutes, your fingertips turn wrinkly, but it's not because they're soaking up water.",
+   "shots": [
+    {
+     "text": "When your hands stay in water for a few minutes,",
+     "visual_prompt": "Close-up: the woman's hands plunge into a glass bowl of water on the coffee table, ripples spread.",
+     "sound_prompt": ""
+    },
+    {
+     "text": "your fingertips turn wrinkly,",
+     "visual_prompt": "Macro of one fingertip in a time-lapse: the smooth skin wrinkles into deep folds.",
+     "sound_prompt": ""
+    },
+    {
+     "text": "but it's not because they're soaking up water.",
+     "visual_prompt": "Macro fingertip: water drops bead up and roll off the skin instead of sinking in.",
+     "sound_prompt": ""
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "",
+   "narration": "This is actually your nerves at work, since water seeping into tiny sweat pores tells your body that your hands are wet.",
+   "shots": [
+    {
+     "text": "This is actually your nerves at work,",
+     "visual_prompt": "X-ray hand on blue: glowing yellow nerves light up along every finger.",
+     "sound_prompt": ""
+    },
+    {
+     "text": "since water seeping into tiny sweat pores",
+     "visual_prompt": "Cutaway block of fingertip skin: blue water trickles down into tiny pores.",
+     "sound_prompt": ""
+    },
+    {
+     "text": "tells your body that your hands are wet.",
+     "visual_prompt": "X-ray hand: a bright pulse races from the fingertip up the nerve to the wrist.",
+     "sound_prompt": ""
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "",
+   "narration": "These nerves then tell the blood vessels under the skin to shrink, and as they lose volume, the skin on top collapses into folds.",
+   "shots": [
+    {
+     "text": "These nerves then tell the blood vessels under the skin to shrink,",
+     "visual_prompt": "Skin cutaway: red blood vessels under the surface, a yellow pulse arrives.",
+     "sound_prompt": ""
+    },
+    {
+     "text": "and as they lose volume,",
+     "visual_prompt": "Skin cutaway close: the red vessels squeeze thinner.",
+     "sound_prompt": ""
+    },
+    {
+     "text": "the skin on top collapses into folds.",
+     "visual_prompt": "Skin cutaway: the surface above sinks and buckles into deep wrinkles.",
+     "sound_prompt": ""
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "",
+   "narration": "This is why a finger with a damaged nerve stays completely smooth, no matter how long it's in water.",
+   "shots": [
+    {
+     "text": "This is why a finger with a damaged nerve stays completely smooth,",
+     "visual_prompt": "Two fingertips side by side under water: one wrinkles, the other has a broken grey nerve and stays smooth.",
+     "sound_prompt": ""
+    },
+    {
+     "text": "no matter how long it's in water.",
+     "visual_prompt": "The two fingertips in a time-lapse, bubbles rising, the smooth one never changes.",
+     "sound_prompt": ""
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "",
+   "narration": "Well, scientists think the wrinkles work like tire treads, pushing water away so you can grip wet things without slipping.",
+   "shots": [
+    {
+     "text": "Well, scientists think the wrinkles work like tire treads,",
+     "visual_prompt": "A wrinkled fingertip beside a rolling tire: the folds match the tread grooves.",
+     "sound_prompt": ""
+    },
+    {
+     "text": "pushing water away so you can grip wet things without slipping.",
+     "visual_prompt": "Fingertip presses onto wet glass, blue water squeezes out through the grooves and it holds.",
+     "sound_prompt": ""
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "Fingertip wrinkling in water is controlled by the nervous system, not by skin swelling with water.",
+  "Water entering sweat pores changes the skin's salt balance, which triggers the nerve signal.",
+  "The signal makes blood vessels under the fingertip skin constrict; the lost volume pulls the skin into wrinkles.",
+  "Fingers with a cut or damaged nerve do not wrinkle in water (doctors have used this as a nerve test).",
+  "A leading idea is that wrinkles improve grip on wet objects by channelling water away (studies are mixed)."
+ ],
+ "youtube_title": "Why Your Fingers Wrinkle In Water",
+ "upload_title": "Why Your Fingers Wrinkle In Water 🤔",
+ "description": "",
+ "credits": [
+  "Hand Skeleton&Skin by Novaky (sketchfab.com/Novaky)"
+ ]
+}

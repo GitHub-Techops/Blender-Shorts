@@ -1,0 +1,299 @@
+"""Assemble a video: rendered shot frames + voice + synthesised sound effects + captions + camera finish.
+
+Usage: python tools/assemble.py videos/<topic> [--preview]
+Inputs:  script.json, timeline.json, audio/beat<N>.wav, frames/shotNN/f_####.png, sfx.json (sound cues)
+Outputs: work/ (intermediates), "<YouTube title>.mp4" (the full-quality video that gets uploaded), upload.txt
+All FFmpeg calls run inside the video folder so relative paths work in the subtitles filter on Windows.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+for _s in (sys.stdout, sys.stderr):                   # titles carry an emoji; keep prints from crashing
+    _s.reconfigure(encoding="utf-8", errors="replace")
+W, H, FPS = 1080, 1920, 24
+FINAL_LUFS = -14.0
+NOWIN = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+# Final and upload encodes use x264 (quality first, user 2026-12-09); NVENC only for the quick preview.
+BAD_CHARS = '<>:"/\\|?*'
+
+
+def video_title(script: dict) -> str:
+    return script.get("upload_title") or script["youtube_title"]
+
+
+def video_file(vdir: Path, script: dict | None = None) -> Path:
+    """The finished video is named exactly like its YouTube title (user, 2026-12-09), minus characters Windows
+    forbids in file names. It is the full-quality file that gets uploaded (no separate upload copy)."""
+    if script is None:
+        script = json.loads((vdir / "script.json").read_text(encoding="utf-8"))
+    name = "".join(c for c in video_title(script) if c not in BAD_CHARS and ord(c) >= 32).strip().rstrip(".")
+    return vdir / f"{name}.mp4"
+
+
+NVENC = ["-c:v", "h264_nvenc", "-preset", "p7", "-tune", "hq", "-rc", "vbr", "-profile:v", "high"]
+
+
+def ff(args, cwd):
+    p = subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", *map(str, args)], cwd=cwd,
+                       capture_output=True, text=True, encoding="utf-8", errors="replace", creationflags=NOWIN)
+    if p.returncode:
+        raise RuntimeError(p.stderr[-1500:])
+    return p
+
+
+# ------------------------------------------------------------------ sound effects (synthesised, original)
+SFX = {
+    # name: (lavfi source, filter chain, seconds)
+    "pop": ("anoisesrc=d=0.09:c=white:a=0.9", "highpass=f=900,lowpass=f=6000,afade=t=out:st=0.005:d=0.08", 0.09),
+    "crack": ("anoisesrc=d=0.05:c=white:a=1", "bandpass=f=2500:w=1800,afade=t=out:st=0.003:d=0.045", 0.05),
+    "thump": ("sine=f=70:d=0.25", "volume=1.6,afade=t=out:st=0.02:d=0.22", 0.25),
+    "whoosh": ("anoisesrc=d=0.45:c=pink:a=0.8",
+               "bandpass=f=1400:w=1600,afade=t=in:d=0.2,afade=t=out:st=0.22:d=0.23,volume=0.7", 0.45),
+    "suck": ("sine=f=180:d=0.4", "vibrato=f=9:d=0.4,afade=t=in:d=0.05,afade=t=out:st=0.15:d=0.25,"
+             "asetrate=48000*0.7,aresample=48000", 0.4),
+    "shimmer": ("sine=f=1320:d=0.9", "tremolo=f=8:d=0.5,afade=t=in:d=0.15,afade=t=out:st=0.3:d=0.6,volume=0.25", 0.9),
+    "tick": ("anoisesrc=d=0.02:c=white:a=0.8", "highpass=f=3000,afade=t=out:st=0.002:d=0.018", 0.02),
+    "bloop": ("sine=f=420:d=0.18", "afade=t=out:st=0.03:d=0.15,volume=0.6", 0.18),
+    "splash": ("anoisesrc=d=0.7:c=pink:a=1", "highpass=f=250,lowpass=f=6000,afade=t=in:d=0.01,"
+               "afade=t=out:st=0.05:d=0.65,volume=1.2", 0.7),
+    "drip": ("sine=f=1150:d=0.09", "vibrato=f=30:d=0.6,afade=t=out:st=0.01:d=0.08,volume=0.5", 0.09),
+    "zap": ("sine=f=1600:d=0.35", "tremolo=f=40:d=0.8,afade=t=in:d=0.02,afade=t=out:st=0.1:d=0.25,volume=0.3", 0.35),
+    # video 4 (papercut)
+    "swipe": ("anoisesrc=d=0.6:c=white:a=0.7", "highpass=f=2500,lowpass=f=9000,afade=t=in:d=0.12,"
+              "afade=t=out:st=0.3:d=0.3,volume=0.6", 0.6),
+    "sting": ("sine=f=2400:d=0.5", "vibrato=f=12:d=0.3,afade=t=in:d=0.005,afade=t=out:st=0.05:d=0.45,volume=0.35", 0.5),
+    "rip": ("anoisesrc=d=0.5:c=white:a=1", "bandpass=f=1800:w=2600,tremolo=f=55:d=0.9,afade=t=in:d=0.02,"
+            "afade=t=out:st=0.3:d=0.2,volume=0.9", 0.5),
+    "hiss": ("anoisesrc=d=1.0:c=pink:a=0.6", "highpass=f=1800,afade=t=in:d=0.3,afade=t=out:st=0.5:d=0.5,volume=0.7", 1.0),
+    "rustle": ("anoisesrc=d=0.4:c=white:a=0.6", "bandpass=f=4000:w=5000,tremolo=f=22:d=0.7,afade=t=in:d=0.04,"
+               "afade=t=out:st=0.2:d=0.2,volume=0.7", 0.4),
+}
+
+
+def make_sfx(work: Path):
+    sfx_dir = work / "sfx"
+    sfx_dir.mkdir(parents=True, exist_ok=True)
+    for name, (src, chain, dur) in SFX.items():
+        out = sfx_dir / f"{name}.wav"
+        if not out.exists():
+            ff(["-f", "lavfi", "-i", src, "-af", f"{chain},aformat=sample_rates=48000:channel_layouts=stereo",
+                "-t", f"{dur}", out], cwd=work)
+    room = sfx_dir / "roomtone.wav"
+    if not room.exists():
+        ff(["-f", "lavfi", "-i", "anoisesrc=d=60:c=brown:a=0.5", "-af",
+            "lowpass=f=400,volume=-30dB,aformat=sample_rates=48000:channel_layouts=stereo", room], cwd=work)
+
+
+def sfx_mix(vdir: Path, work: Path, cues: list[dict], total: float) -> Path:
+    """Room tone under everything plus each cue {"sfx": name, "t": seconds, "gain_db": x}."""
+    inputs, chains = ["-i", "sfx/roomtone.wav"], [f"[0:a]atrim=0:{total:.3f}[r0]"]
+    labels = ["[r0]"]
+    for i, c in enumerate(cues, 1):
+        inputs += ["-i", f"sfx/{c['sfx']}.wav"]
+        ms = int(round(c["t"] * 1000))
+        chains.append(f"[{i}:a]volume={c.get('gain_db', 0)}dB,adelay={ms}|{ms}[c{i}]")
+        labels.append(f"[c{i}]")
+    fc = ";".join(chains) + ";" + "".join(labels) + \
+        f"amix=inputs={len(labels)}:duration=first:normalize=0,atrim=0:{total:.3f}[a]"
+    ff([*inputs, "-filter_complex", fc, "-map", "[a]", "-c:a", "pcm_s16le", "sfx_mix.wav"], cwd=work)
+    return work / "sfx_mix.wav"
+
+
+# ------------------------------------------------------------------ captions (genre look: small, clean)
+def _t(t):
+    cs = int(round(max(t, 0) * 100))
+    return f"{cs // 360000}:{cs // 6000 % 60:02d}:{cs // 100 % 60:02d}.{cs % 100:02d}"
+
+
+def captions(words: list[dict], path: Path, credits: list[str] = (), total: float = 0.0):
+    head = f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {W}
+PlayResY: {H}
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Clean,Montserrat ExtraBold,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,0,0,0,0,100,100,0,0,1,2.5,3,5,60,60,0,1
+Style: Credit,Montserrat ExtraBold,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,1.5,1,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    groups, cur = [], []
+    for i, w in enumerate(words):
+        if cur and (len(cur) >= 3 or len(" ".join(x["word"] for x in cur + [w])) > 18 or w["beat"] != cur[-1]["beat"]):
+            groups.append(cur)
+            cur = []
+        cur.append(w)
+        if re.search(r"[.!?,]$", w["word"]) and len(cur) >= 2:
+            groups.append(cur)
+            cur = []
+    if cur:
+        groups.append(cur)
+    ev = []
+    for gi, g in enumerate(groups):
+        end = g[-1]["end"] if gi == len(groups) - 1 else min(groups[gi + 1][0]["start"], g[-1]["end"] + 0.25)
+        text = " ".join(re.sub(r"[{}\\]", "", x["word"]) for x in g).rstrip(",;:")
+        ev.append(f"Dialogue: 0,{_t(g[0]['start'])},{_t(end)},Clean,,0,0,0,,{{\\an5\\pos({W // 2},1330)}}{text}")
+    if credits:   # CC BY attribution inside the video (the description stays empty, like Zack D. Films)
+        text = "\\N".join(["3D models (CC BY 4.0):"] + list(credits))
+        ev.append(f"Dialogue: 1,{_t(total - 1.5)},{_t(total)},Credit,,0,0,0,,{{\\an8\\pos({W // 2},260)\\fad(150,0)}}{text}")
+    path.write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
+
+
+# ------------------------------------------------------------------ look
+# Camera finish: soft bloom on highlights (blended in RGB), the studio colour grade, vignette, fine grain.
+# GRADE = "vibrant" (user, 2026-12-09): chosen from a 4-step comparison on frames of videos 1 and 2.
+GRADE = "vibrance=intensity=0.4,format=yuv420p,eq=saturation=1.22:contrast=1.07:gamma=1.02"
+BLOOM = ("format=gbrp,split[base][glow];[glow]curves=all='0/0 0.7/0 1/1',gblur=sigma={sigma}[bl];"
+         "[base][bl]blend=all_mode=screen:all_opacity=0.35")
+
+
+def look(fonts: str, sigma: float = 22) -> str:
+    return (BLOOM.format(sigma=sigma) + "," + GRADE + ",vignette=angle=PI/5,noise=alls=4:allf=t,"
+            f"subtitles=captions.ass:fontsdir={fonts}")
+
+
+# ------------------------------------------------------------------ sound (shared by preview and final)
+def sound(vdir: Path, work: Path, script: dict, tl: dict) -> str:
+    """Voice + effects mixed to work/mix.wav; returns the loudnorm filter for the final -14 LUFS pass."""
+    total = tl["total_seconds"]
+    beats = [f"../audio/beat{b['index']}.wav" for b in script["beats"]]
+    ins = sum((["-i", b] for b in beats), [])
+    fc = "".join(f"[{i}:a]" for i in range(len(beats))) + f"concat=n={len(beats)}:v=0:a=1,aformat=channel_layouts=stereo[a]"
+    ff([*ins, "-filter_complex", fc, "-map", "[a]", "-c:a", "pcm_s16le", "voice.wav"], cwd=work)
+    make_sfx(work)
+    cues = json.loads((vdir / "sfx.json").read_text()) if (vdir / "sfx.json").exists() else []
+    cues = cues + [{"sfx": "whoosh", "t": max(s["start"] - 0.2, 0), "gain_db": -16} for s in tl["shots"][1:]]
+    sfx_mix(vdir, work, cues, total)
+    fc = ("[0:a]asplit=2[vo][sc];[1:a][sc]sidechaincompress=threshold=0.05:ratio=3:attack=20:release=300[fx];"
+          "[vo][fx]amix=inputs=2:duration=first:normalize=0[a]")
+    ff(["-i", "voice.wav", "-i", "sfx_mix.wav", "-filter_complex", fc, "-map", "[a]", "-c:a", "pcm_s16le",
+        "mix.wav"], cwd=work)
+    p = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", "mix.wav", "-af",
+                        f"loudnorm=I={FINAL_LUFS}:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
+                       cwd=work, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                       creationflags=NOWIN)
+    m = json.loads(re.findall(r"\{[^{}]*\}", p.stderr)[-1])
+    return (f"loudnorm=I={FINAL_LUFS}:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}"
+            f":measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}"
+            ":linear=true,aresample=48000")
+
+
+# ------------------------------------------------------------------ preview (quick check before the final render)
+def preview(vdir: Path):
+    """frames_preview (25 % size, every 2nd frame) + voice + effects + captions + grade -> preview.mp4 and a
+    contact sheet (start, middle, end of every shot) -> preview_sheet.png. Takes seconds."""
+    from PIL import Image, ImageDraw, ImageFont
+    work = vdir / "work_preview"
+    work.mkdir(exist_ok=True)
+    script = json.loads((vdir / "script.json").read_text(encoding="utf-8"))
+    tl = json.loads((vdir / "timeline.json").read_text(encoding="utf-8"))
+    lines = []
+    for s in tl["shots"]:
+        n, frames = s["shot"], s["frames"]
+        want = list(range(1, frames + 1, 2))
+        for i, f in enumerate(want):
+            src = vdir / "frames_preview" / f"shot{n:02}" / f"f_{f:04}.png"
+            if not src.exists():
+                raise SystemExit(f"preview: shot {n} frame {f} not rendered (run render_shots.py --preview)")
+            dur = (2 if i < len(want) - 1 else frames - 2 * (len(want) - 1)) / FPS   # shot lengths stay exact
+            lines += [f"file '{src.as_posix()}'", f"duration {dur:.6f}"]
+    lines.append(lines[-2])                                    # concat demuxer needs the last file twice
+    (work / "frames.txt").write_text("\n".join(lines) + "\n")
+    ln = sound(vdir, work, script, tl)
+    captions(tl["words"], work / "captions.ass")
+    fonts = os.path.relpath(ROOT / "assets" / "fonts", work).replace("\\", "/")
+    vf = f"scale=540:960:flags=bicubic,fps={FPS}," + look(fonts, sigma=11)
+    ff(["-f", "concat", "-safe", "0", "-i", "frames.txt", "-i", "mix.wav", "-filter_complex", f"[0:v]{vf}[v]",
+        "-map", "[v]", "-map", "1:a", "-af", ln, *NVENC, "-cq", "26", "-b:v", "0", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "128k", "-t", f"{tl['total_seconds']:.3f}", "../preview.mp4"], cwd=work)
+    # Contact sheet from the graded preview: one row per shot (start / middle / end), labelled.
+    tiles, tw, th = [], 180, 320
+    for s in tl["shots"]:
+        row = []
+        for t in (s["start"] + 0.05, (s["start"] + s["end"]) / 2, s["end"] - 0.06):
+            out = work / "tile.png"
+            ff(["-ss", f"{t:.3f}", "-i", "../preview.mp4", "-frames:v", "1", "-vf", f"scale={tw}:{th}", out.name],
+               cwd=work)
+            row.append(Image.open(out).convert("RGB"))
+        tiles.append((s, row))
+    cols = 4                                                    # 4 shots (12 tiles) per sheet row
+    rows = (len(tiles) + cols - 1) // cols
+    sheet = Image.new("RGB", (cols * (3 * tw + 12), rows * (th + 30)), (20, 20, 20))
+    d = ImageDraw.Draw(sheet)
+    font = ImageFont.truetype(str(ROOT / "assets" / "fonts" / "Montserrat-ExtraBold.ttf"), 18)
+    for i, (s, row) in enumerate(tiles):
+        x0, y0 = (i % cols) * (3 * tw + 12), (i // cols) * (th + 30)
+        for k, im in enumerate(row):
+            sheet.paste(im, (x0 + k * tw, y0 + 26))
+        d.text((x0 + 4, y0 + 3), f"{s['shot']}: {s['text'][:48]}", fill=(255, 230, 90), font=font)
+    sheet.save(vdir / "preview_sheet.png")
+    print(f"preview.mp4 and preview_sheet.png written ({tl['total_seconds']:.1f} s)")
+
+
+# ------------------------------------------------------------------ final
+def main(video_dir: str):
+    vdir = (ROOT / video_dir).resolve()
+    if "--preview" in sys.argv:
+        return preview(vdir)
+    work = vdir / "work"
+    work.mkdir(exist_ok=True)
+    script = json.loads((vdir / "script.json").read_text(encoding="utf-8"))
+    tl = json.loads((vdir / "timeline.json").read_text(encoding="utf-8"))
+    total = tl["total_seconds"]
+    sys.path.insert(0, str(ROOT / "tools"))
+    from credits import credit_lines
+    credits = credit_lines(vdir, [s["shot"] for s in tl["shots"]])     # from what the shots actually load
+
+    # 1. Picture: each shot's frames -> one clip (upscaled to 1080x1920: shots render at 75 %), then join.
+    parts = []
+    for s in tl["shots"]:
+        n = s["shot"]
+        src = vdir / "frames" / f"shot{n:02}"
+        have = len(list(src.glob("f_*.png")))
+        if have < s["frames"]:
+            raise SystemExit(f"shot {n}: only {have}/{s['frames']} frames rendered")
+        out = work / f"shot{n:02}.mp4"
+        if not out.exists() or out.stat().st_mtime < max(p.stat().st_mtime for p in src.glob("f_*.png")):
+            ff(["-framerate", FPS, "-i", f"../frames/shot{n:02}/f_%04d.png", "-frames:v", s["frames"],
+                "-vf", f"scale={W}:{H}:flags=lanczos", "-c:v", "libx264", "-preset", "medium", "-crf", "12", "-pix_fmt", "yuv420p",
+                out.name], cwd=work)
+        parts.append(out.name)
+    (work / "shots.txt").write_text("".join(f"file '{p}'\n" for p in parts))
+    ff(["-f", "concat", "-safe", "0", "-i", "shots.txt", "-c", "copy", "picture.mp4"], cwd=work)
+
+    # 2-4. Voice, effects, mix, loudness.
+    ln = sound(vdir, work, script, tl)
+
+    # 5. Look + captions, final encode (x264, quality first).
+    captions(tl["words"], work / "captions.ass")
+    fonts = os.path.relpath(ROOT / "assets" / "fonts", work).replace("\\", "/")
+    ff(["-i", "picture.mp4", "-i", "mix.wav", "-filter_complex", f"[0:v]{look(fonts)}[v]", "-map", "[v]",
+        "-map", "1:a", "-af", ln, "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-profile:v", "high", "-pix_fmt", "yuv420p",
+        "-r", FPS, "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-shortest",
+        "final.mp4"], cwd=work)
+    out_file = video_file(vdir, script)
+    os.replace(work / "final.mp4", out_file)           # encode to an ASCII name, then give it the title
+
+    # 6. Upload notes (Zack D. Films pattern + the user's rule, 2026-12-09): Title Case title + one emoji, no tags.
+    #    Description = credit lines ONLY for assets whose licence requires credit (CC BY); otherwise empty.
+    title = video_title(script)
+    desc = "\n".join(credits) or "(empty)"
+    (vdir / "upload.txt").write_text(f"FILE\n{out_file.name}\n\nTITLE\n{title}\n\nDESCRIPTION\n{desc}\n\nTAGS\n(none)\n",
+                                     encoding="utf-8")
+    print(f"{out_file.name} and upload.txt written")
+
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])

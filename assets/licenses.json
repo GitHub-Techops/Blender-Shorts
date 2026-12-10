@@ -1,0 +1,5 @@
+{
+  "characters/woman": {"license": "CC0", "title": "MakeHuman / MPFB character assets", "note": "MakeHuman system assets, skins01, poses01, faceunits01 are CC0"},
+  "hdri/noon_grass": {"license": "CC0", "title": "noon_grass HDRI", "author": "Poly Haven", "url": "polyhaven.com/a/noon_grass"},
+  "fonts/Montserrat": {"license": "OFL-1.1", "title": "Montserrat", "note": "font, no on-screen credit required"}
+}

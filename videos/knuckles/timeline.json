@@ -1,0 +1,775 @@
+{
+  "fps": 24,
+  "total_seconds": 36.899,
+  "total_frames": 886,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "When you crack your knuckles,",
+      "start": 0.0,
+      "end": 1.611,
+      "frame_start": 0,
+      "frame_end": 39,
+      "frames": 39
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "that loud pop isn't your bones breaking,",
+      "start": 1.611,
+      "end": 3.684,
+      "frame_start": 39,
+      "frame_end": 88,
+      "frames": 49
+    },
+    {
+      "shot": 3,
+      "beat": 0,
+      "text": "it's actually a bubble forming inside the joint.",
+      "start": 3.684,
+      "end": 6.307,
+      "frame_start": 88,
+      "frame_end": 151,
+      "frames": 63
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "This is because each joint is wrapped in a capsule",
+      "start": 6.307,
+      "end": 9.596,
+      "frame_start": 151,
+      "frame_end": 230,
+      "frames": 79
+    },
+    {
+      "shot": 5,
+      "beat": 1,
+      "text": "filled with a slippery fluid that keeps the bones from grinding.",
+      "start": 9.596,
+      "end": 13.89,
+      "frame_start": 230,
+      "frame_end": 333,
+      "frames": 103
+    },
+    {
+      "shot": 6,
+      "beat": 2,
+      "text": "When you pull the bones apart,",
+      "start": 13.89,
+      "end": 15.687,
+      "frame_start": 333,
+      "frame_end": 376,
+      "frames": 43
+    },
+    {
+      "shot": 7,
+      "beat": 2,
+      "text": "the pressure inside drops so fast",
+      "start": 15.687,
+      "end": 17.502,
+      "frame_start": 376,
+      "frame_end": 420,
+      "frames": 44
+    },
+    {
+      "shot": 8,
+      "beat": 2,
+      "text": "that gas suddenly forms a cavity in the fluid.",
+      "start": 17.502,
+      "end": 20.279,
+      "frame_start": 420,
+      "frame_end": 487,
+      "frames": 67
+    },
+    {
+      "shot": 9,
+      "beat": 3,
+      "text": "That sudden snap is the sound you hear,",
+      "start": 20.279,
+      "end": 23.052,
+      "frame_start": 487,
+      "frame_end": 553,
+      "frames": 66
+    },
+    {
+      "shot": 10,
+      "beat": 3,
+      "text": "and since the gas takes time to dissolve again,",
+      "start": 23.052,
+      "end": 26.27,
+      "frame_start": 553,
+      "frame_end": 630,
+      "frames": 77
+    },
+    {
+      "shot": 11,
+      "beat": 3,
+      "text": "you have to wait around twenty minutes to crack it again.",
+      "start": 26.27,
+      "end": 30.331,
+      "frame_start": 630,
+      "frame_end": 728,
+      "frames": 98
+    },
+    {
+      "shot": 12,
+      "beat": 4,
+      "text": "Well, despite the warnings,",
+      "start": 30.331,
+      "end": 32.122,
+      "frame_start": 728,
+      "frame_end": 771,
+      "frames": 43
+    },
+    {
+      "shot": 13,
+      "beat": 4,
+      "text": "studies have found no clear link between cracking your knuckles and arthritis.",
+      "start": 32.122,
+      "end": 36.899,
+      "frame_start": 771,
+      "frame_end": 886,
+      "frames": 115
+    }
+  ],
+  "words": [
+    {
+      "word": "When",
+      "start": 0.05,
+      "end": 0.307,
+      "beat": 0
+    },
+    {
+      "word": "you",
+      "start": 0.307,
+      "end": 0.52,
+      "beat": 0
+    },
+    {
+      "word": "crack",
+      "start": 0.52,
+      "end": 0.82,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 0.82,
+      "end": 1.076,
+      "beat": 0
+    },
+    {
+      "word": "knuckles,",
+      "start": 1.076,
+      "end": 1.611,
+      "beat": 0
+    },
+    {
+      "word": "that",
+      "start": 1.611,
+      "end": 1.867,
+      "beat": 0
+    },
+    {
+      "word": "loud",
+      "start": 1.867,
+      "end": 2.124,
+      "beat": 0
+    },
+    {
+      "word": "pop",
+      "start": 2.124,
+      "end": 2.337,
+      "beat": 0
+    },
+    {
+      "word": "isn't",
+      "start": 2.337,
+      "end": 2.594,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 2.594,
+      "end": 2.851,
+      "beat": 0
+    },
+    {
+      "word": "bones",
+      "start": 2.851,
+      "end": 3.15,
+      "beat": 0
+    },
+    {
+      "word": "breaking,",
+      "start": 3.15,
+      "end": 3.684,
+      "beat": 0
+    },
+    {
+      "word": "it's",
+      "start": 3.684,
+      "end": 3.898,
+      "beat": 0
+    },
+    {
+      "word": "actually",
+      "start": 3.898,
+      "end": 4.326,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 4.326,
+      "end": 4.454,
+      "beat": 0
+    },
+    {
+      "word": "bubble",
+      "start": 4.454,
+      "end": 4.796,
+      "beat": 0
+    },
+    {
+      "word": "forming",
+      "start": 4.796,
+      "end": 5.181,
+      "beat": 0
+    },
+    {
+      "word": "inside",
+      "start": 5.181,
+      "end": 5.523,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 5.523,
+      "end": 5.737,
+      "beat": 0
+    },
+    {
+      "word": "joint.",
+      "start": 5.737,
+      "end": 6.207,
+      "beat": 0
+    },
+    {
+      "word": "This",
+      "start": 6.357,
+      "end": 6.676,
+      "beat": 1
+    },
+    {
+      "word": "is",
+      "start": 6.676,
+      "end": 6.888,
+      "beat": 1
+    },
+    {
+      "word": "because",
+      "start": 6.888,
+      "end": 7.366,
+      "beat": 1
+    },
+    {
+      "word": "each",
+      "start": 7.366,
+      "end": 7.684,
+      "beat": 1
+    },
+    {
+      "word": "joint",
+      "start": 7.684,
+      "end": 8.056,
+      "beat": 1
+    },
+    {
+      "word": "is",
+      "start": 8.056,
+      "end": 8.268,
+      "beat": 1
+    },
+    {
+      "word": "wrapped",
+      "start": 8.268,
+      "end": 8.746,
+      "beat": 1
+    },
+    {
+      "word": "in",
+      "start": 8.746,
+      "end": 8.959,
+      "beat": 1
+    },
+    {
+      "word": "a",
+      "start": 8.959,
+      "end": 9.118,
+      "beat": 1
+    },
+    {
+      "word": "capsule",
+      "start": 9.118,
+      "end": 9.596,
+      "beat": 1
+    },
+    {
+      "word": "filled",
+      "start": 9.596,
+      "end": 10.02,
+      "beat": 1
+    },
+    {
+      "word": "with",
+      "start": 10.02,
+      "end": 10.339,
+      "beat": 1
+    },
+    {
+      "word": "a",
+      "start": 10.339,
+      "end": 10.498,
+      "beat": 1
+    },
+    {
+      "word": "slippery",
+      "start": 10.498,
+      "end": 11.029,
+      "beat": 1
+    },
+    {
+      "word": "fluid",
+      "start": 11.029,
+      "end": 11.401,
+      "beat": 1
+    },
+    {
+      "word": "that",
+      "start": 11.401,
+      "end": 11.719,
+      "beat": 1
+    },
+    {
+      "word": "keeps",
+      "start": 11.719,
+      "end": 12.091,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 12.091,
+      "end": 12.356,
+      "beat": 1
+    },
+    {
+      "word": "bones",
+      "start": 12.356,
+      "end": 12.728,
+      "beat": 1
+    },
+    {
+      "word": "from",
+      "start": 12.728,
+      "end": 13.047,
+      "beat": 1
+    },
+    {
+      "word": "grinding.",
+      "start": 13.047,
+      "end": 13.79,
+      "beat": 1
+    },
+    {
+      "word": "When",
+      "start": 13.94,
+      "end": 14.212,
+      "beat": 2
+    },
+    {
+      "word": "you",
+      "start": 14.212,
+      "end": 14.439,
+      "beat": 2
+    },
+    {
+      "word": "pull",
+      "start": 14.439,
+      "end": 14.711,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 14.711,
+      "end": 14.938,
+      "beat": 2
+    },
+    {
+      "word": "bones",
+      "start": 14.938,
+      "end": 15.256,
+      "beat": 2
+    },
+    {
+      "word": "apart,",
+      "start": 15.256,
+      "end": 15.687,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 15.687,
+      "end": 15.914,
+      "beat": 2
+    },
+    {
+      "word": "pressure",
+      "start": 15.914,
+      "end": 16.368,
+      "beat": 2
+    },
+    {
+      "word": "inside",
+      "start": 16.368,
+      "end": 16.731,
+      "beat": 2
+    },
+    {
+      "word": "drops",
+      "start": 16.731,
+      "end": 17.048,
+      "beat": 2
+    },
+    {
+      "word": "so",
+      "start": 17.048,
+      "end": 17.23,
+      "beat": 2
+    },
+    {
+      "word": "fast",
+      "start": 17.23,
+      "end": 17.502,
+      "beat": 2
+    },
+    {
+      "word": "that",
+      "start": 17.502,
+      "end": 17.774,
+      "beat": 2
+    },
+    {
+      "word": "gas",
+      "start": 17.774,
+      "end": 18.001,
+      "beat": 2
+    },
+    {
+      "word": "suddenly",
+      "start": 18.001,
+      "end": 18.455,
+      "beat": 2
+    },
+    {
+      "word": "forms",
+      "start": 18.455,
+      "end": 18.772,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 18.772,
+      "end": 18.909,
+      "beat": 2
+    },
+    {
+      "word": "cavity",
+      "start": 18.909,
+      "end": 19.272,
+      "beat": 2
+    },
+    {
+      "word": "in",
+      "start": 19.272,
+      "end": 19.453,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 19.453,
+      "end": 19.68,
+      "beat": 2
+    },
+    {
+      "word": "fluid.",
+      "start": 19.68,
+      "end": 20.179,
+      "beat": 2
+    },
+    {
+      "word": "That",
+      "start": 20.329,
+      "end": 20.659,
+      "beat": 3
+    },
+    {
+      "word": "sudden",
+      "start": 20.659,
+      "end": 21.099,
+      "beat": 3
+    },
+    {
+      "word": "snap",
+      "start": 21.099,
+      "end": 21.429,
+      "beat": 3
+    },
+    {
+      "word": "is",
+      "start": 21.429,
+      "end": 21.649,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 21.649,
+      "end": 21.924,
+      "beat": 3
+    },
+    {
+      "word": "sound",
+      "start": 21.924,
+      "end": 22.309,
+      "beat": 3
+    },
+    {
+      "word": "you",
+      "start": 22.309,
+      "end": 22.584,
+      "beat": 3
+    },
+    {
+      "word": "hear,",
+      "start": 22.584,
+      "end": 23.052,
+      "beat": 3
+    },
+    {
+      "word": "and",
+      "start": 23.052,
+      "end": 23.327,
+      "beat": 3
+    },
+    {
+      "word": "since",
+      "start": 23.327,
+      "end": 23.712,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 23.712,
+      "end": 23.987,
+      "beat": 3
+    },
+    {
+      "word": "gas",
+      "start": 23.987,
+      "end": 24.262,
+      "beat": 3
+    },
+    {
+      "word": "takes",
+      "start": 24.262,
+      "end": 24.647,
+      "beat": 3
+    },
+    {
+      "word": "time",
+      "start": 24.647,
+      "end": 24.977,
+      "beat": 3
+    },
+    {
+      "word": "to",
+      "start": 24.977,
+      "end": 25.197,
+      "beat": 3
+    },
+    {
+      "word": "dissolve",
+      "start": 25.197,
+      "end": 25.748,
+      "beat": 3
+    },
+    {
+      "word": "again,",
+      "start": 25.748,
+      "end": 26.27,
+      "beat": 3
+    },
+    {
+      "word": "you",
+      "start": 26.27,
+      "end": 26.545,
+      "beat": 3
+    },
+    {
+      "word": "have",
+      "start": 26.545,
+      "end": 26.875,
+      "beat": 3
+    },
+    {
+      "word": "to",
+      "start": 26.875,
+      "end": 27.095,
+      "beat": 3
+    },
+    {
+      "word": "wait",
+      "start": 27.095,
+      "end": 27.425,
+      "beat": 3
+    },
+    {
+      "word": "around",
+      "start": 27.425,
+      "end": 27.866,
+      "beat": 3
+    },
+    {
+      "word": "twenty",
+      "start": 27.866,
+      "end": 28.306,
+      "beat": 3
+    },
+    {
+      "word": "minutes",
+      "start": 28.306,
+      "end": 28.801,
+      "beat": 3
+    },
+    {
+      "word": "to",
+      "start": 28.801,
+      "end": 29.021,
+      "beat": 3
+    },
+    {
+      "word": "crack",
+      "start": 29.021,
+      "end": 29.406,
+      "beat": 3
+    },
+    {
+      "word": "it",
+      "start": 29.406,
+      "end": 29.626,
+      "beat": 3
+    },
+    {
+      "word": "again.",
+      "start": 29.626,
+      "end": 30.231,
+      "beat": 3
+    },
+    {
+      "word": "Well,",
+      "start": 30.381,
+      "end": 30.804,
+      "beat": 4
+    },
+    {
+      "word": "despite",
+      "start": 30.804,
+      "end": 31.252,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 31.252,
+      "end": 31.5,
+      "beat": 4
+    },
+    {
+      "word": "warnings,",
+      "start": 31.5,
+      "end": 32.122,
+      "beat": 4
+    },
+    {
+      "word": "studies",
+      "start": 32.122,
+      "end": 32.57,
+      "beat": 4
+    },
+    {
+      "word": "have",
+      "start": 32.57,
+      "end": 32.869,
+      "beat": 4
+    },
+    {
+      "word": "found",
+      "start": 32.869,
+      "end": 33.217,
+      "beat": 4
+    },
+    {
+      "word": "no",
+      "start": 33.217,
+      "end": 33.416,
+      "beat": 4
+    },
+    {
+      "word": "clear",
+      "start": 33.416,
+      "end": 33.764,
+      "beat": 4
+    },
+    {
+      "word": "link",
+      "start": 33.764,
+      "end": 34.063,
+      "beat": 4
+    },
+    {
+      "word": "between",
+      "start": 34.063,
+      "end": 34.51,
+      "beat": 4
+    },
+    {
+      "word": "cracking",
+      "start": 34.51,
+      "end": 35.008,
+      "beat": 4
+    },
+    {
+      "word": "your",
+      "start": 35.008,
+      "end": 35.306,
+      "beat": 4
+    },
+    {
+      "word": "knuckles",
+      "start": 35.306,
+      "end": 35.804,
+      "beat": 4
+    },
+    {
+      "word": "and",
+      "start": 35.804,
+      "end": 36.053,
+      "beat": 4
+    },
+    {
+      "word": "arthritis.",
+      "start": 36.053,
+      "end": 36.799,
+      "beat": 4
+    }
+  ]
+}

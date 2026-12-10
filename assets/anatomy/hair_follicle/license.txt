@@ -1,0 +1,11 @@
+Model Information:
+* title:	Hair and Beard Follicle 3D
+* source:	https://sketchfab.com/3d-models/hair-and-beard-follicle-3d-fb3e6d87c9f5465c8bd82a2313fb9e93
+* author:	yagmurmedya (https://sketchfab.com/yagmurmedya)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Hair and Beard Follicle 3D" (https://sketchfab.com/3d-models/hair-and-beard-follicle-3d-fb3e6d87c9f5465c8bd82a2313fb9e93) by yagmurmedya (https://sketchfab.com/yagmurmedya) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

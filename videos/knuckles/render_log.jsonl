@@ -1,0 +1,13 @@
+{"shot": 1, "frames": 27, "build_s": 3.1, "render_s": 102.4, "samples": 48, "s_per_frame": 3.79}
+{"shot": 2, "frames": 49, "build_s": 0.6, "render_s": 106.3, "samples": 48, "s_per_frame": 2.17}
+{"shot": 3, "frames": 63, "build_s": 0.6, "render_s": 168.2, "samples": 48, "s_per_frame": 2.67}
+{"shot": 4, "frames": 79, "build_s": 0.5, "render_s": 202.1, "samples": 48, "s_per_frame": 2.56}
+{"shot": 5, "frames": 103, "build_s": 0.5, "render_s": 300.1, "samples": 48, "s_per_frame": 2.91}
+{"shot": 6, "frames": 43, "build_s": 0.4, "render_s": 121.1, "samples": 48, "s_per_frame": 2.82}
+{"shot": 7, "frames": 44, "build_s": 0.5, "render_s": 112.6, "samples": 48, "s_per_frame": 2.56}
+{"shot": 8, "frames": 67, "build_s": 0.4, "render_s": 164.9, "samples": 48, "s_per_frame": 2.46}
+{"shot": 9, "frames": 66, "build_s": 12.5, "render_s": 272.4, "samples": 48, "s_per_frame": 4.13}
+{"shot": 10, "frames": 77, "build_s": 0.5, "render_s": 199.6, "samples": 48, "s_per_frame": 2.59}
+{"shot": 11, "frames": 98, "build_s": 0.1, "render_s": 146.3, "samples": 48, "s_per_frame": 1.49}
+{"shot": 12, "frames": 43, "build_s": 11.7, "render_s": 170.0, "samples": 48, "s_per_frame": 3.95}
+{"shot": 13, "frames": 115, "build_s": 0.7, "render_s": 249.4, "samples": 48, "s_per_frame": 2.17}

@@ -1,0 +1,202 @@
+"""In-scene graphic devices learned from the genre (genre study 2 in PLAN.md), all our own designs:
+glowing chevrons that show a direction of motion, a jagged 3D pain burst, a red skin flush on a character,
+big 3D numbers/text, frost mist. Everything here is procedural."""
+import math
+import random
+
+import bmesh
+import bpy
+from mathutils import Matrix, Vector
+
+from . import anim, xray
+
+GREEN = (0.25, 1.0, 0.35)
+PAIN_RED = (1.0, 0.06, 0.03)
+YELLOW = (1.0, 0.85, 0.1)
+
+
+def _glow_mat(name, color, strength):
+    return xray.glow(name, color, strength=strength, alpha=1.0)
+
+
+def _mix_fac(mat):
+    return next(n for n in mat.node_tree.nodes if n.type == "MIX_SHADER").inputs["Fac"]
+
+
+def chevron(name="Chevron", size=1.0, thick=None, depth=None, color=GREEN, strength=6.0):
+    """One flat '>' shape pointing +X (extruded along Z), origin at its centre."""
+    s = size / 2
+    t = thick if thick is not None else 0.22 * size
+    depth = depth if depth is not None else 0.1 * size
+    pts = [(-s, s), (-s + t, s), (s * 0.2 + t, 0), (-s + t, -s), (-s, -s), (s * 0.2, 0)]
+    bm = bmesh.new()
+    vs = [bm.verts.new((x, y, 0)) for x, y in pts]
+    f = bm.faces.new(vs)
+    ext = bmesh.ops.extrude_face_region(bm, geom=[f])
+    for v in ext["geom"]:
+        if isinstance(v, bmesh.types.BMVert):
+            v.co.z += depth
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    me = bpy.data.meshes.new(name)
+    bm.to_mesh(me)
+    bm.free()
+    obj = bpy.data.objects.new(name, me)
+    bpy.context.scene.collection.objects.link(obj)
+    xray.assign(obj, _glow_mat(name + ".mat", color, strength))
+    return obj
+
+
+def chevron_row(name, location, direction, n=3, size=0.4, gap=0.32, color=GREEN, f0=1, frames=48, period=18,
+                parent=None, facing=(0, -1, 0)):
+    """n chevrons in a row pointing along `direction`, lighting up one after another in a loop (the classic
+    'flow this way' cue). Returns the empty holding them."""
+    root = bpy.data.objects.new(name, None)
+    bpy.context.scene.collection.objects.link(root)
+    root.location = location
+    d = Vector(direction).normalized()
+    z = Vector(facing).normalized()
+    z = (z - d * z.dot(d)).normalized()             # the flat side faces the viewer
+    y = z.cross(d)
+    root.rotation_mode = "QUATERNION"
+    root.rotation_quaternion = Matrix((d, y, z)).transposed().to_quaternion()
+    if parent is not None:
+        root.parent = parent
+    for i in range(n):
+        c = chevron(f"{name}.{i}", size=size, color=color)
+        c.parent = root
+        c.location = (i * gap, 0, 0)
+        fac = _mix_fac(c.data.materials[0])
+        keys = []
+        for start in range(f0 - period, frames + period, period):
+            on = start + int(i * period / n)
+            keys += [(on - 1, 0.25), (on, 1.0), (on + period // 2, 0.25)]
+        anim.socket_keys(fac, [(f, v) for f, v in keys if f >= 0] or [(1, 1.0)])
+    anim.keys(root, "scale", [(f0, (0.001, 0.001, 0.001)), (f0 + 5, (1, 1, 1))])
+    return root
+
+
+def pain_burst(name="PainBurst", location=(0, 0, 0), radius=0.1, spikes=11, color=PAIN_RED, f0=1, beats=(),
+               facing=(0, -1, 0)):
+    """Jagged star (our own pain symbol): flat, glowing, faces `facing`. Pops in at f0, then pulses on `beats`."""
+    random.seed(len(name) + spikes)
+    bm = bmesh.new()
+    centre = bm.verts.new((0, 0, 0))
+    ring = []
+    for i in range(spikes * 2):
+        a = 2 * math.pi * i / (spikes * 2)
+        r = radius * (1.0 if i % 2 == 0 else random.uniform(0.45, 0.6)) * random.uniform(0.85, 1.15)
+        ring.append(bm.verts.new((math.cos(a) * r, math.sin(a) * r, 0)))
+    for i in range(len(ring)):
+        bm.faces.new((centre, ring[i], ring[(i + 1) % len(ring)]))
+    me = bpy.data.meshes.new(name)
+    bm.to_mesh(me)
+    bm.free()
+    obj = bpy.data.objects.new(name, me)
+    bpy.context.scene.collection.objects.link(obj)
+    sol = obj.modifiers.new("Thick", "SOLIDIFY")
+    sol.thickness = radius * 0.08
+    xray.assign(obj, _glow_mat(name + ".mat", color, 5.0))
+    obj.location = location
+    obj.rotation_mode = "QUATERNION"
+    obj.rotation_quaternion = Vector(facing).normalized().to_track_quat("Z", "Y")
+    keys = [(f0 - 1, (0.001, 0.001, 0.001)), (f0 + 3, (1.25, 1.25, 1.25)), (f0 + 6, (1, 1, 1))]
+    for b in beats:
+        keys += [(b - 1, (1, 1, 1)), (b + 2, (1.3, 1.3, 1.3)), (b + 6, (1, 1, 1))]
+    anim.keys(obj, "scale", sorted(keys, key=lambda k: k[0]))
+    return obj
+
+
+def skin_flush(mesh, centre, radius, f_on, f_peak, f_off=None, color=(0.9, 0.05, 0.04), strength=0.85):
+    """Red flush on a character's skin around a world point (forehead, cheek...): mixes red into every skin
+    Base Colour with a soft spherical mask, keyed over time. Works through MPFB node groups."""
+    def bsdfs(nt, seen):
+        for n in nt.nodes:
+            if n.type == "BSDF_PRINCIPLED":
+                yield nt, n
+            elif n.type == "GROUP" and n.node_tree and n.node_tree.name not in seen:
+                seen.add(n.node_tree.name)
+                yield from bsdfs(n.node_tree, seen)
+    inv = mesh.matrix_world.inverted()
+    c = inv @ Vector(centre)
+    done = set()
+    for slot in mesh.material_slots:
+        mat = slot.material
+        if not mat or mat.name in done or "skin" not in mat.name.lower() and "body" not in mat.name.lower():
+            continue
+        done.add(mat.name)
+        for nt, b in bsdfs(mat.node_tree, set()):
+            base = b.inputs["Base Color"]
+            src = base.links[0].from_socket if base.links else None
+            coord = nt.nodes.new("ShaderNodeTexCoord")
+            dist = nt.nodes.new("ShaderNodeVectorMath")
+            dist.operation = "DISTANCE"
+            dist.inputs[1].default_value = tuple(c)
+            nt.links.new(coord.outputs["Object"], dist.inputs[0])
+            ramp = nt.nodes.new("ShaderNodeMapRange")
+            ramp.inputs["From Min"].default_value = radius * 0.3
+            ramp.inputs["From Max"].default_value = radius
+            ramp.inputs["To Min"].default_value = 1.0
+            ramp.inputs["To Max"].default_value = 0.0
+            nt.links.new(dist.outputs["Value"], ramp.inputs["Value"])
+            amt = nt.nodes.new("ShaderNodeMath")
+            amt.operation = "MULTIPLY"
+            nt.links.new(ramp.outputs["Result"], amt.inputs[0])
+            mix = nt.nodes.new("ShaderNodeMix")
+            mix.data_type = "RGBA"
+            mix.blend_type = "MULTIPLY"
+            nt.links.new(amt.outputs[0], mix.inputs["Factor"])
+            if src is not None:
+                nt.links.new(src, mix.inputs[6])
+            else:
+                mix.inputs[6].default_value = base.default_value
+            mix.inputs[7].default_value = (*color, 1)
+            nt.links.new(mix.outputs[2], base)
+            keys = [(1, 0.0), (f_on, 0.0), (f_peak, strength)]
+            if f_off:
+                keys.append((f_off, 0.0))
+            anim.socket_keys(amt.inputs[1], keys)
+
+
+def text3d(name, body, location, size=0.3, color=YELLOW, strength=3.0, extrude=0.04, font=None, facing=(0, -1, 0)):
+    """Big glowing 3D text/number in the scene (e.g. '-20 °C', '1/10')."""
+    cu = bpy.data.curves.new(name, "FONT")
+    cu.body = body
+    cu.size = size
+    cu.extrude = extrude
+    cu.align_x = "CENTER"
+    cu.align_y = "CENTER"
+    if font:
+        cu.font = bpy.data.fonts.load(font, check_existing=True)
+    obj = bpy.data.objects.new(name, cu)
+    bpy.context.scene.collection.objects.link(obj)
+    obj.location = location
+    obj.rotation_mode = "QUATERNION"
+    obj.rotation_quaternion = (-Vector(facing)).normalized().to_track_quat("Z", "Y")
+    obj.data.materials.append(_glow_mat(name + ".mat", color, strength))
+    return obj
+
+
+def mist(name, location, n=24, spread=0.05, rise=0.12, size=0.012, frames=48, color=(0.85, 0.95, 1.0), seed=2,
+         direction=(0, 0, -1)):
+    """Cold mist: soft translucent puffs that pour off an object and fade (looping)."""
+    random.seed(seed)
+    mat = xray.glow(name + ".mat", color, strength=1.6, alpha=0.16)
+    fac = _mix_fac(mat)
+    d = Vector(direction).normalized()
+    root = bpy.data.objects.new(name, None)
+    bpy.context.scene.collection.objects.link(root)
+    root.location = location
+    for i in range(n):
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=16, ring_count=8, radius=size * random.uniform(0.7, 1.6))
+        p = bpy.context.active_object
+        p.name = f"{name}.{i}"
+        bpy.ops.object.shade_smooth()
+        xray.assign(p, mat)
+        p.parent = root
+        start = random.randint(-frames, frames)
+        o = Vector((random.uniform(-spread, spread), random.uniform(-spread, spread), 0))
+        e = o + d * rise + Vector((random.uniform(-spread, spread), random.uniform(-spread, spread), 0)) * 0.8
+        anim.keys(p, "location", [(start, tuple(o)), (start + 40, tuple(e))])
+        anim.keys(p, "scale", [(start, (0.5, 0.5, 0.5)), (start + 40, (2.2, 2.2, 2.2))])
+    anim.socket_keys(fac, [(1, 0.18)])
+    return root

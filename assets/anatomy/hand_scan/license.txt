@@ -1,0 +1,11 @@
+Model Information:
+* title:	Hand
+* source:	https://sketchfab.com/3d-models/hand-526e785e7a4c4aecb62d9182b61e67f1
+* author:	Thunk3D (https://sketchfab.com/Lily.Qin1)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Hand" (https://sketchfab.com/3d-models/hand-526e785e7a4c4aecb62d9182b61e67f1) by Thunk3D (https://sketchfab.com/Lily.Qin1) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

@@ -1,0 +1,37 @@
+# Track code, configs, docs, per-video text files and licence records. Never big binaries.
+
+__pycache__/
+*.pyc
+*.blend1
+
+# scratch and generated
+tmp/
+live/
+renders/
+
+# videos: keep only the small text files (script, sfx cues, timeline, asset records, upload notes, logs)
+videos/**/*
+!videos/*/
+!videos/*/script.json
+!videos/*/sfx.json
+!videos/*/timeline.json
+!videos/*/assets_used.json
+!videos/*/upload.txt
+!videos/*/render_log.jsonl
+!videos/*/research.md
+!videos/*/metrics.json
+
+# assets: keep the registers and every licence file, not the models/textures themselves
+assets/**/*
+!assets/**/
+!assets/ASSETS.md
+!assets/licenses.json
+!assets/catalog.json
+!assets/**/license.txt
+!assets/**/LICENSE*
+!assets/fonts/OFL.txt
+assets/_downloads/
+
+# the user's own voice reference stays local
+voice/
+scenes/*.blend

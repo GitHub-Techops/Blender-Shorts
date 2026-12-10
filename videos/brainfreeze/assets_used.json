@@ -1,0 +1,22 @@
+{
+ "1": [
+  "characters/woman",
+  "hdri/noon_grass",
+  "models/white_living_room"
+ ],
+ "2": [
+  "hdri/noon_grass"
+ ],
+ "3": [
+  "hdri/noon_grass",
+  "models/white_living_room"
+ ],
+ "4": [
+  "anatomy/brain",
+  "anatomy/skull",
+  "hdri/noon_grass"
+ ],
+ "5": [
+  "hdri/noon_grass"
+ ]
+}

@@ -1,0 +1,781 @@
+{
+  "fps": 24,
+  "total_seconds": 33.956,
+  "total_frames": 815,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "When your hands stay in water for a few minutes,",
+      "start": 0.0,
+      "end": 2.633,
+      "frame_start": 0,
+      "frame_end": 63,
+      "frames": 63
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "your fingertips turn wrinkly,",
+      "start": 2.633,
+      "end": 4.149,
+      "frame_start": 63,
+      "frame_end": 100,
+      "frames": 37
+    },
+    {
+      "shot": 3,
+      "beat": 0,
+      "text": "but it's not because they're soaking up water.",
+      "start": 4.149,
+      "end": 6.64,
+      "frame_start": 100,
+      "frame_end": 159,
+      "frames": 59
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "This is actually your nerves at work,",
+      "start": 6.64,
+      "end": 8.847,
+      "frame_start": 159,
+      "frame_end": 212,
+      "frames": 53
+    },
+    {
+      "shot": 5,
+      "beat": 1,
+      "text": "since water seeping into tiny sweat pores",
+      "start": 8.847,
+      "end": 11.119,
+      "frame_start": 212,
+      "frame_end": 267,
+      "frames": 55
+    },
+    {
+      "shot": 6,
+      "beat": 1,
+      "text": "tells your body that your hands are wet.",
+      "start": 11.119,
+      "end": 13.631,
+      "frame_start": 267,
+      "frame_end": 327,
+      "frames": 60
+    },
+    {
+      "shot": 7,
+      "beat": 2,
+      "text": "These nerves then tell the blood vessels under the skin to shrink,",
+      "start": 13.631,
+      "end": 17.088,
+      "frame_start": 327,
+      "frame_end": 410,
+      "frames": 83
+    },
+    {
+      "shot": 8,
+      "beat": 2,
+      "text": "and as they lose volume,",
+      "start": 17.088,
+      "end": 18.421,
+      "frame_start": 410,
+      "frame_end": 442,
+      "frames": 32
+    },
+    {
+      "shot": 9,
+      "beat": 2,
+      "text": "the skin on top collapses into folds.",
+      "start": 18.421,
+      "end": 20.553,
+      "frame_start": 442,
+      "frame_end": 493,
+      "frames": 51
+    },
+    {
+      "shot": 10,
+      "beat": 3,
+      "text": "This is why a finger with a damaged nerve stays completely smooth,",
+      "start": 20.553,
+      "end": 24.739,
+      "frame_start": 493,
+      "frame_end": 594,
+      "frames": 101
+    },
+    {
+      "shot": 11,
+      "beat": 3,
+      "text": "no matter how long it's in water.",
+      "start": 24.739,
+      "end": 27.048,
+      "frame_start": 594,
+      "frame_end": 649,
+      "frames": 55
+    },
+    {
+      "shot": 12,
+      "beat": 4,
+      "text": "Well, scientists think the wrinkles work like tire treads,",
+      "start": 27.048,
+      "end": 30.318,
+      "frame_start": 649,
+      "frame_end": 728,
+      "frames": 79
+    },
+    {
+      "shot": 13,
+      "beat": 4,
+      "text": "pushing water away so you can grip wet things without slipping.",
+      "start": 30.318,
+      "end": 33.956,
+      "frame_start": 728,
+      "frame_end": 815,
+      "frames": 87
+    }
+  ],
+  "words": [
+    {
+      "word": "When",
+      "start": 0.05,
+      "end": 0.306,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 0.306,
+      "end": 0.562,
+      "beat": 0
+    },
+    {
+      "word": "hands",
+      "start": 0.562,
+      "end": 0.861,
+      "beat": 0
+    },
+    {
+      "word": "stay",
+      "start": 0.861,
+      "end": 1.117,
+      "beat": 0
+    },
+    {
+      "word": "in",
+      "start": 1.117,
+      "end": 1.288,
+      "beat": 0
+    },
+    {
+      "word": "water",
+      "start": 1.288,
+      "end": 1.587,
+      "beat": 0
+    },
+    {
+      "word": "for",
+      "start": 1.587,
+      "end": 1.801,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 1.801,
+      "end": 1.929,
+      "beat": 0
+    },
+    {
+      "word": "few",
+      "start": 1.929,
+      "end": 2.142,
+      "beat": 0
+    },
+    {
+      "word": "minutes,",
+      "start": 2.142,
+      "end": 2.633,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 2.633,
+      "end": 2.889,
+      "beat": 0
+    },
+    {
+      "word": "fingertips",
+      "start": 2.889,
+      "end": 3.402,
+      "beat": 0
+    },
+    {
+      "word": "turn",
+      "start": 3.402,
+      "end": 3.658,
+      "beat": 0
+    },
+    {
+      "word": "wrinkly,",
+      "start": 3.658,
+      "end": 4.149,
+      "beat": 0
+    },
+    {
+      "word": "but",
+      "start": 4.149,
+      "end": 4.362,
+      "beat": 0
+    },
+    {
+      "word": "it's",
+      "start": 4.362,
+      "end": 4.576,
+      "beat": 0
+    },
+    {
+      "word": "not",
+      "start": 4.576,
+      "end": 4.789,
+      "beat": 0
+    },
+    {
+      "word": "because",
+      "start": 4.789,
+      "end": 5.174,
+      "beat": 0
+    },
+    {
+      "word": "they're",
+      "start": 5.174,
+      "end": 5.515,
+      "beat": 0
+    },
+    {
+      "word": "soaking",
+      "start": 5.515,
+      "end": 5.9,
+      "beat": 0
+    },
+    {
+      "word": "up",
+      "start": 5.9,
+      "end": 6.07,
+      "beat": 0
+    },
+    {
+      "word": "water.",
+      "start": 6.07,
+      "end": 6.54,
+      "beat": 0
+    },
+    {
+      "word": "This",
+      "start": 6.69,
+      "end": 6.968,
+      "beat": 1
+    },
+    {
+      "word": "is",
+      "start": 6.968,
+      "end": 7.154,
+      "beat": 1
+    },
+    {
+      "word": "actually",
+      "start": 7.154,
+      "end": 7.618,
+      "beat": 1
+    },
+    {
+      "word": "your",
+      "start": 7.618,
+      "end": 7.896,
+      "beat": 1
+    },
+    {
+      "word": "nerves",
+      "start": 7.896,
+      "end": 8.267,
+      "beat": 1
+    },
+    {
+      "word": "at",
+      "start": 8.267,
+      "end": 8.452,
+      "beat": 1
+    },
+    {
+      "word": "work,",
+      "start": 8.452,
+      "end": 8.847,
+      "beat": 1
+    },
+    {
+      "word": "since",
+      "start": 8.847,
+      "end": 9.171,
+      "beat": 1
+    },
+    {
+      "word": "water",
+      "start": 9.171,
+      "end": 9.496,
+      "beat": 1
+    },
+    {
+      "word": "seeping",
+      "start": 9.496,
+      "end": 9.913,
+      "beat": 1
+    },
+    {
+      "word": "into",
+      "start": 9.913,
+      "end": 10.192,
+      "beat": 1
+    },
+    {
+      "word": "tiny",
+      "start": 10.192,
+      "end": 10.47,
+      "beat": 1
+    },
+    {
+      "word": "sweat",
+      "start": 10.47,
+      "end": 10.795,
+      "beat": 1
+    },
+    {
+      "word": "pores",
+      "start": 10.795,
+      "end": 11.119,
+      "beat": 1
+    },
+    {
+      "word": "tells",
+      "start": 11.119,
+      "end": 11.444,
+      "beat": 1
+    },
+    {
+      "word": "your",
+      "start": 11.444,
+      "end": 11.722,
+      "beat": 1
+    },
+    {
+      "word": "body",
+      "start": 11.722,
+      "end": 12.0,
+      "beat": 1
+    },
+    {
+      "word": "that",
+      "start": 12.0,
+      "end": 12.279,
+      "beat": 1
+    },
+    {
+      "word": "your",
+      "start": 12.279,
+      "end": 12.557,
+      "beat": 1
+    },
+    {
+      "word": "hands",
+      "start": 12.557,
+      "end": 12.882,
+      "beat": 1
+    },
+    {
+      "word": "are",
+      "start": 12.882,
+      "end": 13.114,
+      "beat": 1
+    },
+    {
+      "word": "wet.",
+      "start": 13.114,
+      "end": 13.531,
+      "beat": 1
+    },
+    {
+      "word": "These",
+      "start": 13.681,
+      "end": 13.977,
+      "beat": 2
+    },
+    {
+      "word": "nerves",
+      "start": 13.977,
+      "end": 14.316,
+      "beat": 2
+    },
+    {
+      "word": "then",
+      "start": 14.316,
+      "end": 14.57,
+      "beat": 2
+    },
+    {
+      "word": "tell",
+      "start": 14.57,
+      "end": 14.824,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 14.824,
+      "end": 15.035,
+      "beat": 2
+    },
+    {
+      "word": "blood",
+      "start": 15.035,
+      "end": 15.332,
+      "beat": 2
+    },
+    {
+      "word": "vessels",
+      "start": 15.332,
+      "end": 15.713,
+      "beat": 2
+    },
+    {
+      "word": "under",
+      "start": 15.713,
+      "end": 16.009,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 16.009,
+      "end": 16.221,
+      "beat": 2
+    },
+    {
+      "word": "skin",
+      "start": 16.221,
+      "end": 16.474,
+      "beat": 2
+    },
+    {
+      "word": "to",
+      "start": 16.474,
+      "end": 16.644,
+      "beat": 2
+    },
+    {
+      "word": "shrink,",
+      "start": 16.644,
+      "end": 17.088,
+      "beat": 2
+    },
+    {
+      "word": "and",
+      "start": 17.088,
+      "end": 17.3,
+      "beat": 2
+    },
+    {
+      "word": "as",
+      "start": 17.3,
+      "end": 17.469,
+      "beat": 2
+    },
+    {
+      "word": "they",
+      "start": 17.469,
+      "end": 17.723,
+      "beat": 2
+    },
+    {
+      "word": "lose",
+      "start": 17.723,
+      "end": 17.977,
+      "beat": 2
+    },
+    {
+      "word": "volume,",
+      "start": 17.977,
+      "end": 18.421,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 18.421,
+      "end": 18.633,
+      "beat": 2
+    },
+    {
+      "word": "skin",
+      "start": 18.633,
+      "end": 18.887,
+      "beat": 2
+    },
+    {
+      "word": "on",
+      "start": 18.887,
+      "end": 19.056,
+      "beat": 2
+    },
+    {
+      "word": "top",
+      "start": 19.056,
+      "end": 19.268,
+      "beat": 2
+    },
+    {
+      "word": "collapses",
+      "start": 19.268,
+      "end": 19.733,
+      "beat": 2
+    },
+    {
+      "word": "into",
+      "start": 19.733,
+      "end": 19.987,
+      "beat": 2
+    },
+    {
+      "word": "folds.",
+      "start": 19.987,
+      "end": 20.453,
+      "beat": 2
+    },
+    {
+      "word": "This",
+      "start": 20.603,
+      "end": 20.911,
+      "beat": 3
+    },
+    {
+      "word": "is",
+      "start": 20.911,
+      "end": 21.117,
+      "beat": 3
+    },
+    {
+      "word": "why",
+      "start": 21.117,
+      "end": 21.374,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 21.374,
+      "end": 21.528,
+      "beat": 3
+    },
+    {
+      "word": "finger",
+      "start": 21.528,
+      "end": 21.939,
+      "beat": 3
+    },
+    {
+      "word": "with",
+      "start": 21.939,
+      "end": 22.247,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 22.247,
+      "end": 22.401,
+      "beat": 3
+    },
+    {
+      "word": "damaged",
+      "start": 22.401,
+      "end": 22.864,
+      "beat": 3
+    },
+    {
+      "word": "nerve",
+      "start": 22.864,
+      "end": 23.223,
+      "beat": 3
+    },
+    {
+      "word": "stays",
+      "start": 23.223,
+      "end": 23.583,
+      "beat": 3
+    },
+    {
+      "word": "completely",
+      "start": 23.583,
+      "end": 24.199,
+      "beat": 3
+    },
+    {
+      "word": "smooth,",
+      "start": 24.199,
+      "end": 24.739,
+      "beat": 3
+    },
+    {
+      "word": "no",
+      "start": 24.739,
+      "end": 24.944,
+      "beat": 3
+    },
+    {
+      "word": "matter",
+      "start": 24.944,
+      "end": 25.355,
+      "beat": 3
+    },
+    {
+      "word": "how",
+      "start": 25.355,
+      "end": 25.612,
+      "beat": 3
+    },
+    {
+      "word": "long",
+      "start": 25.612,
+      "end": 25.92,
+      "beat": 3
+    },
+    {
+      "word": "it's",
+      "start": 25.92,
+      "end": 26.177,
+      "beat": 3
+    },
+    {
+      "word": "in",
+      "start": 26.177,
+      "end": 26.383,
+      "beat": 3
+    },
+    {
+      "word": "water.",
+      "start": 26.383,
+      "end": 26.948,
+      "beat": 3
+    },
+    {
+      "word": "Well,",
+      "start": 27.098,
+      "end": 27.484,
+      "beat": 4
+    },
+    {
+      "word": "scientists",
+      "start": 27.484,
+      "end": 28.028,
+      "beat": 4
+    },
+    {
+      "word": "think",
+      "start": 28.028,
+      "end": 28.345,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 28.345,
+      "end": 28.572,
+      "beat": 4
+    },
+    {
+      "word": "wrinkles",
+      "start": 28.572,
+      "end": 29.026,
+      "beat": 4
+    },
+    {
+      "word": "work",
+      "start": 29.026,
+      "end": 29.298,
+      "beat": 4
+    },
+    {
+      "word": "like",
+      "start": 29.298,
+      "end": 29.57,
+      "beat": 4
+    },
+    {
+      "word": "tire",
+      "start": 29.57,
+      "end": 29.842,
+      "beat": 4
+    },
+    {
+      "word": "treads,",
+      "start": 29.842,
+      "end": 30.318,
+      "beat": 4
+    },
+    {
+      "word": "pushing",
+      "start": 30.318,
+      "end": 30.726,
+      "beat": 4
+    },
+    {
+      "word": "water",
+      "start": 30.726,
+      "end": 31.044,
+      "beat": 4
+    },
+    {
+      "word": "away",
+      "start": 31.044,
+      "end": 31.316,
+      "beat": 4
+    },
+    {
+      "word": "so",
+      "start": 31.316,
+      "end": 31.498,
+      "beat": 4
+    },
+    {
+      "word": "you",
+      "start": 31.498,
+      "end": 31.724,
+      "beat": 4
+    },
+    {
+      "word": "can",
+      "start": 31.724,
+      "end": 31.951,
+      "beat": 4
+    },
+    {
+      "word": "grip",
+      "start": 31.951,
+      "end": 32.223,
+      "beat": 4
+    },
+    {
+      "word": "wet",
+      "start": 32.223,
+      "end": 32.45,
+      "beat": 4
+    },
+    {
+      "word": "things",
+      "start": 32.45,
+      "end": 32.813,
+      "beat": 4
+    },
+    {
+      "word": "without",
+      "start": 32.813,
+      "end": 33.221,
+      "beat": 4
+    },
+    {
+      "word": "slipping.",
+      "start": 33.221,
+      "end": 33.856,
+      "beat": 4
+    }
+  ]
+}

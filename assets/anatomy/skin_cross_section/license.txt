@@ -1,0 +1,11 @@
+Model Information:
+* title:	Skin Cross Section Model
+* source:	https://sketchfab.com/3d-models/skin-cross-section-model-2e28bcb97e0148eda7665c45b0131a39
+* author:	iqcenter (https://sketchfab.com/iqcenter)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Skin Cross Section Model" (https://sketchfab.com/3d-models/skin-cross-section-model-2e28bcb97e0148eda7665c45b0131a39) by iqcenter (https://sketchfab.com/iqcenter) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

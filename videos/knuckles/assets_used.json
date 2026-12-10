@@ -1,0 +1,55 @@
+{
+ "1": [
+  "characters/woman",
+  "hdri/noon_grass",
+  "models/white_living_room"
+ ],
+ "10": [
+  "anatomy/hand_skeleton_skin",
+  "hdri/noon_grass"
+ ],
+ "11": [
+  "hdri/noon_grass",
+  "models/wall_clock"
+ ],
+ "12": [
+  "hdri/noon_grass",
+  "models/white_living_room"
+ ],
+ "13": [
+  "anatomy/hand_skeleton_skin",
+  "hdri/noon_grass"
+ ],
+ "2": [
+  "anatomy/hand_skeleton_skin",
+  "hdri/noon_grass"
+ ],
+ "3": [
+  "anatomy/hand_skeleton_skin",
+  "hdri/noon_grass"
+ ],
+ "4": [
+  "anatomy/hand_skeleton_skin",
+  "hdri/noon_grass"
+ ],
+ "5": [
+  "anatomy/hand_skeleton_skin",
+  "hdri/noon_grass"
+ ],
+ "6": [
+  "anatomy/hand_skeleton_skin",
+  "hdri/noon_grass"
+ ],
+ "7": [
+  "anatomy/hand_skeleton_skin",
+  "hdri/noon_grass"
+ ],
+ "8": [
+  "anatomy/hand_skeleton_skin",
+  "hdri/noon_grass"
+ ],
+ "9": [
+  "hdri/noon_grass",
+  "models/white_living_room"
+ ]
+}

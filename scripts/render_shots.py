@@ -1,0 +1,96 @@
+"""Render shots of a video headless, resumably.
+
+Usage: blender.exe -b --python scripts/render_shots.py -- <topic> [shot numbers...] [--preview | --scan] [--samples N]
+
+  (default)  final frames: full size (1080x1920), 48 samples -> frames/shotNN/
+  --preview  quick check: 25 % size (270x480), 6 samples, every 2nd frame (12 fps) -> frames_preview/shotNN/
+             A whole video previews in a few minutes; review it before the final render.
+  --scan     build every shot without rendering, only to record which asset folders each shot loads.
+
+Every build records the asset folders the shot loaded in videos/<topic>/assets_used.json
+(tools/credits.py turns that into the licence credits). A shot whose folder already holds all its frames
+is skipped; a partly rendered shot continues from its first missing frame.
+"""
+import importlib
+import json
+import os
+import sys
+import time
+
+import bpy
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+from lib import common  # noqa: E402  (same module object the shot scripts use)
+
+args = sys.argv[sys.argv.index("--") + 1:]
+samples = None
+if "--samples" in args:
+    i = args.index("--samples")
+    samples = int(args[i + 1])
+    del args[i:i + 2]
+mode = "final"
+for flag in ("--preview", "--scan"):
+    if flag in args:
+        mode = flag[2:]
+        args.remove(flag)
+topic, wanted = args[0], [int(a) for a in args[1:]]
+shots_mod = importlib.import_module(f"shots.{topic}")
+vdir = os.path.join(ROOT, "videos", topic)
+tl = json.load(open(os.path.join(vdir, "timeline.json")))
+log_path = os.path.join(vdir, "render_log.jsonl")
+used_path = os.path.join(vdir, "assets_used.json")
+used = json.load(open(used_path)) if os.path.exists(used_path) else {}
+STEP = 2 if mode == "preview" else 1
+frames_dir = "frames_preview" if mode == "preview" else "frames"
+
+
+def record_assets(n):
+    used[str(n)] = sorted(common.USED_ASSETS)
+    with open(used_path, "w") as fh:
+        json.dump(used, fh, indent=1, sort_keys=True)
+
+
+for s in tl["shots"]:
+    n, frames = s["shot"], s["frames"]
+    if wanted and n not in wanted:
+        continue
+    if mode == "scan":
+        common.USED_ASSETS.clear()
+        shots_mod.build(n, frames)
+        record_assets(n)
+        print(f"[render] shot {n}: assets {used[str(n)]}", flush=True)
+        continue
+    out_dir = os.path.join(vdir, frames_dir, f"shot{n:02}")
+    os.makedirs(out_dir, exist_ok=True)
+    done = {f for f in os.listdir(out_dir) if f.endswith(".png")}
+    missing = [f for f in range(1, frames + 1, STEP) if f"f_{f:04}.png" not in done]
+    if not missing:
+        print(f"[render] shot {n}: complete, skipped", flush=True)
+        continue
+    t0 = time.time()
+    common.USED_ASSETS.clear()
+    shots_mod.build(n, frames, quality=mode)
+    record_assets(n)
+    scene = bpy.context.scene
+    if samples:
+        scene.cycles.samples = samples
+    build_s = time.time() - t0
+    # One animation with persistent data: the scene stays on the GPU between frames.
+    scene.render.use_persistent_data = True
+    scene.frame_start = missing[0]
+    scene.frame_end = frames
+    scene.frame_step = STEP
+    scene.render.filepath = os.path.join(out_dir, "f_####")
+    scene.render.use_file_extension = True
+    scene.render.use_overwrite = False                 # keep frames that already exist
+    t1 = time.time()
+    bpy.ops.render.render(animation=True)
+    rec = {"shot": n, "mode": mode, "frames": len(missing), "build_s": round(build_s, 1),
+           "render_s": round(time.time() - t1, 1), "samples": scene.cycles.samples,
+           "pct": scene.render.resolution_percentage,
+           "s_per_frame": round((time.time() - t1) / len(missing), 2)}
+    with open(log_path, "a") as fh:
+        fh.write(json.dumps(rec) + "\n")
+    print("[render] done", rec, flush=True)
+print("[render] all requested shots finished", flush=True)
