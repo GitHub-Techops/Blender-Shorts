@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "blender-shorts/shot_manifest",
+  "title": "Video script + shot manifest (videos/<topic>/script.json)",
+  "description": "The existing script.json format, extended. Old scripts stay valid: every manifest field is optional. A shot with 'build' fields (environment/assets/camera...) can be built by scripts/lib/director.py; a shot marked custom=true (or with no build fields) is built by scripts/shots/<topic>.py. Timing never comes from here: tools/timeline.py derives it from the voiced narration.",
+  "type": "object",
+  "required": ["youtube_title", "beats"],
+  "properties": {
+    "youtube_title": {"type": "string", "minLength": 5},
+    "upload_title": {"type": "string"},
+    "description": {"type": "string"},
+    "idea_id": {}, "style_prefix": {"type": "string"}, "cast": {"type": "string"}, "status": {"type": "string"},
+    "improves_on": {"type": "string"}, "asset_plan": {}, "credits": {},
+    "claims": {"description": "Key factual claims (details and sources in research.md)"},
+    "style_profile": {"type": "string", "description": "Name of the style profile (config/style_profile.json name)"},
+    "target_seconds": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+    "render_profile": {"$ref": "#/$defs/profile"},
+    "beats": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "required": ["index", "narration", "shots"],
+        "properties": {
+          "index": {"type": "integer", "minimum": 0},
+          "label": {"type": "string"},
+          "narration": {"type": "string", "minLength": 3},
+          "shots": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/shot"}}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "profile": {"type": "string", "enum": ["standard", "hero", "final", "smoke"]},
+    "vec3": {"type": "array", "items": {"type": "number"}, "minItems": 3, "maxItems": 3},
+    "shot": {
+      "type": "object", "required": ["text"],
+      "properties": {
+        "text": {"type": "string", "minLength": 1, "description": "The narration words this shot covers (exact slice of the beat's narration)"},
+        "visual_prompt": {"type": "string"},
+        "sound_prompt": {"type": "string"},
+        "purpose": {"type": "string", "enum": ["hook", "question", "explain", "mechanism", "reveal", "payoff", "close", "transition"]},
+        "custom": {"type": "boolean", "description": "true = built by scripts/shots/<topic>.py, not the director"},
+        "environment": {"type": "string", "pattern": "^env_"},
+        "environment_params": {"type": "object"},
+        "lighting": {"type": "string"},
+        "assets": {"type": "array", "items": {"$ref": "#/$defs/asset"}},
+        "subject": {"type": "string", "description": "Asset name the camera frames (default: first asset); \"*\" = all assets together"},
+        "camera": {"$ref": "#/$defs/camera"},
+        "motion": {"type": "array", "items": {"$ref": "#/$defs/motion"}},
+        "transition_out": {"type": "string", "enum": ["hard_cut", "match_cut", "whip_pan", "push_through", "occlusion_wipe", "scale_match", "flash", "dissolve"]},
+        "sfx": {"type": "array", "items": {"$ref": "#/$defs/sfx"}},
+        "caption_highlight": {"type": "array", "items": {"type": "string"}, "maxItems": 2},
+        "render_profile": {"$ref": "#/$defs/profile"},
+        "simplified": {"type": "boolean", "description": "Visual is a simplification (note it in research.md)"},
+        "notes": {"type": "string"},
+        "status": {"type": "string", "enum": ["draft", "built", "checked", "approved"]}
+      },
+      "additionalProperties": false
+    },
+    "asset": {
+      "type": "object", "required": ["id"],
+      "properties": {
+        "id": {"type": "string", "description": "Catalog id (assets/catalog.json)"},
+        "name": {"type": "string", "description": "Name to refer to it in subject/motion (default: id)"},
+        "location": {"$ref": "#/$defs/vec3"},
+        "rotation": {"$ref": "#/$defs/vec3", "description": "degrees"},
+        "scale": {"type": "number", "exclusiveMinimum": 0},
+        "action": {"type": "string", "description": "Characters: stand | sit | pose:<MPFB pose>"},
+        "expression": {"type": "string", "enum": ["neutral", "surprised", "scared", "confused", "happy", "pain"]},
+        "look_at": {"type": "string", "description": "Characters: asset name the eyes/head turn towards (planned)"},
+        "material": {"type": "string", "description": "Material preset override (xray, glow_magenta, ...)"},
+        "params": {"type": "object"}
+      },
+      "additionalProperties": false
+    },
+    "camera": {
+      "type": "object", "required": ["move"],
+      "properties": {
+        "move": {"type": "string"},
+        "start": {"type": "string", "enum": ["extreme_wide", "wide", "medium", "close_up", "extreme_close_up"]},
+        "end": {"type": "string", "enum": ["extreme_wide", "wide", "medium", "close_up", "extreme_close_up"]},
+        "direction": {"$ref": "#/$defs/vec3", "description": "From subject towards the camera (default [0,-1,0.12])"},
+        "lens": {"type": "number", "minimum": 8, "maximum": 300},
+        "easing": {"type": "string"},
+        "ramp": {"type": ["string", "array"]},
+        "overshoot": {"type": "number", "minimum": 0, "maximum": 0.3},
+        "static": {"type": ["boolean", "string"]},
+        "dof": {"type": ["boolean", "number"]},
+        "params": {"type": "object", "description": "Extra keyword arguments for the camera move"}
+      },
+      "additionalProperties": false
+    },
+    "motion": {
+      "type": "object", "required": ["target", "preset"],
+      "properties": {
+        "target": {"type": "string"},
+        "preset": {"type": "string"},
+        "start": {"type": "number", "minimum": 0, "maximum": 1, "description": "Fraction of the shot (default 0)"},
+        "end": {"type": "number", "minimum": 0, "maximum": 1, "description": "Fraction of the shot (default 1)"},
+        "params": {"type": "object"}
+      },
+      "additionalProperties": false
+    },
+    "sfx": {
+      "type": "object", "required": ["sfx"],
+      "properties": {
+        "sfx": {"type": "string"},
+        "word": {"type": "string", "description": "Land on this word of the shot's text (aligned timing)"},
+        "at": {"type": "number", "minimum": 0, "maximum": 1, "description": "Or at this fraction of the shot"},
+        "offset": {"type": "number", "description": "Seconds added (negative = earlier)"},
+        "gain_db": {"type": "number"}
+      },
+      "additionalProperties": false
+    }
+  }
+}

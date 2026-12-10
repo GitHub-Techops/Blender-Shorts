@@ -116,7 +116,24 @@ def _t(t):
     return f"{cs // 360000}:{cs // 6000 % 60:02d}:{cs // 100 % 60:02d}.{cs % 100:02d}"
 
 
-def captions(words: list[dict], path: Path, credits: list[str] = (), total: float = 0.0):
+def _norm_word(w: str) -> str:
+    return re.sub(r"[^\w']", "", w).lower()
+
+
+def manifest_shots(script: dict) -> list[dict]:
+    return [s for b in script["beats"] for s in b["shots"]]
+
+
+def highlights(script: dict, tl: dict) -> list[tuple[float, float, set]]:
+    """(start, end, words) windows from the manifest's caption_highlight (per shot)."""
+    out = []
+    for s, t in zip(manifest_shots(script), tl["shots"]):
+        if s.get("caption_highlight"):
+            out.append((t["start"], t["end"], {_norm_word(w) for w in s["caption_highlight"]}))
+    return out
+
+
+def captions(words: list[dict], path: Path, credits: list[str] = (), total: float = 0.0, highlight=()):
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -146,7 +163,14 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     ev = []
     for gi, g in enumerate(groups):
         end = g[-1]["end"] if gi == len(groups) - 1 else min(groups[gi + 1][0]["start"], g[-1]["end"] + 0.25)
-        text = " ".join(re.sub(r"[{}\\]", "", x["word"]) for x in g).rstrip(",;:")
+        hl_colour = "\\c&H" + CAP["highlight_color"][4:] + "&"
+
+        def word_text(x):
+            w = re.sub(r"[{}\\]", "", x["word"])
+            if any(a <= x["start"] < b and _norm_word(w) in ws for a, b, ws in highlight):
+                return "{" + hl_colour + "}" + w + "{\\c&HFFFFFF&}"
+            return w
+        text = " ".join(word_text(x) for x in g).rstrip(",;:")
         ev.append(f"Dialogue: 0,{_t(g[0]['start'])},{_t(end)},Clean,,0,0,0,,{{\\an5\\pos({W // 2},{CAP['y']})}}{text}")
     if credits:   # CC BY attribution inside the video (the description stays empty, like Zack D. Films)
         text = "\\N".join(["3D models (CC BY 4.0):"] + list(credits))
@@ -168,6 +192,26 @@ def look(fonts: str, sigma: float = FIN["bloom"]["sigma"]) -> str:
 
 
 # ------------------------------------------------------------------ sound (shared by preview and final)
+WHOOSH_TRANSITIONS = {"whip_pan", "push_through", "scale_match"}
+
+
+def manifest_cues(script: dict, tl: dict) -> list[dict]:
+    """Sound cues from the manifest: on a word of the shot (aligned word times) or at a fraction of the shot."""
+    cues = []
+    for n, (s, t) in enumerate(zip(manifest_shots(script), tl["shots"]), 1):
+        shot_words = [w for w in tl["words"] if t["start"] - 1e-3 <= w["start"] < t["end"] - 1e-3]
+        for c in s.get("sfx", []):
+            if c.get("word"):
+                hit = next((w for w in shot_words if _norm_word(w["word"]) == _norm_word(c["word"])), None)
+                if hit is None:
+                    raise SystemExit(f"sfx: word '{c['word']}' not found in shot {n}")
+                at = hit["start"]
+            else:
+                at = t["start"] + c.get("at", 0.0) * (t["end"] - t["start"])
+            cues.append({"sfx": c["sfx"], "t": max(0.0, at + c.get("offset", 0.0)), "gain_db": c.get("gain_db", -8)})
+    return cues
+
+
 def sound(vdir: Path, work: Path, script: dict, tl: dict) -> str:
     """Voice + effects mixed to work/mix.wav; returns the loudnorm filter for the final -14 LUFS pass."""
     total = tl["total_seconds"]
@@ -177,7 +221,12 @@ def sound(vdir: Path, work: Path, script: dict, tl: dict) -> str:
     ff([*ins, "-filter_complex", fc, "-map", "[a]", "-c:a", "pcm_s16le", "voice.wav"], cwd=work)
     make_sfx(work)
     cues = json.loads((vdir / "sfx.json").read_text()) if (vdir / "sfx.json").exists() else []
-    if AUD["whoosh_on_every_cut"]:
+    cues = cues + manifest_cues(script, tl)
+    shots = manifest_shots(script)
+    if any("transition_out" in s for s in shots):        # manifest decides: whoosh only on motivated moves
+        cues = cues + [{"sfx": "whoosh", "t": max(t["end"] - 0.2, 0), "gain_db": AUD["whoosh_gain_db"]}
+                       for s, t in zip(shots, tl["shots"][:-1]) if s.get("transition_out") in WHOOSH_TRANSITIONS]
+    elif AUD["whoosh_on_every_cut"]:                   # legacy videos: a whoosh on every cut
         cues = cues + [{"sfx": "whoosh", "t": max(s["start"] - 0.2, 0), "gain_db": AUD["whoosh_gain_db"]}
                        for s in tl["shots"][1:]]
     sfx_mix(vdir, work, cues, total)
@@ -282,7 +331,7 @@ def main(video_dir: str):
     ln = sound(vdir, work, script, tl)
 
     # 5. Look + captions, final encode (x264, quality first).
-    captions(tl["words"], work / "captions.ass")
+    captions(tl["words"], work / "captions.ass", highlight=highlights(script, tl))
     fonts = os.path.relpath(ROOT / "assets" / "fonts", work).replace("\\", "/")
     ff(["-i", "picture.mp4", "-i", "mix.wav", "-filter_complex", f"[0:v]{look(fonts)}[v]", "-map", "[v]",
         "-map", "1:a", "-af", ln, "-c:v", "libx264", "-preset", ENC["preset"], "-crf", ENC["crf"], "-profile:v", "high", "-pix_fmt", "yuv420p",

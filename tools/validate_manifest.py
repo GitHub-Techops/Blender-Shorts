@@ -1,0 +1,157 @@
+"""Validate videos/<topic>/script.json (script + shot manifest) before voicing or rendering.
+
+Usage: python tools/validate_manifest.py videos/<topic> [--strict]
+Errors (exit 1): schema, shot texts that do not add up to the beat narration, unknown or unavailable catalog ids,
+unknown camera moves / motion presets / lighting / sound effects, subject or motion targets that name no asset,
+highlight words not in the text, shots nobody can build (no director fields, no custom builder).
+Warnings: length outside the target at ~2.8 words/s, missing research.md, placeholders. --strict turns
+warnings into errors.
+"""
+from __future__ import annotations
+
+import ast
+import json
+import re
+import sys
+from pathlib import Path
+
+import jsonschema
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.insert(0, str(ROOT / "tools"))
+from lib import config  # noqa: E402
+
+WPS = 2.8          # narration pace (CLAUDE.md)
+BUILD_FIELDS = ("environment", "assets", "camera", "motion")
+
+
+def _dict_keys(path: Path, name: str) -> set[str]:
+    """Keys of a module-level dict literal (read from source: no bpy needed)."""
+    tree = ast.parse(path.read_text(encoding="utf-8"))
+    for node in tree.body:
+        if isinstance(node, ast.Assign) and any(getattr(t, "id", None) == name for t in node.targets):
+            return {k.value for k in node.value.keys if isinstance(k, ast.Constant)}
+    return set()
+
+
+def _custom_shots(topic: str) -> set[int]:
+    p = ROOT / "scripts" / "shots" / f"{topic}.py"
+    if not p.exists():
+        return set()
+    tree = ast.parse(p.read_text(encoding="utf-8"))
+    for node in tree.body:
+        if isinstance(node, ast.Assign) and any(getattr(t, "id", None) == "SHOTS" for t in node.targets):
+            return {k.value for k in node.value.keys if isinstance(k, ast.Constant)}
+    return set()
+
+
+def norm(s: str) -> str:
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def flat_shots(script: dict):
+    n = 0
+    for b in script["beats"]:
+        for s in b["shots"]:
+            n += 1
+            yield n, b, s
+
+
+def validate(vdir: Path) -> tuple[list[str], list[str]]:
+    errors, warns = [], []
+    script = json.loads((vdir / "script.json").read_text(encoding="utf-8"))
+    schema = json.loads((ROOT / "templates" / "shot_manifest.schema.json").read_text(encoding="utf-8"))
+    for e in sorted(jsonschema.Draft202012Validator(schema).iter_errors(script), key=lambda e: list(e.path)):
+        errors.append(f"schema: {'/'.join(map(str, e.path)) or '(root)'}: {e.message}")
+    if errors:
+        return errors, warns
+
+    cat = json.loads((ROOT / "assets" / "catalog.json").read_text(encoding="utf-8"))
+    ids = {**cat["characters"], **cat["props"]}
+    envs = cat["environments"]
+    moves = _dict_keys(ROOT / "scripts" / "lib" / "camera.py", "MOVES")
+    presets = _dict_keys(ROOT / "scripts" / "lib" / "motion.py", "PRESETS")
+    from assemble import SFX
+    lights = {k for k in config.style()["lighting"] if not k.startswith("_")}
+    custom = _custom_shots(vdir.name)
+
+    words = 0
+    for b in script["beats"]:
+        joined = norm(" ".join(s["text"] for s in b["shots"]))
+        if joined != norm(b["narration"]):
+            errors.append(f"beat {b['index']}: shot texts do not add up to the narration\n    narration: {norm(b['narration'])}\n    shots:     {joined}")
+        words += len(b["narration"].split())
+
+    for n, b, s in flat_shots(script):
+        tag = f"shot {n}"
+        has_build = any(k in s for k in BUILD_FIELDS)
+        if s.get("custom") or not has_build:
+            if n not in custom:
+                (errors if s.get("custom") else warns).append(
+                    f"{tag}: {'custom' if s.get('custom') else 'no director fields'} but scripts/shots/{vdir.name}.py has no builder for it")
+            continue
+        env = s.get("environment")
+        if env is None:
+            errors.append(f"{tag}: director shots need an environment")
+        elif env not in envs:
+            errors.append(f"{tag}: unknown environment '{env}' (known: {sorted(envs)})")
+        elif envs[env].get("status") != "available":
+            errors.append(f"{tag}: environment '{env}' is {envs[env].get('status')} (see assets/catalog.json)")
+        names = set()
+        for a in s.get("assets", []):
+            names.add(a.get("name", a["id"]))
+            if a["id"] not in ids:
+                errors.append(f"{tag}: unknown asset '{a['id']}'")
+            elif ids[a["id"]].get("status") != "available":
+                errors.append(f"{tag}: asset '{a['id']}' is {ids[a['id']].get('status')}: {ids[a['id']].get('note', 'not in the library yet (Phase 4 / ask before downloading)')}")
+        if s.get("subject") and s["subject"] != "*" and s["subject"] not in names:
+            errors.append(f"{tag}: subject '{s['subject']}' is not one of the shot's assets {sorted(names)}")
+        cam = s.get("camera")
+        if cam and cam["move"] not in moves:
+            errors.append(f"{tag}: unknown camera move '{cam['move']}' (known: {sorted(moves)})")
+        if cam and cam["move"] not in ("static", "hold") and not names:
+            errors.append(f"{tag}: camera move needs an asset to frame")
+        for m in s.get("motion", []):
+            if m["preset"] not in presets:
+                errors.append(f"{tag}: unknown motion preset '{m['preset']}' (known: {sorted(presets)})")
+            if m["target"] not in names:
+                errors.append(f"{tag}: motion target '{m['target']}' is not one of the shot's assets")
+            if m.get("start", 0) >= m.get("end", 1):
+                errors.append(f"{tag}: motion '{m['preset']}' start must be before end")
+        if s.get("lighting") and s["lighting"] not in lights:
+            errors.append(f"{tag}: unknown lighting '{s['lighting']}' (known: {sorted(lights)})")
+        for fx in s.get("sfx", []):
+            if fx["sfx"] not in SFX:
+                errors.append(f"{tag}: unknown sound effect '{fx['sfx']}' (known: {sorted(SFX)})")
+            if fx.get("word") and norm(fx["word"]).lower() not in [re.sub(r'[^\w\']', '', w).lower() for w in s["text"].split()]:
+                errors.append(f"{tag}: sfx word '{fx['word']}' is not in the shot text")
+        for w in s.get("caption_highlight", []):
+            if w.lower() not in [re.sub(r"[^\w']", "", x).lower() for x in s["text"].split()]:
+                errors.append(f"{tag}: highlight word '{w}' is not in the shot text")
+
+    lo, hi = script.get("target_seconds", config.output()["target_seconds"])
+    est = words / WPS
+    if not lo - 3 <= est <= hi + 3:
+        warns.append(f"length: {words} words = about {est:.0f} s at {WPS} words/s (target {lo}-{hi} s)")
+    if not (vdir / "research.md").exists():
+        warns.append("research.md missing (claims, sources, simplifications; template: templates/research.md)")
+    return errors, warns
+
+
+def main():
+    vdir = (ROOT / sys.argv[1]).resolve()
+    errors, warns = validate(vdir)
+    if "--strict" in sys.argv:
+        errors, warns = errors + warns, []
+    for w in warns:
+        print("WARN ", w)
+    for e in errors:
+        print("ERROR", e)
+    n = sum(1 for _ in flat_shots(json.loads((vdir / "script.json").read_text(encoding="utf-8"))))
+    print(f"{vdir.name}: {n} shots, {len(errors)} errors, {len(warns)} warnings")
+    sys.exit(1 if errors else 0)
+
+
+if __name__ == "__main__":
+    main()

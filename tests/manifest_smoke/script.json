@@ -1,0 +1,44 @@
+{
+  "youtube_title": "Manifest Smoke Test 🧪",
+  "description": "Test only: every shot is built by lib/director.py from these fields. Never uploaded.",
+  "target_seconds": [8, 10],
+  "beats": [
+    {"index": 0, "label": "loaders", "narration": "Every cell in your body has a tiny control room. Your brain sends signals in a split second.",
+     "shots": [
+       {"text": "Every cell in your body has a tiny control room.", "purpose": "hook",
+        "environment": "env_studio_neutral", "lighting": "studio_soft",
+        "assets": [{"id": "bio_cell", "name": "cell"}],
+        "camera": {"move": "push_in", "start": "medium", "end": "close_up", "easing": "in_out"},
+        "motion": [{"target": "cell", "preset": "pulse", "params": {"bpm": 60, "amount": 0.05}}],
+        "sfx": [{"sfx": "pop", "word": "control"}], "caption_highlight": ["control"], "transition_out": "push_through"},
+       {"text": "Your brain sends signals in a split second.", "purpose": "explain",
+        "environment": "env_studio_neutral", "lighting": "dramatic",
+        "assets": [{"id": "anatomy_brain", "name": "brain"}],
+        "camera": {"move": "orbit", "start": "medium", "params": {"degrees": 30}, "ramp": "fast_then_slow"},
+        "sfx": [{"sfx": "shimmer", "at": 0.3}], "transition_out": "hard_cut"}
+     ]},
+    {"index": 1, "label": "character and groups", "narration": "When you get a fright, your face reacts first. Blood rushes to your muscles. Then you relax at home.",
+     "shots": [
+       {"text": "When you get a fright, your face reacts first.", "purpose": "question",
+        "environment": "env_studio_neutral", "lighting": "lab_clean",
+        "assets": [{"id": "human_female_adult", "name": "woman", "action": "stand", "expression": "surprised"}],
+        "camera": {"move": "push_in", "start": "medium", "end": "close_up", "direction": [0, -1, 0.05]},
+        "transition_out": "whip_pan"},
+       {"text": "Blood rushes to your muscles.", "purpose": "mechanism",
+        "environment": "env_studio_neutral", "lighting": "body_interior", "environment_params": {"color": "signature_blue"},
+        "subject": "*",
+        "assets": [{"id": "bio_red_blood_cell", "name": "cells"},
+                   {"id": "bio_red_blood_cell", "name": "cell2", "location": [0.35, 0.2, 0.1], "rotation": [60, 0, 20]},
+                   {"id": "bio_red_blood_cell", "name": "cell3", "location": [-0.3, 0.15, 0.2], "rotation": [-40, 30, 0]},
+                   {"id": "fx_arrow", "name": "arrow", "location": [0, -0.1, 0.45], "rotation": [0, 90, 0], "scale": 0.5}],
+        "camera": {"move": "truck", "start": "medium", "params": {"distance": 0.15}},
+        "motion": [{"target": "cell2", "preset": "hover", "params": {"amplitude": 0.03, "period": 24}},
+                   {"target": "arrow", "preset": "scale_pop", "end": 0.4}],
+        "transition_out": "dissolve"},
+       {"text": "Then you relax at home.", "purpose": "close",
+        "environment": "env_home_living",
+        "assets": [{"id": "human_female_adult", "name": "woman", "action": "sit", "expression": "happy"}],
+        "camera": {"move": "push_in", "start": "wide", "end": "medium"}}
+     ]}
+  ]
+}

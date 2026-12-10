@@ -172,3 +172,27 @@ def curl_fingers(rig, side, degrees, fingers=(2, 3, 4, 5), axis=0, frame=None):
             b.rotation_euler = e
             if frame is not None:
                 b.keyframe_insert("rotation_euler", frame=frame)
+
+
+def arms_down(rig, degrees=7.0, forward=0.03, iterations=3):
+    """Hang the arms at `degrees` from vertical, hands slightly forward (`forward` m per m of arm).
+    Rotates each upper arm so the shoulder->wrist line points that way (relax_arms only lowers along the
+    best single axis and stops near 25 degrees on the MPFB A-pose)."""
+    import math
+    from mathutils import Vector
+    bpy.context.view_layer.update()
+    for side, sx in (("L", 1.0), ("R", -1.0)):
+        bone = rig.pose.bones["upperarm01." + side]
+        bone.rotation_mode = "QUATERNION"
+        for _ in range(iterations):
+            bpy.context.view_layer.update()
+            sh = rig.matrix_world @ bone.head
+            wrist = rig.matrix_world @ rig.pose.bones["lowerarm02." + side].tail
+            out = 1.0 if (wrist.x - sh.x) * sx >= 0 else -1.0       # keep the hand on its own side
+            a = math.radians(degrees)
+            want = Vector((sx * out * math.sin(a), -forward, -math.cos(a))).normalized()
+            q_world = (wrist - sh).normalized().rotation_difference(want)
+            m = (rig.matrix_world @ bone.matrix).to_quaternion()
+            q_local = m.inverted() @ q_world @ m
+            bone.rotation_quaternion = q_local @ bone.rotation_quaternion
+    bpy.context.view_layer.update()

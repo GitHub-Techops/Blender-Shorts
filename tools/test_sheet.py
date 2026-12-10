@@ -1,6 +1,7 @@
 """Labelled review reel + contact sheet from test renders (renders/tests/<suite>/<clip>/f_####.png).
 
 Usage: python tools/test_sheet.py camera     -> renders/tests/camera_reel.mp4, renders/tests/camera_sheet.png
+       python tools/test_sheet.py manifest_smoke   (a manifest test topic: frames/shotNN + checks.json)
 Clips play in ORDER (then any others), each with its name burned in at the top; the sheet shows the first,
 middle and last frame of every clip. Frames are the full-quality renders (no extra grade).
 """
@@ -29,11 +30,14 @@ def ff(args, cwd):
 
 def main(suite: str):
     base = ROOT / "renders" / "tests" / suite
+    checks = json.loads((base / "checks.json").read_text()) if (base / "checks.json").exists() else {}
+    if (base / "frames").is_dir():               # a manifest test topic: frames/shotNN, checks keyed by shot number
+        checks = {f"shot{int(k):02}": v for k, v in checks.items()}
+        base = base / "frames"
     clips = [c for c in ORDER if (base / c).is_dir()] + sorted(
         d.name for d in base.iterdir() if d.is_dir() and d.name not in ORDER and not d.name.startswith("_"))
     work = base / "_work"
     work.mkdir(exist_ok=True)
-    checks = json.loads((base / "checks.json").read_text()) if (base / "checks.json").exists() else {}
     parts = []
     for c in clips:
         frames = sorted((base / c).glob("f_*.png"))

@@ -48,7 +48,8 @@ QC with 15 checks + contact sheet from the final file + metrics; per-shot `.blen
 
 ## Limitations / next
 
-- Shots are still hand-written per topic; the manifest-driven builder is Phase 3.
 - Camera/motion toolkit (Phase 2): `scripts/lib/camera.py`, `motion.py`, `ease.py`; see docs/CAMERA_AND_ANIMATION.md.
-  Not yet wired into a manifest (Phase 3, next recommended task).
+- Manifest-driven shots (Phase 3): fields in `script.json`, `scripts/lib/director.py`, `tools/validate_manifest.py`,
+  `assets/catalog.json`; see docs/SHOT_MANIFEST.md. Complex hero shots stay custom code.
+- Library is small (Phase 4): one woman, one older man, two environments, a few anatomy props.
 - No music bed (decision pending). Characters: woman + older man only.

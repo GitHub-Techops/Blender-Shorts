@@ -1,0 +1,342 @@
+{
+  "_doc": "Asset registry used by scripts/lib/director.py and tools/validate_manifest.py. status: available | placeholder | missing. loader: gltf (imported, parented to a root empty named after the id, origin moved to the bottom centre, scaled so its longest side = size_m metres, then rotation_fix applied), mpfb (MakeHuman character from lib/character.CAST), procedural (a function in lib/director.PROCEDURAL), environment (lib/director.ENVIRONMENTS). license_key = the asset folder tools/credits.py resolves (CC BY credit lines come from it). Previews: assets/previews/<id>.png (tests/asset_previews.py).",
+  "characters": {
+    "human_female_adult": {
+      "display": "Adult woman (coral tee, ponytail)",
+      "loader": "mpfb",
+      "cast": "woman",
+      "status": "available",
+      "license_key": "characters/woman",
+      "rig": "MPFB default rig",
+      "forward": "-Y",
+      "height_m": 1.68,
+      "actions": [
+        "stand",
+        "pose:<MPFB pose name>",
+        "arm_ik",
+        "curl_fingers"
+      ],
+      "expressions": [
+        "neutral",
+        "surprised",
+        "scared",
+        "confused",
+        "happy",
+        "pain"
+      ],
+      "textures": [
+        "characters/woman/woman_outfit_diffuse.png (from MakeHuman CC0 female_casualsuit01)"
+      ],
+      "limitations": "No body-hair; standing pose = MPFB A-pose with arms relaxed; installed poses are mostly sitting. Shot sizes = body regions: wide full body, medium waist up, close_up head+shoulders, extreme_close_up face."
+    },
+    "human_male_older": {
+      "display": "Older man (grey hair)",
+      "loader": "mpfb",
+      "cast": "older_man",
+      "status": "available",
+      "license_key": "characters/woman",
+      "rig": "MPFB default rig",
+      "forward": "-Y",
+      "height_m": 1.75,
+      "actions": [
+        "stand",
+        "pose:<MPFB pose name>",
+        "arm_ik",
+        "curl_fingers"
+      ],
+      "expressions": [
+        "neutral",
+        "surprised",
+        "scared",
+        "confused",
+        "happy",
+        "pain"
+      ],
+      "limitations": "Older age; not a generic adult male. Shot sizes = body regions: wide full body, medium waist up, close_up head+shoulders, extreme_close_up face."
+    },
+    "human_male_adult": {
+      "display": "Generic adult male",
+      "loader": "mpfb",
+      "status": "missing",
+      "note": "Phase 4: new CAST entry (MPFB, CC0, no download). Hair topics need it."
+    },
+    "human_child": {
+      "display": "Generic child",
+      "loader": "mpfb",
+      "status": "missing",
+      "note": "Phase 4: MPFB age 0.1-0.25, no download."
+    },
+    "scientist": {
+      "display": "Scientist (lab coat, goggles)",
+      "loader": "mpfb",
+      "status": "missing",
+      "note": "No lab coat in the MPFB packs: procedural coat or a CC0 download (ask)."
+    },
+    "anatomy_human": {
+      "display": "Semi-transparent anatomical human",
+      "loader": "mpfb",
+      "status": "missing",
+      "note": "x-ray skin (lib/xray) on an MPFB body + organs; organs need downloads."
+    },
+    "human_silhouette": {
+      "display": "Simple human silhouette",
+      "loader": "procedural",
+      "status": "missing"
+    }
+  },
+  "environments": {
+    "env_studio_neutral": {
+      "display": "Light-blue cyclorama + soft 3-point light",
+      "loader": "environment",
+      "status": "available",
+      "license_key": "hdri/noon_grass",
+      "params": [
+        "color",
+        "lighting",
+        "scale",
+        "target"
+      ]
+    },
+    "env_home_living": {
+      "display": "White modern living room, daylight",
+      "loader": "environment",
+      "status": "available",
+      "license_key": "models/white_living_room",
+      "params": [
+        "seat"
+      ],
+      "limitations": "Seat point measured for the woman on the sofa (room.SEAT); she faces +X, default camera direction [1, 0.4, 0.12] (as knuckles shot 1).",
+      "camera_direction": [
+        1.0,
+        0.4,
+        0.12
+      ]
+    },
+    "env_home_kitchen": {
+      "status": "missing"
+    },
+    "env_bedroom": {
+      "status": "missing"
+    },
+    "env_science_lab": {
+      "status": "missing"
+    },
+    "env_human_body": {
+      "status": "missing"
+    },
+    "env_bloodstream": {
+      "status": "missing"
+    },
+    "env_cellular": {
+      "status": "missing"
+    },
+    "env_nature": {
+      "status": "missing"
+    },
+    "env_space": {
+      "status": "missing"
+    }
+  },
+  "props": {
+    "anatomy_hand_xray": {
+      "display": "Hand skin + full hand skeleton",
+      "loader": "gltf",
+      "path": "anatomy/hand_skeleton_skin/scene.gltf",
+      "license_key": "anatomy/hand_skeleton_skin",
+      "status": "available",
+      "size_m": 0.21,
+      "rotation_fix": [
+        0,
+        0,
+        0
+      ],
+      "limitations": "Two hands side by side in one file (skin and bones); lib/hand.py separates them for x-ray shots."
+    },
+    "anatomy_hand_textured": {
+      "display": "Realistic textured left hand",
+      "loader": "gltf",
+      "path": "anatomy/hand_textured/scene.gltf",
+      "license_key": "anatomy/hand_textured",
+      "status": "available",
+      "size_m": 0.19,
+      "rotation_fix": [
+        0,
+        0,
+        0
+      ],
+      "limitations": "Tiny mesh holes (fill them for macro shots, see papercut notes)."
+    },
+    "anatomy_finger_section": {
+      "display": "Finger cross-section (6 layers)",
+      "loader": "gltf",
+      "path": "anatomy/finger_cross_section/scene.gltf",
+      "license_key": "anatomy/finger_cross_section",
+      "status": "available",
+      "size_m": 0.15,
+      "rotation_fix": [
+        0,
+        0,
+        0
+      ]
+    },
+    "anatomy_brain": {
+      "display": "Brain (cerebrum + brainstem), textured",
+      "loader": "gltf",
+      "path": "anatomy/brain/scene.gltf",
+      "license_key": "anatomy/brain",
+      "status": "available",
+      "size_m": 0.17,
+      "rotation_fix": [
+        0,
+        0,
+        -30
+      ],
+      "limitations": "Front faces -Y after rotation_fix (measured 2026-12-10 with test views); brainfreeze rotated it differently inside the skull."
+    },
+    "anatomy_skull": {
+      "display": "Human skull + teeth",
+      "loader": "gltf",
+      "path": "anatomy/skull/scene.gltf",
+      "license_key": "anatomy/skull",
+      "status": "available",
+      "size_m": 0.22,
+      "rotation_fix": [
+        0,
+        0,
+        0
+      ],
+      "limitations": "Pack holds LOD meshes; use LOD0 (Object_3)."
+    },
+    "anatomy_skin_diagram": {
+      "display": "Diagram-style skin block (hairs, follicles, vessels)",
+      "loader": "gltf",
+      "path": "anatomy/skin_diagram/scene.gltf",
+      "license_key": "anatomy/skin_diagram",
+      "status": "available",
+      "size_m": 1.0,
+      "rotation_fix": [
+        0,
+        0,
+        0
+      ]
+    },
+    "anatomy_skin_section": {
+      "display": "Detailed layered skin cross-section",
+      "loader": "gltf",
+      "path": "anatomy/skin_cross_section/scene.gltf",
+      "license_key": "anatomy/skin_cross_section",
+      "status": "available",
+      "size_m": 1.0,
+      "rotation_fix": [
+        0,
+        0,
+        0
+      ],
+      "limitations": "1.6M faces: heavy."
+    },
+    "anatomy_hair_follicle": {
+      "display": "Single hair follicle",
+      "loader": "gltf",
+      "path": "anatomy/hair_follicle/scene.gltf",
+      "license_key": "anatomy/hair_follicle",
+      "status": "available",
+      "size_m": 0.6,
+      "rotation_fix": [
+        0,
+        0,
+        0
+      ]
+    },
+    "prop_wall_clock": {
+      "display": "Old pendulum wall clock (hands separate)",
+      "loader": "gltf",
+      "path": "models/wall_clock/scene.gltf",
+      "license_key": "models/wall_clock",
+      "status": "available",
+      "size_m": 0.9,
+      "rotation_fix": [
+        0,
+        0,
+        0
+      ]
+    },
+    "animal_cat": {
+      "display": "Standing tabby cat",
+      "loader": "gltf",
+      "path": "models/cat/scene.gltf",
+      "license_key": "models/cat",
+      "status": "available",
+      "size_m": 0.45,
+      "rotation_fix": [
+        0,
+        0,
+        0
+      ],
+      "limitations": "Whiskers break up at the frame edge; keep it framed."
+    },
+    "bio_cell": {
+      "display": "Generic cell (membrane + nucleus), illustrative",
+      "loader": "procedural",
+      "status": "available",
+      "size_m": 1.2
+    },
+    "bio_red_blood_cell": {
+      "display": "Red blood cell (biconcave disc)",
+      "loader": "procedural",
+      "status": "available",
+      "size_m": 0.3
+    },
+    "fx_arrow": {
+      "display": "Yellow 3D arrow",
+      "loader": "procedural",
+      "status": "available",
+      "size_m": 0.6
+    },
+    "fx_text": {
+      "display": "Glowing 3D text / number",
+      "loader": "procedural",
+      "status": "available",
+      "params": [
+        "text",
+        "color",
+        "size"
+      ]
+    },
+    "prop_heart": {
+      "status": "missing"
+    },
+    "prop_lungs": {
+      "status": "missing"
+    },
+    "prop_stomach": {
+      "status": "missing"
+    },
+    "prop_skeleton": {
+      "status": "missing"
+    },
+    "bio_bacteria": {
+      "status": "missing"
+    },
+    "bio_virus": {
+      "status": "missing"
+    },
+    "bio_dna": {
+      "status": "missing"
+    },
+    "prop_water_drop": {
+      "status": "missing"
+    },
+    "prop_glass": {
+      "status": "missing"
+    },
+    "prop_phone": {
+      "status": "missing"
+    },
+    "lab_test_tube": {
+      "status": "missing"
+    },
+    "lab_beaker": {
+      "status": "missing"
+    }
+  }
+}

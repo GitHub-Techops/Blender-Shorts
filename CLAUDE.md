@@ -39,6 +39,9 @@ scripts/    render_shots.py, shots/<topic>.py, lib/ helpers (config, anim, commo
 videos/     <topic>/ script.json, research.md, timeline.json, frames/, blend/, audio/, "<YouTube title>.mp4",
             qc.json, contact_sheet.png, metrics.json
 tools/      make.py (stages), voice.py, timeline.py + align.py (word timing), assemble.py, qc.py, credits.py
+            validate_manifest.py, test_sheet.py
+templates/  shot_manifest.schema.json, research.md      docs/  SHOT_MANIFEST.md, CAMERA_AND_ANIMATION.md
+tests/      camera_moves.py, manifest_smoke.py (full-quality test renders into renders/tests/, never shown as videos)
 ```
 
 Git (since 2026-12-10) tracks code, config, docs and the small per-video text files; frames, audio, videos and
@@ -67,7 +70,11 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
 1. **Script**: write `videos/<topic>/script.json` (45-50 s from 2026-12-10, our own words) and `research.md`
    (each claim, its source URL, what is simplified). Show both; wait for the user's approval.
    Several scripts can be approved as one batch (the channel posts 4 a day).
-2. **Shots**: write `scripts/shots/<topic>.py`. Load every asset through `common.asset()` so credits are tracked.
+2. **Shots**: add manifest fields to each shot in `script.json` (environment, assets from `assets/catalog.json`,
+   camera, motion, sfx, caption_highlight, transition_out; see `docs/SHOT_MANIFEST.md`): `lib/director.py` builds
+   those. Only shots the director can't do go in `scripts/shots/<topic>.py` (`"custom": true`). Load every asset
+   through `common.asset()` so credits are tracked. Run `python tools/validate_manifest.py videos/<topic>` before
+   voicing and rendering.
 3. **Stages** (one GPU job at a time; each is resumable):
    - `python tools/make.py voice <topic> [...]`: VoxCPM2 loads once for all topics, then builds `timeline.json`
      with word times aligned to the real voice (faster-whisper small, CPU, cached; falls back to an estimate).

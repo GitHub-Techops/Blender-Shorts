@@ -94,21 +94,29 @@ def bounds(obj):
     return (lo + hi) / 2, (hi - lo).length / 2
 
 
-def size_distance(subject, size, lens):
-    """Camera distance at which the subject's bounding sphere fills `size` of the frame WIDTH (the narrow side)."""
+def extent(subject):
+    """Half of the subject's longest world-box side (tighter than the bounding sphere for boxy subjects)."""
+    objs = subject if isinstance(subject, (list, tuple)) else [subject]
+    pts = [o.matrix_world @ Vector(c) for o in objs for c in o.bound_box]
+    return max(max(p[i] for p in pts) - min(p[i] for p in pts) for i in range(3)) / 2
+
+
+def size_distance(subject, size, lens, measure="sphere"):
+    """Camera distance at which the subject fills `size` of the frame WIDTH (the narrow side).
+    measure="sphere": bounding sphere (safe for any view angle); "extent": the longest box side."""
     fill = SIZES[size] if isinstance(size, str) else float(size)
-    _, r = bounds(subject)
+    r = extent(subject) if measure == "extent" else bounds(subject)[1]
     hw, _ = half_fov(lens)
     return r / (fill * math.tan(hw))
 
 
-def frame(rig, subject, size="medium", direction=(0, -1, 0.15), lens=None, frame_no=None):
+def frame(rig, subject, size="medium", direction=(0, -1, 0.15), lens=None, frame_no=None, measure="sphere"):
     """Place the rig so `subject` reads at a shot size from `direction` (pointing from subject to camera)."""
     if lens:
         rig.cam.data.lens = lens
     c, _ = bounds(subject)
     d = Vector(direction).normalized()
-    dist = size_distance(subject, size, rig.cam.data.lens)
+    dist = size_distance(subject, size, rig.cam.data.lens, measure)
     rig.cam.location = c + d * dist
     rig.target.location = c
     if frame_no is not None:
@@ -148,13 +156,13 @@ def _basis(p):
 
 
 # ================================================================ moves
-def dolly(rig, f0, f1, distance=None, factor=None, subject=None, end_size=None, **kw):
+def dolly(rig, f0, f1, distance=None, factor=None, subject=None, end_size=None, measure="sphere", **kw):
     """Move along the line to the aim point to a new distance (absolute, x factor, or a shot size of `subject`)."""
     s = rig.pose(f0)
     d = s["loc"] - s["target"]
     d0 = d.length
     if end_size is not None:
-        d1 = size_distance(subject, end_size, s["lens"])
+        d1 = size_distance(subject, end_size, s["lens"], measure)
     elif distance is not None:
         d1 = distance
     else:
@@ -351,7 +359,7 @@ def move_to(rig, f0, f1, loc=None, target=None, lens=None, arc=0.0, **kw):
                                                       "lens": s["lens"] * (k1 / s["lens"]) ** u}, **kw)
 
 
-def hold(rig, f0, f1):
+def hold(rig, f0, f1, **_):
     """Keep the current pose (explicit static camera)."""
     s = rig.pose(f0)
     return _apply(rig, "hold", f0, f1, lambda u: s, static=True)
@@ -381,35 +389,41 @@ def check(rig, subjects, f0, f1, step=3, safe=(0.06, 0.10, 0.94, 0.90), margin=N
     warn, seen = [], set()
     margin = margin if margin is not None else max(rig.cam.data.clip_start * 3, 0.003)
     meshes = [o for o in scene.objects if o.type == "MESH" and o.visible_get() and o.name not in ignore]
+    groups = []                                   # (label, [objects]) - a subject may be several meshes
+    for sub in subjects:
+        if isinstance(sub, tuple):
+            groups.append((sub[0], list(sub[1])))
+        else:
+            groups.append((sub.name, [sub]))
     for f in list(range(f0, f1 + 1, step)) + [f1]:
         scene.frame_set(f)
         dg = bpy.context.evaluated_depsgraph_get()
         cam_eval = rig.cam.evaluated_get(dg)
         cam_loc = cam_eval.matrix_world.translation
-        for sub in subjects:
-            c, _ = bounds(sub)
+        for label, objs in groups:
+            c, _ = bounds(objs)
             v = world_to_camera_view(scene, cam_eval, c)
             if v.z <= 0:
-                key = ("behind", sub.name)
+                key = ("behind", label)
             elif not (safe[0] <= v.x <= safe[2] and safe[1] <= v.y <= safe[3]):
-                key = ("unsafe", sub.name)
+                key = ("unsafe", label)
             else:
-                pts = [world_to_camera_view(scene, cam_eval, sub.matrix_world @ Vector(b)) for b in sub.bound_box]
+                pts = [world_to_camera_view(scene, cam_eval, o.matrix_world @ Vector(b)) for o in objs
+                       for b in o.bound_box]
                 out = sum(1 for p in pts if not (0 <= p.x <= 1 and 0 <= p.y <= 1))
-                key = ("mostly out of frame", sub.name) if out >= 5 and sub.name not in allow_crop else None
+                key = ("mostly out of frame", label) if out >= 0.6 * len(pts) and label not in allow_crop else None
             if key and key not in seen:
                 seen.add(key)
-                warn.append(f"frame {f}: {sub.name} {key[0]}")
-        for sub in subjects:
-            c, _ = bounds(sub)
-            v = c - cam_loc
-            hit, _, _, _, hobj, _ = scene.ray_cast(dg, cam_loc, v.normalized(), distance=v.length)
-            own = {sub.name} | {ch.name for ch in sub.children_recursive}
+                warn.append(f"frame {f}: {label} {key[0]}")
+            vv = c - cam_loc
+            hit, _, _, _, hobj, _ = scene.ray_cast(dg, cam_loc, vv.normalized(), distance=vv.length)
+            own = {o.name for o in objs} | {ch.name for o in objs for ch in o.children_recursive} \
+                | {s.name for o in objs if o.parent for s in o.parent.children_recursive}   # parts of one model
             if hit and hobj.original.name not in own and hobj.original.name not in ignore:
-                key = ("occluded", sub.name, hobj.original.name)
+                key = ("occluded", label, hobj.original.name)
                 if key not in seen:
                     seen.add(key)
-                    warn.append(f"frame {f}: {sub.name} occluded by {hobj.original.name}")
+                    warn.append(f"frame {f}: {label} occluded by {hobj.original.name}")
         if set_edges:
             mw = cam_eval.matrix_world
             corners = [mw @ p for p in cam_eval.data.view_frame(scene=scene)]

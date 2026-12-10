@@ -195,3 +195,21 @@ Check: LTX-2.x Community License for monetized use; YouTube altered/synthetic di
   checks, verified they fire, fixed the set, re-rendered 11 clips: all clean.
 - Next: Phase 3 (manifest fields in script.json, schema + validator, director.py, research.md, smoke test).
 
+## Improvement Phase 3 (2026-12-10): manifest-driven shots
+- script.json shots can carry build fields (environment, lighting, assets, subject, camera, motion, sfx,
+  caption_highlight, transition_out, render_profile); old scripts stay valid. Schema
+  templates/shot_manifest.schema.json, validator tools/validate_manifest.py (texts add up to the narration,
+  catalog ids available, moves/presets/lighting/sfx known, targets exist), assets/catalog.json (ids, loaders,
+  status, licence folder), templates/research.md, docs/SHOT_MANIFEST.md.
+- scripts/lib/director.py builds manifest shots (gltf/MPFB/procedural loaders, studio + living room,
+  7 lighting presets, people framed by body region, checks to checks.json); render_shots.py routes per shot
+  (director or scripts/shots/<topic>.py). assemble.py: sfx on aligned words, whoosh only on motivated
+  transitions, caption highlights; legacy videos byte-identical.
+- Test: tests/manifest_smoke.py -> renders/tests/manifest_smoke_reel.mp4 / _sheet.png (5 shots, full quality).
+  The first render exposed 5 real problems, all fixed: living-room camera inside a wall (subject measured
+  before seating), people "close-up" showing the full body (now body regions), brain lying on its side
+  (rotation_fix [0,0,-30], measured), rim light's back side drawing a hard line on the backdrop (light
+  linking), A-pose arms (new character.arms_down), plus false check warnings (clothes / face counted as
+  occluders, body centre on close-ups).
+- Next: Phase 4 (asset library per topic: male/child MPFB, organs, props; downloads need the OK).
+

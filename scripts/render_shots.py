@@ -1,6 +1,6 @@
 """Render shots of a video headless, resumably.
 
-Usage: blender.exe -b --python scripts/render_shots.py -- <topic> [shot numbers...] [--profile standard|hero]
+Usage: blender.exe -b --python scripts/render_shots.py -- <topic or folder> [shot numbers...] [--profile standard|hero]
        [--samples N] [--scan]
 
   (default)  final frames with the 'standard' profile (config/render_profiles.json) -> frames/shotNN/
@@ -24,7 +24,7 @@ import bpy
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
-from lib import common  # noqa: E402  (same module object the shot scripts use)
+from lib import common, director  # noqa: E402  (same module objects the shot scripts use)
 
 args = sys.argv[sys.argv.index("--") + 1:]
 samples = None
@@ -46,8 +46,30 @@ for flag in ("--preview", "--scan"):
         mode = flag[2:]
         args.remove(flag)
 topic, wanted = args[0], [int(a) for a in args[1:]]
-shots_mod = importlib.import_module(f"shots.{topic}")
-vdir = os.path.join(ROOT, "videos", topic)
+# A topic name means videos/<topic>; a path (with a slash) is a test folder, e.g. renders/tests/manifest_smoke
+vdir = os.path.join(ROOT, topic) if ("/" in topic or "\\" in topic) else os.path.join(ROOT, "videos", topic)
+topic = os.path.basename(os.path.normpath(vdir))
+script = json.load(open(os.path.join(vdir, "script.json"), encoding="utf-8"))
+manifest = director.flat_shots(script)
+try:
+    shots_mod = importlib.import_module(f"shots.{topic}")
+except ModuleNotFoundError:
+    shots_mod = None                       # every shot must then be a director (manifest) shot
+checks_path = os.path.join(vdir, "checks.json")
+checks = json.load(open(checks_path)) if os.path.exists(checks_path) else {}
+
+
+def build(n, frames, quality):
+    """Manifest shots go to lib/director.py; custom shots to scripts/shots/<topic>.py."""
+    shot = manifest[n - 1]
+    if director.is_director_shot(shot):
+        checks[str(n)] = director.build_shot(shot, frames, quality=quality, script=script)
+        with open(checks_path, "w") as fh:
+            json.dump(checks, fh, indent=1, sort_keys=True)
+        return
+    if shots_mod is None:
+        raise SystemExit(f"shot {n} has no manifest build fields and scripts/shots/{topic}.py does not exist")
+    shots_mod.build(n, frames, quality=quality)
 tl = json.load(open(os.path.join(vdir, "timeline.json")))
 log_path = os.path.join(vdir, "render_log.jsonl")
 used_path = os.path.join(vdir, "assets_used.json")
@@ -74,7 +96,7 @@ for s in tl["shots"]:
         continue
     if mode == "scan":
         common.USED_ASSETS.clear()
-        shots_mod.build(n, frames)
+        build(n, frames, "final")
         record_assets(n)
         print(f"[render] shot {n}: assets {used[str(n)]}", flush=True)
         continue
@@ -87,7 +109,7 @@ for s in tl["shots"]:
         continue
     t0 = time.time()
     common.USED_ASSETS.clear()
-    shots_mod.build(n, frames, quality=profile or mode)
+    build(n, frames, profile or mode)
     record_assets(n)
     scene = bpy.context.scene
     if samples:

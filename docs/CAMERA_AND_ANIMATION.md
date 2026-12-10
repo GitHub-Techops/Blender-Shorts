@@ -18,6 +18,8 @@ rig.dof(fstop=2.0)                                                              
 ```
 Shot sizes (share of the frame WIDTH filled by the subject's bounding sphere): extreme_wide 0.18, wide 0.35,
 medium 0.6, close_up 0.95, extreme_close_up 1.7. Portrait frames: the width is the narrow side.
+`measure="extent"` (frame, dolly) uses the longest box side instead of the bounding sphere (tighter for boxy
+subjects; the director uses it). People in manifests are framed by body region (docs/SHOT_MANIFEST.md).
 
 ## Moves `camera.<move>(rig, f0, f1, ..., easing="in_out", ramp=None, overshoot=0.0, static=None)`
 
