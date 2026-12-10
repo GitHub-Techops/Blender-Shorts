@@ -35,3 +35,4 @@ assets/_downloads/
 # the user's own voice reference stays local
 voice/
 scenes/*.blend
+videos/*/frames_check/

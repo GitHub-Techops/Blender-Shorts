@@ -13,6 +13,7 @@
     "improves_on": {"type": "string"}, "asset_plan": {}, "credits": {},
     "claims": {"description": "Key factual claims (details and sources in research.md)"},
     "style_profile": {"type": "string", "description": "Name of the style profile (config/style_profile.json name)"},
+    "voice_tempo": {"type": "number", "minimum": 0.7, "maximum": 1.1, "description": "Voice speed after TTS (default 0.85 in tools/voice.py); re-times the kept takes"},
     "target_seconds": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
     "render_profile": {"$ref": "#/$defs/profile"},
     "beats": {

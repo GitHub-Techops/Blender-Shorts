@@ -125,9 +125,12 @@ def contact_sheet(vdir: Path, video: Path, tl: dict) -> Path:
     tmp.mkdir(parents=True, exist_ok=True)
     tw, th = 270, 480
     tiles = []
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                str(video)], capture_output=True, text=True).stdout.strip() or 1e9)
     for s in tl["shots"]:
         row = []
         for k, t in enumerate((s["start"] + 0.05, (s["start"] + s["end"]) / 2, s["end"] - 0.06)):
+            t = min(t, dur - 0.15)                 # a seek within the last frames returns nothing
             out = tmp / f"s{s['shot']:02}_{k}.png"
             _run(["ffmpeg", "-y", "-v", "error", "-ss", f"{t:.3f}", "-i", video, "-frames:v", "1", out])
             row.append(Image.open(out).convert("RGB").resize((tw, th), Image.LANCZOS))

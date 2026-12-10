@@ -67,7 +67,9 @@ def main(video_dir: str) -> None:
         words = [w for t in texts for w in t.split()]
         times, src = None, "estimate"
         if "--estimate" not in sys.argv:
-            times = aligned(vdir, b["index"], voice[str(b["index"])]["key"], words)
+            v = voice[str(b["index"])]
+            key = v["key"] + (f"@{v['tempo']}" if "tempo" in v else "")     # re-timed takes align again
+            times = aligned(vdir, b["index"], key, words)
             src = "aligned" if times else "estimate (alignment failed)"
         if times is None:
             times = word_times(words, HEAD_PAD, dur - TAIL_PAD)

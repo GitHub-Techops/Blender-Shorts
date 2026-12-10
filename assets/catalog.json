@@ -467,6 +467,26 @@
         "color",
         "seed"
       ]
+    },
+    "bio_white_blood_cell": {
+      "display": "White blood cell, ruffled, lobed nucleus (illustrative)",
+      "loader": "procedural",
+      "status": "available",
+      "size_m": 0.6,
+      "params": [
+        "color",
+        "seed"
+      ]
+    },
+    "fx_dial": {
+      "display": "Thermostat dial 36-40 °C with needle (analogy graphic)",
+      "loader": "procedural",
+      "status": "available",
+      "size_m": 0.6,
+      "params": [
+        "value"
+      ],
+      "limitations": "Faces -Y. Animate the needle with fx.dial_to in custom code."
     }
   }
 }

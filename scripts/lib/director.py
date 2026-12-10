@@ -220,7 +220,8 @@ def _bio(builder):
         from . import bio
         kw = dict(spec.get("params", {}))
         size = entry.get("size_m")
-        arg = {"bacterium": "length", "virus": "diameter", "dna": "length", "neuron": "size"}[builder]
+        arg = {"bacterium": "length", "virus": "diameter", "dna": "length", "neuron": "size",
+               "white_blood_cell": "diameter"}[builder]
         if size and arg not in kw:
             kw[arg] = size
         root = getattr(bio, builder)(name, **kw)
@@ -230,7 +231,15 @@ def _bio(builder):
 
 PROCEDURAL = {"bio_cell": proc_cell, "bio_red_blood_cell": proc_rbc, "fx_arrow": proc_arrow, "fx_text": proc_text,
               "bio_bacteria": _bio("bacterium"), "bio_virus": _bio("virus"), "bio_dna": _bio("dna"),
-              "bio_neuron": _bio("neuron")}
+              "bio_neuron": _bio("neuron"), "bio_white_blood_cell": _bio("white_blood_cell"),
+              "fx_dial": lambda name, entry, spec: _dial(name, entry, spec)}
+
+
+def _dial(name, entry, spec):
+    from . import fx
+    p = spec.get("params", {})
+    root, needle = fx.thermostat_dial(name, size=entry.get("size_m", 0.6), value=p.get("value", 37.0))
+    return Placed(name, root, _mesh_children(root))
 
 
 def load_asset(spec, cat):

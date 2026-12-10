@@ -8,6 +8,7 @@ config.style_profile palette where one fits. Mark shots using them "simplified":
     virus(name, diameter=0.5)         capsid sphere with spike proteins (corona-like)
     dna(name, length=1.2, turns=3)    double helix with base-pair rungs
     neuron(name, size=0.8)            soma, dendrites, axon with myelin beads
+    white_blood_cell(name, diameter)  ruffled leukocyte with a lobed nucleus
 """
 import math
 import random
@@ -202,3 +203,35 @@ def neuron(name="Neuron", size=0.8, dendrites=7, seed=5, color=None):
         _parent(_curve_tube(f"{name}.term{j}", [end, end + b * size * 0.08, end + b * size * 0.14], s * 0.06, mat,
                             taper_end=True), soma)
     return soma
+
+
+def white_blood_cell(name="WhiteBloodCell", diameter=0.6, seed=4, color=(0.93, 0.90, 1.0)):
+    """Leukocyte: a ruffled, slightly translucent pale sphere with a darker lobed nucleus showing through."""
+    R = diameter / 2
+    bpy.ops.mesh.primitive_ico_sphere_add(radius=R, subdivisions=6, location=(0, 0, R))
+    cell = bpy.context.active_object
+    cell.name = name
+    tex = bpy.data.textures.new(name + ".ruffles", "CLOUDS")
+    tex.noise_scale = R * 0.25
+    d = cell.modifiers.new("Ruffles", "DISPLACE")
+    d.texture = tex
+    d.strength = R * 0.12
+    d.mid_level = 0.5
+    _smooth(cell)
+    m = _mat(name + ".mat", color, rough=0.45, sss=0.6, coat=0.3)
+    b = next(n for n in m.node_tree.nodes if n.type == "BSDF_PRINCIPLED")
+    b.inputs["Transmission Weight"].default_value = 0.35
+    cell.data.materials.append(m)
+    nmat = _mat(name + ".nucleus", (0.45, 0.30, 0.75), rough=0.5, sss=0.3)
+    rnd = random.Random(seed)
+    for i in range(3):                                   # three-lobed nucleus (neutrophil-like)
+        a = 2 * math.pi * i / 3 + rnd.uniform(-0.3, 0.3)
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=R * 0.28, segments=24, ring_count=12,
+                                             location=(math.cos(a) * R * 0.25, math.sin(a) * R * 0.25,
+                                                       R + rnd.uniform(-0.08, 0.08) * R))
+        lobe = bpy.context.active_object
+        lobe.name = f"{name}.lobe{i}"
+        _smooth(lobe)
+        lobe.data.materials.append(nmat)
+        _parent(lobe, cell)
+    return cell

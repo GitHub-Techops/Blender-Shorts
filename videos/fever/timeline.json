@@ -1,0 +1,1051 @@
+{
+  "fps": 24,
+  "total_seconds": 50.438,
+  "total_frames": 1211,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "When you catch the flu,",
+      "start": 0.0,
+      "end": 1.4,
+      "frame_start": 0,
+      "frame_end": 34,
+      "frames": 34
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "your body temperature can shoot up to thirty-nine degrees.",
+      "start": 1.4,
+      "end": 4.441,
+      "frame_start": 34,
+      "frame_end": 107,
+      "frames": 73
+    },
+    {
+      "shot": 3,
+      "beat": 1,
+      "text": "But your body isn't overheating by accident.",
+      "start": 4.441,
+      "end": 7.101,
+      "frame_start": 107,
+      "frame_end": 170,
+      "frames": 63
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "It's cranking up the heat on purpose.",
+      "start": 7.101,
+      "end": 9.27,
+      "frame_start": 170,
+      "frame_end": 222,
+      "frames": 52
+    },
+    {
+      "shot": 5,
+      "beat": 2,
+      "text": "As your immune cells fight the virus,",
+      "start": 9.27,
+      "end": 11.53,
+      "frame_start": 222,
+      "frame_end": 277,
+      "frames": 55
+    },
+    {
+      "shot": 6,
+      "beat": 2,
+      "text": "they release tiny chemical messengers into your blood.",
+      "start": 11.53,
+      "end": 14.87,
+      "frame_start": 277,
+      "frame_end": 357,
+      "frames": 80
+    },
+    {
+      "shot": 7,
+      "beat": 2,
+      "text": "They travel up to a small spot in your brain",
+      "start": 14.87,
+      "end": 17.07,
+      "frame_start": 357,
+      "frame_end": 410,
+      "frames": 53
+    },
+    {
+      "shot": 8,
+      "beat": 2,
+      "text": "called the hypothalamus, your body's built-in thermostat.",
+      "start": 17.07,
+      "end": 20.768,
+      "frame_start": 410,
+      "frame_end": 498,
+      "frames": 88
+    },
+    {
+      "shot": 9,
+      "beat": 3,
+      "text": "The messengers tell it to turn the setting up, from thirty-seven degrees to thirty-nine.",
+      "start": 20.768,
+      "end": 26.108,
+      "frame_start": 498,
+      "frame_end": 627,
+      "frames": 129
+    },
+    {
+      "shot": 10,
+      "beat": 3,
+      "text": "Now your normal temperature suddenly feels too cold,",
+      "start": 26.108,
+      "end": 29.468,
+      "frame_start": 627,
+      "frame_end": 707,
+      "frames": 80
+    },
+    {
+      "shot": 11,
+      "beat": 3,
+      "text": "so the vessels in your skin narrow to trap heat,",
+      "start": 29.468,
+      "end": 32.408,
+      "frame_start": 707,
+      "frame_end": 778,
+      "frames": 71
+    },
+    {
+      "shot": 12,
+      "beat": 3,
+      "text": "and your muscles start shivering to make more.",
+      "start": 32.408,
+      "end": 34.971,
+      "frame_start": 778,
+      "frame_end": 839,
+      "frames": 61
+    },
+    {
+      "shot": 13,
+      "beat": 4,
+      "text": "That extra heat makes life harder for many germs,",
+      "start": 34.971,
+      "end": 38.391,
+      "frame_start": 839,
+      "frame_end": 921,
+      "frames": 82
+    },
+    {
+      "shot": 14,
+      "beat": 4,
+      "text": "while your immune cells get faster at hunting them down.",
+      "start": 38.391,
+      "end": 41.705,
+      "frame_start": 921,
+      "frame_end": 1001,
+      "frames": 80
+    },
+    {
+      "shot": 15,
+      "beat": 5,
+      "text": "And once the infection is beaten, the thermostat drops back down,",
+      "start": 41.705,
+      "end": 45.805,
+      "frame_start": 1001,
+      "frame_end": 1099,
+      "frames": 98
+    },
+    {
+      "shot": 16,
+      "beat": 5,
+      "text": "so your body dumps the heat by sweating.",
+      "start": 45.805,
+      "end": 48.465,
+      "frame_start": 1099,
+      "frame_end": 1163,
+      "frames": 64
+    },
+    {
+      "shot": 17,
+      "beat": 5,
+      "text": "That's the moment your fever breaks.",
+      "start": 48.465,
+      "end": 50.438,
+      "frame_start": 1163,
+      "frame_end": 1211,
+      "frames": 48
+    }
+  ],
+  "words": [
+    {
+      "word": "When",
+      "start": 0.0,
+      "end": 0.28,
+      "beat": 0
+    },
+    {
+      "word": "you",
+      "start": 0.28,
+      "end": 0.42,
+      "beat": 0
+    },
+    {
+      "word": "catch",
+      "start": 0.42,
+      "end": 0.62,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 0.62,
+      "end": 0.82,
+      "beat": 0
+    },
+    {
+      "word": "flu,",
+      "start": 0.82,
+      "end": 1.08,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 1.4,
+      "end": 1.48,
+      "beat": 0
+    },
+    {
+      "word": "body",
+      "start": 1.48,
+      "end": 1.72,
+      "beat": 0
+    },
+    {
+      "word": "temperature",
+      "start": 1.72,
+      "end": 2.22,
+      "beat": 0
+    },
+    {
+      "word": "can",
+      "start": 2.22,
+      "end": 2.4,
+      "beat": 0
+    },
+    {
+      "word": "shoot",
+      "start": 2.4,
+      "end": 2.66,
+      "beat": 0
+    },
+    {
+      "word": "up",
+      "start": 2.66,
+      "end": 2.82,
+      "beat": 0
+    },
+    {
+      "word": "to",
+      "start": 2.82,
+      "end": 2.96,
+      "beat": 0
+    },
+    {
+      "word": "thirty-nine",
+      "start": 2.96,
+      "end": 3.48,
+      "beat": 0
+    },
+    {
+      "word": "degrees.",
+      "start": 3.48,
+      "end": 3.84,
+      "beat": 0
+    },
+    {
+      "word": "But",
+      "start": 4.441,
+      "end": 4.761,
+      "beat": 1
+    },
+    {
+      "word": "your",
+      "start": 4.761,
+      "end": 4.881,
+      "beat": 1
+    },
+    {
+      "word": "body",
+      "start": 4.881,
+      "end": 5.181,
+      "beat": 1
+    },
+    {
+      "word": "isn't",
+      "start": 5.181,
+      "end": 5.521,
+      "beat": 1
+    },
+    {
+      "word": "overheating",
+      "start": 5.521,
+      "end": 6.041,
+      "beat": 1
+    },
+    {
+      "word": "by",
+      "start": 6.041,
+      "end": 6.201,
+      "beat": 1
+    },
+    {
+      "word": "accident.",
+      "start": 6.201,
+      "end": 6.661,
+      "beat": 1
+    },
+    {
+      "word": "It's",
+      "start": 7.101,
+      "end": 7.261,
+      "beat": 1
+    },
+    {
+      "word": "cranking",
+      "start": 7.261,
+      "end": 7.721,
+      "beat": 1
+    },
+    {
+      "word": "up",
+      "start": 7.721,
+      "end": 7.801,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 7.801,
+      "end": 7.961,
+      "beat": 1
+    },
+    {
+      "word": "heat",
+      "start": 7.961,
+      "end": 8.201,
+      "beat": 1
+    },
+    {
+      "word": "on",
+      "start": 8.201,
+      "end": 8.381,
+      "beat": 1
+    },
+    {
+      "word": "purpose.",
+      "start": 8.381,
+      "end": 8.721,
+      "beat": 1
+    },
+    {
+      "word": "As",
+      "start": 9.27,
+      "end": 9.53,
+      "beat": 2
+    },
+    {
+      "word": "your",
+      "start": 9.53,
+      "end": 9.67,
+      "beat": 2
+    },
+    {
+      "word": "immune",
+      "start": 9.67,
+      "end": 9.91,
+      "beat": 2
+    },
+    {
+      "word": "cells",
+      "start": 9.91,
+      "end": 10.29,
+      "beat": 2
+    },
+    {
+      "word": "fight",
+      "start": 10.29,
+      "end": 10.57,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 10.57,
+      "end": 10.73,
+      "beat": 2
+    },
+    {
+      "word": "virus,",
+      "start": 10.73,
+      "end": 11.11,
+      "beat": 2
+    },
+    {
+      "word": "they",
+      "start": 11.53,
+      "end": 11.65,
+      "beat": 2
+    },
+    {
+      "word": "release",
+      "start": 11.65,
+      "end": 11.95,
+      "beat": 2
+    },
+    {
+      "word": "tiny",
+      "start": 11.95,
+      "end": 12.45,
+      "beat": 2
+    },
+    {
+      "word": "chemical",
+      "start": 12.45,
+      "end": 12.79,
+      "beat": 2
+    },
+    {
+      "word": "messengers",
+      "start": 12.79,
+      "end": 13.51,
+      "beat": 2
+    },
+    {
+      "word": "into",
+      "start": 13.51,
+      "end": 13.77,
+      "beat": 2
+    },
+    {
+      "word": "your",
+      "start": 13.77,
+      "end": 13.95,
+      "beat": 2
+    },
+    {
+      "word": "blood.",
+      "start": 13.95,
+      "end": 14.25,
+      "beat": 2
+    },
+    {
+      "word": "They",
+      "start": 14.87,
+      "end": 15.03,
+      "beat": 2
+    },
+    {
+      "word": "travel",
+      "start": 15.03,
+      "end": 15.39,
+      "beat": 2
+    },
+    {
+      "word": "up",
+      "start": 15.39,
+      "end": 15.57,
+      "beat": 2
+    },
+    {
+      "word": "to",
+      "start": 15.57,
+      "end": 15.71,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 15.71,
+      "end": 15.85,
+      "beat": 2
+    },
+    {
+      "word": "small",
+      "start": 15.85,
+      "end": 16.11,
+      "beat": 2
+    },
+    {
+      "word": "spot",
+      "start": 16.11,
+      "end": 16.45,
+      "beat": 2
+    },
+    {
+      "word": "in",
+      "start": 16.45,
+      "end": 16.65,
+      "beat": 2
+    },
+    {
+      "word": "your",
+      "start": 16.65,
+      "end": 16.77,
+      "beat": 2
+    },
+    {
+      "word": "brain",
+      "start": 16.77,
+      "end": 17.07,
+      "beat": 2
+    },
+    {
+      "word": "called",
+      "start": 17.07,
+      "end": 17.33,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 17.33,
+      "end": 17.51,
+      "beat": 2
+    },
+    {
+      "word": "hypothalamus,",
+      "start": 17.51,
+      "end": 18.39,
+      "beat": 2
+    },
+    {
+      "word": "your",
+      "start": 18.73,
+      "end": 18.85,
+      "beat": 2
+    },
+    {
+      "word": "body's",
+      "start": 18.85,
+      "end": 19.33,
+      "beat": 2
+    },
+    {
+      "word": "built-in",
+      "start": 19.33,
+      "end": 19.77,
+      "beat": 2
+    },
+    {
+      "word": "thermostat.",
+      "start": 19.77,
+      "end": 20.47,
+      "beat": 2
+    },
+    {
+      "word": "The",
+      "start": 20.768,
+      "end": 21.088,
+      "beat": 3
+    },
+    {
+      "word": "messengers",
+      "start": 21.088,
+      "end": 21.468,
+      "beat": 3
+    },
+    {
+      "word": "tell",
+      "start": 21.468,
+      "end": 21.868,
+      "beat": 3
+    },
+    {
+      "word": "it",
+      "start": 21.868,
+      "end": 21.968,
+      "beat": 3
+    },
+    {
+      "word": "to",
+      "start": 21.968,
+      "end": 22.108,
+      "beat": 3
+    },
+    {
+      "word": "turn",
+      "start": 22.108,
+      "end": 22.368,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 22.368,
+      "end": 22.528,
+      "beat": 3
+    },
+    {
+      "word": "setting",
+      "start": 22.528,
+      "end": 22.788,
+      "beat": 3
+    },
+    {
+      "word": "up,",
+      "start": 22.788,
+      "end": 23.088,
+      "beat": 3
+    },
+    {
+      "word": "from",
+      "start": 23.328,
+      "end": 23.508,
+      "beat": 3
+    },
+    {
+      "word": "thirty-seven",
+      "start": 23.508,
+      "end": 24.148,
+      "beat": 3
+    },
+    {
+      "word": "degrees",
+      "start": 24.148,
+      "end": 24.368,
+      "beat": 3
+    },
+    {
+      "word": "to",
+      "start": 24.368,
+      "end": 24.828,
+      "beat": 3
+    },
+    {
+      "word": "thirty-nine.",
+      "start": 24.828,
+      "end": 26.108,
+      "beat": 3
+    },
+    {
+      "word": "Now",
+      "start": 26.108,
+      "end": 26.388,
+      "beat": 3
+    },
+    {
+      "word": "your",
+      "start": 26.388,
+      "end": 26.588,
+      "beat": 3
+    },
+    {
+      "word": "normal",
+      "start": 26.588,
+      "end": 26.848,
+      "beat": 3
+    },
+    {
+      "word": "temperature",
+      "start": 26.848,
+      "end": 27.468,
+      "beat": 3
+    },
+    {
+      "word": "suddenly",
+      "start": 27.468,
+      "end": 27.868,
+      "beat": 3
+    },
+    {
+      "word": "feels",
+      "start": 27.868,
+      "end": 28.248,
+      "beat": 3
+    },
+    {
+      "word": "too",
+      "start": 28.248,
+      "end": 28.608,
+      "beat": 3
+    },
+    {
+      "word": "cold,",
+      "start": 28.608,
+      "end": 29.048,
+      "beat": 3
+    },
+    {
+      "word": "so",
+      "start": 29.468,
+      "end": 29.668,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 29.668,
+      "end": 29.808,
+      "beat": 3
+    },
+    {
+      "word": "vessels",
+      "start": 29.808,
+      "end": 30.088,
+      "beat": 3
+    },
+    {
+      "word": "in",
+      "start": 30.088,
+      "end": 30.368,
+      "beat": 3
+    },
+    {
+      "word": "your",
+      "start": 30.368,
+      "end": 30.488,
+      "beat": 3
+    },
+    {
+      "word": "skin",
+      "start": 30.488,
+      "end": 30.768,
+      "beat": 3
+    },
+    {
+      "word": "narrow",
+      "start": 30.768,
+      "end": 31.208,
+      "beat": 3
+    },
+    {
+      "word": "to",
+      "start": 31.208,
+      "end": 31.448,
+      "beat": 3
+    },
+    {
+      "word": "trap",
+      "start": 31.448,
+      "end": 31.728,
+      "beat": 3
+    },
+    {
+      "word": "heat,",
+      "start": 31.728,
+      "end": 32.068,
+      "beat": 3
+    },
+    {
+      "word": "and",
+      "start": 32.408,
+      "end": 32.548,
+      "beat": 3
+    },
+    {
+      "word": "your",
+      "start": 32.548,
+      "end": 32.648,
+      "beat": 3
+    },
+    {
+      "word": "muscles",
+      "start": 32.648,
+      "end": 32.968,
+      "beat": 3
+    },
+    {
+      "word": "start",
+      "start": 32.968,
+      "end": 33.328,
+      "beat": 3
+    },
+    {
+      "word": "shivering",
+      "start": 33.328,
+      "end": 33.828,
+      "beat": 3
+    },
+    {
+      "word": "to",
+      "start": 33.828,
+      "end": 34.048,
+      "beat": 3
+    },
+    {
+      "word": "make",
+      "start": 34.048,
+      "end": 34.248,
+      "beat": 3
+    },
+    {
+      "word": "more.",
+      "start": 34.248,
+      "end": 34.528,
+      "beat": 3
+    },
+    {
+      "word": "That",
+      "start": 34.971,
+      "end": 35.371,
+      "beat": 4
+    },
+    {
+      "word": "extra",
+      "start": 35.371,
+      "end": 35.811,
+      "beat": 4
+    },
+    {
+      "word": "heat",
+      "start": 35.811,
+      "end": 36.111,
+      "beat": 4
+    },
+    {
+      "word": "makes",
+      "start": 36.111,
+      "end": 36.411,
+      "beat": 4
+    },
+    {
+      "word": "life",
+      "start": 36.411,
+      "end": 36.751,
+      "beat": 4
+    },
+    {
+      "word": "harder",
+      "start": 36.751,
+      "end": 37.091,
+      "beat": 4
+    },
+    {
+      "word": "for",
+      "start": 37.091,
+      "end": 37.311,
+      "beat": 4
+    },
+    {
+      "word": "many",
+      "start": 37.311,
+      "end": 37.591,
+      "beat": 4
+    },
+    {
+      "word": "germs,",
+      "start": 37.591,
+      "end": 38.051,
+      "beat": 4
+    },
+    {
+      "word": "while",
+      "start": 38.391,
+      "end": 38.551,
+      "beat": 4
+    },
+    {
+      "word": "your",
+      "start": 38.551,
+      "end": 38.731,
+      "beat": 4
+    },
+    {
+      "word": "immune",
+      "start": 38.731,
+      "end": 39.031,
+      "beat": 4
+    },
+    {
+      "word": "cells",
+      "start": 39.031,
+      "end": 39.411,
+      "beat": 4
+    },
+    {
+      "word": "get",
+      "start": 39.411,
+      "end": 39.631,
+      "beat": 4
+    },
+    {
+      "word": "faster",
+      "start": 39.631,
+      "end": 40.091,
+      "beat": 4
+    },
+    {
+      "word": "at",
+      "start": 40.091,
+      "end": 40.331,
+      "beat": 4
+    },
+    {
+      "word": "hunting",
+      "start": 40.331,
+      "end": 40.591,
+      "beat": 4
+    },
+    {
+      "word": "them",
+      "start": 40.591,
+      "end": 40.891,
+      "beat": 4
+    },
+    {
+      "word": "down.",
+      "start": 40.891,
+      "end": 41.191,
+      "beat": 4
+    },
+    {
+      "word": "And",
+      "start": 41.705,
+      "end": 41.885,
+      "beat": 5
+    },
+    {
+      "word": "once",
+      "start": 41.885,
+      "end": 42.065,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 42.065,
+      "end": 42.225,
+      "beat": 5
+    },
+    {
+      "word": "infection",
+      "start": 42.225,
+      "end": 42.665,
+      "beat": 5
+    },
+    {
+      "word": "is",
+      "start": 42.665,
+      "end": 42.885,
+      "beat": 5
+    },
+    {
+      "word": "beaten,",
+      "start": 42.885,
+      "end": 43.225,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 43.825,
+      "end": 43.885,
+      "beat": 5
+    },
+    {
+      "word": "thermostat",
+      "start": 43.885,
+      "end": 44.465,
+      "beat": 5
+    },
+    {
+      "word": "drops",
+      "start": 44.465,
+      "end": 44.745,
+      "beat": 5
+    },
+    {
+      "word": "back",
+      "start": 44.745,
+      "end": 45.045,
+      "beat": 5
+    },
+    {
+      "word": "down,",
+      "start": 45.045,
+      "end": 45.465,
+      "beat": 5
+    },
+    {
+      "word": "so",
+      "start": 45.805,
+      "end": 46.085,
+      "beat": 5
+    },
+    {
+      "word": "your",
+      "start": 46.085,
+      "end": 46.205,
+      "beat": 5
+    },
+    {
+      "word": "body",
+      "start": 46.205,
+      "end": 46.485,
+      "beat": 5
+    },
+    {
+      "word": "dumps",
+      "start": 46.485,
+      "end": 46.945,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 46.945,
+      "end": 47.025,
+      "beat": 5
+    },
+    {
+      "word": "heat",
+      "start": 47.025,
+      "end": 47.265,
+      "beat": 5
+    },
+    {
+      "word": "by",
+      "start": 47.265,
+      "end": 47.465,
+      "beat": 5
+    },
+    {
+      "word": "sweating.",
+      "start": 47.465,
+      "end": 47.845,
+      "beat": 5
+    },
+    {
+      "word": "That's",
+      "start": 48.465,
+      "end": 48.845,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 48.845,
+      "end": 48.985,
+      "beat": 5
+    },
+    {
+      "word": "moment",
+      "start": 48.985,
+      "end": 49.225,
+      "beat": 5
+    },
+    {
+      "word": "your",
+      "start": 49.225,
+      "end": 49.405,
+      "beat": 5
+    },
+    {
+      "word": "fever",
+      "start": 49.405,
+      "end": 49.685,
+      "beat": 5
+    },
+    {
+      "word": "breaks.",
+      "start": 49.685,
+      "end": 50.065,
+      "beat": 5
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned"
+  }
+}

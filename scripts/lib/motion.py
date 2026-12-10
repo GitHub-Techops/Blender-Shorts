@@ -362,7 +362,15 @@ def emit(emitter, instance, f0, f1, count=200, lifetime=40, speed=0.5, size=1.0,
     return ps
 
 
-PRESETS = {"turntable": turntable, "spin": spin, "gear": gear, "open_close": open_close, "hover": hover,
+def move(obj, f0, f1, offset=(0.0, 0.0, 0.0), easing="in_out"):
+    """Slide by `offset` (metres, world axes) over the range."""
+    l0, _, _ = _state(obj, f0)
+    e = ease.ease(easing)
+    d = Vector(offset)
+    _bake(obj, "location", f0, f1, lambda f, t: l0 + d * e(t))
+
+
+PRESETS = {"move": move, "slide": move, "turntable": turntable, "spin": spin, "gear": gear, "open_close": open_close, "hover": hover,
            "float": hover, "bounce": bounce, "drop": drop, "orbit_around": orbit_around, "wiggle": wiggle,
            "vibrate": wiggle, "scale_pop": scale_pop, "inflate": inflate, "breathe": breathe,
            "expand_contract": breathe, "pulse": pulse, "heartbeat": pulse, "fade": fade, "reveal": reveal}

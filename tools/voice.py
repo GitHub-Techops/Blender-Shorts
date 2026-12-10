@@ -48,9 +48,10 @@ def lufs(path: Path) -> float:
     return float(re.search(r"I:\s+(-?[\d.]+) LUFS", p.stderr.split("Summary:")[-1]).group(1))
 
 
-def clean_voice(raw: Path, out: Path) -> None:
-    """Trim silence, slow to the genre's pace (pitch kept), high-pass, de-ess, compress, level, pad."""
-    s = SETTINGS
+def clean_voice(raw: Path, out: Path, tempo: float | None = None) -> None:
+    """Trim silence, slow to the genre's pace (pitch kept), high-pass, de-ess, compress, level, pad.
+    tempo: per-video override (script.json "voice_tempo"), else SETTINGS["tempo"]."""
+    s = dict(SETTINGS, tempo=tempo or SETTINGS["tempo"])
     tmp = out.with_name(out.stem + "_tmp.wav")
     trim = ("silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.02,areverse,"
             "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.02,areverse")
@@ -64,6 +65,38 @@ def clean_voice(raw: Path, out: Path) -> None:
     run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", tmp, "-af", final,
          "-ar", "48000", "-ac", "1", "-c:a", "pcm_s24le", out])
     tmp.unlink(missing_ok=True)
+
+
+def video_tempo(vdir: Path) -> float:
+    script = json.loads((vdir / "script.json").read_text(encoding="utf-8"))
+    return float(script.get("voice_tempo", SETTINGS["tempo"]))
+
+
+def retempo(vdir: Path) -> None:
+    """script.json "voice_tempo" changed: re-clean the kept raw takes at the new tempo (no new TTS)."""
+    tempo = video_tempo(vdir)
+    state_path = vdir / "audio" / "voice.json"
+    if not state_path.exists():
+        return
+    state = json.loads(state_path.read_text())
+    changed = False
+    for idx, st in state.items():
+        if st.get("tempo", SETTINGS["tempo"]) == tempo:
+            continue
+        raw, out = vdir / "audio" / f"beat{idx}_raw.wav", vdir / "audio" / f"beat{idx}.wav"
+        if not raw.exists():
+            print(f"voice: {vdir.name} beat {idx}: raw take missing, cannot re-time")
+            continue
+        clean_voice(raw, out, tempo)
+        st["seconds"] = round(duration(out), 3)
+        if tempo == SETTINGS["tempo"]:
+            st.pop("tempo", None)
+        else:
+            st["tempo"] = tempo
+        changed = True
+        print(f"voice: {vdir.name} beat {idx} re-timed at tempo {tempo}: {st['seconds']:.2f} s")
+    if changed:
+        state_path.write_text(json.dumps(state, indent=2))
 
 
 def line_key(text: str) -> str:
@@ -99,6 +132,8 @@ def main() -> None:
         print("voice: all lines up to date")
     else:
         speak(jobs, a.gpu_share)
+    for v in vdirs:
+        retempo(v)
     for v in vdirs:                                         # timing of shots and captions follows the voice
         subprocess.run([sys.executable, str(Path(__file__).with_name("timeline.py")), str(v.relative_to(ROOT))],
                        check=True, creationflags=NOWIN)
@@ -144,9 +179,12 @@ def speak(jobs, gpu_share: float) -> None:
             proc.stdin.write(json.dumps({"text": text, "out": str(raw)}) + "\n")
             proc.stdin.flush()
             wait(240)
-            clean_voice(raw, out)
+            tempo = video_tempo(vdir)
+            clean_voice(raw, out, tempo)
             d = duration(out)
             state[str(b["index"])] = {"key": line_key(text), "seconds": round(d, 3), "text": text}
+            if tempo != SETTINGS["tempo"]:
+                state[str(b["index"])]["tempo"] = tempo
             state_path.write_text(json.dumps(state, indent=2))
             print(f"voice: {vdir.name} beat {b['index']} {d:.2f} s  {len(text.split()) / d:.2f} words/s", flush=True)
     finally:

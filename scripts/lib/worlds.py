@@ -5,7 +5,8 @@ set scales to whatever it surrounds. Lights keep the preset's colours and the ir
 (power scaled by distance squared), but are placed inside the set where walls would block them.
 
     bloodstream(...)  inside a blood vessel: tube along X, glossy red wall, red blood cells drifting along +X
-                      params: cells (40), flow (tube radii per second, 0.6), tube (radius factor, 5)
+                      params: cells (40), flow (tube radii per second, 0.6), tube (radius factor, 5),
+                      wall_color, glow (wall emission, 0.12; warmer/hotter scenes)
     cellular(...)     soft gradient void with out-of-focus cells around (params: color, cells (14))
     space(...)        black sky with procedural stars, one hard key light (params: stars (density 1.0))
 """
@@ -65,7 +66,8 @@ def bloodstream(params, centre, radius, lighting, frames):
     tube.modifiers[-1].levels = tube.modifiers[-1].render_levels = 1
     for p in tube.data.polygons:
         p.use_smooth = True
-    wall = skin._principled("VesselWall", (0.62, 0.10, 0.09), rough=0.25, sss=0.5, emit=0.12, coat=0.6)
+    wall = skin._principled("VesselWall", tuple(params.get("wall_color", (0.62, 0.10, 0.09))), rough=0.25, sss=0.5,
+                            emit=params.get("glow", 0.12), coat=0.6)
     tube.data.materials.append(wall)
     tex = wall.node_tree.nodes.new("ShaderNodeTexNoise")            # gentle surface relief
     tex.inputs["Scale"].default_value = 3.0 / T

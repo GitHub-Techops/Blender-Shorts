@@ -200,3 +200,132 @@ def mist(name, location, n=24, spread=0.05, rise=0.12, size=0.012, frames=48, co
         anim.keys(p, "scale", [(start, (0.5, 0.5, 0.5)), (start + 40, (2.2, 2.2, 2.2))])
     anim.socket_keys(fac, [(1, 0.18)])
     return root
+
+
+# ---------------------------------------------------------------- gauges and numbers (fever, 2026-12-10)
+def upright_text(name, body, location, size=0.3, color=YELLOW, strength=3.0, extrude=None):
+    """Glowing 3D text standing up, read from -Y (text3d's default facing is degenerate for -Y)."""
+    import os
+    from . import common
+    o = text3d(name, body, location, size=size, color=color, strength=strength,
+               extrude=size * 0.04 if extrude is None else extrude,
+               font=os.path.join(common.ROOT, "assets", "fonts", "Montserrat-Black.ttf"))
+    o.rotation_mode = "XYZ"
+    o.rotation_euler = (math.pi / 2, 0, 0)
+    return o
+
+
+DIAL_MIN, DIAL_MAX, DIAL_SWEEP = 36.0, 40.0, math.radians(135)
+
+
+def dial_angle(value):
+    """Needle angle (clockwise from top, seen from -Y) for a temperature on the 36-40 dial."""
+    u = (min(max(value, DIAL_MIN), DIAL_MAX) - DIAL_MIN) / (DIAL_MAX - DIAL_MIN)
+    return -DIAL_SWEEP + 2 * DIAL_SWEEP * u
+
+
+def thermostat_dial(name="Dial", size=0.6, value=37.0, location=(0, 0, 0)):
+    """Round thermostat gauge facing -Y: cream face, blue-to-red arc, ticks and numbers 36-40, red needle.
+    Returns (root, needle); animate with dial_to(needle, [(frame, value), ...]). Root origin = dial centre."""
+    from . import skin
+    R = size / 2
+    root = bpy.data.objects.new(name, None)
+    bpy.context.scene.collection.objects.link(root)
+    root.location = location
+
+    def add(o):
+        o.parent = root
+        return o
+    face = skin._principled(name + ".face", (0.96, 0.95, 0.92), rough=0.35, emit=0.15)
+    rim = skin._principled(name + ".rim", (0.85, 0.86, 0.9), rough=0.2, coat=0.8)
+    bpy.ops.mesh.primitive_cylinder_add(radius=R, depth=R * 0.12, vertices=96, rotation=(math.pi / 2, 0, 0))
+    disc = add(bpy.context.active_object)
+    disc.name = name + ".face"
+    disc.data.materials.append(face)
+    bpy.ops.mesh.primitive_torus_add(major_radius=R * 1.0, minor_radius=R * 0.07, major_segments=96,
+                                     minor_segments=16, rotation=(math.pi / 2, 0, 0))
+    ring = add(bpy.context.active_object)
+    ring.name = name + ".rim"
+    ring.data.materials.append(rim)
+    for p in ring.data.polygons:
+        p.use_smooth = True
+    # coloured arc: short glowing segments from blue (36) to red (40)
+    n = 28
+    for i in range(n):
+        u = (i + 0.5) / n
+        a = -DIAL_SWEEP + 2 * DIAL_SWEEP * u
+        col = (0.25 + 0.75 * u, 0.55 * (1 - abs(u - 0.4)), 1.0 - 0.9 * u)
+        bpy.ops.mesh.primitive_cube_add(size=1)
+        seg = add(bpy.context.active_object)
+        seg.name = f"{name}.arc{i}"
+        seg.scale = (R * 2 * DIAL_SWEEP / n * 0.82 * 0.78, R * 0.02, R * 0.09)
+        seg.location = (math.sin(a) * R * 0.78, -R * 0.065, math.cos(a) * R * 0.78)
+        seg.rotation_euler = (0, a, 0)
+        seg.data.materials.append(_glow_mat(f"{name}.arc{i}.mat", col, 1.1))
+    for v in range(int(DIAL_MIN), int(DIAL_MAX) + 1):
+        a = dial_angle(v)
+        bpy.ops.mesh.primitive_cube_add(size=1)
+        tick = add(bpy.context.active_object)
+        tick.name = f"{name}.tick{v}"
+        tick.scale = (R * 0.025, R * 0.02, R * 0.12)
+        tick.location = (math.sin(a) * R * 0.62, -R * 0.07, math.cos(a) * R * 0.62)
+        tick.rotation_euler = (0, a, 0)
+        tick.data.materials.append(_glow_mat(f"{name}.tick.mat", (0.1, 0.12, 0.2), 0.0))
+        t = upright_text(f"{name}.num{v}", str(v), (math.sin(a) * R * 0.42, -R * 0.07, math.cos(a) * R * 0.42 - R * 0.05),
+                         size=R * 0.17, color=(0.1, 0.12, 0.2), strength=0.0, extrude=R * 0.01)
+        add(t)
+    unit = upright_text(name + ".unit", "°C", (0, -R * 0.07, -R * 0.45), size=R * 0.16, color=(0.1, 0.12, 0.2),
+                        strength=0.0, extrude=R * 0.01)
+    add(unit)
+    needle_mat = skin._principled(name + ".needle", (0.9, 0.08, 0.05), rough=0.3, emit=0.6)
+    pivot = bpy.data.objects.new(name + ".needle", None)
+    bpy.context.scene.collection.objects.link(pivot)
+    add(pivot)
+    pivot.location = (0, -R * 0.1, 0)
+    bpy.ops.mesh.primitive_cone_add(vertices=4, radius1=R * 0.06, radius2=R * 0.008, depth=R * 0.72,
+                                    location=(0, 0, R * 0.3))
+    blade = bpy.context.active_object
+    blade.name = name + ".needle.blade"
+    blade.scale = (1, 0.35, 1)
+    blade.data.materials.append(needle_mat)
+    blade.parent = pivot
+    bpy.ops.mesh.primitive_cylinder_add(radius=R * 0.09, depth=R * 0.08, vertices=32, rotation=(math.pi / 2, 0, 0))
+    hub = bpy.context.active_object
+    hub.name = name + ".hub"
+    hub.data.materials.append(rim)
+    hub.parent = pivot
+    pivot.rotation_euler = (0, dial_angle(value), 0)
+    return root, pivot
+
+
+def dial_to(needle, frames_values, overshoot=True):
+    """Key the needle to temperatures: [(frame, value), ...]; a small overshoot-and-settle on each move."""
+    from . import anim
+    keys = []
+    prev = None
+    for f, v in frames_values:
+        a = dial_angle(v)
+        if overshoot and prev is not None and f - prev[0] > 6:
+            over = a + (a - prev[1]) * 0.06
+            keys.append((f - 3, over))
+        keys.append((f, a))
+        prev = (f, a)
+    for f, a in keys:
+        needle.rotation_euler = (0, a, 0)
+        needle.keyframe_insert("rotation_euler", index=1, frame=f)
+    anim.set_interpolation(needle, "BEZIER")
+
+
+def count_up(name, values, frames, location, size=0.3, colors=None, strength=3.0, fmt="{:.1f} °C"):
+    """A glowing number that changes value at given frames: values[i] shows from frames[i] to frames[i+1]-1.
+    colors: optional per-value colours (e.g. yellow turning red). Returns the text objects."""
+    objs = []
+    for i, (v, f) in enumerate(zip(values, frames)):
+        col = colors[i] if colors else YELLOW
+        o = upright_text(f"{name}.{i}", fmt.format(v), location, size=size, color=col, strength=strength)
+        end = frames[i + 1] if i + 1 < len(frames) else None
+        for fr, hidden in ((1, f > 1), (f, False)) + (((end, True),) if end else ()):
+            o.hide_render = hidden
+            o.keyframe_insert("hide_render", frame=max(fr, 1))
+        objs.append(o)
+    return objs

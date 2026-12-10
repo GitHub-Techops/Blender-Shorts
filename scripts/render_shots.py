@@ -6,6 +6,8 @@ Usage: blender.exe -b --python scripts/render_shots.py -- <topic or folder> [sho
   (default)  final frames with the 'standard' profile (config/render_profiles.json) -> frames/shotNN/
   --profile  another render profile for these shots (e.g. hero for a key close-up); same frames/ folder
   --preview  legacy low-quality pass (user rule 2026-12-09: never shown; kept only for tooling tests)
+  --check    full quality, only the first, middle and last frame (into frames_check/; for fixing a shot fast)
+  --redo     delete the shot's frames first, then render them all again
   --scan     build every shot without rendering, only to record which asset folders each shot loads.
 
 Every build records the asset folders the shot loaded in videos/<topic>/assets_used.json
@@ -40,6 +42,11 @@ if "--profile" in args:
 save_blend = "--no-blend" not in args
 if not save_blend:
     args.remove("--no-blend")
+check = "--check" in args                  # full quality, only first / middle / last frame -> frames_check/
+redo = "--redo" in args                    # delete this shot's frames first (after a fix)
+for flag in ("--check", "--redo"):
+    if flag in args:
+        args.remove(flag)
 mode = "final"
 for flag in ("--preview", "--scan"):
     if flag in args:
@@ -100,8 +107,25 @@ for s in tl["shots"]:
         record_assets(n)
         print(f"[render] shot {n}: assets {used[str(n)]}", flush=True)
         continue
-    out_dir = os.path.join(vdir, frames_dir, f"shot{n:02}")
+    out_dir = os.path.join(vdir, "frames_check" if check else frames_dir, f"shot{n:02}")
     os.makedirs(out_dir, exist_ok=True)
+    if redo or check:
+        for f in os.listdir(out_dir):
+            if f.endswith(".png"):
+                os.remove(os.path.join(out_dir, f))
+    if check:
+        common.USED_ASSETS.clear()
+        build(n, frames, profile or mode)
+        scene = bpy.context.scene
+        if samples:
+            scene.cycles.samples = samples
+        scene.render.use_persistent_data = True
+        for f in sorted({1, (frames + 1) // 2, frames}):
+            scene.frame_set(f)
+            scene.render.filepath = os.path.join(out_dir, f"f_{f:04}.png")
+            bpy.ops.render.render(write_still=True)
+        print(f"[render] shot {n}: check frames in {out_dir}", flush=True)
+        continue
     done = {f for f in os.listdir(out_dir) if f.endswith(".png")}
     missing = [f for f in range(1, frames + 1, STEP) if f"f_{f:04}.png" not in done]
     if not missing:
