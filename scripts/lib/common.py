@@ -22,15 +22,18 @@ def reset_scene():
     bpy.ops.wm.read_factory_settings(use_empty=True)
 
 
-def setup_render(engine="CYCLES", width=1080, height=1920, samples=128, fps=24):
+def setup_render(engine="CYCLES", width=None, height=None, samples=128, fps=None):
+    """Size, fps and colour management default to config/style_profile.json (1080x1920, 24 fps,
+    Khronos PBR Neutral: highlight-safe and keeps saturated blues blue; AgX greys them out)."""
+    from . import config
+    out, cm = config.output(), config.style()["color_management"]
     scene = bpy.context.scene
-    scene.render.resolution_x = width
-    scene.render.resolution_y = height
+    scene.render.resolution_x = width or out["width"]
+    scene.render.resolution_y = height or out["height"]
     scene.render.resolution_percentage = 100
-    scene.render.fps = fps
-    # Highlight-safe neutral view that keeps saturated blues blue (AgX greys them out).
-    scene.view_settings.view_transform = "Khronos PBR Neutral"
-    scene.view_settings.look = "None"
+    scene.render.fps = fps or out["fps"]
+    scene.view_settings.view_transform = cm["view_transform"]
+    scene.view_settings.look = cm["look"]
     if engine == "CYCLES":
         scene.render.engine = "CYCLES"
         prefs = bpy.context.preferences.addons["cycles"].preferences

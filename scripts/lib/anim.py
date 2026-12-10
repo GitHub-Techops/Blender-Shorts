@@ -58,30 +58,26 @@ def shake(obj, f0, f1, amount=0.02, seed=1):
         mod.blend_out = (f1 - f0) * 0.6
 
 
-# Render presets. "final" = the original full-quality setting (100 %, 48 samples, default bounces and caustics).
-# The faster lean preset (75 %, 32 samples, cut bounces) was rolled back on 2026-12-09: it looked worse.
-QUALITY = {
-    "final":   {"pct": 100, "samples": 48, "threshold": 0.0, "motion_blur": True},
-    "preview": {"pct": 25, "samples": 6, "threshold": 0.1, "motion_blur": False},
-}
-
-
+# Render quality comes from config/render_profiles.json ("final" = "standard": 100 %, 48 samples, default
+# caustics). The faster lean preset (75 %, 32 samples, cut bounces) was rolled back on 2026-12-09: it looked worse.
 def shot_render_settings(frames, samples=None, quality="final"):
-    q = QUALITY[quality]
+    from . import config
+    q = config.render_profile(quality)
     scene = bpy.context.scene
     scene.frame_start = 1
     scene.frame_end = frames
     scene.render.resolution_percentage = q["pct"]
     scene.render.use_motion_blur = q["motion_blur"]
-    scene.render.motion_blur_shutter = 0.4
+    scene.render.motion_blur_shutter = config.style()["camera"]["motion_blur"]["shutter"]
+    scene["render_profile"] = q["name"]
     if scene.render.engine == "CYCLES":
         c = scene.cycles
         c.samples = samples or q["samples"]
         c.use_adaptive_sampling = True
-        if quality != "final":
-            c.adaptive_threshold = q["threshold"]
-        c.max_bounces = 6
-        c.transparent_max_bounces = 16
+        if q["adaptive_threshold"] is not None:
+            c.adaptive_threshold = q["adaptive_threshold"]
+        c.max_bounces = q["max_bounces"]
+        c.transparent_max_bounces = q["transparent_max_bounces"]
     scene.render.image_settings.file_format = "PNG"
     scene.render.image_settings.color_mode = "RGB"
     scene.render.image_settings.compression = 0      # lossless either way; saves CPU time while the GPU waits (user, 2026-12-09)

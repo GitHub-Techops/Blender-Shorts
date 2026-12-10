@@ -17,8 +17,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 for _s in (sys.stdout, sys.stderr):                   # titles carry an emoji; keep prints from crashing
     _s.reconfigure(encoding="utf-8", errors="replace")
-W, H, FPS = 1080, 1920, 24
-FINAL_LUFS = -14.0
+sys.path.insert(0, str(ROOT / "scripts"))
+from lib import config  # noqa: E402  (config/style_profile.json)
+STYLE = config.style()
+W, H, FPS = (config.output()[k] for k in ("width", "height", "fps"))
+AUD, CAP, FIN, ENC = STYLE["audio"], STYLE["captions"], STYLE["finish"], STYLE["encode"]
+FINAL_LUFS = AUD["lufs"]
 NOWIN = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 # Final and upload encodes use x264 (quality first, user 2026-12-09); NVENC only for the quick preview.
 BAD_CHARS = '<>:"/\\|?*'
@@ -88,7 +92,7 @@ def make_sfx(work: Path):
     room = sfx_dir / "roomtone.wav"
     if not room.exists():
         ff(["-f", "lavfi", "-i", "anoisesrc=d=60:c=brown:a=0.5", "-af",
-            "lowpass=f=400,volume=-30dB,aformat=sample_rates=48000:channel_layouts=stereo", room], cwd=work)
+            f"lowpass=f=400,volume={AUD['room_tone_db']}dB,aformat=sample_rates=48000:channel_layouts=stereo", room], cwd=work)
 
 
 def sfx_mix(vdir: Path, work: Path, cues: list[dict], total: float) -> Path:
@@ -122,15 +126,15 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Clean,Montserrat ExtraBold,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,0,0,0,0,100,100,0,0,1,2.5,3,5,60,60,0,1
-Style: Credit,Montserrat ExtraBold,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,1.5,1,5,60,60,0,1
+Style: Clean,{CAP['font']},{CAP['size']},&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,0,0,0,0,100,100,0,0,1,{CAP['outline']},{CAP['shadow']},5,60,60,0,1
+Style: Credit,{CAP['font']},30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,1.5,1,5,60,60,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     groups, cur = [], []
     for i, w in enumerate(words):
-        if cur and (len(cur) >= 3 or len(" ".join(x["word"] for x in cur + [w])) > 18 or w["beat"] != cur[-1]["beat"]):
+        if cur and (len(cur) >= CAP["max_words"] or len(" ".join(x["word"] for x in cur + [w])) > CAP["max_chars"] or w["beat"] != cur[-1]["beat"]):
             groups.append(cur)
             cur = []
         cur.append(w)
@@ -143,7 +147,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     for gi, g in enumerate(groups):
         end = g[-1]["end"] if gi == len(groups) - 1 else min(groups[gi + 1][0]["start"], g[-1]["end"] + 0.25)
         text = " ".join(re.sub(r"[{}\\]", "", x["word"]) for x in g).rstrip(",;:")
-        ev.append(f"Dialogue: 0,{_t(g[0]['start'])},{_t(end)},Clean,,0,0,0,,{{\\an5\\pos({W // 2},1330)}}{text}")
+        ev.append(f"Dialogue: 0,{_t(g[0]['start'])},{_t(end)},Clean,,0,0,0,,{{\\an5\\pos({W // 2},{CAP['y']})}}{text}")
     if credits:   # CC BY attribution inside the video (the description stays empty, like Zack D. Films)
         text = "\\N".join(["3D models (CC BY 4.0):"] + list(credits))
         ev.append(f"Dialogue: 1,{_t(total - 1.5)},{_t(total)},Credit,,0,0,0,,{{\\an8\\pos({W // 2},260)\\fad(150,0)}}{text}")
@@ -153,13 +157,13 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 # ------------------------------------------------------------------ look
 # Camera finish: soft bloom on highlights (blended in RGB), the studio colour grade, vignette, fine grain.
 # GRADE = "vibrant" (user, 2026-12-09): chosen from a 4-step comparison on frames of videos 1 and 2.
-GRADE = "vibrance=intensity=0.4,format=yuv420p,eq=saturation=1.22:contrast=1.07:gamma=1.02"
-BLOOM = ("format=gbrp,split[base][glow];[glow]curves=all='0/0 0.7/0 1/1',gblur=sigma={sigma}[bl];"
-         "[base][bl]blend=all_mode=screen:all_opacity=0.35")
+GRADE = FIN["grade"]
+BLOOM = ("format=gbrp,split[base][glow];[glow]curves=all='0/0 " + str(FIN["bloom"]["threshold"]) + "/0 1/1',gblur=sigma={sigma}[bl];"
+         "[base][bl]blend=all_mode=screen:all_opacity=" + str(FIN["bloom"]["opacity"]))
 
 
-def look(fonts: str, sigma: float = 22) -> str:
-    return (BLOOM.format(sigma=sigma) + "," + GRADE + ",vignette=angle=PI/5,noise=alls=4:allf=t,"
+def look(fonts: str, sigma: float = FIN["bloom"]["sigma"]) -> str:
+    return (BLOOM.format(sigma=sigma) + "," + GRADE + f",vignette={FIN['vignette']},noise=alls={FIN['grain']}:allf=t,"
             f"subtitles=captions.ass:fontsdir={fonts}")
 
 
@@ -173,18 +177,20 @@ def sound(vdir: Path, work: Path, script: dict, tl: dict) -> str:
     ff([*ins, "-filter_complex", fc, "-map", "[a]", "-c:a", "pcm_s16le", "voice.wav"], cwd=work)
     make_sfx(work)
     cues = json.loads((vdir / "sfx.json").read_text()) if (vdir / "sfx.json").exists() else []
-    cues = cues + [{"sfx": "whoosh", "t": max(s["start"] - 0.2, 0), "gain_db": -16} for s in tl["shots"][1:]]
+    if AUD["whoosh_on_every_cut"]:
+        cues = cues + [{"sfx": "whoosh", "t": max(s["start"] - 0.2, 0), "gain_db": AUD["whoosh_gain_db"]}
+                       for s in tl["shots"][1:]]
     sfx_mix(vdir, work, cues, total)
     fc = ("[0:a]asplit=2[vo][sc];[1:a][sc]sidechaincompress=threshold=0.05:ratio=3:attack=20:release=300[fx];"
           "[vo][fx]amix=inputs=2:duration=first:normalize=0[a]")
     ff(["-i", "voice.wav", "-i", "sfx_mix.wav", "-filter_complex", fc, "-map", "[a]", "-c:a", "pcm_s16le",
         "mix.wav"], cwd=work)
     p = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", "mix.wav", "-af",
-                        f"loudnorm=I={FINAL_LUFS}:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
+                        f"loudnorm=I={FINAL_LUFS}:TP={AUD['true_peak']}:LRA={AUD['lra']}:print_format=json", "-f", "null", "-"],
                        cwd=work, capture_output=True, text=True, encoding="utf-8", errors="replace",
                        creationflags=NOWIN)
     m = json.loads(re.findall(r"\{[^{}]*\}", p.stderr)[-1])
-    return (f"loudnorm=I={FINAL_LUFS}:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}"
+    return (f"loudnorm=I={FINAL_LUFS}:TP={AUD['true_peak']}:LRA={AUD['lra']}:measured_I={m['input_i']}:measured_TP={m['input_tp']}"
             f":measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}"
             ":linear=true,aresample=48000")
 
@@ -255,7 +261,7 @@ def main(video_dir: str):
     from credits import credit_lines
     credits = credit_lines(vdir, [s["shot"] for s in tl["shots"]])     # from what the shots actually load
 
-    # 1. Picture: each shot's frames -> one clip (upscaled to 1080x1920: shots render at 75 %), then join.
+    # 1. Picture: each shot's frames -> one clip (scaled to the output size; shots render at 100 %), then join.
     parts = []
     for s in tl["shots"]:
         n = s["shot"]
@@ -266,7 +272,7 @@ def main(video_dir: str):
         out = work / f"shot{n:02}.mp4"
         if not out.exists() or out.stat().st_mtime < max(p.stat().st_mtime for p in src.glob("f_*.png")):
             ff(["-framerate", FPS, "-i", f"../frames/shot{n:02}/f_%04d.png", "-frames:v", s["frames"],
-                "-vf", f"scale={W}:{H}:flags=lanczos", "-c:v", "libx264", "-preset", "medium", "-crf", "12", "-pix_fmt", "yuv420p",
+                "-vf", f"scale={W}:{H}:flags=lanczos", "-c:v", "libx264", "-preset", "medium", "-crf", ENC["shot_crf"], "-pix_fmt", "yuv420p",
                 out.name], cwd=work)
         parts.append(out.name)
     (work / "shots.txt").write_text("".join(f"file '{p}'\n" for p in parts))
@@ -279,7 +285,7 @@ def main(video_dir: str):
     captions(tl["words"], work / "captions.ass")
     fonts = os.path.relpath(ROOT / "assets" / "fonts", work).replace("\\", "/")
     ff(["-i", "picture.mp4", "-i", "mix.wav", "-filter_complex", f"[0:v]{look(fonts)}[v]", "-map", "[v]",
-        "-map", "1:a", "-af", ln, "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-profile:v", "high", "-pix_fmt", "yuv420p",
+        "-map", "1:a", "-af", ln, "-c:v", "libx264", "-preset", ENC["preset"], "-crf", ENC["crf"], "-profile:v", "high", "-pix_fmt", "yuv420p",
         "-r", FPS, "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-shortest",
         "final.mp4"], cwd=work)
     out_file = video_file(vdir, script)

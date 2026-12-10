@@ -6,14 +6,10 @@ import math
 import bpy
 from mathutils import Vector
 
-from . import hand, xray
+from . import config, hand, xray
 
-SKIN = (0.80, 0.53, 0.43)
-DERMIS = (0.86, 0.42, 0.42)
-FAT = (0.95, 0.80, 0.42)
-VESSEL = (0.75, 0.04, 0.05)
-NERVE = (1.0, 0.82, 0.12)
-WATER = (0.25, 0.6, 1.0)
+SKIN, DERMIS, FAT, VESSEL, NERVE, WATER = (config.color(k) for k in
+                                           ("skin", "dermis", "fat", "vessel", "nerve", "water"))
 
 
 # ------------------------------------------------------------------ materials

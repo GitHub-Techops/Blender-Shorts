@@ -1,10 +1,11 @@
 """Render shots of a video headless, resumably.
 
-Usage: blender.exe -b --python scripts/render_shots.py -- <topic> [shot numbers...] [--preview | --scan] [--samples N]
+Usage: blender.exe -b --python scripts/render_shots.py -- <topic> [shot numbers...] [--profile standard|hero]
+       [--samples N] [--scan]
 
-  (default)  final frames: full size (1080x1920), 48 samples -> frames/shotNN/
-  --preview  quick check: 25 % size (270x480), 6 samples, every 2nd frame (12 fps) -> frames_preview/shotNN/
-             A whole video previews in a few minutes; review it before the final render.
+  (default)  final frames with the 'standard' profile (config/render_profiles.json) -> frames/shotNN/
+  --profile  another render profile for these shots (e.g. hero for a key close-up); same frames/ folder
+  --preview  legacy low-quality pass (user rule 2026-12-09: never shown; kept only for tooling tests)
   --scan     build every shot without rendering, only to record which asset folders each shot loads.
 
 Every build records the asset folders the shot loaded in videos/<topic>/assets_used.json
@@ -28,6 +29,11 @@ samples = None
 if "--samples" in args:
     i = args.index("--samples")
     samples = int(args[i + 1])
+    del args[i:i + 2]
+profile = None
+if "--profile" in args:
+    i = args.index("--profile")
+    profile = args[i + 1]
     del args[i:i + 2]
 mode = "final"
 for flag in ("--preview", "--scan"):
@@ -70,7 +76,7 @@ for s in tl["shots"]:
         continue
     t0 = time.time()
     common.USED_ASSETS.clear()
-    shots_mod.build(n, frames, quality=mode)
+    shots_mod.build(n, frames, quality=profile or mode)
     record_assets(n)
     scene = bpy.context.scene
     if samples:
@@ -86,7 +92,7 @@ for s in tl["shots"]:
     scene.render.use_overwrite = False                 # keep frames that already exist
     t1 = time.time()
     bpy.ops.render.render(animation=True)
-    rec = {"shot": n, "mode": mode, "frames": len(missing), "build_s": round(build_s, 1),
+    rec = {"shot": n, "mode": mode, "profile": scene.get("render_profile"), "frames": len(missing), "build_s": round(build_s, 1),
            "render_s": round(time.time() - t1, 1), "samples": scene.cycles.samples,
            "pct": scene.render.resolution_percentage,
            "s_per_frame": round((time.time() - t1) / len(missing), 2)}

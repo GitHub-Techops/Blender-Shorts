@@ -2,8 +2,10 @@
 and any part that matters can glow (magenta, red, blue)."""
 import bpy
 
-XRAY_TINT = (0.55, 0.85, 1.0)      # pale cyan edge glow
-GLOW = {"magenta": (1.0, 0.15, 0.75), "red": (1.0, 0.12, 0.08), "blue": (0.15, 0.45, 1.0)}
+from . import config
+
+XRAY_TINT = config.color("xray_tint")      # pale cyan edge glow
+GLOW = {k: config.color("glow_" + k) for k in ("magenta", "red", "blue")}
 
 
 def _new(name):

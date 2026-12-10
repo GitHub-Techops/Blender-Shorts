@@ -13,7 +13,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-FPS = 24
+sys.path.insert(0, str(ROOT / "scripts"))
+from lib import config  # noqa: E402
+FPS = config.output()["fps"]
 HEAD_PAD, TAIL_PAD = 0.05, 0.1          # must match tools/voice.py clean_voice
 
 

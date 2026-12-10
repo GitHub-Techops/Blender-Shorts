@@ -8,11 +8,11 @@ import bmesh
 import bpy
 from mathutils import Matrix, Vector
 
-from . import anim, xray
+from . import anim, config, xray
 
-GREEN = (0.25, 1.0, 0.35)
-PAIN_RED = (1.0, 0.06, 0.03)
-YELLOW = (1.0, 0.85, 0.1)
+GREEN = config.color("chevron_green")
+PAIN_RED = config.color("pain_red")
+YELLOW = config.color("text_yellow")
 
 
 def _glow_mat(name, color, strength):

@@ -4,12 +4,12 @@ import math
 import bmesh
 import bpy
 
-from . import common
+from . import common, config
 
-LIGHT_BLUE = (0.48, 0.70, 0.93)   # linear-ish base colour; reads as a soft sky blue on screen
+LIGHT_BLUE = config.color("light_blue")   # linear-ish base colour; reads as a soft sky blue on screen
 
 
-def flat_material(name, color, emission=0.12):
+def flat_material(name, color, emission=config.style()["backdrop"]["emission"]):
     """Matte material that also glows a little, so the backdrop stays bright blue instead of greying in shadow."""
     mat = bpy.data.materials.new(name)
     mat.use_nodes = True
@@ -48,13 +48,15 @@ def cyclorama(width=60.0, depth=30.0, height=30.0, radius=4.0, color=LIGHT_BLUE,
     return obj
 
 
-def studio_lights(target=(0, 0, 1.2), scale=1.0):
-    """Key (front-left, warm-neutral), fill (front-right, cooler, weaker) and rim (behind, edges the hair)."""
+def studio_lights(target=(0, 0, 1.2), scale=1.0, preset="studio_soft"):
+    """Key (front-left, warm-neutral), fill (front-right, cooler, weaker) and rim (behind, edges the hair).
+    Positions/powers come from style_profile.json lighting[preset]."""
     tx, ty, tz = target
-    key = common.add_area_light((tx - 2.5 * scale, ty - 3.0 * scale, tz + 1.8 * scale), target,
-                                power=450 * scale ** 2, size=2.5 * scale, color=(1.0, 0.97, 0.92), name="Key")
-    fill = common.add_area_light((tx + 3.0 * scale, ty - 2.5 * scale, tz + 0.6 * scale), target,
-                                 power=150 * scale ** 2, size=3.0 * scale, color=(0.92, 0.96, 1.0), name="Fill")
-    rim = common.add_area_light((tx + 1.0 * scale, ty + 2.5 * scale, tz + 2.0 * scale), target,
-                                power=350 * scale ** 2, size=1.5 * scale, name="Rim")
-    return key, fill, rim
+    out = []
+    for name in ("key", "fill", "rim"):
+        L = config.style()["lighting"][preset][name]
+        ox, oy, oz = L["offset"]
+        out.append(common.add_area_light((tx + ox * scale, ty + oy * scale, tz + oz * scale), target,
+                                         power=L["power"] * scale ** 2, size=L["size"] * scale,
+                                         color=tuple(L["color"]), name=name.capitalize()))
+    return tuple(out)

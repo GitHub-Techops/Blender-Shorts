@@ -1,0 +1,13 @@
+{
+  "_doc": "Render quality profiles for Cycles shots. 'standard' = what every video so far used ('final'). There is deliberately NO user-facing preview (user rule, 2026-12-09): 'smoke' is only for automated tests and is never shown. Override per run with render_shots.py --profile <name> / --samples N.",
+  "aliases": {"final": "standard", "preview": "smoke"},
+  "profiles": {
+    "standard": {"engine": "CYCLES", "pct": 100, "samples": 48, "adaptive_threshold": null, "motion_blur": true,
+                 "max_bounces": 6, "transparent_max_bounces": 16, "denoiser": "OPTIX"},
+    "hero":     {"engine": "CYCLES", "pct": 100, "samples": 128, "adaptive_threshold": 0.005, "motion_blur": true,
+                 "max_bounces": 8, "transparent_max_bounces": 24, "denoiser": "OPTIX",
+                 "_note": "for a few key close-ups; not benchmarked yet"},
+    "smoke":    {"engine": "CYCLES", "pct": 25, "samples": 6, "adaptive_threshold": 0.1, "motion_blur": false,
+                 "max_bounces": 6, "transparent_max_bounces": 16, "denoiser": "OPTIX"}
+  }
+}

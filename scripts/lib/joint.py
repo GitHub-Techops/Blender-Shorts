@@ -3,11 +3,11 @@ synovial fluid in the gap, a gas bubble and yellow arrows. Built standing up (bo
 vertical Short. Units are arbitrary (the joint is about 8 units tall)."""
 import bpy
 
-from . import xray
+from . import config, xray
 
-MAGENTA = (1.0, 0.2, 0.8)
-FLUID_BLUE = (0.35, 0.75, 1.0)
-YELLOW = (1.0, 0.82, 0.1)
+MAGENTA = config.color("joint_magenta")
+FLUID_BLUE = config.color("fluid_blue")
+YELLOW = config.color("arrow_yellow")
 
 
 def _meta_to_mesh(name, elements, resolution=0.08):
