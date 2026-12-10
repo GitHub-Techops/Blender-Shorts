@@ -642,9 +642,15 @@ SHOTS = {1: shot01, 2: shot02, 3: shot03, 4: shot04, 6: shot06, 7: shot07, 8: sh
          11: shot11, 12: shot12, 14: shot14, 15: shot15, 16: shot16, 17: shot17}
 
 
+NO_BLUR = {6}
+
+
 def build(n, frames, quality="final"):
     """Custom/hybrid shots. Hybrid ones call director.build_shot (scene reset + render setup there)."""
     common.reset_scene()
     common.setup_render("CYCLES", samples=config.render_profile(quality)["samples"])
     SHOTS[n](frames, MANIFEST[n - 1])
     anim.shot_render_settings(frames, quality=quality)
+    if n in NO_BLUR:                     # particle messengers smear into long streaks under motion blur
+        bpy.context.scene.render.use_motion_blur = False
+        bpy.context.scene["blur_ranges"] = []

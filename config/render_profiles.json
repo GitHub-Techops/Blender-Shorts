@@ -2,7 +2,9 @@
   "_doc": "Render quality profiles for Cycles shots. 'standard' = what every video so far used ('final'). There is deliberately NO user-facing preview (user rule, 2026-12-09): 'smoke' is only for automated tests and is never shown. Override per run with render_shots.py --profile <name> / --samples N.",
   "aliases": {"final": "standard", "preview": "smoke"},
   "profiles": {
-    "standard": {"engine": "CYCLES", "pct": 100, "samples": 48, "adaptive_threshold": null, "motion_blur": true,
+    "standard": {"engine": "CYCLES", "pct": 100, "samples": 24, "auto_speed": true,
+                 "adaptive_min_samples": 8, "diffuse_bounces": 3, "glossy_bounces": 3, "transmission_bounces": 6,
+                 "_note": "48 -> 24 on 2026-12-10: side-by-side full-res frames (face, bloodstream, x-ray head) show no visible difference after the OptiX denoiser; 1.6-2x faster. 16 also looked identical on stills but leaves no margin for frame-to-frame denoiser flicker (tests/render_bench.py). EEVEE was 4-9x faster but lost the glows and the light-blue backdrop.", "adaptive_threshold": 0.03, "motion_blur": true,
                  "max_bounces": 6, "transparent_max_bounces": 16, "denoiser": "OPTIX"},
     "hero":     {"engine": "CYCLES", "pct": 100, "samples": 128, "adaptive_threshold": 0.005, "motion_blur": true,
                  "max_bounces": 8, "transparent_max_bounces": 24, "denoiser": "OPTIX",

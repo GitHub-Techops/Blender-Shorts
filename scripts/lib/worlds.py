@@ -118,7 +118,8 @@ def bloodstream(params, centre, radius, lighting, frames):
 
 def cellular(params, centre, radius, lighting, frames):
     rnd = random.Random(params.get("seed", 11))
-    col = config.color(params.get("color", "light_blue"))
+    c = params.get("color", "light_blue")
+    col = tuple(c) if isinstance(c, (list, tuple)) else config.color(c)        # palette name or [r, g, b]
     _world_color(tuple(col), 1.0)
     from . import stage
     stage.studio_lights(target=tuple(centre), scale=max(radius / 0.8, 0.12), preset=lighting)

@@ -103,6 +103,14 @@ def shot_render_settings(frames, samples=None, quality="final"):
             c.adaptive_threshold = q["adaptive_threshold"]
         c.max_bounces = q["max_bounces"]
         c.transparent_max_bounces = q["transparent_max_bounces"]
+        if q.get("adaptive_min_samples"):
+            c.adaptive_min_samples = q["adaptive_min_samples"]
+        for k in ("diffuse_bounces", "glossy_bounces", "transmission_bounces"):
+            if k in q:
+                setattr(c, k, q[k])
     scene.render.image_settings.file_format = "PNG"
     scene.render.image_settings.color_mode = "RGB"
     scene.render.image_settings.compression = 0      # lossless either way; saves CPU time while the GPU waits (user, 2026-12-09)
+    if q.get("auto_speed"):
+        from . import speed
+        speed.optimize(frames)

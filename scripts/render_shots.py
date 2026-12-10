@@ -26,7 +26,7 @@ import bpy
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
-from lib import common, director  # noqa: E402  (same module objects the shot scripts use)
+from lib import common, director, speed  # noqa: E402  (same module objects the shot scripts use)
 
 args = sys.argv[sys.argv.index("--") + 1:]
 samples = None
@@ -122,6 +122,9 @@ for s in tl["shots"]:
         scene.render.use_persistent_data = True
         for f in sorted({1, (frames + 1) // 2, frames}):
             scene.frame_set(f)
+            b = speed.blur_for(scene, f)
+            if b is not None:
+                scene.render.use_motion_blur = b
             scene.render.filepath = os.path.join(out_dir, f"f_{f:04}.png")
             bpy.ops.render.render(write_still=True)
         print(f"[render] shot {n}: check frames in {out_dir}", flush=True)
@@ -141,17 +144,24 @@ for s in tl["shots"]:
     build_s = time.time() - t0
     # One animation with persistent data: the scene stays on the GPU between frames.
     scene.render.use_persistent_data = True
-    scene.frame_start = missing[0]
-    scene.frame_end = frames
     scene.frame_step = STEP
     scene.render.filepath = os.path.join(out_dir, "f_####")
     scene.render.use_file_extension = True
     scene.render.use_overwrite = False                 # keep frames that already exist
+    # lib/speed.py may ask for motion blur only on some frame ranges: render those ranges in turn
+    segs = [(a, b, bool(v)) for a, b, v in scene.get("blur_ranges", [])] or [(1, frames, scene.render.use_motion_blur)]
     t1 = time.time()
-    bpy.ops.render.render(animation=True)
+    for a, b, blur in segs:
+        a = max(a, missing[0])
+        if a > b:
+            continue
+        scene.frame_start, scene.frame_end = a, b
+        scene.render.use_motion_blur = blur
+        bpy.ops.render.render(animation=True)
     rec = {"shot": n, "mode": mode, "profile": scene.get("render_profile"), "frames": len(missing), "build_s": round(build_s, 1),
            "render_s": round(time.time() - t1, 1), "samples": scene.cycles.samples,
            "pct": scene.render.resolution_percentage,
+           "blur_frames": sum(b - a + 1 for a, b, v in segs if v),
            "s_per_frame": round((time.time() - t1) / len(missing), 2)}
     with open(log_path, "a") as fh:
         fh.write(json.dumps(rec) + "\n")
