@@ -49,5 +49,6 @@ QC with 15 checks + contact sheet from the final file + metrics; per-shot `.blen
 ## Limitations / next
 
 - Shots are still hand-written per topic; the manifest-driven builder is Phase 3.
-- Camera: only straight dolly + shake helpers; the move library is Phase 2 (next recommended task).
+- Camera/motion toolkit (Phase 2): `scripts/lib/camera.py`, `motion.py`, `ease.py`; see docs/CAMERA_AND_ANIMATION.md.
+  Not yet wired into a manifest (Phase 3, next recommended task).
 - No music bed (decision pending). Characters: woman + older man only.

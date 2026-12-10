@@ -33,6 +33,31 @@ def dolly(cam, target, start, end, f0, f1, target_start=None, target_end=None):
         keys(target, "location", [(f0, target_start), (f1, target_end if target_end is not None else target_start)])
 
 
+def fcurves(idblock, data_path=None):
+    """F-curves of an ID's action (Blender 5 layered actions, with a fallback for older files)."""
+    ad = idblock.animation_data
+    if ad is None or ad.action is None:
+        return []
+    out = []
+    try:
+        for layer in ad.action.layers:
+            for strip in layer.strips:
+                bag = strip.channelbag(ad.action_slot)
+                if bag:
+                    out += list(bag.fcurves)
+    except AttributeError:
+        out = list(ad.action.fcurves)
+    return [fc for fc in out if data_path is None or fc.data_path == data_path]
+
+
+def set_interpolation(idblock, kind="LINEAR", data_path=None, f0=None, f1=None):
+    """Set the interpolation of keys (optionally only one property / frame range)."""
+    for fc in fcurves(idblock, data_path):
+        for kp in fc.keyframe_points:
+            if (f0 is None or kp.co.x >= f0) and (f1 is None or kp.co.x <= f1):
+                kp.interpolation = kind
+
+
 def shake(obj, f0, f1, amount=0.02, seed=1):
     """Quick hand-held jolt (for the 'pop' moments): a Noise modifier on location, limited to a frame range."""
     obj.keyframe_insert("location", frame=f0)

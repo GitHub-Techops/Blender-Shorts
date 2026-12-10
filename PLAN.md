@@ -185,3 +185,13 @@ Check: LTX-2.x Community License for monetized use; YouTube altered/synthetic di
 - The user deleted videos/papercut, goosebumps and brainfreeze (their text records stay in git history).
 - Next: Phase 2 (camera + motion library).
 
+## Improvement Phase 2 (2026-12-10): camera + motion toolkit
+- scripts/lib/ease.py (curves, overshoot, settle, speed ramps), camera.py (Rig, shot sizes, 14 moves + move() by
+  name, static option / BS_STATIC_CAMERA, DOF, check(): safe area, occlusion, set edge, clipping), motion.py
+  (19 presets incl. pulse, breathe, flow_along_path, explode, fade, emit). Docs: docs/CAMERA_AND_ANIMATION.md.
+- Test: tests/camera_moves.py + tools/test_sheet.py -> renders/tests/camera_reel.mp4 / camera_sheet.png
+  (16 clips, 612 frames, 18.4 min at the standard profile). First pass exposed a badly staged test set (pillar
+  blocking the subject, 70-degree orbit past the backdrop) that the checks missed; added occlusion and set-edge
+  checks, verified they fire, fixed the set, re-rendered 11 clips: all clean.
+- Next: Phase 3 (manifest fields in script.json, schema + validator, director.py, research.md, smoke test).
+
