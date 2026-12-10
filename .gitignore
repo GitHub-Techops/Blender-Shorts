@@ -44,3 +44,6 @@ reference/**/*.info.json
 reference/**/frames/
 reference/**/sheets/
 reference/**/scores.txt
+
+# voice takes made from other reference samples (test folders)
+renders/tests/*/audio/

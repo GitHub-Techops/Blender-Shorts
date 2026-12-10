@@ -1,6 +1,6 @@
 """Voice every sentence of a video's script.json in the user's own voice (VoxCPM2), cleaned and levelled.
 
-Usage: python tools/voice.py videos/<topic> [videos/<topic2> ...] [--only 0,3]
+Usage: python tools/voice.py videos/<topic> [videos/<topic2> ...] [--only 0,3] [--reference voice/<file>.wav]
 Writes videos/<topic>/audio/beat<N>.wav and audio/voice.json (durations). Skips lines already voiced
 with the same text. The worker runs in the nano-vllm venv and exits when done (frees the GPU).
 """
@@ -100,7 +100,8 @@ def retempo(vdir: Path) -> None:
 
 
 def line_key(text: str) -> str:
-    return hashlib.sha1(json.dumps([text, SETTINGS], sort_keys=True).encode()).hexdigest()[:12]
+    extra = [] if REFERENCE.name == "reference.wav" else [REFERENCE.name]     # another voice = another take
+    return hashlib.sha1(json.dumps([text, SETTINGS, *extra], sort_keys=True).encode()).hexdigest()[:12]
 
 
 def pending(vdir: Path, only: set[int]) -> list[dict]:
@@ -120,7 +121,12 @@ def main() -> None:
     ap.add_argument("video_dirs", nargs="+")
     ap.add_argument("--only", default="", help="beat numbers, only with a single video")
     ap.add_argument("--gpu-share", type=float, default=0.72)
+    ap.add_argument("--reference", default="", help="voice sample to clone instead of voice/reference.wav")
     a = ap.parse_args()
+    if a.reference:
+        global REFERENCE
+        REFERENCE = (ROOT / a.reference).resolve()
+        print(f"voice: reference {REFERENCE.name}")
     vdirs = [(ROOT / d).resolve() for d in a.video_dirs]
     only = {int(x) for x in a.only.split(",") if x}
     if only and len(vdirs) > 1:
