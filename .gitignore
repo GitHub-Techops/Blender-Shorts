@@ -36,3 +36,11 @@ assets/_downloads/
 voice/
 scenes/*.blend
 videos/*/frames_check/
+
+# downloaded genre references: keep only the text breakdowns in git
+reference/**/*.mp4
+reference/**/*.wav
+reference/**/*.info.json
+reference/**/frames/
+reference/**/sheets/
+reference/**/scores.txt
