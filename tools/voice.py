@@ -146,9 +146,12 @@ def main() -> None:
     ap.add_argument("--gpu-share", type=float, default=0.72)
     ap.add_argument("--reference", default="", help="voice sample to clone instead of voice/reference.wav")
     ap.add_argument("--plain", action="store_true", help="keep the model's take as it is (no tempo or effects)")
+    ap.add_argument("--steps", type=int, default=0, help="model inference steps (default SETTINGS steps)")
     a = ap.parse_args()
     global REFERENCE, PLAIN
     PLAIN = a.plain
+    if a.steps:
+        SETTINGS["steps"] = a.steps
     if a.reference:
         REFERENCE = (ROOT / a.reference).resolve()
         print(f"voice: reference {REFERENCE.name}")
