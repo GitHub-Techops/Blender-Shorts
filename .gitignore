@@ -47,3 +47,4 @@ reference/**/scores.txt
 
 # voice takes made from other reference samples (test folders)
 renders/tests/*/audio/
+voice/treble_eq_*.npy

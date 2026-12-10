@@ -18,6 +18,22 @@ def ltas(a, sr):
     return welch(keep, sr, nperseg=4096)
 
 
+def make_fir(g, r, sr, lo=3000.0, cap=12.0):
+    """Linear-phase FIR that gives voice g the spectrum of r above lo Hz (both mono float arrays at sr)."""
+    f, pg = ltas(g, sr); _, pr = ltas(r, sr)
+    norm = lambda p: 10 * np.log10(p / p[(f >= 1000) & (f < 3000)].mean())
+    diff = norm(pr) - norm(pg)
+    sm = np.array([diff[(f >= x / 2 ** (1 / 6)) & (f <= x * 2 ** (1 / 6))].mean() if x > 0 else 0 for x in f])
+    gain = np.where(f < lo, 0.0, np.clip(sm, -cap, cap))
+    ramp = (f >= lo / 1.5) & (f < lo)
+    gain[ramp] = np.clip(sm[ramp], -cap, cap) * (f[ramp] - lo / 1.5) / (lo - lo / 1.5)
+    return firwin2(4095, f / (sr / 2), 10 ** (gain / 20)), f, gain
+
+
+def apply_fir(a, fir):
+    return fftconvolve(a, fir, mode="full")[2047:2047 + len(a)]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("gen"); ap.add_argument("ref"); ap.add_argument("out")
@@ -27,15 +43,8 @@ def main():
     g, sr = sf.read(a.gen, dtype="float64"); r, sr2 = sf.read(a.ref, dtype="float64", always_2d=True)
     assert sr == sr2
     r = r[:, 0]
-    f, pg = ltas(g, sr); _, pr = ltas(r, sr)
-    norm = lambda p: 10 * np.log10(p / p[(f >= 1000) & (f < 3000)].mean())
-    diff = norm(pr) - norm(pg)
-    sm = np.array([diff[(f >= x / 2 ** (1 / 6)) & (f <= x * 2 ** (1 / 6))].mean() if x > 0 else 0 for x in f])
-    gain = np.where(f < a.lo, 0.0, np.clip(sm, -a.max, a.max))
-    ramp = (f >= a.lo / 1.5) & (f < a.lo)                       # soft start of the curve
-    gain[ramp] = np.clip(sm[ramp], -a.max, a.max) * (f[ramp] - a.lo / 1.5) / (a.lo - a.lo / 1.5)
-    fir = firwin2(4095, f / (sr / 2), 10 ** (gain / 20))
-    y = fftconvolve(g, fir, mode="full")[2047:2047 + len(g)]
+    fir, f, gain = make_fir(g, r, sr, a.lo, a.max)
+    y = apply_fir(g, fir)
     pk = np.abs(y).max()
     if pk > 10 ** (-1 / 20):
         y *= 10 ** (-1 / 20) / pk

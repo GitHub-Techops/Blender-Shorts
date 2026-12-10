@@ -2,7 +2,7 @@
 
 Claude drives Blender (headless, Python `bpy`) to build **real 3D** explainer YouTube Shorts in the genre of
 youtube.com/@zackdfilms: realistic-proportioned 3D people, bright clean sets, glowing x-ray cutaways, a slow
-dolly camera, calm "If you... / When you..." narration in the user's own cloned voice.
+dolly camera, calm "If you... / When you..." narration in the channel's soft narrator voice (VoxCPM2).
 
 Successor of `D:\AI\Villageentity` (AI-video approach, stopped 2026-12-09). Reuse ideas and code from there by
 copying, never by importing.
@@ -25,7 +25,11 @@ copying, never by importing.
 
 - Blender 5.2.0 LTS portable: `D:\Apps\Blender\blender-5.2.0-windows-x64\blender.exe` (Cycles OptiX on the GPU,
   EEVEE, Rigify, FBX/glTF/BVH importers). Run headless: `blender.exe -b <file> --python <script>`.
-- Voice: VoxCPM2 in `D:\nanovllm-env`, reference `voice/reference.wav` (the user's own voice).
+- Voice (user, 2026-12-11): VoxCPM2 in `D:\nanovllm-env`. `voice/reference.wav` = the designed "soft intimate" narrator
+  voice (`voice/design/untouched/3_soft_intimate.wav`, used untouched) + its transcript `voice/reference.txt`
+  (continuation cloning). Takes stay as the model speaks them: no tempo change, no de-ess/compression; only the
+  crisp treble of `voice/treble_target.wav` (the user's recording) is restored by one EQ (`tools/voice_match.py`).
+  It speaks ~3.6 words/s: a 45-50 s video needs ~160-175 words. Old voice: `voice/reference_old.wav`.
 - FFmpeg 8.1 on PATH. Python 3.11.
 
 ## Layout
@@ -57,7 +61,7 @@ videos/) into temp dirs or worktrees: a junction + `git worktree remove --force`
 - Signature light-blue background for cutaways; bright daylight sets.
 - X-ray: skin or object turns translucent, the part that matters glows magenta, red or blue; yellow arrows.
 - Camera finish: soft lens, bloom on bright spots, vignette, light grain, motion blur on fast moves.
-- Narration about 2.8 words per second; captions small white sentence-case, 2-3 words, lower-middle.
+- Narration at the voice's own pace (about 3.6 words per second, no slowing down); captions small white sentence-case, 2-3 words, lower-middle.
 - Dense sound: room tone everywhere, effects landing on key words.
 
 ## Making a new video (the working pipeline, 2026-12-09)

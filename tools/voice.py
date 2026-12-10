@@ -1,6 +1,6 @@
 """Voice every sentence of a video's script.json in the user's own voice (VoxCPM2), cleaned and levelled.
 
-Usage: python tools/voice.py videos/<topic> [videos/<topic2> ...] [--only 0,3] [--reference voice/<file>.wav]
+Usage: python tools/voice.py videos/<topic> [videos/<topic2> ...] [--only 0,3] [--reference voice/<file>.wav] [--processed] [--steps N]
 Writes videos/<topic>/audio/beat<N>.wav and audio/voice.json (durations). Skips lines already voiced
 with the same text. The worker runs in the nano-vllm venv and exits when done (frees the GPU).
 """
@@ -22,7 +22,34 @@ ROOT = Path(__file__).resolve().parents[1]
 VOXCPM_PYTHON = Path(r"D:\nanovllm-env\Scripts\python.exe")
 HF_CACHE = Path(r"D:\hf-cache\hub")
 REFERENCE = ROOT / "voice" / "reference.wav"
-PLAIN = False
+# Narrator voice (user, 2026-12-11): voice/reference.wav = the designed "soft intimate" voice, used untouched,
+# with its transcript voice/reference.txt (continuation cloning). Takes are kept as the model speaks them
+# (no tempo, no effects: PLAIN) and get the crisp treble of voice/treble_target.wav (VoxCPM2 hears its
+# reference at 16 kHz only, so its output is dull above ~5 kHz). --processed brings back the old chain.
+TREBLE_TARGET = ROOT / "voice" / "treble_target.wav"
+PLAIN = True
+_FIR = None
+
+
+def treble_fir():
+    """One EQ for every line: reference sample vs the treble target, cached in voice/treble_eq.npy."""
+    global _FIR
+    if _FIR is None and TREBLE_TARGET.exists():
+        import numpy as np
+        import soundfile as sf
+        sys.path.insert(0, str(Path(__file__).parent))
+        from voice_match import make_fir
+        key = hashlib.sha1(REFERENCE.read_bytes() + TREBLE_TARGET.read_bytes()).hexdigest()[:12]
+        cache = ROOT / "voice" / f"treble_eq_{key}.npy"
+        if cache.exists():
+            _FIR = np.load(cache)
+        else:
+            g, sr = sf.read(str(REFERENCE), dtype="float64", always_2d=True)
+            r, sr2 = sf.read(str(TREBLE_TARGET), dtype="float64", always_2d=True)
+            assert sr == sr2 == 48000, (sr, sr2)
+            _FIR = make_fir(g[:, 0], r[:, 0], sr)[0]
+            np.save(cache, _FIR)
+    return _FIR
 
 
 def prompt_text() -> str:
@@ -75,8 +102,8 @@ def clean_voice(raw: Path, out: Path, tempo: float | None = None) -> None:
 
 
 def plain_voice(raw: Path, out: Path) -> None:
-    """--plain: the model's own take, untouched: no tempo, EQ, compression or levelling. Only the silence
-    before and after the line is cut (sample-exact) and short pads added. 48 kHz float32 WAV."""
+    """The model's own take: no tempo, compression or levelling. The silence before and after the line is cut
+    (sample-exact), the treble EQ applied (treble_fir) and short pads added. 48 kHz float32 WAV."""
     import numpy as np
     import soundfile as sf
     a, sr = sf.read(str(raw), dtype="float32", always_2d=False)
@@ -85,6 +112,10 @@ def plain_voice(raw: Path, out: Path) -> None:
         lo = max(0, loud[0] - int(0.02 * sr))
         hi = min(len(a), loud[-1] + int(0.06 * sr))
         a = a[lo:hi]
+    fir = treble_fir()
+    if fir is not None:
+        from voice_match import apply_fir
+        a = apply_fir(a.astype("float64"), fir).astype("float32")
     pad = lambda s: np.zeros(int(s * sr), dtype="float32")
     sf.write(str(out), np.concatenate([pad(SETTINGS["head_pad"]), a, pad(SETTINGS["tail_pad"])]), sr, subtype="FLOAT")
 
@@ -122,8 +153,8 @@ def retempo(vdir: Path) -> None:
 
 
 def line_key(text: str) -> str:
-    extra = [] if REFERENCE.name == "reference.wav" else [REFERENCE.name]     # another voice = another take
-    extra += ["plain"] if PLAIN else []
+    extra = [hashlib.sha1(REFERENCE.read_bytes()).hexdigest()[:10]]          # another voice = another take
+    extra += ["plain+treble"] if PLAIN else []
     return hashlib.sha1(json.dumps([text, SETTINGS, *extra], sort_keys=True).encode()).hexdigest()[:12]
 
 
@@ -145,11 +176,11 @@ def main() -> None:
     ap.add_argument("--only", default="", help="beat numbers, only with a single video")
     ap.add_argument("--gpu-share", type=float, default=0.72)
     ap.add_argument("--reference", default="", help="voice sample to clone instead of voice/reference.wav")
-    ap.add_argument("--plain", action="store_true", help="keep the model's take as it is (no tempo or effects)")
+    ap.add_argument("--processed", action="store_true", help="old chain: tempo, de-ess, compression (not default)")
     ap.add_argument("--steps", type=int, default=0, help="model inference steps (default SETTINGS steps)")
     a = ap.parse_args()
     global REFERENCE, PLAIN
-    PLAIN = a.plain
+    PLAIN = not a.processed
     if a.steps:
         SETTINGS["steps"] = a.steps
     if a.reference:
