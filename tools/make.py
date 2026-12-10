@@ -1,7 +1,8 @@
 """Run production stages for one or more videos, one GPU job at a time.
 
   python tools/make.py voice   kneecap sneeze ...   voice all lines in ONE model load, then build timelines
-  python tools/make.py final   kneecap sneeze ...   final render + "<YouTube title>.mp4" / upload.txt + checks
+  python tools/make.py final   kneecap sneeze ...   final render + "<YouTube title>.mp4" / upload.txt + QC
+  python tools/make.py qc      kneecap ...          QC only: checks, contact_sheet.png, metrics.json (tools/qc.py)
 
 Batch workflow (4 videos a day): write and approve several scripts together -> voice them together ->
 check each shot at full quality (render_shots.py -- <topic> <shot>) -> final-render them back to back.
@@ -11,7 +12,6 @@ Every stage is resumable: rerunning skips finished frames and lines.
 from __future__ import annotations
 
 import json
-import re
 import subprocess
 import sys
 import time
@@ -37,28 +37,19 @@ def render(topic: str, log: Path):
     run([BLENDER, "-b", "--python", "scripts/render_shots.py", "--", topic], log)
 
 
-def checks(topic: str) -> list[str]:
-    """Final QC: duration matches the voice, loudness about -14 LUFS, no black shots."""
-    vdir = ROOT / "videos" / topic
+def log_stage(topic: str, stage: str, seconds: float) -> None:
+    """Stage durations for metrics.json (Phase 5: measure before optimising)."""
+    p = ROOT / "videos" / topic / "metrics.json"
+    m = json.loads(p.read_text()) if p.exists() else {}
+    m.setdefault("stages", []).append({"stage": stage, "minutes": round(seconds / 60, 2),
+                                       "at": time.strftime("%Y-%m-%d %H:%M")})
+    p.write_text(json.dumps(m, indent=1), encoding="utf-8")
+
+
+def qc(topic: str) -> bool:
     sys.path.insert(0, str(ROOT / "tools"))
-    from assemble import video_file
-    video = video_file(vdir)
-    tl = json.loads((vdir / "timeline.json").read_text(encoding="utf-8"))
-    out = []
-    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
-                                "default=nw=1:nk=1", str(video)], capture_output=True, text=True,
-                               creationflags=NOWIN).stdout)
-    out.append(f"duration {dur:.2f} s (voice {tl['total_seconds']:.2f} s)"
-               + ("" if abs(dur - tl["total_seconds"]) < 0.15 else "  <-- MISMATCH"))
-    p = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(video), "-af", "ebur128",
-                        "-vf", "blackdetect=d=0.3:pic_th=0.95", "-f", "null", "-"], capture_output=True, text=True,
-                       encoding="utf-8", errors="replace", creationflags=NOWIN)
-    i = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", p.stderr)[-1])
-    out.append(f"loudness {i:.1f} LUFS" + ("" if abs(i + 14) <= 1 else "  <-- OFF TARGET"))
-    blacks = re.findall(r"black_start:([\d.]+)", p.stderr)
-    out.append("black frames: none" if not blacks else f"black frames at {blacks}  <-- CHECK")
-    out.append(f"{video.name} {video.stat().st_size / 1e6:.0f} MB")
-    return out
+    import qc as qc_mod
+    return qc_mod.run(ROOT / "videos" / topic)
 
 
 def main():
@@ -66,7 +57,10 @@ def main():
     (ROOT / "tmp").mkdir(exist_ok=True)
     if stage == "voice":
         log = ROOT / "tmp" / "make_voice.log"
+        t0 = time.time()
         run([sys.executable, "tools/voice.py", *[f"videos/{t}" for t in topics]], log)
+        for t in topics:
+            log_stage(t, "voice (batch of %d)" % len(topics), (time.time() - t0) / len(topics))
         print("voice + timelines done:", ", ".join(topics))
         return
     for t in topics:
@@ -74,10 +68,15 @@ def main():
         t0 = time.time()
         if stage == "final":
             render(t, log)
+            log_stage(t, "render", time.time() - t0)
+            t1 = time.time()
             run([sys.executable, "tools/assemble.py", f"videos/{t}"], log)
+            log_stage(t, "assemble", time.time() - t1)
             print(f"{t}: final ready in {(time.time() - t0) / 60:.1f} min")
-            for line in checks(t):
-                print("   ", line)
+            qc(t)
+        elif stage == "qc":
+            print(t)
+            qc(t)
         else:
             raise SystemExit(f"unknown stage {stage}")
 

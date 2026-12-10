@@ -11,6 +11,8 @@ Usage: blender.exe -b --python scripts/render_shots.py -- <topic> [shot numbers.
 Every build records the asset folders the shot loaded in videos/<topic>/assets_used.json
 (tools/credits.py turns that into the licence credits). A shot whose folder already holds all its frames
 is skipped; a partly rendered shot continues from its first missing frame.
+After each build the scene is saved to videos/<topic>/blend/shotNN.blend (compressed, recoverable and
+openable in Blender to inspect or hand-fix a shot); --no-blend skips that.
 """
 import importlib
 import json
@@ -35,6 +37,9 @@ if "--profile" in args:
     i = args.index("--profile")
     profile = args[i + 1]
     del args[i:i + 2]
+save_blend = "--no-blend" not in args
+if not save_blend:
+    args.remove("--no-blend")
 mode = "final"
 for flag in ("--preview", "--scan"):
     if flag in args:
@@ -55,6 +60,12 @@ def record_assets(n):
     used[str(n)] = sorted(common.USED_ASSETS)
     with open(used_path, "w") as fh:
         json.dump(used, fh, indent=1, sort_keys=True)
+    if save_blend and mode != "preview":
+        bdir = os.path.join(vdir, "blend")
+        os.makedirs(bdir, exist_ok=True)
+        path = os.path.join(bdir, f"shot{n:02}.blend")
+        bpy.ops.wm.save_as_mainfile(filepath=path, copy=True, compress=True, relative_remap=False)
+        print(f"[render] shot {n}: scene saved to {path}", flush=True)
 
 
 for s in tl["shots"]:
