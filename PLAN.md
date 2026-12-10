@@ -240,4 +240,22 @@ Fixes found in the full-quality checks (`render_shots.py --check`, first/middle/
 - Bloodstream camera looks along +X: place partner objects apart in Y, not X, or they hide behind each other.
 - Glow blobs past strength ~3 wash out to pastel; deep red needs low strength.
 - Text3d is left-aligned: set `data.align_x = "CENTER"` for labels placed by a centre point.
-Notes for the next video: (written after watching the finished file)
+Finished 2026-12-10: 50.4 s, QC all pass. Shot 6 re-rendered without motion blur (particle streaks).
+Notes for the next video: fewer shots (12 not 17), reuse the kit, review all shots on one sheet (tools/check_sheet.py).
+
+## Speedups (2026-12-10, user: "stop everything and check how we can speed up")
+Measured on fever shots (tests/render_bench.py, full-res frames side by side):
+- 48 -> 24 samples: no visible difference after OptiX denoise, 1.6-2x faster (16 also looked identical on stills,
+  kept 24 for frame-to-frame flicker margin). EEVEE 4-9x faster but lost glows and the light-blue backdrop: rejected.
+- lib/speed.py: motion blur only on frames with a > 4 px streak (render_shots renders blur / no-blur ranges),
+  subdivision off for meshes that stay small in frame. Adaptive threshold 0.03, diffuse/glossy 3 bounces.
+- render_shots.py --check (3 frames per shot) for all shots in one Blender run + tools/check_sheet.py (one sheet).
+- Result: fever final 21 min for 1211 frames (was ~60 min at 48 samples). NeDO (user link) is a cloth-physics
+  solver: no render speedup for us.
+The real time sink was authoring (custom code + fix loops): reuse the fever/bruise helpers, aim for 10-12 shots.
+
+## Video 8: "What Happens When You Get A Bruise 🤕" (bruise), build notes 2026-12-10
+Topic picked by Claude (user approved "one more video"). 136 words, tempo 0.85, 45.3 s, 12 shots built from the
+fever kit (shots/fever.py helpers imported). Review fixes: a hanging arm reads better than a raised forearm;
+skin_flush needs f_hold for colour stages (else each colour fades right after its peak); the 'forearm across
+the body' IK pose looked broken; the skin-block vessel break is fixed at (-0.5, -1.8, -0.85).

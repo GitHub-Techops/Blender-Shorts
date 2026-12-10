@@ -106,7 +106,7 @@ def pain_burst(name="PainBurst", location=(0, 0, 0), radius=0.1, spikes=11, colo
     return obj
 
 
-def skin_flush(mesh, centre, radius, f_on, f_peak, f_off=None, color=(0.9, 0.05, 0.04), strength=0.85):
+def skin_flush(mesh, centre, radius, f_on, f_peak, f_off=None, color=(0.9, 0.05, 0.04), strength=0.85, f_hold=None):
     """Red flush on a character's skin around a world point (forehead, cheek...): mixes red into every skin
     Base Colour with a soft spherical mask, keyed over time. Works through MPFB node groups."""
     def bsdfs(nt, seen):
@@ -152,6 +152,8 @@ def skin_flush(mesh, centre, radius, f_on, f_peak, f_off=None, color=(0.9, 0.05,
             mix.inputs[7].default_value = (*color, 1)
             nt.links.new(mix.outputs[2], base)
             keys = [(1, 0.0), (f_on, 0.0), (f_peak, strength)]
+            if f_hold and f_hold > f_peak:                 # stay at full strength until f_hold, then fade by f_off
+                keys.append((f_hold, strength))
             if f_off:
                 keys.append((f_off, 0.0))
             anim.socket_keys(amt.inputs[1], keys)

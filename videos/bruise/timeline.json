@@ -1,0 +1,953 @@
+{
+  "fps": 24,
+  "total_seconds": 45.255,
+  "total_frames": 1086,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "When you bang your arm on something hard,",
+      "start": 0.0,
+      "end": 2.44,
+      "frame_start": 0,
+      "frame_end": 59,
+      "frames": 59
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "the skin doesn't even break,",
+      "start": 2.44,
+      "end": 4.18,
+      "frame_start": 59,
+      "frame_end": 100,
+      "frames": 41
+    },
+    {
+      "shot": 3,
+      "beat": 0,
+      "text": "but soon a dark purple patch shows up.",
+      "start": 4.18,
+      "end": 6.877,
+      "frame_start": 100,
+      "frame_end": 165,
+      "frames": 65
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "That's because under the skin, the hit crushed tiny blood vessels,",
+      "start": 6.877,
+      "end": 11.637,
+      "frame_start": 165,
+      "frame_end": 279,
+      "frames": 114
+    },
+    {
+      "shot": 5,
+      "beat": 1,
+      "text": "and blood started leaking out into the soft tissue all around them.",
+      "start": 11.637,
+      "end": 16.214,
+      "frame_start": 279,
+      "frame_end": 389,
+      "frames": 110
+    },
+    {
+      "shot": 6,
+      "beat": 2,
+      "text": "Your body quickly plugs the holes,",
+      "start": 16.214,
+      "end": 18.414,
+      "frame_start": 389,
+      "frame_end": 442,
+      "frames": 53
+    },
+    {
+      "shot": 7,
+      "beat": 2,
+      "text": "but the blood that already escaped is now trapped under your skin, and that's the bruise you see.",
+      "start": 18.414,
+      "end": 23.788,
+      "frame_start": 442,
+      "frame_end": 571,
+      "frames": 129
+    },
+    {
+      "shot": 8,
+      "beat": 3,
+      "text": "Then cleanup cells move in and start eating it, one blood cell at a time.",
+      "start": 23.788,
+      "end": 28.248,
+      "frame_start": 571,
+      "frame_end": 678,
+      "frames": 107
+    },
+    {
+      "shot": 9,
+      "beat": 3,
+      "text": "As they break down the red pigment in your blood, it turns green, and then yellow.",
+      "start": 28.248,
+      "end": 32.458,
+      "frame_start": 678,
+      "frame_end": 779,
+      "frames": 101
+    },
+    {
+      "shot": 10,
+      "beat": 4,
+      "text": "That's why an old bruise changes color before it fades away, usually in about two weeks.",
+      "start": 32.458,
+      "end": 37.672,
+      "frame_start": 779,
+      "frame_end": 904,
+      "frames": 125
+    },
+    {
+      "shot": 11,
+      "beat": 5,
+      "text": "And it's why ice helps right away:",
+      "start": 37.672,
+      "end": 40.192,
+      "frame_start": 904,
+      "frame_end": 965,
+      "frames": 61
+    },
+    {
+      "shot": 12,
+      "beat": 5,
+      "text": "cold makes the vessels narrow, so less blood leaks out in the first place.",
+      "start": 40.192,
+      "end": 45.255,
+      "frame_start": 965,
+      "frame_end": 1086,
+      "frames": 121
+    }
+  ],
+  "words": [
+    {
+      "word": "When",
+      "start": 0.0,
+      "end": 0.3,
+      "beat": 0
+    },
+    {
+      "word": "you",
+      "start": 0.3,
+      "end": 0.42,
+      "beat": 0
+    },
+    {
+      "word": "bang",
+      "start": 0.42,
+      "end": 0.68,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 0.68,
+      "end": 0.9,
+      "beat": 0
+    },
+    {
+      "word": "arm",
+      "start": 0.9,
+      "end": 1.18,
+      "beat": 0
+    },
+    {
+      "word": "on",
+      "start": 1.18,
+      "end": 1.36,
+      "beat": 0
+    },
+    {
+      "word": "something",
+      "start": 1.36,
+      "end": 1.64,
+      "beat": 0
+    },
+    {
+      "word": "hard,",
+      "start": 1.64,
+      "end": 2.08,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 2.44,
+      "end": 2.52,
+      "beat": 0
+    },
+    {
+      "word": "skin",
+      "start": 2.52,
+      "end": 2.8,
+      "beat": 0
+    },
+    {
+      "word": "doesn't",
+      "start": 2.8,
+      "end": 3.2,
+      "beat": 0
+    },
+    {
+      "word": "even",
+      "start": 3.2,
+      "end": 3.34,
+      "beat": 0
+    },
+    {
+      "word": "break,",
+      "start": 3.34,
+      "end": 3.74,
+      "beat": 0
+    },
+    {
+      "word": "but",
+      "start": 4.18,
+      "end": 4.38,
+      "beat": 0
+    },
+    {
+      "word": "soon",
+      "start": 4.38,
+      "end": 4.6,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 4.6,
+      "end": 4.78,
+      "beat": 0
+    },
+    {
+      "word": "dark",
+      "start": 4.78,
+      "end": 5.0,
+      "beat": 0
+    },
+    {
+      "word": "purple",
+      "start": 5.0,
+      "end": 5.3,
+      "beat": 0
+    },
+    {
+      "word": "patch",
+      "start": 5.3,
+      "end": 5.74,
+      "beat": 0
+    },
+    {
+      "word": "shows",
+      "start": 5.74,
+      "end": 6.08,
+      "beat": 0
+    },
+    {
+      "word": "up.",
+      "start": 6.08,
+      "end": 6.4,
+      "beat": 0
+    },
+    {
+      "word": "That's",
+      "start": 6.877,
+      "end": 7.437,
+      "beat": 1
+    },
+    {
+      "word": "because",
+      "start": 7.437,
+      "end": 7.737,
+      "beat": 1
+    },
+    {
+      "word": "under",
+      "start": 7.737,
+      "end": 8.157,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 8.157,
+      "end": 8.417,
+      "beat": 1
+    },
+    {
+      "word": "skin,",
+      "start": 8.417,
+      "end": 8.797,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 8.797,
+      "end": 9.177,
+      "beat": 1
+    },
+    {
+      "word": "hit",
+      "start": 9.177,
+      "end": 9.397,
+      "beat": 1
+    },
+    {
+      "word": "crushed",
+      "start": 9.397,
+      "end": 9.757,
+      "beat": 1
+    },
+    {
+      "word": "tiny",
+      "start": 9.757,
+      "end": 10.397,
+      "beat": 1
+    },
+    {
+      "word": "blood",
+      "start": 10.397,
+      "end": 10.717,
+      "beat": 1
+    },
+    {
+      "word": "vessels,",
+      "start": 10.717,
+      "end": 11.237,
+      "beat": 1
+    },
+    {
+      "word": "and",
+      "start": 11.637,
+      "end": 11.937,
+      "beat": 1
+    },
+    {
+      "word": "blood",
+      "start": 11.937,
+      "end": 12.297,
+      "beat": 1
+    },
+    {
+      "word": "started",
+      "start": 12.297,
+      "end": 12.717,
+      "beat": 1
+    },
+    {
+      "word": "leaking",
+      "start": 12.717,
+      "end": 13.097,
+      "beat": 1
+    },
+    {
+      "word": "out",
+      "start": 13.097,
+      "end": 13.457,
+      "beat": 1
+    },
+    {
+      "word": "into",
+      "start": 13.457,
+      "end": 13.717,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 13.717,
+      "end": 13.937,
+      "beat": 1
+    },
+    {
+      "word": "soft",
+      "start": 13.937,
+      "end": 14.297,
+      "beat": 1
+    },
+    {
+      "word": "tissue",
+      "start": 14.297,
+      "end": 14.937,
+      "beat": 1
+    },
+    {
+      "word": "all",
+      "start": 14.937,
+      "end": 15.177,
+      "beat": 1
+    },
+    {
+      "word": "around",
+      "start": 15.177,
+      "end": 15.517,
+      "beat": 1
+    },
+    {
+      "word": "them.",
+      "start": 15.517,
+      "end": 15.797,
+      "beat": 1
+    },
+    {
+      "word": "Your",
+      "start": 16.214,
+      "end": 16.514,
+      "beat": 2
+    },
+    {
+      "word": "body",
+      "start": 16.514,
+      "end": 16.854,
+      "beat": 2
+    },
+    {
+      "word": "quickly",
+      "start": 16.854,
+      "end": 17.234,
+      "beat": 2
+    },
+    {
+      "word": "plugs",
+      "start": 17.234,
+      "end": 17.614,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 17.614,
+      "end": 17.894,
+      "beat": 2
+    },
+    {
+      "word": "holes,",
+      "start": 17.894,
+      "end": 18.214,
+      "beat": 2
+    },
+    {
+      "word": "but",
+      "start": 18.414,
+      "end": 18.514,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 18.514,
+      "end": 18.674,
+      "beat": 2
+    },
+    {
+      "word": "blood",
+      "start": 18.674,
+      "end": 18.934,
+      "beat": 2
+    },
+    {
+      "word": "that",
+      "start": 18.934,
+      "end": 19.154,
+      "beat": 2
+    },
+    {
+      "word": "already",
+      "start": 19.154,
+      "end": 19.534,
+      "beat": 2
+    },
+    {
+      "word": "escaped",
+      "start": 19.534,
+      "end": 20.074,
+      "beat": 2
+    },
+    {
+      "word": "is",
+      "start": 20.074,
+      "end": 20.374,
+      "beat": 2
+    },
+    {
+      "word": "now",
+      "start": 20.374,
+      "end": 20.574,
+      "beat": 2
+    },
+    {
+      "word": "trapped",
+      "start": 20.574,
+      "end": 21.094,
+      "beat": 2
+    },
+    {
+      "word": "under",
+      "start": 21.094,
+      "end": 21.294,
+      "beat": 2
+    },
+    {
+      "word": "your",
+      "start": 21.294,
+      "end": 21.514,
+      "beat": 2
+    },
+    {
+      "word": "skin,",
+      "start": 21.514,
+      "end": 21.854,
+      "beat": 2
+    },
+    {
+      "word": "and",
+      "start": 22.094,
+      "end": 22.314,
+      "beat": 2
+    },
+    {
+      "word": "that's",
+      "start": 22.314,
+      "end": 22.594,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 22.594,
+      "end": 22.734,
+      "beat": 2
+    },
+    {
+      "word": "bruise",
+      "start": 22.734,
+      "end": 23.174,
+      "beat": 2
+    },
+    {
+      "word": "you",
+      "start": 23.174,
+      "end": 23.294,
+      "beat": 2
+    },
+    {
+      "word": "see.",
+      "start": 23.294,
+      "end": 23.534,
+      "beat": 2
+    },
+    {
+      "word": "Then",
+      "start": 23.788,
+      "end": 23.968,
+      "beat": 3
+    },
+    {
+      "word": "cleanup",
+      "start": 23.968,
+      "end": 24.328,
+      "beat": 3
+    },
+    {
+      "word": "cells",
+      "start": 24.328,
+      "end": 24.668,
+      "beat": 3
+    },
+    {
+      "word": "move",
+      "start": 24.668,
+      "end": 24.968,
+      "beat": 3
+    },
+    {
+      "word": "in",
+      "start": 24.968,
+      "end": 25.208,
+      "beat": 3
+    },
+    {
+      "word": "and",
+      "start": 25.208,
+      "end": 25.328,
+      "beat": 3
+    },
+    {
+      "word": "start",
+      "start": 25.328,
+      "end": 25.568,
+      "beat": 3
+    },
+    {
+      "word": "eating",
+      "start": 25.568,
+      "end": 25.868,
+      "beat": 3
+    },
+    {
+      "word": "it,",
+      "start": 25.868,
+      "end": 26.148,
+      "beat": 3
+    },
+    {
+      "word": "one",
+      "start": 26.488,
+      "end": 26.708,
+      "beat": 3
+    },
+    {
+      "word": "blood",
+      "start": 26.708,
+      "end": 26.928,
+      "beat": 3
+    },
+    {
+      "word": "cell",
+      "start": 26.928,
+      "end": 27.208,
+      "beat": 3
+    },
+    {
+      "word": "at",
+      "start": 27.208,
+      "end": 27.388,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 27.388,
+      "end": 27.468,
+      "beat": 3
+    },
+    {
+      "word": "time.",
+      "start": 27.468,
+      "end": 27.928,
+      "beat": 3
+    },
+    {
+      "word": "As",
+      "start": 28.248,
+      "end": 28.368,
+      "beat": 3
+    },
+    {
+      "word": "they",
+      "start": 28.368,
+      "end": 28.508,
+      "beat": 3
+    },
+    {
+      "word": "break",
+      "start": 28.508,
+      "end": 28.688,
+      "beat": 3
+    },
+    {
+      "word": "down",
+      "start": 28.688,
+      "end": 28.908,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 28.908,
+      "end": 29.068,
+      "beat": 3
+    },
+    {
+      "word": "red",
+      "start": 29.068,
+      "end": 29.288,
+      "beat": 3
+    },
+    {
+      "word": "pigment",
+      "start": 29.288,
+      "end": 29.608,
+      "beat": 3
+    },
+    {
+      "word": "in",
+      "start": 29.608,
+      "end": 29.828,
+      "beat": 3
+    },
+    {
+      "word": "your",
+      "start": 29.828,
+      "end": 29.928,
+      "beat": 3
+    },
+    {
+      "word": "blood,",
+      "start": 29.928,
+      "end": 30.228,
+      "beat": 3
+    },
+    {
+      "word": "it",
+      "start": 30.488,
+      "end": 30.568,
+      "beat": 3
+    },
+    {
+      "word": "turns",
+      "start": 30.568,
+      "end": 30.928,
+      "beat": 3
+    },
+    {
+      "word": "green,",
+      "start": 30.928,
+      "end": 31.228,
+      "beat": 3
+    },
+    {
+      "word": "and",
+      "start": 31.528,
+      "end": 31.608,
+      "beat": 3
+    },
+    {
+      "word": "then",
+      "start": 31.608,
+      "end": 31.728,
+      "beat": 3
+    },
+    {
+      "word": "yellow.",
+      "start": 31.728,
+      "end": 32.028,
+      "beat": 3
+    },
+    {
+      "word": "That's",
+      "start": 32.458,
+      "end": 32.938,
+      "beat": 4
+    },
+    {
+      "word": "why",
+      "start": 32.938,
+      "end": 33.118,
+      "beat": 4
+    },
+    {
+      "word": "an",
+      "start": 33.118,
+      "end": 33.258,
+      "beat": 4
+    },
+    {
+      "word": "old",
+      "start": 33.258,
+      "end": 33.378,
+      "beat": 4
+    },
+    {
+      "word": "bruise",
+      "start": 33.378,
+      "end": 33.818,
+      "beat": 4
+    },
+    {
+      "word": "changes",
+      "start": 33.818,
+      "end": 34.138,
+      "beat": 4
+    },
+    {
+      "word": "color",
+      "start": 34.138,
+      "end": 34.538,
+      "beat": 4
+    },
+    {
+      "word": "before",
+      "start": 34.538,
+      "end": 34.838,
+      "beat": 4
+    },
+    {
+      "word": "it",
+      "start": 34.838,
+      "end": 35.058,
+      "beat": 4
+    },
+    {
+      "word": "fades",
+      "start": 35.058,
+      "end": 35.278,
+      "beat": 4
+    },
+    {
+      "word": "away,",
+      "start": 35.278,
+      "end": 35.638,
+      "beat": 4
+    },
+    {
+      "word": "usually",
+      "start": 35.898,
+      "end": 36.158,
+      "beat": 4
+    },
+    {
+      "word": "in",
+      "start": 36.158,
+      "end": 36.418,
+      "beat": 4
+    },
+    {
+      "word": "about",
+      "start": 36.418,
+      "end": 36.578,
+      "beat": 4
+    },
+    {
+      "word": "two",
+      "start": 36.578,
+      "end": 36.898,
+      "beat": 4
+    },
+    {
+      "word": "weeks.",
+      "start": 36.898,
+      "end": 37.138,
+      "beat": 4
+    },
+    {
+      "word": "And",
+      "start": 37.672,
+      "end": 37.932,
+      "beat": 5
+    },
+    {
+      "word": "it's",
+      "start": 37.932,
+      "end": 38.092,
+      "beat": 5
+    },
+    {
+      "word": "why",
+      "start": 38.092,
+      "end": 38.332,
+      "beat": 5
+    },
+    {
+      "word": "ice",
+      "start": 38.332,
+      "end": 38.672,
+      "beat": 5
+    },
+    {
+      "word": "helps",
+      "start": 38.672,
+      "end": 38.952,
+      "beat": 5
+    },
+    {
+      "word": "right",
+      "start": 38.952,
+      "end": 39.232,
+      "beat": 5
+    },
+    {
+      "word": "away:",
+      "start": 39.232,
+      "end": 39.532,
+      "beat": 5
+    },
+    {
+      "word": "cold",
+      "start": 40.192,
+      "end": 40.652,
+      "beat": 5
+    },
+    {
+      "word": "makes",
+      "start": 40.652,
+      "end": 40.952,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 40.952,
+      "end": 41.172,
+      "beat": 5
+    },
+    {
+      "word": "vessels",
+      "start": 41.172,
+      "end": 41.452,
+      "beat": 5
+    },
+    {
+      "word": "narrow,",
+      "start": 41.452,
+      "end": 41.912,
+      "beat": 5
+    },
+    {
+      "word": "so",
+      "start": 41.912,
+      "end": 42.872,
+      "beat": 5
+    },
+    {
+      "word": "less",
+      "start": 42.872,
+      "end": 43.112,
+      "beat": 5
+    },
+    {
+      "word": "blood",
+      "start": 43.112,
+      "end": 43.452,
+      "beat": 5
+    },
+    {
+      "word": "leaks",
+      "start": 43.452,
+      "end": 43.792,
+      "beat": 5
+    },
+    {
+      "word": "out",
+      "start": 43.792,
+      "end": 44.032,
+      "beat": 5
+    },
+    {
+      "word": "in",
+      "start": 44.032,
+      "end": 44.172,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 44.172,
+      "end": 44.252,
+      "beat": 5
+    },
+    {
+      "word": "first",
+      "start": 44.252,
+      "end": 44.452,
+      "beat": 5
+    },
+    {
+      "word": "place.",
+      "start": 44.452,
+      "end": 44.772,
+      "beat": 5
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned"
+  }
+}
