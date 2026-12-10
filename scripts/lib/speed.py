@@ -100,7 +100,10 @@ def ranges(flags):
 def screen_fill(scene, cam, obj, frames):
     """Largest fraction of the frame HEIGHT the object's bounding box covers over a few sampled frames."""
     best = 0.0
-    for f in sorted({1, frames // 2, frames}):
+    # a few frames for one shot; about every 10th frame over a long single-set video (lib/world.py), where a
+    # subject can be far away most of the time and fill the frame in one close-up
+    picks = {1, frames // 2, frames} | set(range(1, frames + 1, 10) if frames > 200 else ())
+    for f in sorted(picks):
         scene.frame_set(f)
         ys = []
         for c in obj.bound_box:

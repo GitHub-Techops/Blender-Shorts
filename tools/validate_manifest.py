@@ -86,10 +86,30 @@ def validate(vdir: Path) -> tuple[list[str], list[str]]:
     for n, b, s in flat_shots(script):
         tag = f"shot {n}"
         has_build = any(k in s for k in BUILD_FIELDS)
-        if s.get("custom") or not has_build:
+        if script.get("world"):                        # single-set mode: build_world() + world_cam per shot
+            if "world_cam" not in s:
+                errors.append(f"{tag}: single-set video ('world' in script.json) but the shot has no world_cam")
+            elif s["world_cam"].get("move") == "travel" and not s["world_cam"].get("to"):
+                errors.append(f"{tag}: world_cam move 'travel' needs 'to'")
+            if has_build or s.get("custom"):
+                errors.append(f"{tag}: single-set shots take no director fields / custom flag (the world builds them)")
+            mod = ROOT / "scripts" / "shots" / f"{vdir.name}.py"
+            if n == 1 and (not mod.exists() or "def build_world" not in mod.read_text(encoding="utf-8")):
+                errors.append(f"scripts/shots/{vdir.name}.py has no build_world() (needed for 'world')")
+        elif s.get("custom") or not has_build:
             if n not in custom:
                 (errors if s.get("custom") else warns).append(
                     f"{tag}: {'custom' if s.get('custom') else 'no director fields'} but scripts/shots/{vdir.name}.py has no builder for it")
+            continue
+        if script.get("world"):
+            for fx in s.get("sfx", []):
+                if fx["sfx"] not in SFX:
+                    errors.append(f"{tag}: unknown sound effect '{fx['sfx']}' (known: {sorted(SFX)})")
+                if fx.get("word") and norm(fx["word"]).lower() not in [re.sub(r'[^\w\']', '', w).lower() for w in s["text"].split()]:
+                    errors.append(f"{tag}: sfx word '{fx['word']}' is not in the shot text")
+            for w in s.get("caption_highlight", []):
+                if w.lower() not in [re.sub(r"[^\w']", "", x).lower() for x in s["text"].split()]:
+                    errors.append(f"{tag}: highlight word '{w}' is not in the shot text")
             continue
         env = s.get("environment")
         if env is None:

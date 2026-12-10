@@ -97,6 +97,89 @@ def record_assets(n):
         print(f"[render] shot {n}: scene saved to {path}", flush=True)
 
 
+def render_world():
+    """Single-set mode (script.json "world", lib/world.py): build the one scene once, then render each wanted
+    shot's stretch of the global timeline into frames/shotNN/f_####.png (numbered from 1 per shot as before)."""
+    from lib import world
+    common.USED_ASSETS.clear()
+    t0 = time.time()
+    w = world.build(script, tl, vdir, shots_mod, quality=profile or ("final" if mode == "scan" else mode))
+    world.check(w)
+    for s in tl["shots"]:
+        used[str(s["shot"])] = sorted(common.USED_ASSETS)
+    with open(used_path, "w") as fh:
+        json.dump(used, fh, indent=1, sort_keys=True)
+    scene = bpy.context.scene
+    if save_blend and mode != "scan":
+        bdir = os.path.join(vdir, "blend")
+        os.makedirs(bdir, exist_ok=True)
+        bpy.ops.wm.save_as_mainfile(filepath=os.path.join(bdir, "world.blend"), copy=True, compress=True,
+                                    relative_remap=False)
+    if mode == "scan":
+        print(f"[render] world: assets {sorted(common.USED_ASSETS)}", flush=True)
+        return
+    if samples:
+        scene.cycles.samples = samples
+    scene.render.use_persistent_data = True
+    build_s = time.time() - t0
+    for s in tl["shots"]:
+        n, frames, fs = s["shot"], s["frames"], s["frame_start"]
+        if wanted and n not in wanted:
+            continue
+        out_dir = os.path.join(vdir, "frames_check" if check else frames_dir, f"shot{n:02}")
+        os.makedirs(out_dir, exist_ok=True)
+        if redo or check:
+            for f in os.listdir(out_dir):
+                if f.endswith(".png"):
+                    os.remove(os.path.join(out_dir, f))
+        if check:
+            for f in sorted({1, (frames + 1) // 2, frames}):
+                scene.frame_set(fs + f)
+                b = speed.blur_for(scene, fs + f)
+                if b is not None:
+                    scene.render.use_motion_blur = b
+                scene.render.filepath = os.path.join(out_dir, f"f_{f:04}.png")
+                bpy.ops.render.render(write_still=True)
+            print(f"[render] shot {n}: check frames in {out_dir}", flush=True)
+            continue
+        done = {f for f in os.listdir(out_dir) if f.startswith("f_") and f.endswith(".png")}
+        missing = [f for f in range(1, frames + 1) if f"f_{f:04}.png" not in done]
+        if not missing:
+            print(f"[render] shot {n}: complete, skipped", flush=True)
+            continue
+        g0, g1 = fs + missing[0], fs + frames
+        segs = [(a, b, bool(v)) for a, b, v in scene.get("blur_ranges", [])] or [(1, tl["total_frames"], scene.render.use_motion_blur)]
+        t1 = time.time()
+        scene.render.filepath = os.path.join(out_dir, "g_####")
+        scene.render.use_file_extension = True
+        scene.render.use_overwrite = True
+        for a, b, blur in segs:
+            a, b = max(a, g0), min(b, g1)
+            if a > b:
+                continue
+            scene.frame_start, scene.frame_end = a, b
+            scene.render.use_motion_blur = blur
+            bpy.ops.render.render(animation=True)
+        for g in range(g0, g1 + 1):                    # global numbers -> per-shot numbers
+            src = os.path.join(out_dir, f"g_{g:04}.png")
+            if os.path.exists(src):
+                os.replace(src, os.path.join(out_dir, f"f_{g - fs:04}.png"))
+        rec = {"shot": n, "mode": "world", "profile": scene.get("render_profile"), "frames": g1 - g0 + 1,
+               "build_s": round(build_s, 1), "render_s": round(time.time() - t1, 1), "samples": scene.cycles.samples,
+               "pct": scene.render.resolution_percentage,
+               "blur_frames": sum(max(0, min(b, g1) - max(a, g0) + 1) for a, b, v in segs if v),
+               "s_per_frame": round((time.time() - t1) / (g1 - g0 + 1), 2)}
+        build_s = 0.0
+        with open(log_path, "a") as fh:
+            fh.write(json.dumps(rec) + "\n")
+        print("[render] done", rec, flush=True)
+    print("[render] all requested shots finished", flush=True)
+
+
+if script.get("world"):
+    render_world()
+    raise SystemExit(0)
+
 for s in tl["shots"]:
     n, frames = s["shot"], s["frames"]
     if wanted and n not in wanted:
