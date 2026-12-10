@@ -2,7 +2,8 @@
 
 Usage: python tools/assemble.py videos/<topic> [--preview]
 Inputs:  script.json, timeline.json, audio/beat<N>.wav, frames/shotNN/f_####.png, sfx.json (sound cues)
-Outputs: work/ (intermediates), "<YouTube title>.mp4" (the full-quality video that gets uploaded), upload.txt
+Outputs: work/ (intermediates), "<YouTube title>.mov" (the full-quality video that gets uploaded; lossless
+24-bit PCM audio: user, 2026-12-11), upload.txt
 All FFmpeg calls run inside the video folder so relative paths work in the subtitles filter on Windows.
 """
 from __future__ import annotations
@@ -38,7 +39,7 @@ def video_file(vdir: Path, script: dict | None = None) -> Path:
     if script is None:
         script = json.loads((vdir / "script.json").read_text(encoding="utf-8"))
     name = "".join(c for c in video_title(script) if c not in BAD_CHARS and ord(c) >= 32).strip().rstrip(".")
-    return vdir / f"{name}.mp4"
+    return vdir / f"{name}.mov"
 
 
 NVENC = ["-c:v", "h264_nvenc", "-preset", "p7", "-tune", "hq", "-rc", "vbr", "-profile:v", "high"]
@@ -106,7 +107,7 @@ def sfx_mix(vdir: Path, work: Path, cues: list[dict], total: float) -> Path:
         labels.append(f"[c{i}]")
     fc = ";".join(chains) + ";" + "".join(labels) + \
         f"amix=inputs={len(labels)}:duration=first:normalize=0,atrim=0:{total:.3f}[a]"
-    ff([*inputs, "-filter_complex", fc, "-map", "[a]", "-c:a", "pcm_s16le", "sfx_mix.wav"], cwd=work)
+    ff([*inputs, "-filter_complex", fc, "-map", "[a]", "-c:a", "pcm_f32le", "sfx_mix.wav"], cwd=work)
     return work / "sfx_mix.wav"
 
 
@@ -213,12 +214,14 @@ def manifest_cues(script: dict, tl: dict) -> list[dict]:
 
 
 def sound(vdir: Path, work: Path, script: dict, tl: dict) -> str:
-    """Voice + effects mixed to work/mix.wav; returns the loudnorm filter for the final -14 LUFS pass."""
+    """Voice + effects mixed to work/mix.wav (32-bit float); returns the final level filter: ONE plain gain to
+    -14 LUFS (no loudnorm: it resamples to 192 kHz and back), plus a limiter only if a true peak would pass the
+    limit. The audio stays lossless (user, 2026-12-11)."""
     total = tl["total_seconds"]
     beats = [f"../audio/beat{b['index']}.wav" for b in script["beats"]]
     ins = sum((["-i", b] for b in beats), [])
     fc = "".join(f"[{i}:a]" for i in range(len(beats))) + f"concat=n={len(beats)}:v=0:a=1,aformat=channel_layouts=stereo[a]"
-    ff([*ins, "-filter_complex", fc, "-map", "[a]", "-c:a", "pcm_s16le", "voice.wav"], cwd=work)
+    ff([*ins, "-filter_complex", fc, "-map", "[a]", "-c:a", "pcm_f32le", "voice.wav"], cwd=work)
     make_sfx(work)
     cues = json.loads((vdir / "sfx.json").read_text()) if (vdir / "sfx.json").exists() else []
     cues = cues + manifest_cues(script, tl)
@@ -232,16 +235,21 @@ def sound(vdir: Path, work: Path, script: dict, tl: dict) -> str:
     sfx_mix(vdir, work, cues, total)
     fc = ("[0:a]asplit=2[vo][sc];[1:a][sc]sidechaincompress=threshold=0.05:ratio=3:attack=20:release=300[fx];"
           "[vo][fx]amix=inputs=2:duration=first:normalize=0[a]")
-    ff(["-i", "voice.wav", "-i", "sfx_mix.wav", "-filter_complex", fc, "-map", "[a]", "-c:a", "pcm_s16le",
+    ff(["-i", "voice.wav", "-i", "sfx_mix.wav", "-filter_complex", fc, "-map", "[a]", "-c:a", "pcm_f32le",
         "mix.wav"], cwd=work)
-    p = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", "mix.wav", "-af",
-                        f"loudnorm=I={FINAL_LUFS}:TP={AUD['true_peak']}:LRA={AUD['lra']}:print_format=json", "-f", "null", "-"],
-                       cwd=work, capture_output=True, text=True, encoding="utf-8", errors="replace",
-                       creationflags=NOWIN)
-    m = json.loads(re.findall(r"\{[^{}]*\}", p.stderr)[-1])
-    return (f"loudnorm=I={FINAL_LUFS}:TP={AUD['true_peak']}:LRA={AUD['lra']}:measured_I={m['input_i']}:measured_TP={m['input_tp']}"
-            f":measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}"
-            ":linear=true,aresample=48000")
+    p = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", "mix.wav", "-af", "ebur128=peak=true",
+                        "-f", "null", "-"], cwd=work, capture_output=True, text=True, encoding="utf-8",
+                       errors="replace", creationflags=NOWIN)
+    summary = p.stderr.split("Summary:")[-1]
+    integrated = float(re.search(r"I:\s+(-?[\d.]+) LUFS", summary).group(1))
+    peak = float(re.search(r"Peak:\s+(-?[\d.]+|-inf) dBFS", summary).group(1))
+    gain = FINAL_LUFS - integrated
+    level = f"volume={gain:.2f}dB"
+    if peak + gain > AUD["true_peak"]:
+        level += f",alimiter=limit={10 ** (AUD['true_peak'] / 20):.4f}:attack=1:release=50:level=disabled"
+    print(f"[assemble] mix {integrated:.1f} LUFS, true peak {peak:.1f} dBTP -> gain {gain:+.2f} dB"
+          f"{' + limiter' if 'alimiter' in level else ''}")
+    return level
 
 
 # ------------------------------------------------------------------ preview (quick check before the final render)
@@ -335,10 +343,10 @@ def main(video_dir: str):
     fonts = os.path.relpath(ROOT / "assets" / "fonts", work).replace("\\", "/")
     ff(["-i", "picture.mp4", "-i", "mix.wav", "-filter_complex", f"[0:v]{look(fonts)}[v]", "-map", "[v]",
         "-map", "1:a", "-af", ln, "-c:v", "libx264", "-preset", ENC["preset"], "-crf", ENC["crf"], "-profile:v", "high", "-pix_fmt", "yuv420p",
-        "-r", FPS, "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-shortest",
-        "final.mp4"], cwd=work)
+        "-r", FPS, "-c:a", "pcm_s24le", "-ar", "48000", "-movflags", "+faststart", "-shortest",
+        "final.mov"], cwd=work)
     out_file = video_file(vdir, script)
-    os.replace(work / "final.mp4", out_file)           # encode to an ASCII name, then give it the title
+    os.replace(work / "final.mov", out_file)           # encode to an ASCII name, then give it the title
 
     # 6. Upload notes (Zack D. Films pattern + the user's rule, 2026-12-09): Title Case title + one emoji, no tags.
     #    Description = credit lines ONLY for assets whose licence requires credit (CC BY); otherwise empty.

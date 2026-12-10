@@ -58,7 +58,7 @@ def checks(vdir: Path) -> tuple[list[dict], dict]:
     add("resolution", (v["width"], v["height"]) == (OUT["width"], OUT["height"]), f"{v['width']}x{v['height']}", True)
     add("frame rate", abs(fps - OUT["fps"]) < 0.01, f"{fps:g} fps", True)
     add("video codec", v["codec_name"] == "h264" and v.get("pix_fmt") == "yuv420p", f"{v['codec_name']} {v.get('pix_fmt')}", True)
-    add("audio stream", a is not None and a["codec_name"] == "aac" and int(a["sample_rate"]) == 48000 and a["channels"] == 2,
+    add("audio stream", a is not None and a["codec_name"] in ("pcm_s24le", "pcm_f32le") and int(a["sample_rate"]) == 48000 and a["channels"] == 2,
         "none" if a is None else f"{a['codec_name']} {a['sample_rate']} Hz {a['channels']} ch", True)
     add("duration", abs(dur - tl["total_seconds"]) < 0.15, f"{dur:.2f} s (voice {tl['total_seconds']:.2f} s)")
     lo, hi = OUT["target_seconds"]
