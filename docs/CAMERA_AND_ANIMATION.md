@@ -69,3 +69,32 @@ All presets work relative to the object's state at f0 and expose duration, inten
 ## Science discipline
 Gravity falls use u^2 (plausible); glow, colour and arrows are illustrative and follow
 `style_profile.json` concept_colors; generic cells/bacteria/viruses must not imply a specific organism.
+
+## Single-set mode: one scene, one camera path (lib/world.py, 2026-12-10)
+
+Learned from a genre leader's Short (`reference/qmDCsiQ7lns/breakdown.md`): 53 s with **no hard cuts**. The set is
+built once and the camera travels between subjects on the narration. Use it for story topics that happen in one
+place (a room, a street); keep per-shot scenes for abstract cutaways (cells, skin blocks).
+
+- `script.json`: `"world": {"set": "..."}` switches `render_shots.py` to this mode (validator checks it).
+- Every shot gets `world_cam`: `target` (an anchor), `move` (push, pull, hold, orbit, follow, travel + `to`),
+  `size`/`end_size` (fraction of the frame WIDTH the anchor radius fills), `dir`/`end_dir` (anchor -> camera),
+  `lens`, `offset`, `in` (whip 8 frames, glide 18, continue, cut), `in_frames`, `easing`.
+- `scripts/shots/<topic>.py` defines `build_world(w, quality)`: builds the set, animates on GLOBAL frames
+  (`w.word("sneeze", shot=13)`, `w.f(seconds)`, `w.shot_frames(n)`), registers anchors
+  `w.anchor(name, object | (rig, bone) | point | fn(frame), radius)`.
+- The path is baked one key per frame. A whip starts half its length before the shot so it lands on the first
+  word; the aim swings on an arc (reads as a whip pan). Follow re-reads the anchor every frame (the hero object).
+- Frames still land in `frames/shotNN/` numbered from 1, so assembly, captions, sfx and QC are unchanged.
+  `--check` renders first/middle/last frame of each shot from the one scene; the scene is saved as `blend/world.blend`.
+
+Lessons from the first world (sneeze):
+- Set the 9:16 render size BEFORE baking the path (`world.build` does): shot sizes use the portrait lens angles.
+- Size is measured on the frame WIDTH: radius 0.4 at size 0.26 with a 50 mm lens puts the camera 7.6 m away
+  (through the walls). Wide shots: anchor radius 0.2-0.3 and a 28-35 mm lens.
+- Glow materials (`xray.glow`) render BLACK at strength 0: key the opacity with the strength (`glow_fade`).
+- Objects parented to a bone frame keep coordinates of fit time: set `matrix_parent_inverse.identity()`.
+- `bpy.ops.object.transform_apply(scale=True)` in Blender 5.2 also baked the location into the mesh: scale
+  meshes with `mesh.transform(Matrix.Diagonal(...))`.
+- `speed.screen_fill` must sample the whole video (a subject far away most of the time can have one close-up).
+- A raised MPFB arm pulls the tee sleeve off the shoulder: keep held objects low.

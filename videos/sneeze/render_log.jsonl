@@ -1,0 +1,13 @@
+{"shot": 1, "mode": "world", "profile": "standard", "frames": 31, "build_s": 104.0, "render_s": 83.4, "samples": 24, "pct": 100, "blur_frames": 23, "s_per_frame": 2.69}
+{"shot": 2, "mode": "world", "profile": "standard", "frames": 111, "build_s": 0.0, "render_s": 318.6, "samples": 24, "pct": 100, "blur_frames": 111, "s_per_frame": 2.87}
+{"shot": 3, "mode": "world", "profile": "standard", "frames": 114, "build_s": 0.0, "render_s": 368.5, "samples": 24, "pct": 100, "blur_frames": 114, "s_per_frame": 3.23}
+{"shot": 4, "mode": "world", "profile": "standard", "frames": 91, "build_s": 0.0, "render_s": 241.7, "samples": 24, "pct": 100, "blur_frames": 91, "s_per_frame": 2.66}
+{"shot": 5, "mode": "world", "profile": "standard", "frames": 73, "build_s": 0.0, "render_s": 210.1, "samples": 24, "pct": 100, "blur_frames": 73, "s_per_frame": 2.88}
+{"shot": 6, "mode": "world", "profile": "standard", "frames": 143, "build_s": 0.0, "render_s": 412.7, "samples": 24, "pct": 100, "blur_frames": 143, "s_per_frame": 2.89}
+{"shot": 7, "mode": "world", "profile": "standard", "frames": 120, "build_s": 0.0, "render_s": 365.1, "samples": 24, "pct": 100, "blur_frames": 120, "s_per_frame": 3.04}
+{"shot": 8, "mode": "world", "profile": "standard", "frames": 81, "build_s": 0.0, "render_s": 243.5, "samples": 24, "pct": 100, "blur_frames": 81, "s_per_frame": 3.01}
+{"shot": 9, "mode": "world", "profile": "standard", "frames": 86, "build_s": 0.0, "render_s": 230.0, "samples": 24, "pct": 100, "blur_frames": 86, "s_per_frame": 2.67}
+{"shot": 10, "mode": "world", "profile": "standard", "frames": 59, "build_s": 0.0, "render_s": 177.1, "samples": 24, "pct": 100, "blur_frames": 59, "s_per_frame": 3.0}
+{"shot": 11, "mode": "world", "profile": "standard", "frames": 36, "build_s": 0.0, "render_s": 110.1, "samples": 24, "pct": 100, "blur_frames": 36, "s_per_frame": 3.06}
+{"shot": 12, "mode": "world", "profile": "standard", "frames": 59, "build_s": 0.0, "render_s": 189.7, "samples": 24, "pct": 100, "blur_frames": 59, "s_per_frame": 3.22}
+{"shot": 13, "mode": "world", "profile": "standard", "frames": 96, "build_s": 0.0, "render_s": 286.6, "samples": 24, "pct": 100, "blur_frames": 96, "s_per_frame": 2.99}

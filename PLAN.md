@@ -259,3 +259,25 @@ Topic picked by Claude (user approved "one more video"). 136 words, tempo 0.85, 
 fever kit (shots/fever.py helpers imported). Review fixes: a hanging arm reads better than a raised forearm;
 skin_flush needs f_hold for colour stages (else each colour fades right after its peak); the 'forearm across
 the body' IK pose looked broken; the skin-block vessel break is fixed at (-0.5, -1.8, -0.85).
+
+## Video 9: "What Happens When You Sneeze 🤧" (sneeze), build notes 2026-12-10
+First SINGLE-SET video (user: "build the single-set camera path mode and try to generate one new video"), from the
+genre study `reference/qmDCsiQ7lns/breakdown.md` (0 hard cuts in 53 s, one set, camera moves between subjects).
+- New `scripts/lib/world.py`: one scene per video built by `build_world()` in the topic module, anchors, one baked
+  camera path from `world_cam` per shot (push/pull/hold/orbit/follow/travel; whip/glide/continue arrivals).
+  `render_shots.py` world branch renders each shot's stretch of the global timeline into the usual shot folders,
+  so assemble/captions/sfx/QC are unchanged. Schema + validator know `world`/`world_cam`.
+- Story: man sneezes on the sofa -> x-ray head (nose glow, spark to the brainstem) -> drops on the coffee table
+  (yellow rings) -> cloud drifts to the TV stand (camera follows it) -> remote glows -> macro dive into a droplet
+  with viruses -> the boy grabs the remote and rubs his eye -> elbow sneeze. 13 shots, 128 words, tempo 0.80, 45.8 s.
+- Bugs found by the full-quality checks (all fixed, see docs/CAMERA_AND_ANIMATION.md "Lessons"): path baked
+  before the 9:16 size (wrong distances), camera 4-7 m away at small sizes, black zero-strength glows, bone-frame
+  parenting, `transform_apply` baking the location into the remote mesh (remote rendered behind the wall),
+  subdivision decided from 3 frames of a 1100-frame video, open +X side of the room showing the HDRI lawn.
+- Render: 1100 frames in 57 min (2.7-3.2 s/frame, blur on 1098 frames: the camera never stops). QC all pass.
+Notes for the next video:
+- The droplets read as flat white discs, not water beads: rounder (scale z 0.8), less emission, a highlight.
+- The boy's tee still shows skin at the shoulders when an arm is raised (MPFB clothes): try a looser tee or
+  raise arms less; the remote's yellow outline renders as a full fill (fine as a highlight, but not a rim).
+- The living room grades grey-green and flat next to the genre's bright sets: brighter key, warmer white.
+- Speed: hide what the camera cannot see per shot; ask the user about blur-only-on-whips and 16 samples.

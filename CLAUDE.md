@@ -73,7 +73,10 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
    Several scripts can be approved as one batch (the channel posts 4 a day).
 2. **Shots**: add manifest fields to each shot in `script.json` (environment, assets from `assets/catalog.json`,
    camera, motion, sfx, caption_highlight, transition_out; see `docs/SHOT_MANIFEST.md`): `lib/director.py` builds
-   those. Only shots the director can't do go in `scripts/shots/<topic>.py` (`"custom": true`). Load every asset
+   those. Only shots the director can't do go in `scripts/shots/<topic>.py` (`"custom": true`).
+   **Story topics in one place use single-set mode** (`"world"` in script.json, `world_cam` per shot,
+   `build_world()` in the topic module, `lib/world.py`): one scene, one continuous camera path, no hard cuts
+   (see docs/CAMERA_AND_ANIMATION.md; first used for `sneeze`, 2026-12-10). Load every asset
    through `common.asset()` so credits are tracked. Run `python tools/validate_manifest.py videos/<topic>` before
    voicing and rendering.
 3. **Stages** (one GPU job at a time; each is resumable):
