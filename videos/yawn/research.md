@@ -22,9 +22,6 @@ Rewritten 2026-12-11 in the funny + informative style. These lines and visuals a
 the cause, claim 2), the window in the skull, the loading bar ("rebooting"), the homework page that says
 "YAWN YAWN YAWN", the endless yawn ping-pong, and "officially part of the experiment".
 
-Note on claim 6: the stretch often comes with a yawn (pandiculation), not every time; the narration shows it as
-the typical case.
-
 ## Simplifications in the visuals
 
 - Oxygen molecules, cool air, and brain "heat" are drawn as coloured glows (orange-red = warm, blue = cool);
