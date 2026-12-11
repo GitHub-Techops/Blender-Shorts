@@ -1,0 +1,63 @@
+{
+ "1": [
+  "characters/man",
+  "hdri/noon_grass"
+ ],
+ "10": [
+  "characters/man",
+  "hdri/noon_grass",
+  "models/white_living_room"
+ ],
+ "11": [
+  "hdri/noon_grass"
+ ],
+ "12": [
+  "characters/man",
+  "hdri/noon_grass"
+ ],
+ "13": [],
+ "14": [],
+ "15": [
+  "hdri/noon_grass"
+ ],
+ "16": [
+  "characters/man",
+  "hdri/noon_grass"
+ ],
+ "17": [
+  "characters/man",
+  "hdri/noon_grass",
+  "models/white_living_room"
+ ],
+ "2": [
+  "characters/man",
+  "hdri/noon_grass"
+ ],
+ "3": [
+  "characters/man",
+  "hdri/noon_grass"
+ ],
+ "4": [
+  "hdri/noon_grass"
+ ],
+ "5": [],
+ "6": [],
+ "7": [
+  "anatomy/brain",
+  "anatomy/skull",
+  "characters/man",
+  "hdri/noon_grass"
+ ],
+ "8": [
+  "anatomy/brain",
+  "anatomy/skull",
+  "characters/man",
+  "hdri/noon_grass"
+ ],
+ "9": [
+  "anatomy/brain",
+  "anatomy/skull",
+  "characters/man",
+  "hdri/noon_grass"
+ ]
+}

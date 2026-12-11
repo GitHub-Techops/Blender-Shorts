@@ -1,906 +1,906 @@
 {
   "fps": 24,
-  "total_seconds": 45.841,
-  "total_frames": 1100,
+  "total_seconds": 35.506,
+  "total_frames": 852,
   "shots": [
     {
       "shot": 1,
       "beat": 0,
       "text": "When you sneeze,",
       "start": 0.0,
-      "end": 1.3,
+      "end": 0.56,
       "frame_start": 0,
-      "frame_end": 31,
-      "frames": 31
+      "frame_end": 13,
+      "frames": 13
     },
     {
       "shot": 2,
       "beat": 0,
       "text": "up to forty thousand tiny droplets blast out of your nose and mouth.",
-      "start": 1.3,
-      "end": 5.916,
-      "frame_start": 31,
-      "frame_end": 142,
-      "frames": 111
+      "start": 0.56,
+      "end": 4.41,
+      "frame_start": 13,
+      "frame_end": 106,
+      "frames": 93
     },
     {
       "shot": 3,
       "beat": 1,
       "text": "It all starts when dust or germs tickle the nerves inside your nose,",
-      "start": 5.916,
-      "end": 10.656,
-      "frame_start": 142,
-      "frame_end": 256,
-      "frames": 114
+      "start": 4.41,
+      "end": 7.97,
+      "frame_start": 106,
+      "frame_end": 191,
+      "frames": 85
     },
     {
       "shot": 4,
       "beat": 1,
       "text": "and your brain fires a reflex you simply can't stop.",
-      "start": 10.656,
-      "end": 14.465,
-      "frame_start": 256,
-      "frame_end": 347,
-      "frames": 91
+      "start": 7.97,
+      "end": 10.84,
+      "frame_start": 191,
+      "frame_end": 260,
+      "frames": 69
     },
     {
       "shot": 5,
       "beat": 2,
       "text": "The biggest drops fall onto the table within seconds,",
-      "start": 14.465,
-      "end": 17.485,
-      "frame_start": 347,
-      "frame_end": 420,
-      "frames": 73
+      "start": 10.84,
+      "end": 13.74,
+      "frame_start": 260,
+      "frame_end": 330,
+      "frames": 70
     },
     {
       "shot": 6,
       "beat": 2,
       "text": "but the tiniest ones ride a warm, moist cloud that can drift up to eight meters across the room.",
-      "start": 17.485,
-      "end": 23.441,
-      "frame_start": 420,
-      "frame_end": 563,
-      "frames": 143
+      "start": 13.74,
+      "end": 18.607,
+      "frame_start": 330,
+      "frame_end": 447,
+      "frames": 117
     },
     {
       "shot": 7,
       "beat": 3,
       "text": "Then they slowly settle on everything nearby, like the TV remote.",
-      "start": 23.441,
-      "end": 28.448,
-      "frame_start": 563,
-      "frame_end": 683,
-      "frames": 120
+      "start": 18.607,
+      "end": 22.184,
+      "frame_start": 447,
+      "frame_end": 532,
+      "frames": 85
     },
     {
       "shot": 8,
       "beat": 4,
       "text": "And if you're sick, some of those droplets carry viruses",
-      "start": 28.448,
-      "end": 31.848,
-      "frame_start": 683,
-      "frame_end": 764,
-      "frames": 81
+      "start": 22.184,
+      "end": 24.884,
+      "frame_start": 532,
+      "frame_end": 597,
+      "frames": 65
     },
     {
       "shot": 9,
       "beat": 4,
       "text": "that can survive on hard plastic for a day or two.",
-      "start": 31.848,
-      "end": 35.413,
-      "frame_start": 764,
-      "frame_end": 850,
-      "frames": 86
+      "start": 24.884,
+      "end": 27.609,
+      "frame_start": 597,
+      "frame_end": 663,
+      "frames": 66
     },
     {
       "shot": 10,
       "beat": 5,
       "text": "So when someone grabs that remote",
-      "start": 35.413,
-      "end": 37.873,
-      "frame_start": 850,
-      "frame_end": 909,
-      "frames": 59
+      "start": 27.609,
+      "end": 29.249,
+      "frame_start": 663,
+      "frame_end": 702,
+      "frames": 39
     },
     {
       "shot": 11,
       "beat": 5,
       "text": "and then rubs their eyes,",
-      "start": 37.873,
-      "end": 39.393,
-      "frame_start": 909,
-      "frame_end": 945,
-      "frames": 36
+      "start": 29.249,
+      "end": 30.649,
+      "frame_start": 702,
+      "frame_end": 736,
+      "frames": 34
     },
     {
       "shot": 12,
       "beat": 5,
       "text": "the germs get a free ride right in.",
-      "start": 39.393,
-      "end": 41.854,
-      "frame_start": 945,
-      "frame_end": 1004,
-      "frames": 59
+      "start": 30.649,
+      "end": 32.591,
+      "frame_start": 736,
+      "frame_end": 782,
+      "frames": 46
     },
     {
       "shot": 13,
       "beat": 6,
       "text": "That's why you should always sneeze into your elbow instead.",
-      "start": 41.854,
-      "end": 45.841,
-      "frame_start": 1004,
-      "frame_end": 1100,
-      "frames": 96
+      "start": 32.591,
+      "end": 35.506,
+      "frame_start": 782,
+      "frame_end": 852,
+      "frames": 70
     }
   ],
   "words": [
     {
       "word": "When",
       "start": 0.0,
-      "end": 0.32,
+      "end": 0.16,
       "beat": 0
     },
     {
       "word": "you",
-      "start": 0.32,
-      "end": 0.48,
+      "start": 0.16,
+      "end": 0.28,
       "beat": 0
     },
     {
       "word": "sneeze,",
-      "start": 0.48,
+      "start": 0.28,
+      "end": 0.56,
+      "beat": 0
+    },
+    {
+      "word": "up",
+      "start": 0.56,
       "end": 0.82,
       "beat": 0
     },
     {
-      "word": "up",
-      "start": 1.3,
-      "end": 1.4,
-      "beat": 0
-    },
-    {
       "word": "to",
-      "start": 1.4,
-      "end": 1.54,
+      "start": 0.82,
+      "end": 0.96,
       "beat": 0
     },
     {
       "word": "forty",
-      "start": 1.54,
-      "end": 1.9,
+      "start": 0.96,
+      "end": 1.26,
       "beat": 0
     },
     {
       "word": "thousand",
-      "start": 1.9,
-      "end": 2.62,
+      "start": 1.26,
+      "end": 1.8,
       "beat": 0
     },
     {
       "word": "tiny",
-      "start": 2.62,
-      "end": 2.94,
+      "start": 1.8,
+      "end": 2.1,
       "beat": 0
     },
     {
       "word": "droplets",
-      "start": 2.94,
-      "end": 3.54,
+      "start": 2.1,
+      "end": 2.52,
       "beat": 0
     },
     {
       "word": "blast",
-      "start": 3.54,
-      "end": 4.1,
+      "start": 2.52,
+      "end": 2.94,
       "beat": 0
     },
     {
       "word": "out",
-      "start": 4.1,
-      "end": 4.48,
+      "start": 2.94,
+      "end": 3.24,
       "beat": 0
     },
     {
       "word": "of",
-      "start": 4.48,
-      "end": 4.6,
+      "start": 3.24,
+      "end": 3.36,
       "beat": 0
     },
     {
       "word": "your",
-      "start": 4.6,
-      "end": 4.72,
+      "start": 3.36,
+      "end": 3.46,
       "beat": 0
     },
     {
       "word": "nose",
-      "start": 4.72,
-      "end": 5.04,
+      "start": 3.46,
+      "end": 3.7,
       "beat": 0
     },
     {
       "word": "and",
-      "start": 5.04,
-      "end": 5.26,
+      "start": 3.7,
+      "end": 3.86,
       "beat": 0
     },
     {
       "word": "mouth.",
-      "start": 5.26,
-      "end": 5.56,
+      "start": 3.86,
+      "end": 4.1,
       "beat": 0
     },
     {
       "word": "It",
-      "start": 5.916,
-      "end": 6.356,
+      "start": 4.41,
+      "end": 4.57,
       "beat": 1
     },
     {
       "word": "all",
-      "start": 6.356,
-      "end": 6.576,
+      "start": 4.57,
+      "end": 4.69,
       "beat": 1
     },
     {
       "word": "starts",
-      "start": 6.576,
-      "end": 6.976,
+      "start": 4.69,
+      "end": 4.99,
       "beat": 1
     },
     {
       "word": "when",
-      "start": 6.976,
-      "end": 7.336,
+      "start": 4.99,
+      "end": 5.25,
       "beat": 1
     },
     {
       "word": "dust",
-      "start": 7.336,
-      "end": 7.736,
+      "start": 5.25,
+      "end": 5.59,
       "beat": 1
     },
     {
       "word": "or",
-      "start": 7.736,
-      "end": 7.916,
+      "start": 5.59,
+      "end": 5.75,
       "beat": 1
     },
     {
       "word": "germs",
-      "start": 7.916,
-      "end": 8.336,
+      "start": 5.75,
+      "end": 6.07,
       "beat": 1
     },
     {
       "word": "tickle",
-      "start": 8.336,
-      "end": 8.896,
+      "start": 6.07,
+      "end": 6.49,
       "beat": 1
     },
     {
       "word": "the",
-      "start": 8.896,
-      "end": 9.016,
+      "start": 6.49,
+      "end": 6.57,
       "beat": 1
     },
     {
       "word": "nerves",
-      "start": 9.016,
-      "end": 9.396,
+      "start": 6.57,
+      "end": 6.87,
       "beat": 1
     },
     {
       "word": "inside",
-      "start": 9.396,
-      "end": 9.816,
+      "start": 6.87,
+      "end": 7.21,
       "beat": 1
     },
     {
       "word": "your",
-      "start": 9.816,
-      "end": 10.056,
+      "start": 7.21,
+      "end": 7.41,
       "beat": 1
     },
     {
       "word": "nose,",
-      "start": 10.056,
-      "end": 10.396,
+      "start": 7.41,
+      "end": 7.69,
       "beat": 1
     },
     {
       "word": "and",
-      "start": 10.656,
-      "end": 10.816,
+      "start": 7.97,
+      "end": 8.11,
       "beat": 1
     },
     {
       "word": "your",
-      "start": 10.816,
-      "end": 10.936,
+      "start": 8.11,
+      "end": 8.21,
       "beat": 1
     },
     {
       "word": "brain",
-      "start": 10.936,
-      "end": 11.316,
+      "start": 8.21,
+      "end": 8.47,
       "beat": 1
     },
     {
       "word": "fires",
-      "start": 11.316,
-      "end": 11.756,
+      "start": 8.47,
+      "end": 8.83,
       "beat": 1
     },
     {
       "word": "a",
-      "start": 11.756,
-      "end": 11.956,
+      "start": 8.83,
+      "end": 9.03,
       "beat": 1
     },
     {
       "word": "reflex",
-      "start": 11.956,
-      "end": 12.376,
+      "start": 9.03,
+      "end": 9.37,
       "beat": 1
     },
     {
       "word": "you",
-      "start": 12.376,
-      "end": 12.676,
+      "start": 9.37,
+      "end": 9.63,
       "beat": 1
     },
     {
       "word": "simply",
-      "start": 12.676,
-      "end": 13.016,
+      "start": 9.63,
+      "end": 9.91,
       "beat": 1
     },
     {
       "word": "can't",
-      "start": 13.016,
-      "end": 13.476,
+      "start": 9.91,
+      "end": 10.31,
       "beat": 1
     },
     {
       "word": "stop.",
-      "start": 13.476,
-      "end": 13.816,
+      "start": 10.31,
+      "end": 10.51,
       "beat": 1
     },
     {
       "word": "The",
-      "start": 14.465,
-      "end": 14.745,
+      "start": 10.84,
+      "end": 10.98,
       "beat": 2
     },
     {
       "word": "biggest",
-      "start": 14.745,
-      "end": 15.005,
+      "start": 10.98,
+      "end": 11.24,
       "beat": 2
     },
     {
       "word": "drops",
-      "start": 15.005,
-      "end": 15.405,
+      "start": 11.24,
+      "end": 11.64,
       "beat": 2
     },
     {
       "word": "fall",
-      "start": 15.405,
-      "end": 15.765,
+      "start": 11.64,
+      "end": 11.96,
       "beat": 2
     },
     {
       "word": "onto",
-      "start": 15.765,
-      "end": 15.985,
+      "start": 11.96,
+      "end": 12.22,
       "beat": 2
     },
     {
       "word": "the",
-      "start": 15.985,
-      "end": 16.145,
+      "start": 12.22,
+      "end": 12.36,
       "beat": 2
     },
     {
       "word": "table",
-      "start": 16.145,
-      "end": 16.525,
+      "start": 12.36,
+      "end": 12.7,
       "beat": 2
     },
     {
       "word": "within",
-      "start": 16.525,
-      "end": 16.805,
+      "start": 12.7,
+      "end": 12.96,
       "beat": 2
     },
     {
       "word": "seconds,",
-      "start": 16.805,
-      "end": 17.305,
+      "start": 12.96,
+      "end": 13.4,
       "beat": 2
     },
     {
       "word": "but",
-      "start": 17.485,
-      "end": 17.605,
+      "start": 13.74,
+      "end": 13.84,
       "beat": 2
     },
     {
       "word": "the",
-      "start": 17.605,
-      "end": 17.765,
+      "start": 13.84,
+      "end": 13.96,
       "beat": 2
     },
     {
       "word": "tiniest",
-      "start": 17.765,
-      "end": 18.265,
+      "start": 13.96,
+      "end": 14.48,
       "beat": 2
     },
     {
       "word": "ones",
-      "start": 18.265,
-      "end": 18.485,
+      "start": 14.48,
+      "end": 14.68,
       "beat": 2
     },
     {
       "word": "ride",
-      "start": 18.485,
-      "end": 18.825,
+      "start": 14.68,
+      "end": 15.02,
       "beat": 2
     },
     {
       "word": "a",
-      "start": 18.825,
-      "end": 19.005,
+      "start": 15.02,
+      "end": 15.16,
       "beat": 2
     },
     {
       "word": "warm,",
-      "start": 19.005,
-      "end": 19.405,
+      "start": 15.16,
+      "end": 15.5,
       "beat": 2
     },
     {
       "word": "moist",
-      "start": 19.525,
-      "end": 19.845,
+      "start": 15.6,
+      "end": 15.86,
       "beat": 2
     },
     {
       "word": "cloud",
-      "start": 19.845,
-      "end": 20.305,
+      "start": 15.86,
+      "end": 16.3,
       "beat": 2
     },
     {
       "word": "that",
-      "start": 20.305,
-      "end": 20.625,
+      "start": 16.3,
+      "end": 16.48,
       "beat": 2
     },
     {
       "word": "can",
-      "start": 20.625,
-      "end": 20.785,
+      "start": 16.48,
+      "end": 16.6,
       "beat": 2
     },
     {
       "word": "drift",
-      "start": 20.785,
-      "end": 21.025,
+      "start": 16.6,
+      "end": 16.82,
       "beat": 2
     },
     {
       "word": "up",
-      "start": 21.025,
-      "end": 21.285,
+      "start": 16.82,
+      "end": 17.02,
       "beat": 2
     },
     {
       "word": "to",
-      "start": 21.285,
-      "end": 21.465,
+      "start": 17.02,
+      "end": 17.18,
       "beat": 2
     },
     {
       "word": "eight",
-      "start": 21.465,
-      "end": 21.705,
+      "start": 17.18,
+      "end": 17.36,
       "beat": 2
     },
     {
       "word": "meters",
-      "start": 21.705,
-      "end": 22.065,
+      "start": 17.36,
+      "end": 17.62,
       "beat": 2
     },
     {
       "word": "across",
-      "start": 22.065,
-      "end": 22.385,
+      "start": 17.62,
+      "end": 17.96,
       "beat": 2
     },
     {
       "word": "the",
-      "start": 22.385,
-      "end": 22.705,
+      "start": 17.96,
+      "end": 18.22,
       "beat": 2
     },
     {
       "word": "room.",
-      "start": 22.705,
-      "end": 22.985,
+      "start": 18.22,
+      "end": 18.42,
       "beat": 2
     },
     {
       "word": "Then",
-      "start": 23.441,
-      "end": 23.881,
+      "start": 18.787,
+      "end": 18.797,
       "beat": 3
     },
     {
       "word": "they",
-      "start": 23.881,
-      "end": 24.101,
+      "start": 18.787,
+      "end": 18.907,
       "beat": 3
     },
     {
       "word": "slowly",
-      "start": 24.101,
-      "end": 24.521,
+      "start": 18.907,
+      "end": 19.287,
       "beat": 3
     },
     {
       "word": "settle",
-      "start": 24.521,
-      "end": 24.941,
+      "start": 19.287,
+      "end": 19.707,
       "beat": 3
     },
     {
       "word": "on",
-      "start": 24.941,
-      "end": 25.201,
+      "start": 19.707,
+      "end": 19.907,
       "beat": 3
     },
     {
       "word": "everything",
-      "start": 25.201,
-      "end": 25.601,
+      "start": 19.907,
+      "end": 20.247,
       "beat": 3
     },
     {
       "word": "nearby,",
-      "start": 25.601,
-      "end": 26.241,
+      "start": 20.247,
+      "end": 20.787,
       "beat": 3
     },
     {
       "word": "like",
-      "start": 26.701,
-      "end": 26.901,
+      "start": 21.007,
+      "end": 21.107,
       "beat": 3
     },
     {
       "word": "the",
-      "start": 26.901,
-      "end": 27.061,
+      "start": 21.107,
+      "end": 21.247,
       "beat": 3
     },
     {
       "word": "TV",
-      "start": 27.061,
-      "end": 27.421,
+      "start": 21.247,
+      "end": 21.547,
       "beat": 3
     },
     {
       "word": "remote.",
-      "start": 27.421,
-      "end": 27.841,
+      "start": 21.547,
+      "end": 21.907,
       "beat": 3
     },
     {
       "word": "And",
-      "start": 28.448,
-      "end": 28.668,
+      "start": 22.184,
+      "end": 22.344,
       "beat": 4
     },
     {
       "word": "if",
-      "start": 28.668,
-      "end": 28.828,
+      "start": 22.344,
+      "end": 22.444,
       "beat": 4
     },
     {
       "word": "you're",
-      "start": 28.828,
-      "end": 29.008,
+      "start": 22.444,
+      "end": 22.584,
       "beat": 4
     },
     {
       "word": "sick,",
-      "start": 29.008,
-      "end": 29.368,
+      "start": 22.584,
+      "end": 22.824,
       "beat": 4
     },
     {
       "word": "some",
-      "start": 29.708,
-      "end": 29.868,
+      "start": 23.104,
+      "end": 23.264,
       "beat": 4
     },
     {
       "word": "of",
-      "start": 29.868,
-      "end": 30.008,
+      "start": 23.264,
+      "end": 23.424,
       "beat": 4
     },
     {
       "word": "those",
-      "start": 30.008,
-      "end": 30.228,
+      "start": 23.424,
+      "end": 23.604,
       "beat": 4
     },
     {
       "word": "droplets",
-      "start": 30.228,
-      "end": 30.708,
+      "start": 23.604,
+      "end": 23.984,
       "beat": 4
     },
     {
       "word": "carry",
-      "start": 30.708,
-      "end": 31.208,
+      "start": 23.984,
+      "end": 24.364,
       "beat": 4
     },
     {
       "word": "viruses",
-      "start": 31.208,
-      "end": 31.848,
+      "start": 24.364,
+      "end": 24.884,
       "beat": 4
     },
     {
       "word": "that",
-      "start": 31.848,
-      "end": 32.168,
+      "start": 24.884,
+      "end": 25.144,
       "beat": 4
     },
     {
       "word": "can",
-      "start": 32.168,
-      "end": 32.368,
+      "start": 25.144,
+      "end": 25.304,
       "beat": 4
     },
     {
       "word": "survive",
-      "start": 32.368,
-      "end": 32.708,
+      "start": 25.304,
+      "end": 25.624,
       "beat": 4
     },
     {
       "word": "on",
-      "start": 32.708,
-      "end": 33.108,
+      "start": 25.624,
+      "end": 25.884,
       "beat": 4
     },
     {
       "word": "hard",
-      "start": 33.108,
-      "end": 33.408,
+      "start": 25.884,
+      "end": 26.144,
       "beat": 4
     },
     {
       "word": "plastic",
-      "start": 33.408,
-      "end": 33.988,
+      "start": 26.144,
+      "end": 26.564,
       "beat": 4
     },
     {
       "word": "for",
-      "start": 33.988,
-      "end": 34.288,
+      "start": 26.564,
+      "end": 26.784,
       "beat": 4
     },
     {
       "word": "a",
-      "start": 34.288,
-      "end": 34.448,
+      "start": 26.784,
+      "end": 26.904,
       "beat": 4
     },
     {
       "word": "day",
-      "start": 34.448,
-      "end": 34.668,
+      "start": 26.904,
+      "end": 27.064,
       "beat": 4
     },
     {
       "word": "or",
-      "start": 34.668,
-      "end": 34.868,
+      "start": 27.064,
+      "end": 27.204,
       "beat": 4
     },
     {
       "word": "two.",
-      "start": 34.868,
-      "end": 35.148,
+      "start": 27.204,
+      "end": 27.404,
       "beat": 4
     },
     {
       "word": "So",
-      "start": 35.413,
-      "end": 35.973,
+      "start": 27.609,
+      "end": 27.789,
       "beat": 5
     },
     {
       "word": "when",
-      "start": 35.973,
-      "end": 36.173,
+      "start": 27.789,
+      "end": 27.949,
       "beat": 5
     },
     {
       "word": "someone",
-      "start": 36.173,
-      "end": 36.553,
+      "start": 27.949,
+      "end": 28.269,
       "beat": 5
     },
     {
       "word": "grabs",
-      "start": 36.553,
-      "end": 36.953,
+      "start": 28.269,
+      "end": 28.609,
       "beat": 5
     },
     {
       "word": "that",
-      "start": 36.953,
-      "end": 37.413,
+      "start": 28.609,
+      "end": 28.909,
       "beat": 5
     },
     {
       "word": "remote",
-      "start": 37.413,
-      "end": 37.873,
+      "start": 28.909,
+      "end": 29.249,
       "beat": 5
     },
     {
       "word": "and",
-      "start": 37.873,
-      "end": 38.213,
+      "start": 29.249,
+      "end": 29.549,
       "beat": 5
     },
     {
       "word": "then",
-      "start": 38.213,
-      "end": 38.353,
+      "start": 29.549,
+      "end": 29.669,
       "beat": 5
     },
     {
       "word": "rubs",
-      "start": 38.353,
-      "end": 38.653,
+      "start": 29.669,
+      "end": 29.949,
       "beat": 5
     },
     {
       "word": "their",
-      "start": 38.653,
-      "end": 38.913,
+      "start": 29.949,
+      "end": 30.169,
       "beat": 5
     },
     {
       "word": "eyes,",
-      "start": 38.913,
-      "end": 39.193,
+      "start": 30.169,
+      "end": 30.369,
       "beat": 5
     },
     {
       "word": "the",
-      "start": 39.393,
-      "end": 39.473,
+      "start": 30.649,
+      "end": 30.749,
       "beat": 5
     },
     {
       "word": "germs",
-      "start": 39.473,
-      "end": 39.753,
+      "start": 30.749,
+      "end": 31.029,
       "beat": 5
     },
     {
       "word": "get",
-      "start": 39.753,
-      "end": 40.053,
+      "start": 31.029,
+      "end": 31.269,
       "beat": 5
     },
     {
       "word": "a",
-      "start": 40.053,
-      "end": 40.153,
+      "start": 31.269,
+      "end": 31.369,
       "beat": 5
     },
     {
       "word": "free",
-      "start": 40.153,
-      "end": 40.413,
+      "start": 31.369,
+      "end": 31.649,
       "beat": 5
     },
     {
       "word": "ride",
-      "start": 40.413,
-      "end": 40.773,
+      "start": 31.649,
+      "end": 31.989,
       "beat": 5
     },
     {
       "word": "right",
-      "start": 40.773,
-      "end": 41.033,
+      "start": 31.989,
+      "end": 32.189,
       "beat": 5
     },
     {
       "word": "in.",
-      "start": 41.033,
-      "end": 41.333,
+      "start": 32.189,
+      "end": 32.389,
       "beat": 5
     },
     {
       "word": "That's",
-      "start": 41.854,
-      "end": 42.374,
+      "start": 32.591,
+      "end": 32.871,
       "beat": 6
     },
     {
       "word": "why",
-      "start": 42.374,
-      "end": 42.574,
+      "start": 32.871,
+      "end": 33.011,
       "beat": 6
     },
     {
       "word": "you",
-      "start": 42.574,
-      "end": 42.774,
+      "start": 33.011,
+      "end": 33.171,
       "beat": 6
     },
     {
       "word": "should",
-      "start": 42.774,
-      "end": 42.934,
+      "start": 33.171,
+      "end": 33.331,
       "beat": 6
     },
     {
       "word": "always",
-      "start": 42.934,
-      "end": 43.294,
+      "start": 33.331,
+      "end": 33.671,
       "beat": 6
     },
     {
       "word": "sneeze",
-      "start": 43.294,
-      "end": 43.694,
+      "start": 33.671,
+      "end": 33.991,
       "beat": 6
     },
     {
       "word": "into",
-      "start": 43.694,
-      "end": 44.074,
+      "start": 33.991,
+      "end": 34.271,
       "beat": 6
     },
     {
       "word": "your",
-      "start": 44.074,
-      "end": 44.274,
+      "start": 34.271,
+      "end": 34.431,
       "beat": 6
     },
     {
       "word": "elbow",
-      "start": 44.274,
-      "end": 44.634,
+      "start": 34.431,
+      "end": 34.691,
       "beat": 6
     },
     {
       "word": "instead.",
-      "start": 44.634,
-      "end": 45.154,
+      "start": 34.691,
+      "end": 35.091,
       "beat": 6
     }
   ],

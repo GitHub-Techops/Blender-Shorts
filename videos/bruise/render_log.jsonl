@@ -1,0 +1,12 @@
+{"shot": 1, "mode": "final", "profile": "standard", "frames": 59, "build_s": 13.1, "render_s": 100.7, "samples": 24, "pct": 100, "blur_frames": 59, "s_per_frame": 1.71}
+{"shot": 2, "mode": "final", "profile": "standard", "frames": 41, "build_s": 2.9, "render_s": 45.2, "samples": 24, "pct": 100, "blur_frames": 0, "s_per_frame": 1.1}
+{"shot": 3, "mode": "final", "profile": "standard", "frames": 65, "build_s": 2.8, "render_s": 68.9, "samples": 24, "pct": 100, "blur_frames": 0, "s_per_frame": 1.06}
+{"shot": 4, "mode": "final", "profile": "standard", "frames": 114, "build_s": 0.4, "render_s": 165.0, "samples": 24, "pct": 100, "blur_frames": 63, "s_per_frame": 1.45}
+{"shot": 5, "mode": "final", "profile": "standard", "frames": 110, "build_s": 1.2, "render_s": 160.0, "samples": 24, "pct": 100, "blur_frames": 84, "s_per_frame": 1.45}
+{"shot": 6, "mode": "final", "profile": "standard", "frames": 53, "build_s": 0.5, "render_s": 78.6, "samples": 24, "pct": 100, "blur_frames": 0, "s_per_frame": 1.48}
+{"shot": 7, "mode": "final", "profile": "standard", "frames": 129, "build_s": 1.4, "render_s": 121.2, "samples": 24, "pct": 100, "blur_frames": 0, "s_per_frame": 0.94}
+{"shot": 8, "mode": "final", "profile": "standard", "frames": 107, "build_s": 0.3, "render_s": 39.7, "samples": 24, "pct": 100, "blur_frames": 91, "s_per_frame": 0.37}
+{"shot": 9, "mode": "final", "profile": "standard", "frames": 101, "build_s": 0.4, "render_s": 67.5, "samples": 24, "pct": 100, "blur_frames": 0, "s_per_frame": 0.67}
+{"shot": 10, "mode": "final", "profile": "standard", "frames": 125, "build_s": 1.3, "render_s": 117.9, "samples": 24, "pct": 100, "blur_frames": 0, "s_per_frame": 0.94}
+{"shot": 11, "mode": "final", "profile": "standard", "frames": 61, "build_s": 6.1, "render_s": 71.9, "samples": 24, "pct": 100, "blur_frames": 61, "s_per_frame": 1.18}
+{"shot": 12, "mode": "final", "profile": "standard", "frames": 121, "build_s": 0.2, "render_s": 159.7, "samples": 24, "pct": 100, "blur_frames": 121, "s_per_frame": 1.32}

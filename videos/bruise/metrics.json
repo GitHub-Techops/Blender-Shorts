@@ -1,0 +1,42 @@
+{
+ "stages": [
+  {
+   "stage": "voice (batch of 1)",
+   "minutes": 1.22,
+   "at": "2026-12-10 15:01"
+  },
+  {
+   "stage": "voice (batch of 1)",
+   "minutes": 0.86,
+   "at": "2026-12-10 15:03"
+  },
+  {
+   "stage": "render",
+   "minutes": 20.48,
+   "at": "2026-12-10 15:35"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 1.22,
+   "at": "2026-12-10 15:36"
+  }
+ ],
+ "render": {
+  "final_minutes": 19.9,
+  "build_minutes": 0.5,
+  "frames": 1086,
+  "s_per_frame": 1.1,
+  "rerendered_shots": []
+ },
+ "assets": {
+  "used": [
+   "characters/man",
+   "hdri/noon_grass"
+  ],
+  "reused": [
+   "characters/man",
+   "hdri/noon_grass"
+  ],
+  "new": []
+ }
+}

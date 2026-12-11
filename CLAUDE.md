@@ -98,7 +98,12 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
      `upload.txt`, then QC (`tools/qc.py`, also `make.py qc <topic>`): size/fps/codec/audio, duration, -14 LUFS,
      true peak, silences, black frames, decode, missing frames, caption safe area, research.md, plus
      `contact_sheet.png` from the finished file and `metrics.json` (stage + render times, asset reuse).
-4. **Hand-off**: tell the user the file path and the `upload.txt` title + credits; the user uploads it themselves.
+4. **Thumbnail** (since 2026-12-11): a dedicated hero frame, NOT a video frame. Open `videos/<topic>/blend/world.blend`
+   (or the shot's .blend), add its own camera, lights and close-up effects, render 1080x1920 at high samples without
+   motion blur, then grade + 2-4 words of big Impact text (yellow/white, thick black outline) + one yellow ring on the
+   key detail, keeping the face clear. Template: `scripts/thumbs/sneeze_hero.py` + `sneeze_design.py`
+   -> `renders/thumbs/<topic>/thumbnail.jpg`; add its path to `upload.txt` (THUMBNAIL line).
+5. **Hand-off**: tell the user the file path and the `upload.txt` title + credits; the user uploads it themselves.
    (The `explainer-shorts-uploader` skill is only for when the user explicitly asks Claude to upload.)
 
 Keep: full-quality render settings in `config/render_profiles.json` (never trade quality for speed: user, 2026-12-09;
