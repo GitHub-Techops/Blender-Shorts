@@ -18,7 +18,7 @@ Source: youtube.com/@zackdfilms/shorts, Latest, 89 Shorts with 15M+ views in ~4 
 
 | Topic (their title) | Views | Age | Fit | Our angle / status |
 |---|---|---|---|---|
-| How To Get Water Out Of Your Ear | 52M | 1 mo | A | **script** `videos/ear_water/` (2026-12-11) |
+| How To Get Water Out Of Your Ear | 52M | 1 mo | A | **made** `videos/ear_water/` (2026-12-11) |
 | What If Humans Had Hummingbird Hearts | 34M | 1 mo | A | idea: x-ray heart racing, "(fiction)" |
 | What If Your Hair Had Nerves | 23M | 2 mo | A | idea: haircut hurts, "(fiction)", male model (hairy topic) |
 | Why You Get Carsick While Reading | 19M | 1 mo | A/B | idea: inner ear vs eyes; needs a car interior |
@@ -84,4 +84,4 @@ Source: @zackdfilms Shorts, Popular (2026-12-11).
 |---|---|
 | knuckles, wrinkles, brainfreeze, fever, bruise, sneeze | made |
 | yawn ("What Happens When You Yawn") | script (2026-12-11, waiting for approval) |
-| ear_water ("Why Water Gets Stuck In Your Ear") | script (2026-12-11, waiting for approval) |
+| ear_water ("Why Water Gets Stuck In Your Ear") | made (2026-12-11), ready to upload |

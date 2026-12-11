@@ -298,3 +298,19 @@ pose (elbows bent ~10-15 deg, fingers softly curled), proper hand shapes per act
 knuckle rub with a loose fist, elbow sneeze with the forearm across the face and the elbow down), small breathing/
 idle motion on the other arm. Check hands at full quality in the check renders before the final render.
 Consider CMU mocap clips (assets/ASSETS.md) for reaching/gestures where they fit.
+
+## Video 10: "Why Water Gets Stuck In Your Ear 💧" (ear_water), build notes 2026-12-11
+- Topic from docs/TOPIC_LIST.md (genre hit, 52M). Single-set living room, boy + seated dad, 15 shots, 45.2 s,
+  final render 44 min, QC all pass (-14.0 LUFS, -1.4 dBTP).
+- Hands (the user's main complaint about sneeze, repeated on the first ear check: "weird, like a handicapped person"):
+  new `scripts/lib/limb.py`. The IK pole_angle of 90 in the old code sent elbows backwards; limb.Arm now
+  calibrates it per arm (MPFB child L -75 / R -105, man R 60 / L 105). Each action gets an elbow pole
+  (hand to ear: out + forward + low), wrists are limited to +-35 deg and kept near straight, hands move on arcs with
+  overshoot and settle, the shoulder leads, and there are real hand shapes (pinch, cup, point, grip). A seated adult leans in when reaching.
+  Iterate with tests/hand_actions.py (boy alone) before the full check render.
+- The hand-pose search ran CPU-bound (1215 full depsgraph updates per call); `limb.bones_only` + coarse-to-fine fixed it.
+- Thumbnail: 1080x1920 Cycles renders came out posterized on this machine (any denoiser; 720x1280 and smaller
+  are clean). Render the hero at 720x1280 and upscale in the design script (scripts/thumbs/ear_water_*.py).
+- Notes for next video: ask the user how the hands look in the finished file; check sheets still show the canal
+  macros a little pale against the light-blue skin; shot 15 ends with the "both" anchor near the safe-area edge
+  (world warning); the dad's dryer arm reads okay but is still a straight reach.
