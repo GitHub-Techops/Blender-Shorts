@@ -31,6 +31,7 @@ text(300, 'STUCK?', 230, (255, 214, 0))
 text(1560, "DON'T SHAKE IT", 140, (255, 255, 255), stroke=11)
 im.save('renders/thumbs/ear_water/thumbnail.png', optimize=True)
 im.save('renders/thumbs/ear_water/thumbnail.jpg', quality=95)
+im.save('videos/ear_water/thumbnail.jpg', quality=95)          # next to the .mov, for upload
 small = im.resize((180, 320), Image.LANCZOS)
 canvas = Image.new('RGB', (220, 360), (15, 15, 15))
 canvas.paste(small, (20, 20))

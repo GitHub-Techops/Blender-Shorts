@@ -13,4 +13,4 @@ TAGS
 (none)
 
 THUMBNAIL
-D:\AI\Blender-Shorts\renders\thumbs\ear_water\thumbnail.jpg
+D:\AI\Blender-Shorts\videos\ear_water\thumbnail.jpg

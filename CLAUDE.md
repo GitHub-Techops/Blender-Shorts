@@ -102,7 +102,9 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
    (or the shot's .blend), add its own camera, lights and close-up effects, render 1080x1920 at high samples without
    motion blur, then grade + 2-4 words of big Impact text (yellow/white, thick black outline) + one yellow ring on the
    key detail, keeping the face clear. Template: `scripts/thumbs/sneeze_hero.py` + `sneeze_design.py`
-   -> `renders/thumbs/<topic>/thumbnail.jpg`; add its path to `upload.txt` (THUMBNAIL line).
+   -> `renders/thumbs/<topic>/thumbnail.jpg` AND a copy next to the video, `videos/<topic>/thumbnail.jpg` (user,
+   2026-12-11); upload.txt's THUMBNAIL line points at the video-folder copy. Render the hero at 720x1280 and upscale
+   in the design script (1080x1920 Cycles renders come out posterized here). Template: `scripts/thumbs/ear_water_*.py`.
 5. **Hand-off**: tell the user the file path and the `upload.txt` title + credits; the user uploads it themselves.
    (The `explainer-shorts-uploader` skill is only for when the user explicitly asks Claude to upload.)
 
