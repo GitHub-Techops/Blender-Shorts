@@ -4,15 +4,15 @@
   "description": "",
   "idea_id": "yawn",
   "cast": "man, child",
-  "status": "drafted 2026-12-11, rewritten in the FUNNY + informative style (user: 'create new video with this style'), waiting for script approval",
-  "improves_on": "ear_water (2026-12-11): first FUNNY video (jokes, gags, comic timing, running gag ending); keeps limb.py natural arms; brighter canal/x-ray contrast (ear_water macros were pale); keep the final framing inside the safe area.",
+  "status": "approved 2026-12-11 (user: 'go ahead'), funny + informative style",
+  "improves_on": "ear_water (2026-12-11): first FUNNY video (jokes, gags, comic timing, running gag ending); keeps limb.py natural arms; brighter canal/x-ray contrast (ear_water macros were pale); keep the final framing inside the safe area. Style: funny + informative: dry jokes in the calm narrator voice, visual gags, sfx on punchlines, jokes never change a fact. Recurring character: the boy from ear_water (same child model, purple tee): the channel's recurring kid.",
   "target_seconds": [
     45,
     50
   ],
   "voice_tempo": 1.0,
   "world": {
-    "set": "White living room (CC BY), warm evening light: the dad sprawled on the sofa, the boy (our recurring kid) on the floor with homework across the coffee table. One camera path."
+    "set": "White living room (CC BY), warm afternoon: the dad and the boy (our recurring kid) side by side on the sofa, the boy's homework on his lap. One camera path."
   },
   "claims": [
     "A yawn is a wide jaw opening with a deep breath in",
@@ -32,15 +32,53 @@
         {
           "text": "When you yawn, your jaw drops open so wide it looks like you're trying to swallow the whole room,",
           "visual_prompt": "Close on the dad on the sofa, eyelids heavy. His jaw opens wider... and wider. Quick comic zoom into the mouth (fake 'swallowing the room': the lamp and plant lean toward his mouth for a beat, a sfx 'whoosh').",
-          "sfx_idea": [
-            "whoosh"
+          "world_cam": {
+            "target": "man_face",
+            "move": "push",
+            "size": 0.22,
+            "end_size": 0.5,
+            "dir": [
+              1,
+              0.5,
+              0.12
+            ],
+            "in": "cut"
+          },
+          "sfx": [
+            {
+              "sfx": "whoosh",
+              "word": "swallow",
+              "gain_db": -6
+            }
+          ],
+          "caption_highlight": [
+            "yawn"
           ]
         },
         {
           "text": "and you suck in one huge, slow breath of air.",
           "visual_prompt": "Full yawn: head tips back, a loose cupped hand comes up in an arc in front of the mouth. A long comic inhale sound.",
-          "sfx_idea": [
-            "suck"
+          "world_cam": {
+            "target": "man_face",
+            "move": "push",
+            "size": 0.5,
+            "end_size": 0.66,
+            "dir": [
+              1,
+              0.4,
+              0.08
+            ],
+            "in": "continue"
+          },
+          "sfx": [
+            {
+              "sfx": "suck",
+              "word": "suck",
+              "gain_db": -3
+            }
+          ],
+          "caption_highlight": [
+            "breath"
           ]
         }
       ]
@@ -53,23 +91,95 @@
         {
           "text": "For years, people blamed it on low oxygen.",
           "visual_prompt": "Light-blue x-ray: little blue O2 molecules stand in a police line-up in front of the lungs, one of them sweating.",
-          "sfx_idea": [
-            "tick"
-          ]
+          "world_cam": {
+            "target": "lineup",
+            "move": "push",
+            "size": 0.55,
+            "end_size": 0.62,
+            "dir": [
+              1,
+              0.22,
+              0.08
+            ],
+            "in": "whip",
+            "lens": 35
+          },
+          "sfx": [
+            {
+              "sfx": "tick",
+              "word": "blamed",
+              "gain_db": -6
+            },
+            {
+              "sfx": "sting",
+              "word": "oxygen",
+              "gain_db": -10
+            }
+          ],
+          "caption_highlight": [
+            "oxygen"
+          ],
+          "simplified": true
         },
         {
           "text": "So scientists gave volunteers pure oxygen to breathe. They yawned just as much.",
           "visual_prompt": "The dad holds a clear oxygen mask to his face, molecules pour in... he yawns anyway, inside the mask. Freeze-frame + record scratch.",
-          "sfx_idea": [
-            "rip"
+          "world_cam": {
+            "target": "man_face",
+            "move": "push",
+            "size": 0.36,
+            "end_size": 0.46,
+            "dir": [
+              1,
+              0.3,
+              0.05
+            ],
+            "in": "whip"
+          },
+          "sfx": [
+            {
+              "sfx": "hiss",
+              "word": "breathe",
+              "gain_db": -12
+            },
+            {
+              "sfx": "scratch",
+              "word": "much",
+              "gain_db": -4
+            }
+          ],
+          "caption_highlight": [
+            "pure",
+            "oxygen"
           ]
         },
         {
           "text": "Oxygen was innocent.",
           "visual_prompt": "Back to the line-up: a big green 'NOT GUILTY' stamp on the O2 molecule (sfx stamp).",
-          "sfx_idea": [
-            "thump"
-          ]
+          "world_cam": {
+            "target": "lineup",
+            "move": "push",
+            "size": 0.6,
+            "end_size": 0.66,
+            "dir": [
+              1,
+              0.22,
+              0.08
+            ],
+            "in": "glide",
+            "in_frames": 12
+          },
+          "sfx": [
+            {
+              "sfx": "stamp",
+              "word": "innocent",
+              "gain_db": -2
+            }
+          ],
+          "caption_highlight": [
+            "innocent"
+          ],
+          "simplified": true
         }
       ]
     },
@@ -81,23 +191,91 @@
         {
           "text": "One leading idea: a yawn cools your brain.",
           "visual_prompt": "Push into the x-ray head: the brain glows warm orange-red with a tiny wobbling heat haze.",
-          "sfx_idea": [
-            "shimmer"
-          ]
+          "world_cam": {
+            "target": "man_head",
+            "move": "push",
+            "size": 0.42,
+            "end_size": 0.5,
+            "dir": [
+              1,
+              0.45,
+              0.1
+            ],
+            "in": "whip",
+            "lens": 35
+          },
+          "sfx": [
+            {
+              "sfx": "shimmer",
+              "word": "cools",
+              "gain_db": -6
+            }
+          ],
+          "caption_highlight": [
+            "cools"
+          ],
+          "simplified": true
         },
         {
           "text": "The big breath pulls cool air in, and the jaw stretch pumps fresh blood through your skull, carrying heat away.",
           "visual_prompt": "Cool blue air streams in through the mouth (yellow arrows); the jaw muscle glows magenta; red blood pulses up the neck and back out; the brain glow fades from red to calm blue.",
-          "sfx_idea": [
-            "hiss"
-          ]
+          "world_cam": {
+            "target": "man_head",
+            "move": "push",
+            "size": 0.5,
+            "end_size": 0.56,
+            "dir": [
+              1,
+              0.45,
+              0.1
+            ],
+            "in": "continue"
+          },
+          "sfx": [
+            {
+              "sfx": "hiss",
+              "word": "cool",
+              "gain_db": -8
+            },
+            {
+              "sfx": "thump",
+              "word": "pumps",
+              "gain_db": -8
+            }
+          ],
+          "caption_highlight": [
+            "cool",
+            "blood"
+          ],
+          "simplified": true
         },
         {
           "text": "Basically, your head opens a window.",
           "visual_prompt": "Gag: a little cartoon window pops open in the side of the glass skull, a curtain flutters out, a soft breeze sfx.",
-          "sfx_idea": [
-            "bloop"
-          ]
+          "world_cam": {
+            "target": "window",
+            "move": "push",
+            "size": 0.45,
+            "end_size": 0.55,
+            "dir": [
+              0.8,
+              0.75,
+              0.1
+            ],
+            "in": "glide",
+            "in_frames": 10
+          },
+          "sfx": [
+            {
+              "sfx": "boing",
+              "word": "window",
+              "gain_db": -4
+            }
+          ],
+          "caption_highlight": [
+            "window"
+          ],
+          "simplified": true
         }
       ]
     },
@@ -109,23 +287,94 @@
         {
           "text": "Meanwhile, your heart speeds up,",
           "visual_prompt": "X-ray chest: the heart glows red and beats faster (pulse rings), a tiny speedometer needle jumps.",
-          "sfx_idea": [
-            "thump"
-          ]
+          "world_cam": {
+            "target": "man_chest",
+            "move": "push",
+            "size": 0.45,
+            "end_size": 0.55,
+            "dir": [
+              1,
+              0.3,
+              0.1
+            ],
+            "in": "whip"
+          },
+          "sfx": [
+            {
+              "sfx": "thump",
+              "word": "heart",
+              "gain_db": -4
+            },
+            {
+              "sfx": "thump",
+              "word": "speeds",
+              "gain_db": -6
+            }
+          ],
+          "caption_highlight": [
+            "heart"
+          ],
+          "simplified": true
         },
         {
           "text": "tiny tubes in your ears pop open to even out the pressure,",
           "visual_prompt": "Side of the head: the thin tube from the middle ear to the throat glows blue and opens with a cartoon 'pop' ring.",
-          "sfx_idea": [
-            "bloop"
-          ]
+          "world_cam": {
+            "target": "man_ear",
+            "move": "push",
+            "size": 0.42,
+            "end_size": 0.5,
+            "dir": [
+              0.45,
+              1,
+              0.08
+            ],
+            "in": "glide",
+            "in_frames": 14
+          },
+          "sfx": [
+            {
+              "sfx": "pop",
+              "word": "pop",
+              "gain_db": 0
+            }
+          ],
+          "caption_highlight": [
+            "pop"
+          ],
+          "simplified": true
         },
         {
           "text": "and your arms often shoot up into a big stretch, waking up stiff, sleepy muscles, like your body is rebooting.",
           "visual_prompt": "Pull out: the HERO STRETCH (limb.py arcs, shoulders lead, wrists trail). On 'rebooting' a quick on-screen loading bar fills over him and a 'ding'.",
-          "sfx_idea": [
-            "shimmer",
-            "tick"
+          "world_cam": {
+            "target": "man_upper",
+            "move": "pull",
+            "size": 0.55,
+            "end_size": 0.4,
+            "dir": [
+              1,
+              0.25,
+              0.12
+            ],
+            "in": "whip",
+            "lens": 35
+          },
+          "sfx": [
+            {
+              "sfx": "whoosh",
+              "word": "shoot",
+              "gain_db": -6
+            },
+            {
+              "sfx": "ding",
+              "word": "rebooting",
+              "gain_db": -4
+            }
+          ],
+          "caption_highlight": [
+            "stretch",
+            "rebooting"
           ]
         }
       ]
@@ -138,22 +387,89 @@
         {
           "text": "But here's the weird part: yawns are contagious.",
           "visual_prompt": "Camera travels across the coffee table to the boy (our recurring kid), who looks up from his homework and stares at the dad.",
-          "sfx_idea": [
-            "whoosh"
+          "world_cam": {
+            "target": "man_face",
+            "to": "boy_face",
+            "move": "travel",
+            "size": 0.42,
+            "end_size": 0.42,
+            "dir": [
+              1,
+              -0.15,
+              0.08
+            ],
+            "in": "glide",
+            "in_frames": 14
+          },
+          "sfx": [
+            {
+              "sfx": "whoosh",
+              "word": "weird",
+              "gain_db": -8
+            }
+          ],
+          "caption_highlight": [
+            "contagious"
           ]
         },
         {
           "text": "About half of adults catch one just by watching someone else yawn.",
           "visual_prompt": "X-ray head of the boy: a glowing signal zips from his eyes into the brain, which lights up magenta. The boy fights it: lips pressed, nostrils flared.",
-          "sfx_idea": [
-            "zap"
-          ]
+          "world_cam": {
+            "target": "boy_head",
+            "move": "push",
+            "size": 0.62,
+            "end_size": 0.75,
+            "dir": [
+              1,
+              0.55,
+              0.1
+            ],
+            "in": "whip",
+            "lens": 35
+          },
+          "sfx": [
+            {
+              "sfx": "zap",
+              "word": "watching",
+              "gain_db": -8
+            }
+          ],
+          "caption_highlight": [
+            "half"
+          ],
+          "simplified": true
         },
         {
           "text": "Even reading about yawning can do it.",
           "visual_prompt": "He looks down at his homework: the page just says 'YAWN YAWN YAWN'. He loses: huge yawn, loose fist to his mouth.",
-          "sfx_idea": [
-            "sting"
+          "world_cam": {
+            "target": "homework",
+            "move": "push",
+            "size": 0.4,
+            "end_size": 0.5,
+            "dir": [
+              1,
+              -0.25,
+              0.35
+            ],
+            "in": "glide",
+            "in_frames": 10
+          },
+          "sfx": [
+            {
+              "sfx": "rustle",
+              "word": "reading",
+              "gain_db": -6
+            },
+            {
+              "sfx": "boing",
+              "word": "do",
+              "gain_db": -6
+            }
+          ],
+          "caption_highlight": [
+            "reading"
           ]
         }
       ]
@@ -166,13 +482,31 @@
         {
           "text": "And if you yawned just now, congratulations, you're officially part of the experiment.",
           "visual_prompt": "Pull out to the whole room: the dad sees the boy yawn and yawns again, the boy yawns back: an endless yawn ping-pong. Hold; a tiny 'loop' arrow icon appears between them (running gag ending).",
-          "sfx_idea": [
-            "bloop"
+          "world_cam": {
+            "target": "both",
+            "move": "pull",
+            "size": 0.6,
+            "end_size": 0.5,
+            "dir": [
+              1,
+              -0.1,
+              0.15
+            ],
+            "in": "whip",
+            "lens": 35
+          },
+          "sfx": [
+            {
+              "sfx": "bloop",
+              "word": "experiment",
+              "gain_db": -4
+            }
+          ],
+          "caption_highlight": [
+            "experiment"
           ]
         }
       ]
     }
-  ],
-  "style": "funny + informative: dry jokes in the calm narrator voice, visual gags, sfx on punchlines, jokes never change a fact",
-  "recurring_character": "the boy from ear_water (same child model, purple tee): the channel's recurring kid"
+  ]
 }

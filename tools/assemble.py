@@ -79,6 +79,13 @@ SFX = {
     "hiss": ("anoisesrc=d=1.0:c=pink:a=0.6", "highpass=f=1800,afade=t=in:d=0.3,afade=t=out:st=0.5:d=0.5,volume=0.7", 1.0),
     "rustle": ("anoisesrc=d=0.4:c=white:a=0.6", "bandpass=f=4000:w=5000,tremolo=f=22:d=0.7,afade=t=in:d=0.04,"
                "afade=t=out:st=0.2:d=0.2,volume=0.7", 0.4),
+    # video 11 (yawn, the funny style): comic cues
+    "scratch": ("anoisesrc=d=0.45:c=white:a=0.9", "bandpass=f=1100:w=1400,vibrato=f=7:d=1.0,tremolo=f=26:d=0.85,"
+                "afade=t=in:d=0.01,afade=t=out:st=0.25:d=0.2,volume=1.1", 0.45),
+    "ding": ("sine=f=1975:d=0.9", "afade=t=in:d=0.003,afade=t=out:st=0.01:d=0.89,volume=0.35", 0.9),
+    "boing": ("sine=f=200:d=0.55", "vibrato=f=11:d=1.0,afade=t=in:d=0.005,afade=t=out:st=0.05:d=0.5,"
+              "asetrate=48000*1.6,aresample=48000,volume=0.6", 0.55),
+    "stamp": ("anoisesrc=d=0.16:c=brown:a=1", "lowpass=f=700,afade=t=in:d=0.002,afade=t=out:st=0.01:d=0.15,volume=2.2", 0.16),
 }
 
 
