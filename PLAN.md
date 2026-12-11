@@ -281,3 +281,20 @@ Notes for the next video:
   raise arms less; the remote's yellow outline renders as a full fill (fine as a highlight, but not a rim).
 - The living room grades grey-green and flat next to the genre's bright sets: brighter key, warmer white.
 - Speed: hide what the camera cannot see per shot; ask the user about blur-only-on-whips and 16 samples.
+
+## Sneeze re-render (2026-12-11): soft narrator voice, 720p render, lossless audio
+- Re-voiced with the designed "soft intimate" voice (voice.py defaults, approved by the user), re-cut to it:
+  35.5 s (the voice runs ~3.6 words/s; next scripts ~165 words for 45-50 s). Rendered at 720x1280 (user's choice),
+  upscaled in assembly: 2.0 s/frame, 29 min. Final is .mov with 24-bit PCM audio. User: "this was great".
+Notes for the next video (user, 2026-12-11): HAND AND ARM MOVEMENT MUST LOOK NATURAL. What was wrong here:
+- Arms move only by IK targets on straight eased paths: the hand travels in a straight line, the elbow swings
+  out stiffly (elbow sneeze reads as a "dab", the grab is a rigid straight-arm reach).
+- Hands are flat with splayed fingers (eye rub = flat palm on the face); fingers barely curl when holding the remote.
+- No wrist rotation, no anticipation, no overlap/settle: a move starts and stops dead; the free arm hangs frozen.
+- Idle arms hang almost straight beside the body.
+Fix for the next video: arcs (path through a mid key, not a straight line), shoulder/elbow/wrist keyed with
+offsets (shoulder leads, wrist trails 2-4 frames), ease in/out with a small overshoot and settle, a relaxed rest
+pose (elbows bent ~10-15 deg, fingers softly curled), proper hand shapes per action (grip around the object,
+knuckle rub with a loose fist, elbow sneeze with the forearm across the face and the elbow down), small breathing/
+idle motion on the other arm. Check hands at full quality in the check renders before the final render.
+Consider CMU mocap clips (assets/ASSETS.md) for reaching/gestures where they fit.
