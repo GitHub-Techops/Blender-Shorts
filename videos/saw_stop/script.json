@@ -1,0 +1,41 @@
+{
+  "youtube_title": "The Saw That Refuses To Cut Fingers 🪚",
+  "upload_title": "The Saw That Refuses To Cut Fingers 🪚",
+  "description": "",
+  "idea_id": "saw_stop",
+  "zack_row": 10,
+  "cast": "man, child",
+  "status": "draft 2026-12-11, waiting for approval; funny + informative style",
+  "improves_on": "yawn (2026-12-11): fewer and shorter x-ray/cutaway moments (yawn spent ~60 % as a pale ghost body); push close on faces for reaction beats; a new, brighter set (garage workshop in daylight, not the living room again); a mechanism topic (no body topic twice in a row); glows kept small; one clear object (the saw) the camera can orbit only for the brake mechanism.",
+  "target_seconds": [45, 50],
+  "voice_tempo": 1.0,
+  "world": {
+    "set": "Bright garage workshop in daylight: a table saw in the middle, pegboard with tools, a workbench. The dad in safety glasses at the saw; the recurring kid (purple tee, safety goggles far too big) watches from a stool, holding a pack of hot dogs. One camera path."
+  },
+  "claims": [
+    "Some table saws (SawStop) put a small electrical signal on the blade",
+    "Dry wood barely conducts, so the signal stays steady; skin conducts and changes (drops) the signal",
+    "On contact, a current pulse melts a fusible wire that holds back a spring, which pushes an aluminum brake into the blade",
+    "The blade stops in under 5 milliseconds; its angular momentum drives it down below the table",
+    "Demos use hot dogs because they conduct like a finger; the hot dog gets a small nick",
+    "The brake cartridge is single-use; the blade often has to be replaced",
+    "US table saw blade injuries cause roughly 4,000+ amputations a year"
+  ],
+  "beats": [
+    {"index": 0, "label": "hook",
+     "narration": "If your finger touches this spinning saw blade, it stops faster than you can blink, and you walk away with a tiny nick.",
+     "visual_plan": "Close moving shot: the dad's finger slides toward the whirring blade, the kid covers his eyes; CLUNK, the blade vanishes under the table. Dad looks at a tiny scratch, the kid peeks through his fingers."},
+    {"index": 1, "label": "signal",
+     "narration": "The trick: the blade carries a tiny electrical signal, too small to feel. Wood barely conducts, so the signal stays steady. But your body is basically a bag of salty water, and it soaks some of that signal up.",
+     "visual_plan": "Short light-blue cutaway: blue sparkle signal riding the blade teeth, a heartbeat-style meter above the saw stays flat and calm on the plank; the dad's hand turns into a sloshing 'water balloon' x-ray (small, quick), the meter line dips red."},
+    {"index": 2, "label": "brake",
+     "narration": "The moment the signal drops, the saw panics. A jolt of current melts a thin wire holding back a strong spring, which slams an aluminum brake into the teeth. The blade stops in under five milliseconds, and its own spin yanks it under the table.",
+     "visual_plan": "Saw goes see-through (x-ray on the object, not a person): the saw's tiny 'panic' face/alarm gag, magenta glow on the wire snapping, yellow arrow on the spring, slow-motion brake block biting the teeth, a stopwatch reading 0.005 s, the blade dropping. The only orbit shot of the video."},
+    {"index": 3, "label": "hot dog",
+     "narration": "That's why they test it with hot dogs: they conduct like a finger, and nobody volunteers twice. The hot dog gets a scratch. The saw needs a new brake, and often a new blade. Still cheaper than a finger.",
+     "visual_plan": "Dad pushes a hot dog into the blade, CLUNK. Close-up of the hot dog with one tiny scratch, held up like a trophy. Dad swaps the bent brake cartridge with a sigh; a price tag pops up next to a finger icon with 'priceless'."},
+    {"index": 4, "label": "payoff",
+     "narration": "Regular table saws cause around four thousand amputations a year in the US. So the hot dog takes the hit... and the kid eats the hot dog.",
+     "visual_plan": "Pull-out over the workshop, a counter of fingers ticking; then the kid quietly takes the tested hot dog and bites it, the dad stares. Hold, end."}
+  ]
+}

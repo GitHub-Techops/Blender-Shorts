@@ -23,7 +23,7 @@ Kinds: odd fact 1647, animal 677, how-it-works 484, body 402, what-if 189, hack 
 | 7 | Blown Veins 😟 (explained) | body | 139M | 2 years | [J9t9XfHG1lc](https://youtube.com/shorts/J9t9XfHG1lc) | todo |
 | 8 | Tootsie Rolls Used In War? 🤨 | history | 125M | 1 year | [dOn3rgeW1Jg](https://youtube.com/shorts/dOn3rgeW1Jg) | todo |
 | 9 | Bone Grafting Explained 🤔 | body | 123M | 2 years | [9xbEWoPQ2zE](https://youtube.com/shorts/9xbEWoPQ2zE) | todo |
-| 10 | Saws That Stop For Fingers 😱 (How?) | odd fact | 120M | 2 years | [gSMWeA5PchM](https://youtube.com/shorts/gSMWeA5PchM) | todo |
+| 10 | Saws That Stop For Fingers 😱 (How?) | odd fact | 120M | 2 years | [gSMWeA5PchM](https://youtube.com/shorts/gSMWeA5PchM) | script (saw_stop) |
 | 11 | The Indestructible Sword Paradox 🤯 | what-if | 114M | 1 year | [-EwfDoNcfMc](https://youtube.com/shorts/-EwfDoNcfMc) | todo |
 | 12 | What Is The Purpose Of Your Uvula? 🤔 | body | 114M | 3 years | [KurmiI6lW68](https://youtube.com/shorts/KurmiI6lW68) | todo |
 | 13 | How This Expensive Wood Is Made 🤔 | odd fact | 112M | 1 year | [l1zhga0fi6g](https://youtube.com/shorts/l1zhga0fi6g) | todo |
