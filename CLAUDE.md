@@ -29,6 +29,8 @@ copying, never by importing.
   voice (`voice/design/untouched/3_soft_intimate.wav`, used untouched) + its transcript `voice/reference.txt`
   (continuation cloning). Takes stay as the model speaks them: no tempo change, no de-ess/compression; only the
   crisp treble of `voice/treble_target.wav` (the user's recording) is restored by one EQ (`tools/voice_match.py`).
+  The user approved exactly this sound (2026-12-11, `voiceover_soft_voice_EQ_only.wav` = the voice.py defaults);
+  `tools/voice_crisp.py` (heavier treble/sibilant matching) is NOT used unless asked.
   It speaks ~3.6 words/s: a 45-50 s video needs ~160-175 words. Old voice: `voice/reference_old.wav`.
 - FFmpeg 8.1 on PATH. Python 3.11.
 
