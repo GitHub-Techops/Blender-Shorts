@@ -10,7 +10,7 @@ We make a video on each, one by one, in our own way: own script, characters and 
 - Status: `todo` / `script` / `made (<topic>)` / `skip (reason)`. Never delete rows; add new Shorts at the end with the date.
 - Made before this list (ours, not matched to a row): knuckles, wrinkles, brainfreeze, fever, bruise, sneeze, yawn, ear_water.
 
-Kinds: odd fact 1647, animal 677, how-it-works 484, body 402, what-if 189, hack 183, survival 170, true story 147, history 85. Status: todo 3979, made 3, skip 2.
+Kinds: odd fact 1647, animal 677, how-it-works 484, body 402, what-if 189, hack 183, survival 170, true story 147, history 85. Status: todo 3980, made 2, skip 2.
 
 | # | His title | Kind | Views | Age | Video | Status |
 |---|---|---|---|---|---|---|
