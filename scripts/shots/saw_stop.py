@@ -38,13 +38,13 @@ BLUE = (0.3, 0.75, 1.0)
 GREEN = (0.3, 1.0, 0.4)
 
 TABLE_Z = 0.88                     # saw table top
-BLADE_C = Vector((0.0, 0.0, 0.80))  # arbor centre; the blade spins in the XZ plane (axis Y)
+BLADE_C = Vector((0.0, 0.0, 0.815))  # arbor centre; the blade spins in the XZ plane (axis Y)
 BLADE_R = 0.127                    # 10-inch blade
 DROP = 0.115                       # how far the arbor drops when the brake fires
 TEETH = 40
 DAD_AT = Vector((-0.66, 0.11, 0.0))
-KID_AT = Vector((0.34, 0.92, 0.0))
-KID_TURN = -32.0                   # degrees: the kid (fit pose faces -Y) turned to look toward the dad's hands
+KID_AT = Vector((-0.02, 0.64, 0.0))
+KID_TURN = -24.0                   # degrees: the kid (fit pose faces -Y) turned to look toward the dad's hands
 STOOL_H = 0.18
 
 FACE = {"eyeWideLeft", "eyeWideRight", "browInnerUp", "browOuterUpLeft", "browOuterUpRight", "jawOpen",
@@ -146,6 +146,12 @@ def xr_material(name, color, metal=0.0, rough=0.5, coat=0.0):
     return m
 
 
+def keep(o, parent):
+    """parent_keep with a fresh matrix_world (a just-created object's matrix_world is stale until an update)."""
+    bpy.context.view_layer.update()
+    yw.parent_keep(o, parent)
+
+
 def box(name, lo, hi, mat, parent=None, bevel=0.0):
     lo, hi = Vector(lo), Vector(hi)
     bpy.ops.mesh.primitive_cube_add(size=1, location=tuple((lo + hi) / 2))
@@ -159,7 +165,7 @@ def box(name, lo, hi, mat, parent=None, bevel=0.0):
         bv.limit_method = "ANGLE"
     o.data.materials.append(mat)
     if parent is not None:
-        yw.parent_keep(o, parent)
+        keep(o, parent)
     return o
 
 
@@ -169,11 +175,11 @@ def cyl(name, r, depth, loc, axis, mat, verts=48, parent=None):
     o.name = name
     o.rotation_mode = "QUATERNION"
     o.rotation_quaternion = Vector(axis).normalized().to_track_quat("Z", "Y")
-    bpy.ops.object.transform_apply(rotation=True)
+    bpy.ops.object.transform_apply(location=False, rotation=True, scale=False)
     bpy.ops.object.shade_smooth()
     o.data.materials.append(mat)
     if parent is not None:
-        yw.parent_keep(o, parent)
+        keep(o, parent)
     return o
 
 
@@ -184,7 +190,7 @@ def ball(name, r, loc, mat, parent=None, seg=24):
     bpy.ops.object.shade_smooth()
     o.data.materials.append(mat)
     if parent is not None:
-        yw.parent_keep(o, parent)
+        keep(o, parent)
     return o
 
 
@@ -193,7 +199,7 @@ def empty(name, loc=(0, 0, 0), parent=None):
     bpy.context.scene.collection.objects.link(e)
     e.location = tuple(loc)
     if parent is not None:
-        yw.parent_keep(e, parent)
+        keep(e, parent)
     return e
 
 
@@ -205,7 +211,7 @@ def import_any(path_parts, name):
     root = empty(name)
     for o in new:
         if o.parent is None:
-            yw.parent_keep(o, root)
+            keep(o, root)
     meshes = [o for o in new if o.type == "MESH"]
     return root, meshes
 
@@ -242,7 +248,7 @@ def pegboard_mat():
     ramp.color_ramp.elements[0].position = 0.14
     ramp.color_ramp.elements[0].color = (0.08, 0.06, 0.05, 1)
     ramp.color_ramp.elements[1].position = 0.17
-    ramp.color_ramp.elements[1].color = (0.78, 0.6, 0.42, 1)
+    ramp.color_ramp.elements[1].color = (0.62, 0.44, 0.27, 1)
     nt.links.new(vor.outputs["Distance"], ramp.inputs["Fac"])
     nt.links.new(ramp.outputs["Color"], b.inputs["Base Color"])
     return m
@@ -258,8 +264,8 @@ def concrete_mat():
     n.inputs["Scale"].default_value = 3.0
     n.inputs["Detail"].default_value = 8.0
     ramp = nt.nodes.new("ShaderNodeValToRGB")
-    ramp.color_ramp.elements[0].color = (0.46, 0.45, 0.43, 1)
-    ramp.color_ramp.elements[1].color = (0.62, 0.61, 0.58, 1)
+    ramp.color_ramp.elements[0].color = (0.26, 0.25, 0.24, 1)
+    ramp.color_ramp.elements[1].color = (0.36, 0.35, 0.33, 1)
     nt.links.new(n.outputs["Fac"], ramp.inputs["Fac"])
     nt.links.new(ramp.outputs["Color"], b.inputs["Base Color"])
     return m
@@ -267,15 +273,16 @@ def concrete_mat():
 
 def build_room():
     sc = bpy.context.scene
-    common.world_hdri(common.asset("hdri", "noon_grass", "noon_grass_2k.hdr"), strength=1.1)
+    common.world_hdri(common.asset("hdri", "noon_grass", "noon_grass_2k.hdr"), strength=0.45)
     floor = box("Floor", (-5, -5, -0.02), (5, 5, 0.0), concrete_mat())
-    wall = principled("Wall", (0.86, 0.84, 0.79), rough=0.85)
+    wall = principled("Wall", (0.62, 0.66, 0.7), rough=0.85)
     box("BackWall", (-4.5, 2.3, 0), (4.5, 2.36, 3.2), wall)
     box("LeftWall", (-3.2, -3, 0), (-3.14, 2.36, 3.2), wall)
     box("RightWall", (3.14, -3, 0), (3.2, 2.36, 3.2), wall)
+    box("Ceiling", (-4.5, -3.2, 3.2), (4.5, 2.36, 3.25), principled("Ceiling", (0.9, 0.9, 0.88), rough=0.9))
     box("Skirting", (-4.5, 2.27, 0), (4.5, 2.3, 0.12), principled("Skirt", (0.3, 0.32, 0.35), rough=0.6))
     # big daylight window on the back wall (right of the pegboard): emissive "outside" + white frame
-    box("WindowSky", (1.0, 2.28, 1.0), (2.6, 2.29, 2.3), principled("Sky", (0.75, 0.88, 1.0), emit=2.2))
+    box("WindowSky", (1.0, 2.28, 1.0), (2.6, 2.29, 2.3), principled("Sky", (0.75, 0.88, 1.0), emit=1.4))
     frame_m = principled("WinFrame", (0.95, 0.95, 0.93), rough=0.4)
     for lo, hi in (((0.95, 2.24, 0.95), (2.65, 2.3, 1.0)), ((0.95, 2.24, 2.3), (2.65, 2.3, 2.35)),
                    ((0.95, 2.24, 0.95), (1.0, 2.3, 2.35)), ((2.6, 2.24, 0.95), (2.65, 2.3, 2.35)),
@@ -304,13 +311,13 @@ def build_room():
     for x in (-0.9, 0.9):
         r, ms = place_prop("hanging_industrial_lamp", f"Lamp{x}", (x, 0.3, 2.05))
     # lights: daylight through the window + a soft camera-side key + warm fill
-    common.add_area_light((1.8, 2.0, 1.7), (0.0, 0.0, 0.9), power=900, size=1.6, color=(1.0, 0.97, 0.92),
+    common.add_area_light((1.8, 2.0, 1.7), (0.0, 0.0, 0.9), power=450, size=1.6, color=(1.0, 0.97, 0.92),
                           name="WindowLight")
-    common.add_area_light((-0.6, -2.2, 2.4), (0.0, 0.3, 1.0), power=650, size=2.2, color=(1.0, 0.95, 0.88),
+    common.add_area_light((-0.6, -2.2, 2.4), (0.0, 0.3, 1.0), power=380, size=2.2, color=(1.0, 0.95, 0.88),
                           name="Key")
-    common.add_area_light((2.2, -1.2, 1.8), (-0.3, 0.4, 1.1), power=260, size=2.0, color=(1.0, 0.86, 0.7),
+    common.add_area_light((2.2, -1.2, 1.8), (-0.3, 0.4, 1.1), power=140, size=2.0, color=(1.0, 0.86, 0.7),
                           name="WarmFill")
-    common.add_area_light((0.0, 0.0, 2.9), (0.0, 0.0, 0.0), power=400, size=2.5, name="TopSoft")
+    common.add_area_light((0.0, 0.0, 2.9), (0.0, 0.0, 0.0), power=260, size=2.5, name="TopSoft")
     return floor
 
 
@@ -336,8 +343,8 @@ def blade_mesh(name, r=BLADE_R, n=TEETH, gullet=0.013):
 
 def build_saw(sc):
     S = {}
-    paint = xr_material("SawPaint", (0.1, 0.32, 0.55), rough=0.35, coat=0.4)
-    iron = xr_material("SawTop", (0.55, 0.56, 0.58), metal=0.85, rough=0.32)
+    paint = xr_material("SawPaint", (0.02, 0.1, 0.28), rough=0.35, coat=0.4)
+    iron = xr_material("SawTop", (0.2, 0.21, 0.23), metal=0.3, rough=0.6)
     alu = xr_material("SawAlu", (0.78, 0.79, 0.8), metal=0.9, rough=0.25)
     black = xr_material("SawBlack", (0.03, 0.03, 0.035), rough=0.45)
     root = empty("Saw")
@@ -358,7 +365,7 @@ def build_saw(sc):
     S["body"] += [box("Paddle", (-0.3, -0.14, 0.7), (-0.27, -0.04, 0.78), principled("Paddle", (0.85, 0.08, 0.06), rough=0.4), root, bevel=0.005)]
     for nm, loc, ax in (("WheelFront", (-0.29, 0.1, 0.55), (1, 0, 0)), ("WheelSide", (0.0, -0.29, 0.5), (0, 1, 0))):
         wheel = ew.torus(nm, 0.07, 0.008, loc, ax, black)
-        yw.parent_keep(wheel, root)
+        keep(wheel, root)
         S["body"].append(wheel)
     # status light (green -> red when it panics)
     S["light_mat"] = principled("StatusLight", GREEN, emit=4.0)
@@ -367,26 +374,26 @@ def build_saw(sc):
     # ---- arbor: pivot (drops) -> spinner (rotates about Y) -> sharp blade + teeth sparkles; blur disc on arbor
     arbor = empty("Arbor", BLADE_C, root)
     spin = empty("Spinner", BLADE_C, arbor)
-    steel = principled("BladeSteel", (0.8, 0.81, 0.83), metal=1.0, rough=0.18)
+    steel = principled("BladeSteel", (0.55, 0.56, 0.6), metal=1.0, rough=0.22)
     blade = bpy.data.objects.new("Blade", blade_mesh("Blade"))
     sc.collection.objects.link(blade)
     blade.location = BLADE_C
     blade.data.materials.append(steel)
     sol = blade.modifiers.new("Thick", "SOLIDIFY")
     sol.thickness, sol.offset = 0.0028, 0.0
-    yw.parent_keep(blade, spin)
+    keep(blade, spin)
     tip_m = principled("Carbide", (0.18, 0.18, 0.2), metal=0.7, rough=0.35)
     for i in range(TEETH):                               # carbide tips (make the teeth read)
         a = (i + 0.62) * 2 * math.pi / TEETH
         p = BLADE_C + Vector((math.cos(a), 0, math.sin(a))) * (BLADE_R - 0.002)
         t = box(f"Tip.{i}", p - Vector((0.0025, 0.0021, 0.0025)), p + Vector((0.0025, 0.0021, 0.0025)), tip_m)
-        yw.parent_keep(t, spin)
+        keep(t, spin)
     hub = cyl("Hub", 0.03, 0.012, BLADE_C, (0, 1, 0), principled("Nut", (0.4, 0.4, 0.42), metal=1, rough=0.3))
-    yw.parent_keep(hub, spin)
+    keep(hub, spin)
     cyl("Washer", 0.05, 0.005, BLADE_C, (0, 1, 0), principled("Washer", (0.62, 0.62, 0.64), metal=1, rough=0.3),
         parent=spin)
     # the blur disc: what a 4000 rpm blade looks like to a camera (motion blur is off on most frames)
-    bm = principled("BladeBlur", (0.72, 0.73, 0.76), metal=0.9, rough=0.3)
+    bm = principled("BladeBlur", (0.42, 0.43, 0.47), metal=0.9, rough=0.3)
     nt = bm.node_tree
     out, bs = nt.nodes["Material Output"], nt.nodes["Principled BSDF"]
     grad = nt.nodes.new("ShaderNodeTexGradient")
@@ -398,10 +405,10 @@ def build_saw(sc):
     nt.links.new(mp.outputs["Vector"], grad.inputs["Vector"])
     ramp = nt.nodes.new("ShaderNodeValToRGB")         # 1 at the centre -> 0 at the rim: teeth zone see-through
     els = ramp.color_ramp.elements
-    els[0].position, els[0].color = 0.0, (0.35, 0.35, 0.35, 1)
-    els[1].position, els[1].color = 0.12, (0.9, 0.9, 0.9, 1)
+    els[0].position, els[0].color = 0.0, (0.6, 0.6, 0.6, 1)
+    els[1].position, els[1].color = 0.06, (0.75, 0.75, 0.75, 1)
     e2 = els.new(0.6)
-    e2.color = (0.95, 0.95, 0.95, 1)
+    e2.color = (0.97, 0.97, 0.97, 1)
     nt.links.new(grad.outputs["Fac"], ramp.inputs["Fac"])
     tr = nt.nodes.new("ShaderNodeBsdfTransparent")
     mx = nt.nodes.new("ShaderNodeMixShader")
@@ -411,10 +418,10 @@ def build_saw(sc):
     nt.links.new(mx.outputs[0], out.inputs["Surface"])
     bm.surface_render_method = "BLENDED"
     blur = cyl("BladeBlur", BLADE_R - 0.001, 0.0024, BLADE_C, (0, 1, 0), bm, verts=96)
-    yw.parent_keep(blur, arbor)
+    keep(blur, arbor)
     rim = ew.torus("BlurRim", BLADE_R - 0.004, 0.0035, BLADE_C, (0, 1, 0),
-                   principled("BlurRim", (0.4, 0.4, 0.43), metal=0.8, rough=0.5))
-    yw.parent_keep(rim, arbor)
+                   principled("BlurRim", (0.2, 0.2, 0.22), metal=0.8, rough=0.5))
+    keep(rim, arbor)
     S.update(root=root, arbor=arbor, spin=spin, blade=blade, blur=[blur, rim], sharp=[blade, hub] +
              [c for c in spin.children if c.name.startswith(("Tip.", "Washer"))])
 
@@ -519,10 +526,10 @@ def meter(loc, cam_dir, w=0.36, h=0.17):
     panel.name = "MeterPanel"
     panel.scale = (w, h, 1)
     bpy.ops.object.transform_apply(scale=True)
-    yw.parent_keep(panel, root)
-    panel.location = (0, 0, 0)
-    panel.rotation_quaternion = (1, 0, 0, 0)
+    keep(panel, root)
     panel.parent, panel.matrix_parent_inverse = root, Matrix.Identity(4)
+    panel.location = (0, 0, 0)
+    panel.rotation_euler = (0, 0, 0)
     m = bpy.data.materials.new("MeterLine")
     m.use_nodes = True
     nt = m.node_tree
@@ -653,6 +660,49 @@ def head_frame(rig, name):
     return yw.bone_frame(rig, "head", name)
 
 
+def tee_print(rig, text, size=0.034):
+    """The channel name printed on the tee (user, 2026-12-11): flat white text shrink-wrapped onto the shirt
+    (follows the cloth every frame), riding a chest-bone frame. Built at the fit pose (at the origin facing -Y)."""
+    tee = next(o for o in rig.children if o.type == "MESH" and "casualsuit" in o.name)
+    nk = rig.matrix_world @ rig.pose.bones["neck01"].head
+    z = nk.z - 0.17
+    dg = bpy.context.evaluated_depsgraph_get()
+    hit, loc, nrm, *_ = bpy.context.scene.ray_cast(dg, Vector((0, -1.0, z)), Vector((0, 1, 0)))
+    front_y = loc.y if hit else nk.y - 0.12
+    spines = [b for b in rig.pose.bones if b.name.startswith("spine")]
+    bone = min(spines, key=lambda b: abs((rig.matrix_world @ b.head).z - z))
+    fr = yw.bone_frame(rig, bone.name, "TeePrintFrame")
+    cu = bpy.data.curves.new("TeePrint", "FONT")
+    cu.body = text
+    cu.size = size
+    cu.align_x, cu.align_y = "CENTER", "CENTER"
+    cu.font = bpy.data.fonts.load(os.path.join(common.ROOT, "assets", "fonts", "Montserrat-Black.ttf"), check_existing=True)
+    tmp = bpy.data.objects.new("TeePrint.tmp", cu)
+    bpy.context.scene.collection.objects.link(tmp)
+    bpy.context.view_layer.update()
+    me = bpy.data.meshes.new_from_object(tmp.evaluated_get(bpy.context.evaluated_depsgraph_get()))
+    bpy.data.objects.remove(tmp)
+    o = bpy.data.objects.new("TeePrint", me)
+    bpy.context.scene.collection.objects.link(o)
+    o.rotation_euler = (math.pi / 2, 0, 0)                 # stand the text up, reading toward -Y
+    o.location = (0, front_y - 0.004, z)
+    o.modifiers.new("Tri", "TRIANGULATE")
+    ss = o.modifiers.new("Dense", "SUBSURF")                # enough vertices to follow the cloth folds
+    ss.subdivision_type, ss.levels, ss.render_levels = "SIMPLE", 2, 2
+    sw = o.modifiers.new("OnTee", "SHRINKWRAP")
+    sw.target = tee
+    sw.wrap_method = "PROJECT"                              # straight onto the tee along the text normal
+    sw.use_project_z = True
+    sw.use_negative_direction = sw.use_positive_direction = True
+    sw.offset = 0.002
+    m = principled("TeePrint.mat", (0.95, 0.95, 0.93), rough=0.7, emit=0.08)
+    o.data.materials.append(m)
+    bpy.context.view_layer.update()
+    yw.parent_keep(o, fr)
+    _log(f"tee print on {bone.name} at z {z:.3f}, front y {front_y:.3f}")
+    return o
+
+
 def build_dad():
     body, rig = character.build_character("man")
     character.load_face_units(body)
@@ -662,6 +712,7 @@ def build_dad():
     hb = rig.matrix_world @ rig.pose.bones["head"].head
     eyes = hb + Vector((0, -0.085, 0.075))              # fit pose: facing -Y
     goggles("DadGlasses", hf, eyes + Vector((0, -0.02, 0.0)), 0.15, 0.085, tint=(0.9, 0.95, 1.0))
+    tee_print(rig, "@WhyInsideFilms")
     rig.location = DAD_AT
     rig.rotation_euler = (0, 0, math.radians(90))     # faces +X; his left is +Y
     bpy.context.view_layer.update()
@@ -680,7 +731,7 @@ def build_kid():
     hf = head_frame(rig, "KidHead")
     hb = rig.matrix_world @ rig.pose.bones["head"].head
     eyes = hb + Vector((0, -0.075, 0.065))
-    goggles("KidGoggles", hf, eyes + Vector((0, -0.022, 0.0)), 0.165, 0.085, tint=(0.85, 1.0, 0.85))
+    goggles("KidGoggles", hf, eyes + Vector((0, -0.022, 0.0)), 0.165, 0.085, tint=(0.92, 0.97, 1.0))
     rig.location = KID_AT + Vector((0, 0, STOOL_H))
     rig.rotation_euler = (0, 0, math.radians(KID_TURN))
     bpy.context.view_layer.update()
@@ -705,7 +756,7 @@ def build_world(w, quality="final"):
         vs.look = "AgX - Medium High Contrast"
     except TypeError:
         pass
-    vs.exposure = -0.35
+    vs.exposure = -0.9
     s = {n: w.shot_frames(n) for n in range(1, len(w.shots) + 1)}
     W = lambda word, shot, **k: w.word(word, shot=shot, **k)   # noqa: E731
     T = w.total
@@ -755,12 +806,12 @@ def build_world(w, quality="final"):
     # ---------------- signal sparkles + meter (shots 3-6)
     sp_objs, sp_mat = sparkles(S)
     sneeze.hide_keys(sp_objs, [(1, True), (s3, False), (f_slam, True)])
-    mroot, mk = meter(Vector((0.08, 0.32, 1.28)), cam(4))
+    mroot, mk = meter(Vector((0.42, -0.15, 1.3)), cam(4))
     ms0 = W("signal", 3) - 2
     yw.pop_in(mroot, ms0, f_out=f_slam + 4)
     socket_keys(mk["phase"], [(f, f * 0.45) for f in range(1, T + 12, 12)])    # dense keys = a steady scroll
     socket_keys(mk["drop"], [(1, 0.0), (f_soak - 2, 0.0), (f_soak + 6, 1.0), (T, 1.0)])
-    check = ew.facing_text("Check", "✓", Vector((0.32, 0.3, 1.3)), cam(4), 0.07, color=GREEN)
+    check = ew.facing_text("Check", "OK", Vector((0.64, -0.15, 1.3)), cam(4), 0.06, color=GREEN)
     yw.pop_in(check, W("steady", 4), f_out=s[4][1])
     # plank for the wood pass (shot 4): pushed through the spinning blade by both hands
     wood = principled("Plank", (0.78, 0.58, 0.36), rough=0.6)
@@ -872,7 +923,7 @@ def build_world(w, quality="final"):
     dR.hold(f_soak + 2, s[9][1] - 2, drift=0.0008)
     # the hot dog: held in a grip, pushed into the blade front, then raised as a trophy, then offered
     limb.hand_shape(dad, "R", "grip", s10)
-    hd = sausage("HotDog")
+    hd = sausage("HotDog", length=0.22, r=0.0125)
     f_hd0 = s10 + 6
     hold_pt = front + Vector((-0.12, -0.01, 0.03))
     tgF, wrF = limb.place_hand(dR, f_hd0 + 14, hold_pt, hand_point="palm", normal=(0, 1, 0), pole=dpole_R(f_hd0 + 14))
@@ -881,12 +932,12 @@ def build_world(w, quality="final"):
                                pole=dpole_R(f_hot))
     dR.go(f_hot - 18, f_hot, tgG, arc=0.0, overshoot=0.0, settle=1, wrist_to=wrG, pole=dpole_R(f_hot))
     sc.frame_set(f_scr)
-    trophy = deyes(f_scr) + FWD * 0.3 - UP * 0.08 - LEFT * 0.1
+    trophy = deyes(f_scr) + FWD * 0.32 - UP * 0.3 - LEFT * 0.06
     tgH, wrH = limb.place_hand(dR, f_scr, trophy, hand_point="palm", normal=(0.2, 1, 0.3), pole=dpole_R(f_scr))
     dR.go(f_hot + 3, f_scr, tgH, arc=0.18, overshoot=0.06, wrist_to=wrH, pole=dpole_R(f_scr))
     dR.hold(f_scr + 5, s[15][0], drift=0.004)
     f_off = s[15][0] + 10
-    offer = Vector((-0.18, 0.42, 1.12))
+    offer = Vector((-0.3, 0.24, 1.14))
     tgI, wrI = limb.place_hand(dR, f_off, offer, hand_point="palm", normal=(0, 1, 0.3), pole=dpole_R(f_off))
     dR.go(s[15][0] - 4, f_off, tgI, arc=0.12, wrist_to=wrI, pole=dpole_R(f_off))
     f_take = f_eat - 16
@@ -897,9 +948,15 @@ def build_world(w, quality="final"):
     # the hot dog follows the dad's right hand (built at the trophy pose), then the kid's
     sc.frame_set(f_scr)
     palm = (limb._vw(dad, "finger3-1.R") + limb._vw(dad, "finger3-1.R", True)) / 2
-    hd.location = palm + Vector((0, 0.0, 0.012))
+    across = (limb._vw(dad, "finger2-1.R") - limb._vw(dad, "finger5-1.R")).normalized()   # along the knuckles
+    a_ = limb._vw(dad, "finger2-1.R") - limb._vw(dad, "wrist.R")
+    b_ = limb._vw(dad, "finger5-1.R") - limb._vw(dad, "wrist.R")
+    pn = b_.cross(a_).normalized()                                      # right-hand palm normal
+    hd.location = palm + pn * 0.016 + across * 0.02
     hd.rotation_mode = "QUATERNION"
-    hd.rotation_quaternion = Vector((0, -1, 0)).to_track_quat("X", "Z")
+    hd.rotation_quaternion = across.to_track_quat("X", "Z")
+    for fr_ in (s10, f_hot, f_scr, s[13][0], s[15][0], f_take):          # the grip never lets go
+        limb.hand_shape(dad, "R", "grip", fr_)
     bpy.context.view_layer.update()
     yw.bake_rel(hd, dad, "wrist.R", f_scr, s10, f_take)
     # the nick on the hot dog after the clunk
@@ -961,7 +1018,24 @@ def build_world(w, quality="final"):
     tgM, wrM = limb.place_hand(kR, f_bite, mouth_pt, hand_point="palm", normal=(0, -1, 0.2), pole=kpole(kR, -1, f_bite))
     kR.go(f_take + 4, f_bite, tgM, arc=0.12, wrist_to=wrM, pole=kpole(kR, -1, f_bite))
     kR.hold(f_bite + 5, T, drift=0.003)
-    # hot dog: after f_take it follows the kid's hand; the bite takes the end off
+    # hot dog: after f_take it follows the kid's hand (snapped into his palm); the bite takes the end off
+    sc.frame_set(f_take)
+    palmT = (limb._vw(kid, "finger3-1.R") + limb._vw(kid, "finger3-1.R", True)) / 2
+    gap = (palmT - hd.matrix_world.translation).length
+    _log(f"hand-off gap {gap:.3f} m")
+    acrossK = (limb._vw(kid, "finger2-1.R") - limb._vw(kid, "finger5-1.R")).normalized()
+    aK = limb._vw(kid, "finger2-1.R") - limb._vw(kid, "wrist.R")
+    bK = limb._vw(kid, "finger5-1.R") - limb._vw(kid, "wrist.R")
+    hd.animation_data_clear()
+    hd.location = palmT + bK.cross(aK).normalized() * 0.014 + acrossK * 0.015
+    hd.rotation_mode = "QUATERNION"
+    hd.rotation_quaternion = acrossK.to_track_quat("X", "Z")
+    bpy.context.view_layer.update()
+    yw.bake_rel(hd, dad, "wrist.R", f_scr, s10, f_take)              # (re-bake the dad part: cleared above)
+    sc.frame_set(f_take)
+    hd.location = palmT + bK.cross(aK).normalized() * 0.014 + acrossK * 0.015
+    hd.rotation_quaternion = acrossK.to_track_quat("X", "Z")
+    bpy.context.view_layer.update()
     yw.bake_rel(hd, kid, "wrist.R", f_take, f_take + 1, T)
     sc.frame_set(f_bite)
     anim.keys(hd, "scale", [(1, (1, 1, 1)), (f_eat + 1, (1, 1, 1)), (f_eat + 2, (0.72, 1, 1)), (T, (0.72, 1, 1))])
@@ -997,16 +1071,19 @@ def build_world(w, quality="final"):
     # ---------------- shot 6: the saw panics (cartoon eyes, red light, '!')
     eye_w = principled("EyeWhite", (0.98, 0.98, 0.98), rough=0.3)
     eye_b = principled("EyeBlack", (0.01, 0.01, 0.01), rough=0.2)
+    eyes_root = empty("SawEyes", (0.0, -0.275, 0.58))
     for i, x in enumerate((-0.09, 0.09)):
-        e_ = ball(f"SawEye.{i}", 0.055, (x, -0.272, 0.56), eye_w, seg=32)
+        e_ = ball(f"SawEye.{i}", 0.055, (x, -0.272, 0.58), eye_w, seg=32)
         e_.scale = (1, 0.35, 1.25)
-        pu = ball(f"SawPupil.{i}", 0.022, (x + (0.012 if i == 0 else -0.012), -0.293, 0.55), eye_b, seg=16)
+        pu = ball(f"SawPupil.{i}", 0.026, (x + (0.012 if i == 0 else -0.012), -0.292, 0.57), eye_b, seg=16)
         pu.scale = (1, 0.4, 1)
-        for o in (e_, pu):
-            yw.pop_in(o, f_panic - 6, scale=1.0, f_out=s[6][1] + 1)
-            o.scale = (1, 0.35 if o is e_ else 0.4, 1.25 if o is e_ else 1)
+        keep(e_, eyes_root)
+        keep(pu, eyes_root)
+        anim.keys(pu, "scale", [(f_panic - 3, (1, 0.4, 1)), (f_panic + 1, (0.45, 0.4, 0.45))])   # pupils shrink
+    yw.pop_in(eyes_root, W("moment", 6), scale=1.0, f_out=s[6][1] + 3)
+    anim.keys(eyes_root, "scale", [(f_panic - 2, (1, 1, 1)), (f_panic + 2, (1.25, 1, 1.4)), (f_panic + 6, (1.15, 1, 1.3))])
     bang = ew.facing_text("Bang", "!", Vector((0.05, -0.05, 1.12)), cam(6), 0.16, color=YELLOW)
-    yw.pop_in(bang, f_panic - 2, f_out=s[6][1] + 1)
+    yw.pop_in(bang, f_panic - 2, f_out=s[6][1] + 3)
     lm = S["light_mat"].node_tree.nodes["Principled BSDF"]
     for f in range(1, T + 1, 1):
         red = f_soak <= f <= s[9][1] or f_hot <= f <= s[11][1] or f_touch1 <= f <= s[2][1]
@@ -1019,9 +1096,17 @@ def build_world(w, quality="final"):
             lm.inputs[k].keyframe_insert("default_value", frame=f)
 
     # ---------------- shots 7-9: x-ray of the saw, the wire melts, spring slams the pawl, stopwatch
-    f_x0, f_x1 = s[7][0] - 6, s[9][1] - 4
+    f_x0, f_x1 = s[7][0] + 2, s[9][1] - 4
     for fac in XR_FACS:
         socket_keys(fac, [(1, 0.0), (f_x0, 0.0), (f_x0 + 8, 1.0), (f_x1, 1.0), (f_x1 + 8, 0.0)])
+    bpy.ops.mesh.primitive_plane_add(size=1)
+    bd = bpy.context.active_object
+    bd.name = "XrayBackdrop"
+    bd.scale = (4.0, 3.0, 1)
+    bd.location = (0.1, 0.42, 0.9)
+    bd.rotation_euler = (math.pi / 2, 0, 0)
+    bd.data.materials.append(principled("Backdrop", (0.62, 0.82, 0.95), rough=1.0, emit=1.1))
+    sneeze.hide_keys([bd], [(1, True), (f_x0 + 4, False), (f_x1 + 4, True)])
     sneeze.glow_fade(S["wire_glow"], [(1, 0.0), (f_jolt - 2, 0.0), (f_jolt + 2, 9.0), (f_melt + 2, 12.0), (f_melt + 8, 0.0)])
     sneeze.glow_fade(S["spring_glow"], [(1, 0.0), (f_melt, 0.0), (f_melt + 3, 6.0), (f_slam + 6, 6.0), (f_slam + 16, 0.0)])
     for i, wo in enumerate(S["wires"]):                  # the wire halves curl apart when it melts
@@ -1064,18 +1149,18 @@ def build_world(w, quality="final"):
     arrow("SpringArrow", c_lo, c_hi, W("spring", 7) - 2, s[8][1])
     arrow("DropArrow", BLADE_C + Vector((0.0, -0.05, 0.2)), BLADE_C + Vector((0.0, -0.05, 0.03)), f_yank - 4, s[9][1] + 1)
     # stopwatch: 0.005 s
-    sw_root = empty("Stopwatch", (0.3, -0.25, 1.2))
+    sw_root = empty("Stopwatch", (0.14, -0.22, 1.04))
     sw_root.rotation_mode = "QUATERNION"
     sw_root.rotation_quaternion = cam(9).to_track_quat("Z", "Y")
     face_m = principled("WatchFace", (0.97, 0.97, 0.95), rough=0.4, emit=0.6)
-    dial = cyl("WatchDial", 0.085, 0.012, (0.3, -0.25, 1.2), cam(9), face_m, verts=64)
-    rim_ = ew.torus("WatchRim", 0.088, 0.008, (0.3, -0.25, 1.2), cam(9), principled("WatchRim", (0.9, 0.15, 0.1), metal=0.3, rough=0.3))
-    knob = cyl("WatchKnob", 0.012, 0.03, Vector((0.3, -0.25, 1.2)) + Vector((0, 0, 0.105)), (0, 0, 1),
+    dial = cyl("WatchDial", 0.085, 0.012, (0.14, -0.22, 1.04), cam(9), face_m, verts=64)
+    rim_ = ew.torus("WatchRim", 0.088, 0.008, (0.14, -0.22, 1.04), cam(9), principled("WatchRim", (0.9, 0.15, 0.1), metal=0.3, rough=0.3))
+    knob = cyl("WatchKnob", 0.012, 0.03, Vector((0.14, -0.22, 1.04)) + Vector((0, 0, 0.105)), (0, 0, 1),
                principled("Knob", (0.85, 0.85, 0.86), metal=1, rough=0.3))
-    txt = ew.facing_text("WatchText", "0.005 s", Vector((0.3, -0.25, 1.2)) + cam(9) * 0.008, cam(9), 0.034,
+    txt = ew.facing_text("WatchText", "0.005 s", Vector((0.14, -0.22, 1.04)) + cam(9) * 0.008, cam(9), 0.034,
                          color=(0.05, 0.05, 0.08), strength=0.0)
     for o in (dial, rim_, knob, txt):
-        yw.parent_keep(o, sw_root)
+        keep(o, sw_root)
     yw.pop_in(sw_root, f_five - 4, f_out=s[9][1] + 1)
 
     # ---------------- shot 12-13: the spent brake + blade float up; price tag vs PRICELESS finger
@@ -1126,13 +1211,13 @@ def build_world(w, quality="final"):
     w.anchor("finger", bone_pt(dad, "finger2-3.R", True), 0.13)
     w.anchor("blade", lambda f: BLADE_C + Vector((0, 0, 0.04)), 0.15)
     w.anchor("dad_face", lambda f: deyes(f) - UP * 0.03, 0.15)
-    w.anchor("meter", lambda f: Vector((0.05, 0.2, 1.1)), 0.32)
+    w.anchor("meter", lambda f: Vector((0.25, -0.08, 1.1)), 0.3)
     w.anchor("dad_hand", lambda f: (sc.frame_set(f), limb._vw(dad, "finger2-1.R"))[1], 0.15)
     w.anchor("saw", lambda f: Vector((0.0, -0.1, 0.75)), 0.42)
     w.anchor("cartridge", lambda f: (S["hit"] + BLADE_C) / 2 + Vector((0.03, 0, -0.04)), 0.14)
     w.anchor("hotdog", lambda f: (sc.frame_set(f), hd.matrix_world.translation.copy())[1], 0.13)
-    w.anchor("cartridge_out", lambda f: disp + Vector((0.05, 0, 0.0)), 0.22)
-    w.anchor("price", lambda f: disp + Vector((0.15, -0.1, 0.12)), 0.27)
+    w.anchor("cartridge_out", lambda f: disp + Vector((0.05, 0, 0.0)), 0.16)
+    w.anchor("price", lambda f: disp + Vector((0.17, -0.1, 0.12)), 0.2)
     w.anchor("workshop", lambda f: Vector((-0.1, 0.5, 1.15)), 1.1)
     w.anchor("kid_face", lambda f: keyes(f) - UP * 0.04, 0.15)
     _log(f"built: touch {f_touch1}, soak {f_soak}, slam {f_slam}, hot {f_hot}, eat {f_eat}, total {T}")

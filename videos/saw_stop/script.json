@@ -33,14 +33,14 @@
           "text": "If your finger touches this spinning saw blade,",
           "visual_prompt": "Close moving shot: the dad's index finger slides along the plank toward the whirring blade; the kid behind the saw slaps his hands over his eyes.",
           "world_cam": {
-            "target": "finger",
+            "target": "blade",
             "move": "push",
-            "size": 0.28,
-            "end_size": 0.45,
+            "size": 0.22,
+            "end_size": 0.36,
             "dir": [
-              0.55,
+              0.45,
               -1,
-              0.35
+              0.3
             ],
             "in": "cut"
           },
@@ -222,8 +222,8 @@
           "world_cam": {
             "target": "cartridge",
             "move": "orbit",
-            "size": 0.4,
-            "end_size": 0.4,
+            "size": 0.55,
+            "end_size": 0.55,
             "dir": [
               0.2,
               -1,
@@ -380,8 +380,8 @@
           "world_cam": {
             "target": "cartridge_out",
             "move": "push",
-            "size": 0.4,
-            "end_size": 0.48,
+            "size": 0.6,
+            "end_size": 0.68,
             "dir": [
               0.6,
               -1,
@@ -407,8 +407,8 @@
           "world_cam": {
             "target": "price",
             "move": "push",
-            "size": 0.45,
-            "end_size": 0.5,
+            "size": 0.72,
+            "end_size": 0.78,
             "dir": [
               0.5,
               -1,
