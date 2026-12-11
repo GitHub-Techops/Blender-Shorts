@@ -39,6 +39,16 @@ if "--profile" in args:
     i = args.index("--profile")
     profile = args[i + 1]
     del args[i:i + 2]
+size = None                                # --size 720x1280: test another render size (same 9:16 framing)
+if "--size" in args:
+    i = args.index("--size")
+    size = tuple(int(v) for v in args[i + 1].lower().split("x"))
+    del args[i:i + 2]
+frames_override = None                     # --frames-dir frames_720: write test frames beside the real ones
+if "--frames-dir" in args:
+    i = args.index("--frames-dir")
+    frames_override = args[i + 1]
+    del args[i:i + 2]
 save_blend = "--no-blend" not in args
 if not save_blend:
     args.remove("--no-blend")
@@ -82,7 +92,7 @@ log_path = os.path.join(vdir, "render_log.jsonl")
 used_path = os.path.join(vdir, "assets_used.json")
 used = json.load(open(used_path)) if os.path.exists(used_path) else {}
 STEP = 2 if mode == "preview" else 1
-frames_dir = "frames_preview" if mode == "preview" else "frames"
+frames_dir = frames_override or ("frames_preview" if mode == "preview" else "frames")
 
 
 def record_assets(n):
@@ -120,6 +130,10 @@ def render_world():
         return
     if samples:
         scene.cycles.samples = samples
+    if size:                                    # after the path is baked: same 9:16 framing, other pixel count
+        scene.render.resolution_x, scene.render.resolution_y = size
+        scene.render.resolution_percentage = 100
+        print(f"[render] size override {size[0]}x{size[1]}", flush=True)
     scene.render.use_persistent_data = True
     build_s = time.time() - t0
     for s in tl["shots"]:
