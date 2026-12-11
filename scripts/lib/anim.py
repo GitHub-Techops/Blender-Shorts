@@ -92,6 +92,8 @@ def shot_render_settings(frames, samples=None, quality="final"):
     scene.frame_start = 1
     scene.frame_end = frames
     scene.render.resolution_percentage = q["pct"]
+    if q.get("size"):                       # render size (same 9:16 framing); assembly upscales to the output size
+        scene.render.resolution_x, scene.render.resolution_y = q["size"]
     scene.render.use_motion_blur = q["motion_blur"]
     scene.render.motion_blur_shutter = config.style()["camera"]["motion_blur"]["shutter"]
     scene["render_profile"] = q["name"]
