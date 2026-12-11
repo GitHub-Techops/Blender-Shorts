@@ -1,7 +1,9 @@
 """Run production stages for one or more videos, one GPU job at a time.
 
   python tools/make.py voice   kneecap sneeze ...   voice all lines in ONE model load, then build timelines
-  python tools/make.py final   kneecap sneeze ...   final render + "<YouTube title>.mp4" / upload.txt + QC
+  python tools/make.py final   kneecap sneeze ...   final render -> thumbnail -> "<YouTube title>.mov" (thumbnail as its
+                                                    last second, user 2026-12-11) / upload.txt + QC
+  python tools/make.py thumb   kneecap ...          thumbnail only (hero render + design -> videos/<topic>/thumbnail.jpg)
   python tools/make.py qc      kneecap ...          QC only: checks, contact_sheet.png, metrics.json (tools/qc.py)
 
 Batch workflow (4 videos a day): write and approve several scripts together -> voice them together ->
@@ -46,6 +48,25 @@ def log_stage(topic: str, stage: str, seconds: float) -> None:
     p.write_text(json.dumps(m, indent=1), encoding="utf-8")
 
 
+def thumb(topic: str, log: Path):
+    """Thumbnail before assembly: scripts/thumbs/<topic>_hero.py renders the hero frame from blend/world.blend,
+    <topic>_design.py grades it and adds text; the result is copied to videos/<topic>/thumbnail.jpg."""
+    import shutil
+    hero, design = ROOT / f"scripts/thumbs/{topic}_hero.py", ROOT / f"scripts/thumbs/{topic}_design.py"
+    blend = ROOT / f"videos/{topic}/blend/world.blend"
+    if not (hero.exists() and design.exists()):
+        raise SystemExit(f"{topic}: write {hero.name} and {design.name} (template: ear_water_*) before assembly")
+    full = ROOT / f"renders/thumbs/{topic}/hero_full.png"
+    full.parent.mkdir(parents=True, exist_ok=True)
+    if not full.exists() or full.stat().st_mtime < max(hero.stat().st_mtime, blend.stat().st_mtime):
+        run([BLENDER, "-b", blend, "--python", hero], log)
+    run([sys.executable, "-I", design], log)
+    src, dst = ROOT / f"renders/thumbs/{topic}/thumbnail.jpg", ROOT / f"videos/{topic}/thumbnail.jpg"
+    if not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime:
+        shutil.copy2(src, dst)
+    print(f"{topic}: thumbnail {dst}")
+
+
 def qc(topic: str) -> bool:
     sys.path.insert(0, str(ROOT / "tools"))
     import qc as qc_mod
@@ -69,10 +90,16 @@ def main():
         if stage == "final":
             render(t, log)
             log_stage(t, "render", time.time() - t0)
+            thumb(t, log)                       # before assembly: it becomes the video's last second
             t1 = time.time()
             run([sys.executable, "tools/assemble.py", f"videos/{t}"], log)
             log_stage(t, "assemble", time.time() - t1)
             print(f"{t}: final ready in {(time.time() - t0) / 60:.1f} min")
+            qc(t)
+        elif stage == "thumb":
+            thumb(t, log)
+        elif stage == "assemble":
+            run([sys.executable, "tools/assemble.py", f"videos/{t}"], log)
             qc(t)
         elif stage == "qc":
             print(t)

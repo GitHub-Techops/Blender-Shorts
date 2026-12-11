@@ -1,501 +1,505 @@
 {
-  "_doc": "Central look of the channel. Libraries and tools/assemble.py read these values; a shot may override them. Colours are linear RGB (Blender). Values = the look of videos 1-5 (2026-12-10).",
-  "name": "why_inside_v1",
-  "output": {
-    "width": 1080,
-    "height": 1920,
-    "fps": 24,
-    "target_seconds": [
-      45,
-      50
+ "_doc": "Central look of the channel. Libraries and tools/assemble.py read these values; a shot may override them. Colours are linear RGB (Blender). Values = the look of videos 1-5 (2026-12-10).",
+ "name": "why_inside_v1",
+ "output": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "target_seconds": [
+   45,
+   50
+  ]
+ },
+ "color_management": {
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "_why": "highlight-safe and keeps saturated blues blue (AgX greys them); face ECUs in a room may switch to AgX - Medium High Contrast"
+ },
+ "palette": {
+  "light_blue": [
+   0.48,
+   0.7,
+   0.93
+  ],
+  "signature_blue": [
+   0.45,
+   0.7,
+   1.0
+  ],
+  "xray_tint": [
+   0.55,
+   0.85,
+   1.0
+  ],
+  "glow_magenta": [
+   1.0,
+   0.15,
+   0.75
+  ],
+  "glow_red": [
+   1.0,
+   0.12,
+   0.08
+  ],
+  "glow_blue": [
+   0.15,
+   0.45,
+   1.0
+  ],
+  "chevron_green": [
+   0.25,
+   1.0,
+   0.35
+  ],
+  "pain_red": [
+   1.0,
+   0.06,
+   0.03
+  ],
+  "text_yellow": [
+   1.0,
+   0.85,
+   0.1
+  ],
+  "arrow_yellow": [
+   1.0,
+   0.82,
+   0.1
+  ],
+  "joint_magenta": [
+   1.0,
+   0.2,
+   0.8
+  ],
+  "fluid_blue": [
+   0.35,
+   0.75,
+   1.0
+  ],
+  "skin": [
+   0.8,
+   0.53,
+   0.43
+  ],
+  "dermis": [
+   0.86,
+   0.42,
+   0.42
+  ],
+  "fat": [
+   0.95,
+   0.8,
+   0.42
+  ],
+  "vessel": [
+   0.75,
+   0.04,
+   0.05
+  ],
+  "nerve": [
+   1.0,
+   0.82,
+   0.12
+  ],
+  "water": [
+   0.25,
+   0.6,
+   1.0
+  ]
+ },
+ "concept_colors": {
+  "_doc": "Use the same colour for the same idea in every video.",
+  "cold": "xray_tint",
+  "pain": "pain_red",
+  "direction_of_motion": "chevron_green",
+  "nerve_signal": "nerve",
+  "highlight_part": "glow_magenta",
+  "label_text": "text_yellow"
+ },
+ "backdrop": {
+  "color": "light_blue",
+  "emission": 0.12
+ },
+ "lighting": {
+  "studio_soft": {
+   "key": {
+    "offset": [
+     -2.5,
+     -3.0,
+     1.8
+    ],
+    "power": 450,
+    "size": 2.5,
+    "color": [
+     1.0,
+     0.97,
+     0.92
     ]
-  },
-  "color_management": {
-    "view_transform": "Khronos PBR Neutral",
-    "look": "None",
-    "_why": "highlight-safe and keeps saturated blues blue (AgX greys them); face ECUs in a room may switch to AgX - Medium High Contrast"
-  },
-  "palette": {
-    "light_blue": [
-      0.48,
-      0.7,
-      0.93
+   },
+   "fill": {
+    "offset": [
+     3.0,
+     -2.5,
+     0.6
     ],
-    "signature_blue": [
-      0.45,
-      0.7,
-      1.0
-    ],
-    "xray_tint": [
-      0.55,
-      0.85,
-      1.0
-    ],
-    "glow_magenta": [
-      1.0,
-      0.15,
-      0.75
-    ],
-    "glow_red": [
-      1.0,
-      0.12,
-      0.08
-    ],
-    "glow_blue": [
-      0.15,
-      0.45,
-      1.0
-    ],
-    "chevron_green": [
-      0.25,
-      1.0,
-      0.35
-    ],
-    "pain_red": [
-      1.0,
-      0.06,
-      0.03
-    ],
-    "text_yellow": [
-      1.0,
-      0.85,
-      0.1
-    ],
-    "arrow_yellow": [
-      1.0,
-      0.82,
-      0.1
-    ],
-    "joint_magenta": [
-      1.0,
-      0.2,
-      0.8
-    ],
-    "fluid_blue": [
-      0.35,
-      0.75,
-      1.0
-    ],
-    "skin": [
-      0.8,
-      0.53,
-      0.43
-    ],
-    "dermis": [
-      0.86,
-      0.42,
-      0.42
-    ],
-    "fat": [
-      0.95,
-      0.8,
-      0.42
-    ],
-    "vessel": [
-      0.75,
-      0.04,
-      0.05
-    ],
-    "nerve": [
-      1.0,
-      0.82,
-      0.12
-    ],
-    "water": [
-      0.25,
-      0.6,
-      1.0
+    "power": 150,
+    "size": 3.0,
+    "color": [
+     0.92,
+     0.96,
+     1.0
     ]
-  },
-  "concept_colors": {
-    "_doc": "Use the same colour for the same idea in every video.",
-    "cold": "xray_tint",
-    "pain": "pain_red",
-    "direction_of_motion": "chevron_green",
-    "nerve_signal": "nerve",
-    "highlight_part": "glow_magenta",
-    "label_text": "text_yellow"
-  },
-  "backdrop": {
-    "color": "light_blue",
-    "emission": 0.12
-  },
-  "lighting": {
-    "studio_soft": {
-      "key": {
-        "offset": [
-          -2.5,
-          -3.0,
-          1.8
-        ],
-        "power": 450,
-        "size": 2.5,
-        "color": [
-          1.0,
-          0.97,
-          0.92
-        ]
-      },
-      "fill": {
-        "offset": [
-          3.0,
-          -2.5,
-          0.6
-        ],
-        "power": 150,
-        "size": 3.0,
-        "color": [
-          0.92,
-          0.96,
-          1.0
-        ]
-      },
-      "rim": {
-        "offset": [
-          1.0,
-          2.5,
-          2.0
-        ],
-        "power": 350,
-        "size": 1.5,
-        "color": [
-          1.0,
-          1.0,
-          1.0
-        ]
-      },
-      "hdri_strength": 0.3
-    },
-    "_doc": "Three-point presets (offsets at scale 1 for a ~1.5 m subject; director scales them to the subject). hdri_strength = world light. Only studio_soft is tuned on real renders (videos 1-5); the others are first drafts.",
-    "dramatic": {
-      "key": {
-        "offset": [
-          -2.8,
-          -1.6,
-          2.2
-        ],
-        "power": 700,
-        "size": 1.5,
-        "color": [
-          1.0,
-          0.95,
-          0.88
-        ]
-      },
-      "fill": {
-        "offset": [
-          3.0,
-          -2.5,
-          0.4
-        ],
-        "power": 40,
-        "size": 3.0,
-        "color": [
-          0.85,
-          0.92,
-          1.0
-        ]
-      },
-      "rim": {
-        "offset": [
-          1.2,
-          2.4,
-          2.2
-        ],
-        "power": 650,
-        "size": 1.2,
-        "color": [
-          1,
-          1,
-          1
-        ]
-      },
-      "hdri_strength": 0.1
-    },
-    "lab_clean": {
-      "key": {
-        "offset": [
-          -2.0,
-          -3.0,
-          2.4
-        ],
-        "power": 520,
-        "size": 4.0,
-        "color": [
-          1.0,
-          0.99,
-          0.97
-        ]
-      },
-      "fill": {
-        "offset": [
-          2.6,
-          -2.8,
-          1.2
-        ],
-        "power": 330,
-        "size": 4.0,
-        "color": [
-          0.97,
-          0.99,
-          1.0
-        ]
-      },
-      "rim": {
-        "offset": [
-          0.8,
-          2.5,
-          2.2
-        ],
-        "power": 220,
-        "size": 2.0,
-        "color": [
-          1,
-          1,
-          1
-        ]
-      },
-      "hdri_strength": 0.45
-    },
-    "macro": {
-      "key": {
-        "offset": [
-          -1.6,
-          -2.2,
-          1.6
-        ],
-        "power": 300,
-        "size": 0.9,
-        "color": [
-          1.0,
-          0.97,
-          0.93
-        ]
-      },
-      "fill": {
-        "offset": [
-          2.2,
-          -2.0,
-          0.4
-        ],
-        "power": 90,
-        "size": 2.0,
-        "color": [
-          0.93,
-          0.96,
-          1.0
-        ]
-      },
-      "rim": {
-        "offset": [
-          0.8,
-          2.0,
-          1.6
-        ],
-        "power": 420,
-        "size": 0.6,
-        "color": [
-          1,
-          1,
-          1
-        ]
-      },
-      "hdri_strength": 0.25
-    },
-    "body_interior": {
-      "key": {
-        "offset": [
-          -2.0,
-          -2.6,
-          1.8
-        ],
-        "power": 360,
-        "size": 2.5,
-        "color": [
-          1.0,
-          0.86,
-          0.8
-        ]
-      },
-      "fill": {
-        "offset": [
-          2.8,
-          -2.4,
-          0.4
-        ],
-        "power": 220,
-        "size": 3.0,
-        "color": [
-          1.0,
-          0.62,
-          0.56
-        ]
-      },
-      "rim": {
-        "offset": [
-          1.0,
-          2.4,
-          2.0
-        ],
-        "power": 320,
-        "size": 1.5,
-        "color": [
-          1.0,
-          0.72,
-          0.62
-        ]
-      },
-      "hdri_strength": 0.15
-    },
-    "nature_day": {
-      "key": {
-        "offset": [
-          -3.0,
-          -3.5,
-          4.0
-        ],
-        "power": 900,
-        "size": 6.0,
-        "color": [
-          1.0,
-          0.96,
-          0.88
-        ]
-      },
-      "fill": {
-        "offset": [
-          3.0,
-          -2.5,
-          0.8
-        ],
-        "power": 150,
-        "size": 4.0,
-        "color": [
-          0.85,
-          0.92,
-          1.0
-        ]
-      },
-      "rim": {
-        "offset": [
-          1.0,
-          3.0,
-          2.5
-        ],
-        "power": 200,
-        "size": 2.0,
-        "color": [
-          1,
-          1,
-          1
-        ]
-      },
-      "hdri_strength": 1.0
-    },
-    "night": {
-      "key": {
-        "offset": [
-          -2.5,
-          -2.5,
-          2.0
-        ],
-        "power": 120,
-        "size": 1.5,
-        "color": [
-          0.62,
-          0.72,
-          1.0
-        ]
-      },
-      "fill": {
-        "offset": [
-          3.0,
-          -2.5,
-          0.6
-        ],
-        "power": 18,
-        "size": 3.0,
-        "color": [
-          0.6,
-          0.7,
-          1.0
-        ]
-      },
-      "rim": {
-        "offset": [
-          1.0,
-          2.5,
-          2.0
-        ],
-        "power": 260,
-        "size": 1.2,
-        "color": [
-          0.55,
-          0.65,
-          1.0
-        ]
-      },
-      "hdri_strength": 0.03
-    }
-  },
-  "camera": {
-    "lens_mm": 50,
-    "face_ecu_lens_mm": 24,
-    "default_move": "push_in",
-    "default_easing": "ease_in_out",
-    "allowed_moves_by_default": [
-      "static",
-      "push_in",
-      "pull_back",
-      "macro_dive",
-      "pedestal",
-      "tilt"
+   },
+   "rim": {
+    "offset": [
+     1.0,
+     2.5,
+     2.0
     ],
-    "_moves_doc": "Genre look: straight dolly first. Orbit/truck/pan only when a shot's purpose needs it (show a mechanism, follow a subject).",
-    "dof": {
-      "enabled": false,
-      "fstop": 2.8
-    },
-    "motion_blur": {
-      "enabled": true,
-      "shutter": 0.4
-    }
+    "power": 350,
+    "size": 1.5,
+    "color": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "hdri_strength": 0.3
   },
-  "finish": {
-    "bloom": {
-      "threshold": 0.7,
-      "sigma": 22,
-      "opacity": 0.35
-    },
-    "grade": "vibrance=intensity=0.4,format=yuv420p,eq=saturation=1.22:contrast=1.07:gamma=1.02",
-    "vignette": "angle=PI/5",
-    "grain": 4
+  "_doc": "Three-point presets (offsets at scale 1 for a ~1.5 m subject; director scales them to the subject). hdri_strength = world light. Only studio_soft is tuned on real renders (videos 1-5); the others are first drafts.",
+  "dramatic": {
+   "key": {
+    "offset": [
+     -2.8,
+     -1.6,
+     2.2
+    ],
+    "power": 700,
+    "size": 1.5,
+    "color": [
+     1.0,
+     0.95,
+     0.88
+    ]
+   },
+   "fill": {
+    "offset": [
+     3.0,
+     -2.5,
+     0.4
+    ],
+    "power": 40,
+    "size": 3.0,
+    "color": [
+     0.85,
+     0.92,
+     1.0
+    ]
+   },
+   "rim": {
+    "offset": [
+     1.2,
+     2.4,
+     2.2
+    ],
+    "power": 650,
+    "size": 1.2,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "hdri_strength": 0.1
   },
-  "captions": {
-    "font": "Montserrat ExtraBold",
-    "size": 64,
-    "outline": 2.5,
-    "shadow": 3,
-    "y": 1330,
-    "max_words": 3,
-    "max_chars": 18,
-    "highlight_color": "&H0019D9FF",
-    "highlight": false,
-    "_safe_area": "x 60..1020, y 260..1500: keeps clear of the Shorts title/buttons at the bottom and the right-side controls"
+  "lab_clean": {
+   "key": {
+    "offset": [
+     -2.0,
+     -3.0,
+     2.4
+    ],
+    "power": 520,
+    "size": 4.0,
+    "color": [
+     1.0,
+     0.99,
+     0.97
+    ]
+   },
+   "fill": {
+    "offset": [
+     2.6,
+     -2.8,
+     1.2
+    ],
+    "power": 330,
+    "size": 4.0,
+    "color": [
+     0.97,
+     0.99,
+     1.0
+    ]
+   },
+   "rim": {
+    "offset": [
+     0.8,
+     2.5,
+     2.2
+    ],
+    "power": 220,
+    "size": 2.0,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "hdri_strength": 0.45
   },
-  "audio": {
-    "lufs": -14.0,
-    "true_peak": -1.5,
-    "lra": 11,
-    "voice_lufs": -16.0,
-    "room_tone_db": -30,
-    "whoosh_on_every_cut": true,
-    "whoosh_gain_db": -16,
-    "music": null
+  "macro": {
+   "key": {
+    "offset": [
+     -1.6,
+     -2.2,
+     1.6
+    ],
+    "power": 300,
+    "size": 0.9,
+    "color": [
+     1.0,
+     0.97,
+     0.93
+    ]
+   },
+   "fill": {
+    "offset": [
+     2.2,
+     -2.0,
+     0.4
+    ],
+    "power": 90,
+    "size": 2.0,
+    "color": [
+     0.93,
+     0.96,
+     1.0
+    ]
+   },
+   "rim": {
+    "offset": [
+     0.8,
+     2.0,
+     1.6
+    ],
+    "power": 420,
+    "size": 0.6,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "hdri_strength": 0.25
   },
-  "encode": {
-    "crf": 18,
-    "preset": "slow",
-    "shot_crf": 12
+  "body_interior": {
+   "key": {
+    "offset": [
+     -2.0,
+     -2.6,
+     1.8
+    ],
+    "power": 360,
+    "size": 2.5,
+    "color": [
+     1.0,
+     0.86,
+     0.8
+    ]
+   },
+   "fill": {
+    "offset": [
+     2.8,
+     -2.4,
+     0.4
+    ],
+    "power": 220,
+    "size": 3.0,
+    "color": [
+     1.0,
+     0.62,
+     0.56
+    ]
+   },
+   "rim": {
+    "offset": [
+     1.0,
+     2.4,
+     2.0
+    ],
+    "power": 320,
+    "size": 1.5,
+    "color": [
+     1.0,
+     0.72,
+     0.62
+    ]
+   },
+   "hdri_strength": 0.15
+  },
+  "nature_day": {
+   "key": {
+    "offset": [
+     -3.0,
+     -3.5,
+     4.0
+    ],
+    "power": 900,
+    "size": 6.0,
+    "color": [
+     1.0,
+     0.96,
+     0.88
+    ]
+   },
+   "fill": {
+    "offset": [
+     3.0,
+     -2.5,
+     0.8
+    ],
+    "power": 150,
+    "size": 4.0,
+    "color": [
+     0.85,
+     0.92,
+     1.0
+    ]
+   },
+   "rim": {
+    "offset": [
+     1.0,
+     3.0,
+     2.5
+    ],
+    "power": 200,
+    "size": 2.0,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "hdri_strength": 1.0
+  },
+  "night": {
+   "key": {
+    "offset": [
+     -2.5,
+     -2.5,
+     2.0
+    ],
+    "power": 120,
+    "size": 1.5,
+    "color": [
+     0.62,
+     0.72,
+     1.0
+    ]
+   },
+   "fill": {
+    "offset": [
+     3.0,
+     -2.5,
+     0.6
+    ],
+    "power": 18,
+    "size": 3.0,
+    "color": [
+     0.6,
+     0.7,
+     1.0
+    ]
+   },
+   "rim": {
+    "offset": [
+     1.0,
+     2.5,
+     2.0
+    ],
+    "power": 260,
+    "size": 1.2,
+    "color": [
+     0.55,
+     0.65,
+     1.0
+    ]
+   },
+   "hdri_strength": 0.03
   }
+ },
+ "camera": {
+  "lens_mm": 50,
+  "face_ecu_lens_mm": 24,
+  "default_move": "push_in",
+  "default_easing": "ease_in_out",
+  "allowed_moves_by_default": [
+   "static",
+   "push_in",
+   "pull_back",
+   "macro_dive",
+   "pedestal",
+   "tilt"
+  ],
+  "_moves_doc": "Genre look: straight dolly first. Orbit/truck/pan only when a shot's purpose needs it (show a mechanism, follow a subject).",
+  "dof": {
+   "enabled": false,
+   "fstop": 2.8
+  },
+  "motion_blur": {
+   "enabled": true,
+   "shutter": 0.4
+  }
+ },
+ "finish": {
+  "bloom": {
+   "threshold": 0.7,
+   "sigma": 22,
+   "opacity": 0.35
+  },
+  "grade": "vibrance=intensity=0.4,format=yuv420p,eq=saturation=1.22:contrast=1.07:gamma=1.02",
+  "vignette": "angle=PI/5",
+  "grain": 4
+ },
+ "captions": {
+  "font": "Montserrat ExtraBold",
+  "size": 64,
+  "outline": 2.5,
+  "shadow": 3,
+  "y": 1330,
+  "max_words": 3,
+  "max_chars": 18,
+  "highlight_color": "&H0019D9FF",
+  "highlight": false,
+  "_safe_area": "x 60..1020, y 260..1500: keeps clear of the Shorts title/buttons at the bottom and the right-side controls"
+ },
+ "audio": {
+  "lufs": -14.0,
+  "true_peak": -1.5,
+  "lra": 11,
+  "voice_lufs": -16.0,
+  "room_tone_db": -30,
+  "whoosh_on_every_cut": true,
+  "whoosh_gain_db": -16,
+  "music": null
+ },
+ "encode": {
+  "crf": 18,
+  "preset": "slow",
+  "shot_crf": 12
+ },
+ "thumbnail_tail": {
+  "_doc": "user 2026-12-11: the thumbnail (videos/<topic>/thumbnail.jpg) is appended as the last frames of the video so it can be picked as the cover from the frame picker in the YouTube mobile app. Silent tail; assembly stops if the thumbnail is missing.",
+  "seconds": 1.0
+ }
 }

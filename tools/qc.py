@@ -60,7 +60,9 @@ def checks(vdir: Path) -> tuple[list[dict], dict]:
     add("video codec", v["codec_name"] == "h264" and v.get("pix_fmt") == "yuv420p", f"{v['codec_name']} {v.get('pix_fmt')}", True)
     add("audio stream", a is not None and a["codec_name"] in ("pcm_s24le", "pcm_f32le") and int(a["sample_rate"]) == 48000 and a["channels"] == 2,
         "none" if a is None else f"{a['codec_name']} {a['sample_rate']} Hz {a['channels']} ch", True)
-    add("duration", abs(dur - tl["total_seconds"]) < 0.15, f"{dur:.2f} s (voice {tl['total_seconds']:.2f} s)")
+    tail = STYLE.get("thumbnail_tail", {}).get("seconds", 0) if (vdir / "thumbnail.jpg").exists() else 0
+    add("duration", abs(dur - tl["total_seconds"] - tail) < 0.15,
+        f"{dur:.2f} s (voice {tl['total_seconds']:.2f} s" + (f" + {tail:g} s thumbnail tail)" if tail else ")"))
     lo, hi = OUT["target_seconds"]
     add("target length", lo - 0.5 <= dur <= hi + 0.5, f"{dur:.1f} s (target {lo}-{hi} s; videos before 2026-12-10 were shorter)")
 

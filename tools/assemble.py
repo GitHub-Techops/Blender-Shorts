@@ -341,7 +341,20 @@ def main(video_dir: str):
     # 5. Look + captions, final encode (x264, quality first).
     captions(tl["words"], work / "captions.ass", highlight=highlights(script, tl))
     fonts = os.path.relpath(ROOT / "assets" / "fonts", work).replace("\\", "/")
-    ff(["-i", "picture.mp4", "-i", "mix.wav", "-filter_complex", f"[0:v]{look(fonts)}[v]", "-map", "[v]",
+    # 5b. Thumbnail tail (user, 2026-12-11): the cover image as the last frames, so the YouTube mobile app's
+    #     frame picker can select it. Made before assembly by `make.py thumb`.
+    thumb = vdir / "thumbnail.jpg"
+    tail = STYLE.get("thumbnail_tail", {}).get("seconds", 0)
+    if tail and not thumb.exists() and "--no-thumb" not in sys.argv:
+        raise SystemExit(f"{thumb} missing: run `python tools/make.py thumb {vdir.name}` first (or --no-thumb)")
+    if tail and thumb.exists() and "--no-thumb" not in sys.argv:
+        vin = ["-loop", "1", "-framerate", FPS, "-t", f"{tail:.3f}", "-i", os.path.relpath(thumb, work)]
+        vfc = (f"[0:v]{look(fonts)},setsar=1,format=yuv420p[m];"
+               f"[2:v]scale={W}:{H}:flags=lanczos,setsar=1,format=yuv420p,fps={FPS}[t];[m][t]concat=n=2:v=1:a=0[v]")
+        ln = f"{ln},apad=pad_dur={tail:.3f}"
+    else:
+        vin, vfc = [], f"[0:v]{look(fonts)}[v]"
+    ff(["-i", "picture.mp4", "-i", "mix.wav", *vin, "-filter_complex", vfc, "-map", "[v]",
         "-map", "1:a", "-af", ln, "-c:v", "libx264", "-preset", ENC["preset"], "-crf", ENC["crf"], "-profile:v", "high", "-pix_fmt", "yuv420p",
         "-r", FPS, "-c:a", "pcm_s24le", "-ar", "48000", "-movflags", "+faststart", "-shortest",
         "final.mov"], cwd=work)
@@ -352,7 +365,9 @@ def main(video_dir: str):
     #    Description = credit lines ONLY for assets whose licence requires credit (CC BY); otherwise empty.
     title = video_title(script)
     desc = "\n".join(credits) or "(empty)"
-    (vdir / "upload.txt").write_text(f"FILE\n{out_file.name}\n\nTITLE\n{title}\n\nDESCRIPTION\n{desc}\n\nTAGS\n(none)\n",
+    (vdir / "upload.txt").write_text(f"FILE\n{out_file.name}\n\nTITLE\n{title}\n\nDESCRIPTION\n{desc}\n\nTAGS\n(none)\n"
+                                     + (f"\nTHUMBNAIL\n{thumb}\n(also the last {tail:g} s of the video: pick it in the mobile app's frame picker)\n"
+                                        if thumb.exists() else ""),
                                      encoding="utf-8")
     print(f"{out_file.name} and upload.txt written")
 
