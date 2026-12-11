@@ -76,3 +76,11 @@ Avoid: any "NonCommercial" or "NoDerivs" license; "Free Standard" only after rea
 | [made] Procedural bloodstream, cellular void, star field | `scripts/lib/worlds.py` (our code) | own | - | - | Environments `env_bloodstream`, `env_cellular`, `env_space` |
 
 Previews of every catalog id: `assets/previews/<id>.png` (`tests/asset_previews.py`). Catalog: `docs/ASSET_CATALOG.md`.
+
+## Video 11 (yawn) assets (downloaded 2026-12-11 via the user's logged-in Chrome; standing OK for free models)
+
+| Asset | Link | License | Faces | Folder | Purpose |
+|---|---|---|---|---|---|
+| [downloaded] Realistic Human Heart (neshallads) (glTF 7 MB, textured) | https://sketchfab.com/3d-models/realistic-human-heart-3f8072336ce94d18b3d0d055a1ece089 | CC BY, CREDIT "Realistic Human Heart by neshallads (Sketchfab), CC BY 4.0" | 22.6K | assets/anatomy/heart/ | X-ray chest: the heart speeds up during a yawn |
+| [downloaded] Realistic Human Lungs (neshallads) (glTF 16 MB, textured) | https://sketchfab.com/3d-models/realistic-human-lungs-ce09f4099a68467880f46e61eb9a3531 | CC BY, CREDIT "Realistic Human Lungs by neshallads (Sketchfab), CC BY 4.0" | 64K | assets/anatomy/lungs/ | X-ray chest: the big breath, oxygen line-up |
+| [downloaded] Clinical_Oxygen_mask V2 (Keith_Pamment) (glTF 0.4 MB, clear hospital mask) | https://sketchfab.com/3d-models/clinical-oxygen-mask-v2-c39d0c5393b948208a36cec44c6da3e3 | CC BY, CREDIT "Clinical_Oxygen_mask V2 by Keith_Pamment (Sketchfab), CC BY 4.0" | 13K | assets/models/oxygen_mask/ | The pure-oxygen experiment gag |
