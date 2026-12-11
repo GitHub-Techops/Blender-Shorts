@@ -12,6 +12,8 @@ Status: `idea` / `script` (drafted, waiting for approval) / `made` (videos/<topi
 Update rule: when a new list is collected, add rows at the top of the table with the date; never delete rows,
 mark them `made` or `skip`.
 
+The production queue (every topic, one by one) is `docs/ZACK_TOPICS.md`.
+
 ## Recent hits (published within ~4 months of 2026-12-11)
 
 Source: youtube.com/@zackdfilms/shorts, Latest, 89 Shorts with 15M+ views in ~4 months (2026-12-11).
