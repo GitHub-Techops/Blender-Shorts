@@ -4,12 +4,15 @@
   "description": "",
   "idea_id": "yawn",
   "cast": "man, child",
-  "status": "drafted 2026-12-11 (user: 'create new video'), waiting for script approval",
-  "improves_on": "sneeze (2026-12-11): NATURAL ARM AND HAND MOVEMENT (big overhead stretch on arcs with shoulder-elbow-wrist overlap, relaxed rest pose, a real cupped hand over the mouth, idle breathing on the free arm); a brighter, warmer living room (no grey-green cast); 45-50 s instead of 35.5 s; same single-set camera path, no hard cuts.",
-  "target_seconds": [45, 50],
+  "status": "drafted 2026-12-11, rewritten in the FUNNY + informative style (user: 'create new video with this style'), waiting for script approval",
+  "improves_on": "ear_water (2026-12-11): first FUNNY video (jokes, gags, comic timing, running gag ending); keeps limb.py natural arms; brighter canal/x-ray contrast (ear_water macros were pale); keep the final framing inside the safe area.",
+  "target_seconds": [
+    45,
+    50
+  ],
   "voice_tempo": 1.0,
   "world": {
-    "set": "White living room (CC BY), warm evening light from the floor lamp: the man stretched out on the sofa, the boy on the armchair/floor across the coffee table. One camera path."
+    "set": "White living room (CC BY), warm evening light: the dad sprawled on the sofa, the boy (our recurring kid) on the floor with homework across the coffee table. One camera path."
   },
   "claims": [
     "A yawn is a wide jaw opening with a deep breath in",
@@ -24,58 +27,152 @@
     {
       "index": 0,
       "label": "hook",
-      "narration": "When you yawn, your jaw drops open as wide as it can go, and you gulp in a huge, slow breath of air.",
+      "narration": "When you yawn, your jaw drops open so wide it looks like you're trying to swallow the whole room, and you suck in one huge, slow breath of air.",
       "shots": [
-        {"text": "When you yawn,", "visual_prompt": "Evening living room. Close on the man on the sofa, eyelids heavy; his mouth starts to open. Slow push-in."},
-        {"text": "your jaw drops open as wide as it can go, and you gulp in a huge, slow breath of air.", "visual_prompt": "Full yawn: jaw wide, head tips back, a hand comes up in an arc and cups loosely in front of the mouth (fingers relaxed, not flat). Camera keeps pushing toward the mouth."}
+        {
+          "text": "When you yawn, your jaw drops open so wide it looks like you're trying to swallow the whole room,",
+          "visual_prompt": "Close on the dad on the sofa, eyelids heavy. His jaw opens wider... and wider. Quick comic zoom into the mouth (fake 'swallowing the room': the lamp and plant lean toward his mouth for a beat, a sfx 'whoosh').",
+          "sfx_idea": [
+            "whoosh"
+          ]
+        },
+        {
+          "text": "and you suck in one huge, slow breath of air.",
+          "visual_prompt": "Full yawn: head tips back, a loose cupped hand comes up in an arc in front of the mouth. A long comic inhale sound.",
+          "sfx_idea": [
+            "suck"
+          ]
+        }
       ]
     },
     {
       "index": 1,
       "label": "myth",
-      "narration": "For years, people thought a yawn meant your body was begging for more oxygen. But when scientists had volunteers breathe pure oxygen, they yawned just as much.",
+      "narration": "For years, people blamed it on low oxygen. So scientists gave volunteers pure oxygen to breathe. They yawned just as much. Oxygen was innocent.",
       "shots": [
-        {"text": "For years, people thought a yawn meant your body was begging for more oxygen.", "visual_prompt": "Whip to the light-blue x-ray: glowing blue O2 molecules stream into the see-through lungs."},
-        {"text": "But when scientists had volunteers breathe pure oxygen, they yawned just as much.", "visual_prompt": "The man holds a clear oxygen mask to his face, molecules flowing in; he still yawns behind it. A red X stamps over the 'oxygen' idea."}
+        {
+          "text": "For years, people blamed it on low oxygen.",
+          "visual_prompt": "Light-blue x-ray: little blue O2 molecules stand in a police line-up in front of the lungs, one of them sweating.",
+          "sfx_idea": [
+            "tick"
+          ]
+        },
+        {
+          "text": "So scientists gave volunteers pure oxygen to breathe. They yawned just as much.",
+          "visual_prompt": "The dad holds a clear oxygen mask to his face, molecules pour in... he yawns anyway, inside the mask. Freeze-frame + record scratch.",
+          "sfx_idea": [
+            "rip"
+          ]
+        },
+        {
+          "text": "Oxygen was innocent.",
+          "visual_prompt": "Back to the line-up: a big green 'NOT GUILTY' stamp on the O2 molecule (sfx stamp).",
+          "sfx_idea": [
+            "thump"
+          ]
+        }
       ]
     },
     {
       "index": 2,
       "label": "cooling",
-      "narration": "One leading idea is that a yawn cools your brain. The deep breath pulls cool air into your head, while the big jaw stretch pumps fresh blood through your skull, carrying extra heat away, like a radiator for your brain.",
+      "narration": "One leading idea: a yawn cools your brain. The big breath pulls cool air in, and the jaw stretch pumps fresh blood through your skull, carrying heat away. Basically, your head opens a window.",
       "shots": [
-        {"text": "One leading idea is that a yawn cools your brain.", "visual_prompt": "Push into the x-ray head: skull ghost, the brain glows warm orange-red."},
-        {"text": "The deep breath pulls cool air into your head,", "visual_prompt": "Mouth opens wide; light-blue cool air streams in behind the nose and mouth, yellow arrows."},
-        {"text": "while the big jaw stretch pumps fresh blood through your skull, carrying extra heat away, like a radiator for your brain.", "visual_prompt": "Jaw muscle glows magenta as it stretches; red blood pulses up the neck arteries and out; the brain glow shifts from orange-red to calm blue."}
+        {
+          "text": "One leading idea: a yawn cools your brain.",
+          "visual_prompt": "Push into the x-ray head: the brain glows warm orange-red with a tiny wobbling heat haze.",
+          "sfx_idea": [
+            "shimmer"
+          ]
+        },
+        {
+          "text": "The big breath pulls cool air in, and the jaw stretch pumps fresh blood through your skull, carrying heat away.",
+          "visual_prompt": "Cool blue air streams in through the mouth (yellow arrows); the jaw muscle glows magenta; red blood pulses up the neck and back out; the brain glow fades from red to calm blue.",
+          "sfx_idea": [
+            "hiss"
+          ]
+        },
+        {
+          "text": "Basically, your head opens a window.",
+          "visual_prompt": "Gag: a little cartoon window pops open in the side of the glass skull, a curtain flutters out, a soft breeze sfx.",
+          "sfx_idea": [
+            "bloop"
+          ]
+        }
       ]
     },
     {
       "index": 3,
       "label": "body",
-      "narration": "At the same time, your heart beats faster, and tiny tubes inside your ears pop open to even out the pressure. Your arms often stretch out too, waking up stiff, sleepy muscles and making you more alert.",
+      "narration": "Meanwhile, your heart speeds up, tiny tubes in your ears pop open to even out the pressure, and your arms shoot up into a big stretch, waking up stiff, sleepy muscles, like your body is rebooting.",
       "shots": [
-        {"text": "At the same time, your heart beats faster,", "visual_prompt": "Glide down to the x-ray chest: the heart glows red and beats faster (pulse rings)."},
-        {"text": "and tiny tubes inside your ears pop open to even out the pressure.", "visual_prompt": "Back up to the side of the head: the thin tube from the middle ear to the throat glows blue and opens with a soft pop ring."},
-        {"text": "Your arms often stretch out too, waking up stiff, sleepy muscles and making you more alert.", "visual_prompt": "Pull out to the full man: the HERO ARM MOVE: both arms sweep up overhead on arcs (shoulders lead, wrists trail, fingers spread then relax), back arches, then the arms drop and settle with a small bounce. Shoulder muscles glow briefly."}
+        {
+          "text": "Meanwhile, your heart speeds up,",
+          "visual_prompt": "X-ray chest: the heart glows red and beats faster (pulse rings), a tiny speedometer needle jumps.",
+          "sfx_idea": [
+            "thump"
+          ]
+        },
+        {
+          "text": "tiny tubes in your ears pop open to even out the pressure,",
+          "visual_prompt": "Side of the head: the thin tube from the middle ear to the throat glows blue and opens with a cartoon 'pop' ring.",
+          "sfx_idea": [
+            "bloop"
+          ]
+        },
+        {
+          "text": "and your arms shoot up into a big stretch, waking up stiff, sleepy muscles, like your body is rebooting.",
+          "visual_prompt": "Pull out: the HERO STRETCH (limb.py arcs, shoulders lead, wrists trail). On 'rebooting' a quick on-screen loading bar fills over him and a 'ding'.",
+          "sfx_idea": [
+            "shimmer",
+            "tick"
+          ]
+        }
       ]
     },
     {
       "index": 4,
       "label": "contagious",
-      "narration": "But the strangest part is that yawns are contagious. About half of adults catch one just by watching someone else yawn, and even reading about it can set you off.",
+      "narration": "But here's the weird part: yawns are contagious. About half of adults catch one just by watching someone else yawn. Even reading about yawning can do it.",
       "shots": [
-        {"text": "But the strangest part is that yawns are contagious.", "visual_prompt": "Camera travels across the coffee table to the boy, who is watching the man."},
-        {"text": "About half of adults catch one just by watching someone else yawn,", "visual_prompt": "X-ray head of the boy: his eyes see the yawn, a glowing signal travels from the eyes back into the brain, which lights up magenta."},
-        {"text": "and even reading about it can set you off.", "visual_prompt": "The boy's face scrunches and he yawns, raising a loose fist / cupped hand to his mouth with a natural wrist turn; the other hand rests on his knee."}
+        {
+          "text": "But here's the weird part: yawns are contagious.",
+          "visual_prompt": "Camera travels across the coffee table to the boy (our recurring kid), who looks up from his homework and stares at the dad.",
+          "sfx_idea": [
+            "whoosh"
+          ]
+        },
+        {
+          "text": "About half of adults catch one just by watching someone else yawn.",
+          "visual_prompt": "X-ray head of the boy: a glowing signal zips from his eyes into the brain, which lights up magenta. The boy fights it: lips pressed, nostrils flared.",
+          "sfx_idea": [
+            "zap"
+          ]
+        },
+        {
+          "text": "Even reading about yawning can do it.",
+          "visual_prompt": "He looks down at his homework: the page just says 'YAWN YAWN YAWN'. He loses: huge yawn, loose fist to his mouth.",
+          "sfx_idea": [
+            "sting"
+          ]
+        }
       ]
     },
     {
       "index": 5,
       "label": "ending",
-      "narration": "And if you yawned while watching this, you just proved it.",
+      "narration": "And if you yawned just now, congratulations, you're officially part of the experiment.",
       "shots": [
-        {"text": "And if you yawned while watching this, you just proved it.", "visual_prompt": "Slow eased pull-out to the whole warm room: the man and the boy both mid-yawn, mirrored. Hold."}
+        {
+          "text": "And if you yawned just now, congratulations, you're officially part of the experiment.",
+          "visual_prompt": "Pull out to the whole room: the dad sees the boy yawn and yawns again, the boy yawns back: an endless yawn ping-pong. Hold; a tiny 'loop' arrow icon appears between them (running gag ending).",
+          "sfx_idea": [
+            "bloop"
+          ]
+        }
       ]
     }
-  ]
+  ],
+  "style": "funny + informative: dry jokes in the calm narrator voice, visual gags, sfx on punchlines, jokes never change a fact",
+  "recurring_character": "the boy from ear_water (same child model, purple tee): the channel's recurring kid"
 }
