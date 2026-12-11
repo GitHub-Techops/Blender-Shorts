@@ -1,0 +1,82 @@
+{
+  "youtube_title": "Why Water Gets Stuck In Your Ear 💧",
+  "upload_title": "Why Water Gets Stuck In Your Ear 💧",
+  "description": "",
+  "idea_id": "ear_water",
+  "cast": "child, man",
+  "status": "drafted 2026-12-11 from docs/TOPIC_LIST.md (genre hit 'How To Get Water Out Of Your Ear', 52M views in 1 month); waiting for script approval",
+  "improves_on": "sneeze (2026-12-11): NATURAL HAND AND ARM MOVEMENT is the whole story here (earlobe tug with a real pinch grip, cupped palm pressing and releasing, a towel rub, the head tilt with the shoulders following), warmer brighter living room, 45-50 s.",
+  "target_seconds": [45, 50],
+  "voice_tempo": 1.0,
+  "world": {
+    "set": "White living room (CC BY), bright afternoon: the boy just back from swimming (wet hair, towel around his neck) on the rug; the man (dad) on the sofa. One camera path."
+  },
+  "claims": [
+    "The ear canal is not straight; it curves (often described as S-shaped)",
+    "Water is held at the narrow part of the canal by surface tension; the waxy lining pins droplets",
+    "Shaking water out of a small child's ear would need around 10 g, which could injure the brain (Cornell/Virginia Tech, APS DFD 2019, lab models)",
+    "Tilting the head and gently pulling the earlobe helps water drain",
+    "Palm suction: cup the palm over the ear, press and release",
+    "Hair dryer on the lowest setting held about a foot away (Mayo Clinic)",
+    "Cotton swabs push water and wax deeper and can damage the canal skin (Mayo Clinic)"
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "label": "hook",
+      "narration": "When water gets stuck in your ear, it's because your ear canal isn't a straight tube. It bends like a little S.",
+      "shots": [
+        {"text": "When water gets stuck in your ear,", "visual_prompt": "The boy, wet hair, towel on his neck, winces and presses a finger near (not in) his ear. Slow push-in to the side of his head."},
+        {"text": "it's because your ear canal isn't a straight tube. It bends like a little S.", "visual_prompt": "Light-blue x-ray: the skin goes see-through, the ear canal glows blue and curves like an S toward the eardrum; a yellow arrow traces the bend."}
+      ]
+    },
+    {
+      "index": 1,
+      "label": "why",
+      "narration": "At its narrowest spot, the water forms a tiny plug, and surface tension holds it so tightly that gravity alone can't pull it out. The waxy lining makes it worse, pinning the droplet in place.",
+      "shots": [
+        {"text": "At its narrowest spot, the water forms a tiny plug,", "visual_prompt": "Dolly deeper into the canal: a clear water bead fills the narrow part (round, glossy, a real water highlight)."},
+        {"text": "and surface tension holds it so tightly that gravity alone can't pull it out.", "visual_prompt": "The bead's edges cling to the canal walls (glowing magenta rim); a down arrow tugs at it and it barely wobbles."},
+        {"text": "The waxy lining makes it worse, pinning the droplet in place.", "visual_prompt": "The golden wax lining glows; tiny yellow pins/lines hold the bead's edges."}
+      ]
+    },
+    {
+      "index": 2,
+      "label": "danger",
+      "narration": "So most people shake their head. But scientists found that shaking water out of a small child's ear takes around ten times the force of gravity, enough that it could hurt their brain.",
+      "shots": [
+        {"text": "So most people shake their head.", "visual_prompt": "Pull out: the boy shakes his head hard side to side, hair flicking, hands out for balance (natural loose arms)."},
+        {"text": "But scientists found that shaking water out of a small child's ear takes around ten times the force of gravity,", "visual_prompt": "Freeze mid-shake, x-ray head: the brain sloshes inside the skull; a big glowing '10x' appears beside it."},
+        {"text": "enough that it could hurt their brain.", "visual_prompt": "The brain's edge flashes red where it nears the skull. Dad's hand comes in and gently stops the boy's head."}
+      ]
+    },
+    {
+      "index": 3,
+      "label": "fix_tilt",
+      "narration": "There are gentler tricks. Tilt your head to the side and gently pull your earlobe back and up. This straightens the bend, so the water can slide out.",
+      "shots": [
+        {"text": "There are gentler tricks. Tilt your head to the side", "visual_prompt": "The dad kneels beside him; the boy tilts his head, the wet ear facing down, shoulders following the tilt."},
+        {"text": "and gently pull your earlobe back and up.", "visual_prompt": "Close on the hand: thumb and index finger pinch the earlobe and draw it back and up in a small arc, other fingers relaxed."},
+        {"text": "This straightens the bend, so the water can slide out.", "visual_prompt": "X-ray: the S-bend straightens, the bead lets go and slides out; a drop falls from the ear in slow motion onto the towel."}
+      ]
+    },
+    {
+      "index": 4,
+      "label": "fix_more",
+      "narration": "You can also cup your palm over your ear and press a few times for a little suction, or use a hair dryer on its lowest setting, held about a foot away.",
+      "shots": [
+        {"text": "You can also cup your palm over your ear and press a few times for a little suction,", "visual_prompt": "The boy cups his palm over the ear (curved hand, fingers together), presses and releases twice; small air rings pulse."},
+        {"text": "or use a hair dryer on its lowest setting, held about a foot away.", "visual_prompt": "Dad holds a hair dryer at arm's length; soft warm air ribbons drift toward the ear; a yellow dashed line shows the distance."}
+      ]
+    },
+    {
+      "index": 5,
+      "label": "ending",
+      "narration": "Whatever you do, skip the cotton swab. It acts like a plunger, pushing water and wax even deeper.",
+      "shots": [
+        {"text": "Whatever you do, skip the cotton swab.", "visual_prompt": "The boy reaches for a cotton swab on the coffee table; the dad's hand stops his wrist."},
+        {"text": "It acts like a plunger, pushing water and wax even deeper.", "visual_prompt": "X-ray cutaway: a ghost swab pushes the wax and water deeper toward the red-flashing eardrum. Eased pull-out to both of them in the bright room. Hold."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "youtube_title": "What Happens When You Yawn 🥱",
+  "upload_title": "What Happens When You Yawn 🥱",
+  "description": "",
+  "idea_id": "yawn",
+  "cast": "man, child",
+  "status": "drafted 2026-12-11 (user: 'create new video'), waiting for script approval",
+  "improves_on": "sneeze (2026-12-11): NATURAL ARM AND HAND MOVEMENT (big overhead stretch on arcs with shoulder-elbow-wrist overlap, relaxed rest pose, a real cupped hand over the mouth, idle breathing on the free arm); a brighter, warmer living room (no grey-green cast); 45-50 s instead of 35.5 s; same single-set camera path, no hard cuts.",
+  "target_seconds": [45, 50],
+  "voice_tempo": 1.0,
+  "world": {
+    "set": "White living room (CC BY), warm evening light from the floor lamp: the man stretched out on the sofa, the boy on the armchair/floor across the coffee table. One camera path."
+  },
+  "claims": [
+    "A yawn is a wide jaw opening with a deep breath in",
+    "Breathing pure (100 %) oxygen did not change how often people yawned (Provine 1987)",
+    "A leading (contested) hypothesis: yawning cools the brain: cooler air in + jaw stretch boosting blood flow that carries heat away",
+    "Heart rate rises during a yawn",
+    "Yawning opens the Eustachian tubes and evens out ear pressure",
+    "Yawns often come with a full-body stretch (pandiculation)",
+    "Yawning is contagious; roughly 40-60 % of adults catch yawns; reading about yawning raises yawning"
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "label": "hook",
+      "narration": "When you yawn, your jaw drops open as wide as it can go, and you gulp in a huge, slow breath of air.",
+      "shots": [
+        {"text": "When you yawn,", "visual_prompt": "Evening living room. Close on the man on the sofa, eyelids heavy; his mouth starts to open. Slow push-in."},
+        {"text": "your jaw drops open as wide as it can go, and you gulp in a huge, slow breath of air.", "visual_prompt": "Full yawn: jaw wide, head tips back, a hand comes up in an arc and cups loosely in front of the mouth (fingers relaxed, not flat). Camera keeps pushing toward the mouth."}
+      ]
+    },
+    {
+      "index": 1,
+      "label": "myth",
+      "narration": "For years, people thought a yawn meant your body was begging for more oxygen. But when scientists had volunteers breathe pure oxygen, they yawned just as much.",
+      "shots": [
+        {"text": "For years, people thought a yawn meant your body was begging for more oxygen.", "visual_prompt": "Whip to the light-blue x-ray: glowing blue O2 molecules stream into the see-through lungs."},
+        {"text": "But when scientists had volunteers breathe pure oxygen, they yawned just as much.", "visual_prompt": "The man holds a clear oxygen mask to his face, molecules flowing in; he still yawns behind it. A red X stamps over the 'oxygen' idea."}
+      ]
+    },
+    {
+      "index": 2,
+      "label": "cooling",
+      "narration": "One leading idea is that a yawn cools your brain. The deep breath pulls cool air into your head, while the big jaw stretch pumps fresh blood through your skull, carrying extra heat away, like a radiator for your brain.",
+      "shots": [
+        {"text": "One leading idea is that a yawn cools your brain.", "visual_prompt": "Push into the x-ray head: skull ghost, the brain glows warm orange-red."},
+        {"text": "The deep breath pulls cool air into your head,", "visual_prompt": "Mouth opens wide; light-blue cool air streams in behind the nose and mouth, yellow arrows."},
+        {"text": "while the big jaw stretch pumps fresh blood through your skull, carrying extra heat away, like a radiator for your brain.", "visual_prompt": "Jaw muscle glows magenta as it stretches; red blood pulses up the neck arteries and out; the brain glow shifts from orange-red to calm blue."}
+      ]
+    },
+    {
+      "index": 3,
+      "label": "body",
+      "narration": "At the same time, your heart beats faster, and tiny tubes inside your ears pop open to even out the pressure. Your arms often stretch out too, waking up stiff, sleepy muscles and making you more alert.",
+      "shots": [
+        {"text": "At the same time, your heart beats faster,", "visual_prompt": "Glide down to the x-ray chest: the heart glows red and beats faster (pulse rings)."},
+        {"text": "and tiny tubes inside your ears pop open to even out the pressure.", "visual_prompt": "Back up to the side of the head: the thin tube from the middle ear to the throat glows blue and opens with a soft pop ring."},
+        {"text": "Your arms often stretch out too, waking up stiff, sleepy muscles and making you more alert.", "visual_prompt": "Pull out to the full man: the HERO ARM MOVE: both arms sweep up overhead on arcs (shoulders lead, wrists trail, fingers spread then relax), back arches, then the arms drop and settle with a small bounce. Shoulder muscles glow briefly."}
+      ]
+    },
+    {
+      "index": 4,
+      "label": "contagious",
+      "narration": "But the strangest part is that yawns are contagious. About half of adults catch one just by watching someone else yawn, and even reading about it can set you off.",
+      "shots": [
+        {"text": "But the strangest part is that yawns are contagious.", "visual_prompt": "Camera travels across the coffee table to the boy, who is watching the man."},
+        {"text": "About half of adults catch one just by watching someone else yawn,", "visual_prompt": "X-ray head of the boy: his eyes see the yawn, a glowing signal travels from the eyes back into the brain, which lights up magenta."},
+        {"text": "and even reading about it can set you off.", "visual_prompt": "The boy's face scrunches and he yawns, raising a loose fist / cupped hand to his mouth with a natural wrist turn; the other hand rests on his knee."}
+      ]
+    },
+    {
+      "index": 5,
+      "label": "ending",
+      "narration": "And if you yawned while watching this, you just proved it.",
+      "shots": [
+        {"text": "And if you yawned while watching this, you just proved it.", "visual_prompt": "Slow eased pull-out to the whole warm room: the man and the boy both mid-yawn, mirrored. Hold."}
+      ]
+    }
+  ]
+}
