@@ -1,0 +1,8 @@
+Model Information:
+* title:	Package of yummy Sausages
+* source:	https://sketchfab.com/3d-models/package-of-yummy-sausages-9e4a69ea81c44294934dcd557735c949
+* author:	CGpub (https://sketchfab.com/CGpub)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.

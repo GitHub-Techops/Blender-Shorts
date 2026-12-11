@@ -1,0 +1,8 @@
+Model Information:
+* title:	Table Saw - FBX
+* source:	https://sketchfab.com/3d-models/table-saw-fbx-2db8472e5bff46e0af947c6710b29b70
+* author:	NCState_DELTA (https://sketchfab.com/NCState)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.

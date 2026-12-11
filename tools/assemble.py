@@ -86,6 +86,11 @@ SFX = {
     "boing": ("sine=f=200:d=0.55", "vibrato=f=11:d=1.0,afade=t=in:d=0.005,afade=t=out:st=0.05:d=0.5,"
               "asetrate=48000*1.6,aresample=48000,volume=0.6", 0.55),
     "stamp": ("anoisesrc=d=0.16:c=brown:a=1", "lowpass=f=700,afade=t=in:d=0.002,afade=t=out:st=0.01:d=0.15,volume=2.2", 0.16),
+    # saw_stop (2026-12-11): a table-saw motor spinning up, and the brake firing (metal clank + low thud)
+    "whir": ("anoisesrc=d=1.6:c=pink:a=0.7", "bandpass=f=1400:w=900,tremolo=f=120:d=0.35,"
+             "afade=t=in:d=0.35,afade=t=out:st=1.1:d=0.5,volume=1.4", 1.6),
+    "clunk": ("sine=f=95:d=0.3", "volume=1.8,afade=t=in:d=0.001,afade=t=out:st=0.01:d=0.28,"
+              "aecho=0.8:0.5:12:0.5,aeval=val(0)+0.25*sin(2*PI*2150*t)*exp(-t*28)", 0.3),
 }
 
 

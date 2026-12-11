@@ -84,3 +84,11 @@ Previews of every catalog id: `assets/previews/<id>.png` (`tests/asset_previews.
 | [downloaded] Realistic Human Heart (neshallads) (glTF 7 MB, textured) | https://sketchfab.com/3d-models/realistic-human-heart-3f8072336ce94d18b3d0d055a1ece089 | CC BY, CREDIT "Realistic Human Heart by neshallads (Sketchfab), CC BY 4.0" | 22.6K | assets/anatomy/heart/ | X-ray chest: the heart speeds up during a yawn |
 | [downloaded] Realistic Human Lungs (neshallads) (glTF 16 MB, textured) | https://sketchfab.com/3d-models/realistic-human-lungs-ce09f4099a68467880f46e61eb9a3531 | CC BY, CREDIT "Realistic Human Lungs by neshallads (Sketchfab), CC BY 4.0" | 64K | assets/anatomy/lungs/ | X-ray chest: the big breath, oxygen line-up |
 | [downloaded] Clinical_Oxygen_mask V2 (Keith_Pamment) (glTF 0.4 MB, clear hospital mask) | https://sketchfab.com/3d-models/clinical-oxygen-mask-v2-c39d0c5393b948208a36cec44c6da3e3 | CC BY, CREDIT "Clinical_Oxygen_mask V2 by Keith_Pamment (Sketchfab), CC BY 4.0" | 13K | assets/models/oxygen_mask/ | The pure-oxygen experiment gag |
+
+## Video 12 (saw_stop) assets (downloaded 2026-12-11; Sketchfab via the user's logged-in Chrome, Poly Haven via its API; standing OK for free models)
+
+| Asset | Link | License | Faces | Folder | Purpose |
+|---|---|---|---|---|---|
+| [downloaded] Package of yummy Sausages (CGpub) (GLB 6 MB, 2k textures) | https://sketchfab.com/3d-models/package-of-yummy-sausages-9e4a69ea81c44294934dcd557735c949 | CC BY, CREDIT "Package of yummy Sausages by CGpub (Sketchfab), CC BY 4.0" | 56K | assets/models/sausages/ | The kid's hot dog pack (the hot dog test) |
+| [downloaded] Table Saw - FBX (NCState_DELTA) (GLB 32 MB, 4k, photogrammetry scan) | https://sketchfab.com/3d-models/table-saw-fbx-2db8472e5bff46e0af947c6710b29b70 | CC BY, CREDIT "Table Saw - FBX by NCState_DELTA (Sketchfab), CC BY 4.0" | 243K | assets/models/table_saw/ | NOT used: one fused scan mesh (no separate blade to spin/drop) and a brand logo; our saw is built in code |
+| [downloaded] Poly Haven CC0 props: metal_tool_chest, drill_press_01, wooden_stool_02, cardboard_box_01, painted_wooden_shelves, bench_vice_01, hanging_industrial_lamp, tool_cart, wooden_table_02, cross_pein_hammer, screwdrivers_02, pipe_wrench (glTF 2k, ~90 MB total) | https://polyhaven.com/models | CC0 | - | assets/models/polyhaven/<name>/ | Garage workshop set dressing |

@@ -24,5 +24,11 @@
     "license": "CC0",
     "title": "MakeHuman / MPFB character assets",
     "note": "MakeHuman CC0 system assets; outfit texture derived by tools/make_outfit.py child"
+  },
+  "models/polyhaven": {
+    "license": "CC0",
+    "title": "Poly Haven models (workshop props)",
+    "author": "Poly Haven",
+    "url": "polyhaven.com/models"
   }
 }
