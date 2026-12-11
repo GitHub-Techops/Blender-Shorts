@@ -314,3 +314,23 @@ Consider CMU mocap clips (assets/ASSETS.md) for reaching/gestures where they fit
 - Notes for next video: ask the user how the hands look in the finished file; check sheets still show the canal
   macros a little pale against the light-blue skin; shot 15 ends with the "both" anchor near the safe-area edge
   (world warning); the dad's dryer arm reads okay but is still a straight reach.
+
+## Video 11: "What Happens When You Yawn 🥱" (yawn), build notes 2026-12-11
+
+First video in the **funny + informative** style (user, 2026-12-11) and the first with the thumbnail as the last 1 s
+(mobile frame picker). 49.9 s (48.9 s voice + 1 s thumbnail), QC all pass (-14.0 LUFS, -1.4 dBTP), 27 min end to end.
+- Set: dad + the recurring kid seated on the white living-room sofa, one camera path (world mode), 15 shots.
+- Public CC BY models instead of built ones (user: "why not using the public available 3d model?"): heart, lungs
+  (neshallads), clinical oxygen mask (Keith_Pamment). No public inner-ear model exists; the Eustachian tube is a glow tube.
+- Gags: room leans toward the yawn, O2 "SUSPECTS" line-up + NOT GUILTY stamp, oxygen mask with molecules up the
+  tube, a window opening in the skull, REBOOTING bar over the stretch, YAWN YAWN YAWN homework, loop icon at the end.
+- New comic SFX in assemble.py: scratch, ding, boing, stamp.
+- Fixed: the JPEG thumbnail tail made the output full-range (yuvj420p, QC fail): the tail is now converted to tv range.
+- Thumbnail: two side-by-side seated heads don't fit a vertical frame; shoot from the dad's side so the faces stack
+  in depth (dad big in front yawning, kid behind staring at him). `yawn_hero.py --frame-only` prints face positions.
+
+Notes for next video:
+- Organs: place lungs/heart from neck01..spine04, not spine05..spine03 (they sat in the belly the first time).
+- Keep glows small (brain 0.05 m, heart 0.045 m): big glow balls hide the anatomy.
+- X-ray from the front of a seated kid reads as a ghost; prefer a 3/4 view and a short x-ray window.
+- Make faces read more: the kid's reactions are small at medium shots; push closer on reaction beats.

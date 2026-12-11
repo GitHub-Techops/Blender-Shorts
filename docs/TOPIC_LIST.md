@@ -83,5 +83,5 @@ Source: @zackdfilms Shorts, Popular (2026-12-11).
 | Topic | Status |
 |---|---|
 | knuckles, wrinkles, brainfreeze, fever, bruise, sneeze | made |
-| yawn ("What Happens When You Yawn") | script (2026-12-11, waiting for approval) |
+| yawn ("What Happens When You Yawn 🥱") | finished 2026-12-11 (first funny + informative video, thumbnail tail) |
 | ear_water ("Why Water Gets Stuck In Your Ear") | made (2026-12-11), ready to upload |

@@ -357,7 +357,8 @@ def main(video_dir: str):
     if tail and thumb.exists() and "--no-thumb" not in sys.argv:
         vin = ["-loop", "1", "-framerate", FPS, "-t", f"{tail:.3f}", "-i", os.path.relpath(thumb, work)]
         vfc = (f"[0:v]{look(fonts)},setsar=1,format=yuv420p[m];"
-               f"[2:v]scale={W}:{H}:flags=lanczos,setsar=1,format=yuv420p,fps={FPS}[t];[m][t]concat=n=2:v=1:a=0[v]")
+               f"[2:v]scale={W}:{H}:flags=lanczos:in_range=pc:out_range=tv,setsar=1,format=yuv420p,setparams=range=tv,"
+               f"fps={FPS}[t];[m][t]concat=n=2:v=1:a=0,setparams=range=tv[v]")   # the JPEG is full range
         ln = f"{ln},apad=pad_dur={tail:.3f}"
     else:
         vin, vfc = [], f"[0:v]{look(fonts)}[v]"
