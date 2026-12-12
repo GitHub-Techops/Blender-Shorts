@@ -30,5 +30,47 @@
     "title": "Poly Haven models (workshop props)",
     "author": "Poly Haven",
     "url": "polyhaven.com/models"
+  },
+  "models/american_house": {
+    "license": "CC-BY-4.0",
+    "title": "American House",
+    "author": "AleixoAlonso",
+    "url": "https://sketchfab.com/3d-models/798ffaeadacf4e08a2665785422fb45d"
+  },
+  "models/suburban_house": {
+    "license": "CC-BY-4.0",
+    "title": "Suburban House",
+    "author": "Bogdan Strielecki",
+    "url": "https://sketchfab.com/3d-models/efcc220c62f641d29a1480e8b221c7b3"
+  },
+  "models/car_pack": {
+    "license": "CC-BY-4.0",
+    "title": "Generic passenger car pack",
+    "author": "Comrade1280",
+    "url": "https://sketchfab.com/3d-models/20f9af9b8a404d5cb022ac6fe87f21f5"
+  },
+  "models/bathtub": {
+    "license": "CC-BY-4.0",
+    "title": "Bathtub with Shower",
+    "author": "HippoStance",
+    "url": "https://sketchfab.com/3d-models/22e187363dd14bc3a3e1b4611830236a"
+  },
+  "models/lawn_chair": {
+    "license": "CC-BY-4.0",
+    "title": "Plastic Lawn Chair",
+    "author": "Ping",
+    "url": "https://sketchfab.com/3d-models/f956fa8ce5ed4bd692072847c9fada49"
+  },
+  "models/bike_helmet": {
+    "license": "CC-BY-4.0",
+    "title": "Bicycle Helmet",
+    "author": "AT design studio",
+    "url": "https://sketchfab.com/3d-models/a96b92642ebf4f9caf843a9b490dda93"
+  },
+  "hdri/approaching_storm": {
+    "license": "CC0",
+    "title": "approaching_storm HDRI",
+    "author": "Poly Haven",
+    "url": "polyhaven.com/a/approaching_storm"
   }
 }

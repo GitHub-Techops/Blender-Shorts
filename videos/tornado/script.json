@@ -1,0 +1,20 @@
+{
+  "youtube_title": "The Wind Isn't A Tornado's Worst Part 🌪️",
+  "upload_title": "The Wind Isn't A Tornado's Worst Part 🌪️",
+  "description": "",
+  "idea_id": "tornado",
+  "cast": "man, child, cat",
+  "status": "draft, waiting for approval",
+  "improves_on": "saw_stop (2026-12-11): washed-out, overexposed look -> overcast storm light with real contrast; outdoor scale and fast motion instead of one blue box.",
+  "target_seconds": [45, 50],
+  "beats": [
+    {"label": "hook", "narration": "If a tornado shows up on your street, flying away like a movie cow isn't your biggest problem."},
+    {"label": "it_happens", "narration": "It can happen. In 2006, a Missouri teenager was carried over thirteen hundred feet, and lived with only minor injuries."},
+    {"label": "turn", "narration": "But that's rare. What usually hurts people is everything else the tornado picked up."},
+    {"label": "debris", "narration": "At over a hundred miles an hour, ordinary junk turns into ammunition. Shingles slice. Lawn chairs ram. A simple two-by-four can punch straight through your wall."},
+    {"label": "window", "narration": "So filming it from the window? Terrible idea. Your phone might survive. You might not."},
+    {"label": "shelter", "narration": "Get to the lowest floor, into a small room in the middle of the house, like a bathroom. Every wall between you and outside is one more thing debris has to get through."},
+    {"label": "cover", "narration": "Then cover your head with a mattress or thick blankets, and wear a helmet if you have one."},
+    {"label": "gag", "narration": "The kid did have one helmet. The cat is wearing it."}
+  ]
+}

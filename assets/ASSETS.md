@@ -92,3 +92,16 @@ Previews of every catalog id: `assets/previews/<id>.png` (`tests/asset_previews.
 | [downloaded] Package of yummy Sausages (CGpub) (GLB 6 MB, 2k textures) | https://sketchfab.com/3d-models/package-of-yummy-sausages-9e4a69ea81c44294934dcd557735c949 | CC BY, CREDIT "Package of yummy Sausages by CGpub (Sketchfab), CC BY 4.0" | 56K | assets/models/sausages/ | The kid's hot dog pack (the hot dog test) |
 | [downloaded] Table Saw - FBX (NCState_DELTA) (GLB 32 MB, 4k, photogrammetry scan) | https://sketchfab.com/3d-models/table-saw-fbx-2db8472e5bff46e0af947c6710b29b70 | CC BY, CREDIT "Table Saw - FBX by NCState_DELTA (Sketchfab), CC BY 4.0" | 243K | assets/models/table_saw/ | NOT used: one fused scan mesh (no separate blade to spin/drop) and a brand logo; our saw is built in code |
 | [downloaded] Poly Haven CC0 props: metal_tool_chest, drill_press_01, wooden_stool_02, cardboard_box_01, painted_wooden_shelves, bench_vice_01, hanging_industrial_lamp, tool_cart, wooden_table_02, cross_pein_hammer, screwdrivers_02, pipe_wrench (glTF 2k, ~90 MB total) | https://polyhaven.com/models | CC0 | - | assets/models/polyhaven/<name>/ | Garage workshop set dressing |
+
+## Video 13 (tornado) assets (downloaded 2026-12-12; Sketchfab via the user's logged-in Chrome, Poly Haven via its API; user asked to download)
+
+| Asset | Link | License | Folder | Purpose |
+|---|---|---|---|---|
+| [downloaded] American House (AleixoAlonso) | https://sketchfab.com/3d-models/798ffaeadacf4e08a2665785422fb45d | CC BY, CREDIT "American House by AleixoAlonso (Sketchfab), CC BY 4.0" | assets/models/american_house/ | Suburban street |
+| [downloaded] Suburban House (Bogdan Strielecki) | https://sketchfab.com/3d-models/efcc220c62f641d29a1480e8b221c7b3 | CC BY, CREDIT "Suburban House by Bogdan Strielecki (Sketchfab), CC BY 4.0" | assets/models/suburban_house/ | Second house on the street |
+| [downloaded] Generic passenger car pack (Comrade1280) | https://sketchfab.com/3d-models/20f9af9b8a404d5cb022ac6fe87f21f5 | CC BY, CREDIT "Generic passenger car pack by Comrade1280 (Sketchfab), CC BY 4.0" | assets/models/car_pack/ | Parked cars |
+| [downloaded] Bathtub with Shower (HippoStance) | https://sketchfab.com/3d-models/22e187363dd14bc3a3e1b4611830236a | CC BY, CREDIT "Bathtub with Shower by HippoStance (Sketchfab), CC BY 4.0" | assets/models/bathtub/ | Shelter bathroom |
+| [downloaded] Plastic Lawn Chair (Ping) | https://sketchfab.com/3d-models/f956fa8ce5ed4bd692072847c9fada49 | CC BY, CREDIT "Plastic Lawn Chair by Ping (Sketchfab), CC BY 4.0" | assets/models/lawn_chair/ | Flying debris |
+| [downloaded] Bicycle Helmet (AT design studio) | https://sketchfab.com/3d-models/a96b92642ebf4f9caf843a9b490dda93 | CC BY, CREDIT "Bicycle Helmet by AT design studio (Sketchfab), CC BY 4.0" | assets/models/bike_helmet/ | Helmet gag on the cat |
+| [downloaded] Poly Haven approaching_storm HDRI (2k) | https://polyhaven.com/a/approaching_storm | CC0 | assets/hdri/approaching_storm/ | Storm sky |
+| [downloaded] Poly Haven island_tree_02, dead_tree_trunk, grass_medium_01, metal_trash_can, fire_hydrant, painted_wooden_chair_01 (glTF 2k) | https://polyhaven.com/models | CC0 | assets/models/polyhaven/<name>/ | Street dressing and debris |
