@@ -141,7 +141,7 @@ def optimize(frames, blur_px=4.0, subdiv_fill=0.45):        # a streak under ~4 
             scene["blur_ranges"] = [[a, b, int(v)] for a, b, v in ranges(need)]
             _log(f"motion blur on {on}/{len(need)} frames: {[(a, b) for a, b, v in ranges(need) if v]}")
     for o in scene.objects:
-        if o.type != "MESH" or o.hide_render:
+        if o.type != "MESH" or o.hide_render or o.name.startswith("TeePrint"):   # the print needs its vertices
             continue
         subs = [m for m in o.modifiers if m.type == "SUBSURF" and m.show_render and m.render_levels > 0]
         if not subs:

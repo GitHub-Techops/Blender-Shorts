@@ -92,6 +92,8 @@ SFX = {
     "clunk": ("sine=f=95:d=0.3", "volume=1.8,afade=t=in:d=0.001,afade=t=out:st=0.01:d=0.28,"
               "aecho=0.8:0.5:12:0.5,aeval=val(0)+0.25*sin(2*PI*2150*t)*exp(-t*28)", 0.3),
     # tornado (2026-12-12): a long gusting wind
+    "buzz": ("aevalsrc=0.5*(2*mod(t*228+3*sin(2*PI*5*t)\\,1)-1)+0.35*(2*mod(t*241\\,1)-1):d=2.6:s=48000",
+             "highpass=f=180,lowpass=f=3200,tremolo=f=11:d=0.35,afade=t=in:d=0.35,afade=t=out:st=1.8:d=0.8,volume=1.5", 2.6),
     "wind": ("anoisesrc=d=3.2:c=brown:a=1", "highpass=f=90,lowpass=f=1100,tremolo=f=1.7:d=0.6,"
              "afade=t=in:d=0.6,afade=t=out:st=2.2:d=1.0,volume=2.6", 3.2),
 }

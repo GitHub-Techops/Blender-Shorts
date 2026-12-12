@@ -688,13 +688,15 @@ def tee_print(rig, text, size=0.034):
     o.location = (0, front_y - 0.004, z)
     o.modifiers.new("Tri", "TRIANGULATE")
     ss = o.modifiers.new("Dense", "SUBSURF")                # enough vertices to follow the cloth folds
-    ss.subdivision_type, ss.levels, ss.render_levels = "SIMPLE", 2, 2
+    ss.subdivision_type, ss.levels, ss.render_levels = "SIMPLE", 4, 4
     sw = o.modifiers.new("OnTee", "SHRINKWRAP")
     sw.target = tee
     sw.wrap_method = "PROJECT"                              # straight onto the tee along the text normal
     sw.use_project_z = True
     sw.use_negative_direction = sw.use_positive_direction = True
-    sw.offset = 0.002
+    sw.offset = 0.0035
+    for v in o.data.vertices:                               # start in front of the chest: no letter begins inside
+        v.co.z += 0.06                                      # a fold (the text's local +Z points out of the shirt)
     m = principled("TeePrint.mat", (0.95, 0.95, 0.93), rough=0.7, emit=0.08)
     o.data.materials.append(m)
     bpy.context.view_layer.update()
