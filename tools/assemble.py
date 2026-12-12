@@ -2,7 +2,7 @@
 
 Usage: python tools/assemble.py videos/<topic> [--preview]
 Inputs:  script.json, timeline.json, audio/beat<N>.wav, frames/shotNN/f_####.png, sfx.json (sound cues)
-Outputs: work/ (intermediates), "<YouTube title>.mov" (the full-quality video that gets uploaded; lossless
+Outputs: work/ (intermediates), "<YouTube title>.mp4" (the full-quality video that gets uploaded; lossless
 24-bit PCM audio: user, 2026-12-11), upload.txt
 All FFmpeg calls run inside the video folder so relative paths work in the subtitles filter on Windows.
 """
@@ -39,7 +39,7 @@ def video_file(vdir: Path, script: dict | None = None) -> Path:
     if script is None:
         script = json.loads((vdir / "script.json").read_text(encoding="utf-8"))
     name = "".join(c for c in video_title(script) if c not in BAD_CHARS and ord(c) >= 32).strip().rstrip(".")
-    return vdir / f"{name}.mov"
+    return vdir / f"{name}.mp4"
 
 
 NVENC = ["-c:v", "h264_nvenc", "-preset", "p7", "-tune", "hq", "-rc", "vbr", "-profile:v", "high"]
@@ -372,10 +372,10 @@ def main(video_dir: str):
         vin, vfc = [], f"[0:v]{look(fonts)}[v]"
     ff(["-i", "picture.mp4", "-i", "mix.wav", *vin, "-filter_complex", vfc, "-map", "[v]",
         "-map", "1:a", "-af", ln, "-c:v", "libx264", "-preset", ENC["preset"], "-crf", ENC["crf"], "-profile:v", "high", "-pix_fmt", "yuv420p",
-        "-r", FPS, "-c:a", "pcm_s24le", "-ar", "48000", "-movflags", "+faststart", "-shortest",
-        "final.mov"], cwd=work)
+        "-r", FPS, "-c:a", "alac", "-sample_fmt", "s32p", "-ar", "48000", "-movflags", "+faststart", "-shortest",
+        "final.mp4"], cwd=work)
     out_file = video_file(vdir, script)
-    os.replace(work / "final.mov", out_file)           # encode to an ASCII name, then give it the title
+    os.replace(work / "final.mp4", out_file)           # encode to an ASCII name, then give it the title
 
     # 6. Upload notes (Zack D. Films pattern + the user's rule, 2026-12-09): Title Case title + one emoji, no tags.
     #    Description = credit lines ONLY for assets whose licence requires credit (CC BY); otherwise empty.

@@ -1,7 +1,7 @@
 """Run production stages for one or more videos, one GPU job at a time.
 
   python tools/make.py voice   kneecap sneeze ...   voice all lines in ONE model load, then build timelines
-  python tools/make.py final   kneecap sneeze ...   final render -> thumbnail -> "<YouTube title>.mov" (thumbnail as its
+  python tools/make.py final   kneecap sneeze ...   final render -> thumbnail -> "<YouTube title>.mp4" (thumbnail as its
                                                     last second, user 2026-12-11) / upload.txt + QC
   python tools/make.py thumb   kneecap ...          thumbnail only (hero render + design -> videos/<topic>/thumbnail.jpg)
   python tools/make.py qc      kneecap ...          QC only: checks, contact_sheet.png, metrics.json (tools/qc.py)

@@ -18,7 +18,7 @@ copying, never by importing.
 - Everything runs locally. One GPU job at a time (RTX 4070 SUPER 12 GB, 32 GB RAM): TTS and Blender never
   render at the same time.
 - **The user uploads the videos themselves** (2026-12-09). Claude's job ends with the finished video named exactly
-  like its YouTube title (`videos/<topic>/<YouTube title>.mov`) plus `upload.txt` (title, CC BY credits). Don't upload
+  like its YouTube title (`videos/<topic>/<YouTube title>.mp4`) plus `upload.txt` (title, CC BY credits). Don't upload
   unless the user asks for it in that message.
 
 ## Machine and tools
@@ -42,7 +42,7 @@ config/     style_profile.json (palette, lights, camera, finish, captions, audio
             render_profiles.json (standard = every video so far, hero, smoke = tests only, never shown)
 scenes/     reusable .blend building blocks (character rigs, sets, x-ray materials)
 scripts/    render_shots.py, shots/<topic>.py, lib/ helpers (config, anim, common, stage, xray, fx, skin, ...)
-videos/     <topic>/ script.json, research.md, timeline.json, frames/, blend/, audio/, "<YouTube title>.mov",
+videos/     <topic>/ script.json, research.md, timeline.json, frames/, blend/, audio/, "<YouTube title>.mp4",
             qc.json, contact_sheet.png, metrics.json
 tools/      make.py (stages), voice.py, timeline.py + align.py (word timing), assemble.py, qc.py, credits.py
             validate_manifest.py, test_sheet.py
@@ -72,7 +72,7 @@ Read `PLAN.md` (progress log) and copy the newest finished videos as templates:
 `videos/<topic>/script.json` + `sfx.json`, and `scripts/shots/<topic>.py` (`build(n, frames, quality="final")`,
 reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, common).
 
-0. **Review the last video** (user rule): watch the newest finished video (`videos/<topic>/<YouTube title>.mov`) (contact sheet + key frames), read the
+0. **Review the last video** (user rule): watch the newest finished video (`videos/<topic>/<YouTube title>.mp4`) (contact sheet + key frames), read the
    latest "notes for next video" in PLAN.md, and make the new video fix them. After each video, log its own notes.
 1. **Script**: write `videos/<topic>/script.json` (45-50 s from 2026-12-10, our own words) and `research.md`
    (each claim, its source URL, what is simplified). Show both; wait for the user's approval.
@@ -93,7 +93,7 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
      (the built scene is saved to `blend/shotNN.blend`); fix and re-render
      that shot. **No low-quality preview stage** (removed at the user's request, 2026-12-09); never show the user
      low-quality renders.
-   - `python tools/make.py final <topic> [...]`: final Cycles render, `<YouTube title>.mov` (full quality, lossless 24-bit PCM audio, the file that
+   - `python tools/make.py final <topic> [...]`: final Cycles render, `<YouTube title>.mp4` (full quality, lossless ALAC audio; .mp4 since 2026-12-12, user, the file that
      gets uploaded; no separate upload copy: user, 2026-12-09),
      `upload.txt`, then QC (`tools/qc.py`, also `make.py qc <topic>`): size/fps/codec/audio, duration, -14 LUFS,
      true peak, silences, black frames, decode, missing frames, caption safe area, research.md, plus
