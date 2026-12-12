@@ -202,8 +202,11 @@ BLOOM = ("format=gbrp,split[base][glow];[glow]curves=all='0/0 " + str(FIN["bloom
          "[base][bl]blend=all_mode=screen:all_opacity=" + str(FIN["bloom"]["opacity"]))
 
 
-def look(fonts: str, sigma: float = FIN["bloom"]["sigma"]) -> str:
-    return (BLOOM.format(sigma=sigma) + "," + GRADE + f",vignette={FIN['vignette']},noise=alls={FIN['grain']}:allf=t,"
+def look(fonts: str, sigma: float = FIN["bloom"]["sigma"], finish: dict | None = None) -> str:
+    """finish = optional per-video override from script.json: {"gamma": 1.22, "vignette": "angle=PI/7"}."""
+    f = finish or {}
+    lift = f",eq=gamma={f['gamma']}" if f.get("gamma") else ""
+    return (BLOOM.format(sigma=sigma) + "," + GRADE + lift + f",vignette={f.get('vignette', FIN['vignette'])},noise=alls={FIN['grain']}:allf=t,"
             f"subtitles=captions.ass:fontsdir={fonts}")
 
 
@@ -364,12 +367,12 @@ def main(video_dir: str):
         raise SystemExit(f"{thumb} missing: run `python tools/make.py thumb {vdir.name}` first (or --no-thumb)")
     if tail and thumb.exists() and "--no-thumb" not in sys.argv:
         vin = ["-loop", "1", "-framerate", FPS, "-t", f"{tail:.3f}", "-i", os.path.relpath(thumb, work)]
-        vfc = (f"[0:v]{look(fonts)},setsar=1,format=yuv420p[m];"
+        vfc = (f"[0:v]{look(fonts, finish=script.get('finish'))},setsar=1,format=yuv420p[m];"
                f"[2:v]scale={W}:{H}:flags=lanczos:in_range=pc:out_range=tv,setsar=1,format=yuv420p,setparams=range=tv,"
                f"fps={FPS}[t];[m][t]concat=n=2:v=1:a=0,setparams=range=tv[v]")   # the JPEG is full range
         ln = f"{ln},apad=pad_dur={tail:.3f}"
     else:
-        vin, vfc = [], f"[0:v]{look(fonts)}[v]"
+        vin, vfc = [], f"[0:v]{look(fonts, finish=script.get('finish'))}[v]"
     ff(["-i", "picture.mp4", "-i", "mix.wav", *vin, "-filter_complex", vfc, "-map", "[v]",
         "-map", "1:a", "-af", ln, "-c:v", "libx264", "-preset", ENC["preset"], "-crf", ENC["crf"], "-profile:v", "high", "-pix_fmt", "yuv420p",
         "-r", FPS, "-c:a", "alac", "-sample_fmt", "s32p", "-ar", "48000", "-movflags", "+faststart", "-shortest",

@@ -334,3 +334,18 @@ Notes for next video:
 - Keep glows small (brain 0.05 m, heart 0.045 m): big glow balls hide the anatomy.
 - X-ray from the front of a seated kid reads as a ghost; prefer a 3/4 view and a short x-ray window.
 - Make faces read more: the kid's reactions are small at medium shots; push closer on reaction beats.
+
+## Video: "The Wind Isn't A Tornado's Worst Part 🌪️" (tornado), build notes 2026-12-12
+
+Outdoor world mode, 15 shots, 46.5 s, QC all pass (-14.1 LUFS, -1.1 dBTP). First video with the male + female cast
+(woman_turquoise, custom rig), first .mp4 output. Render + thumbnail + assembly 47 min.
+- Outdoor grade came out too dark; fixed per video in assembly (`"finish"` in script.json: gamma 1.22, vignette PI/7).
+- EEVEE tested on this scene: slower than Cycles (3.0-4.2 vs 2.2 s/frame) and a grainier funnel. Keep Cycles.
+- The downloaded bathtub was replaced by a simple built tub (import scale and loose tap parts).
+- Woman's scan: no finger bones, keep arm raises moderate.
+
+Notes for next video:
+- Light outdoor scenes brighter in Blender, so no per-video grade lift is needed.
+- The @WhyInsideFilms tee print is unreadable at normal shot sizes: bigger print, or a closer chest shot.
+- The two-by-four's wall hole reads as a black star: model a small ragged hole.
+- Most Shorts will be outdoors: build one reusable street set and test what speeds it up (user, 2026-12-12).

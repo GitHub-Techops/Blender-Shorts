@@ -489,7 +489,8 @@
    ]
   }
  ],
- "voice_tempo": 1.0,
+ "finish": {"gamma": 1.22, "vignette": "angle=PI/7"},
+  "voice_tempo": 1.0,
  "world": {
   "set": "Suburban lawn under a storm sky with a tornado behind; a cut-open house (window wall, living room, interior bathroom) beside it. One camera path."
  },
