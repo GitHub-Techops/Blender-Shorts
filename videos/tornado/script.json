@@ -1,21 +1,502 @@
 {
-  "youtube_title": "The Wind Isn't A Tornado's Worst Part 🌪️",
-  "upload_title": "The Wind Isn't A Tornado's Worst Part 🌪️",
-  "description": "",
-  "idea_id": "tornado",
-  "cast": "man, woman_turquoise, child, cat",
-  "status": "draft, waiting for approval",
-  "improves_on": "saw_stop (2026-12-11): washed-out, overexposed look -> overcast storm light with real contrast; outdoor scale and fast motion instead of one blue box.",
-  "staging": "The dad gets swept up in the hook; the woman films from the window, then leads everyone to the bathroom; the kid puts the helmet on the cat.",
-  "target_seconds": [45, 50],
-  "beats": [
-    {"label": "hook", "narration": "If a tornado shows up on your street, flying away like a movie cow isn't your biggest problem."},
-    {"label": "it_happens", "narration": "It can happen. In 2006, a Missouri teenager was carried over thirteen hundred feet, and lived with only minor injuries."},
-    {"label": "turn", "narration": "But that's rare. What usually hurts people is everything else the tornado picked up."},
-    {"label": "debris", "narration": "At over a hundred miles an hour, ordinary junk turns into ammunition. Shingles slice. Lawn chairs ram. A simple two-by-four can punch straight through your wall."},
-    {"label": "window", "narration": "So filming it from the window? Terrible idea. Your phone might survive. You might not."},
-    {"label": "shelter", "narration": "Get to the lowest floor, into a small room in the middle of the house, like a bathroom. Every wall between you and outside is one more thing debris has to get through."},
-    {"label": "cover", "narration": "Then cover your head with a mattress or thick blankets, and wear a helmet if you have one."},
-    {"label": "gag", "narration": "The kid did have one helmet. The cat is wearing it."}
-  ]
+ "youtube_title": "The Wind Isn't A Tornado's Worst Part 🌪️",
+ "upload_title": "The Wind Isn't A Tornado's Worst Part 🌪️",
+ "description": "",
+ "idea_id": "tornado",
+ "cast": "man, woman_turquoise, child, cat",
+ "status": "approved 2026-12-12 (user: 'approve')",
+ "improves_on": "saw_stop (2026-12-11): washed-out, overexposed look -> overcast storm light with real contrast; outdoor scale and fast motion instead of one blue box.",
+ "target_seconds": [
+  45,
+  50
+ ],
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "If a tornado shows up on your street, flying away like a movie cow isn't your biggest problem.",
+   "shots": [
+    {
+     "text": "If a tornado shows up on your street,",
+     "visual_prompt": "The dad on the lawn; a huge funnel behind him.",
+     "world_cam": {
+      "target": "dad",
+      "move": "push",
+      "size": 0.85,
+      "end_size": 0.95,
+      "dir": [
+       0.15,
+       -1,
+       0.04
+      ],
+      "in": "cut"
+     },
+     "caption_highlight": [
+      "tornado"
+     ],
+     "sfx": [
+      {
+       "sfx": "wind",
+       "word": "tornado",
+       "gain_db": -8
+      }
+     ]
+    },
+    {
+     "text": "flying away like a movie cow isn't your biggest problem.",
+     "visual_prompt": "The dad is yanked off the ground, arms flailing.",
+     "world_cam": {
+      "target": "dad",
+      "move": "follow",
+      "size": 0.6,
+      "end_size": 0.5,
+      "dir": [
+       0.3,
+       -1,
+       -0.12
+      ],
+      "in": "continue"
+     },
+     "caption_highlight": [
+      "cow"
+     ],
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "flying",
+       "gain_db": -4
+      },
+      {
+       "sfx": "boing",
+       "word": "problem",
+       "gain_db": -12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "it_happens",
+   "narration": "It can happen. In 2006, a Missouri teenager was carried over thirteen hundred feet, and lived with only minor injuries.",
+   "shots": [
+    {
+     "text": "It can happen. In 2006,",
+     "visual_prompt": "Dad spins high up beside the funnel.",
+     "world_cam": {
+      "target": "dad",
+      "move": "follow",
+      "size": 0.42,
+      "end_size": 0.52,
+      "dir": [
+       -0.2,
+       -1,
+       -0.2
+      ],
+      "in": "glide"
+     },
+     "caption_highlight": [
+      "happen"
+     ]
+    },
+    {
+     "text": "a Missouri teenager was carried over thirteen hundred feet, and lived with only minor injuries.",
+     "visual_prompt": "A distance counter climbs while he flies; he lands in the grass and gives a shaky thumbs up.",
+     "world_cam": {
+      "target": "dad",
+      "move": "follow",
+      "size": 0.4,
+      "end_size": 0.62,
+      "dir": [
+       0.35,
+       -1,
+       0.22
+      ],
+      "in": "glide"
+     },
+     "caption_highlight": [
+      "thirteen",
+      "minor"
+     ],
+     "sfx": [
+      {
+       "sfx": "thump",
+       "word": "minor",
+       "gain_db": -4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "turn",
+   "narration": "But that's rare. What usually hurts people is everything else the tornado picked up.",
+   "shots": [
+    {
+     "text": "But that's rare. What usually hurts people is everything else the tornado picked up.",
+     "visual_prompt": "Camera swings to the funnel full of circling junk.",
+     "world_cam": {
+      "target": "funnel",
+      "move": "push",
+      "size": 0.6,
+      "end_size": 0.85,
+      "dir": [
+       0.25,
+       -1,
+       -0.05
+      ],
+      "in": "whip"
+     },
+     "caption_highlight": [
+      "rare",
+      "everything"
+     ],
+     "sfx": [
+      {
+       "sfx": "wind",
+       "word": "everything",
+       "gain_db": -6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "debris",
+   "narration": "At over a hundred miles an hour, ordinary junk turns into ammunition. Shingles slice. Lawn chairs ram. A simple two-by-four can punch straight through your wall.",
+   "shots": [
+    {
+     "text": "At over a hundred miles an hour, ordinary junk turns into ammunition.",
+     "visual_prompt": "Junk screams past the camera.",
+     "world_cam": {
+      "target": "debris",
+      "move": "push",
+      "size": 0.34,
+      "end_size": 0.44,
+      "dir": [
+       0.55,
+       -1,
+       0.1
+      ],
+      "in": "whip"
+     },
+     "caption_highlight": [
+      "hundred",
+      "ammunition"
+     ],
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "hundred",
+       "gain_db": -3
+      },
+      {
+       "sfx": "whoosh",
+       "word": "junk",
+       "gain_db": -5
+      }
+     ]
+    },
+    {
+     "text": "Shingles slice. Lawn chairs ram.",
+     "visual_prompt": "Shingles thunk into a fence post; a lawn chair smashes into the fence.",
+     "world_cam": {
+      "target": "fence",
+      "move": "push",
+      "size": 0.5,
+      "end_size": 0.6,
+      "dir": [
+       0.35,
+       -1,
+       0.18
+      ],
+      "in": "whip"
+     },
+     "caption_highlight": [
+      "slice",
+      "ram"
+     ],
+     "sfx": [
+      {
+       "sfx": "crack",
+       "word": "slice",
+       "gain_db": -2
+      },
+      {
+       "sfx": "clunk",
+       "word": "ram",
+       "gain_db": -2
+      }
+     ]
+    },
+    {
+     "text": "A simple two-by-four can punch straight through your wall.",
+     "visual_prompt": "A plank spears through the house wall.",
+     "world_cam": {
+      "target": "wall",
+      "move": "push",
+      "size": 0.45,
+      "end_size": 0.58,
+      "dir": [
+       -0.75,
+       -1,
+       0.12
+      ],
+      "in": "whip"
+     },
+     "caption_highlight": [
+      "punch",
+      "wall"
+     ],
+     "sfx": [
+      {
+       "sfx": "clunk",
+       "word": "punch",
+       "gain_db": 0
+      },
+      {
+       "sfx": "crack",
+       "word": "straight",
+       "gain_db": -3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "window",
+   "narration": "So filming it from the window? Terrible idea. Your phone might survive. You might not.",
+   "shots": [
+    {
+     "text": "So filming it from the window? Terrible idea.",
+     "visual_prompt": "The woman films through the window with her phone.",
+     "world_cam": {
+      "target": "window",
+      "move": "push",
+      "size": 0.75,
+      "end_size": 0.9,
+      "dir": [
+       -1,
+       -0.55,
+       0.05
+      ],
+      "in": "whip"
+     },
+     "caption_highlight": [
+      "window",
+      "Terrible"
+     ],
+     "sfx": [
+      {
+       "sfx": "scratch",
+       "word": "Terrible",
+       "gain_db": -6
+      }
+     ]
+    },
+    {
+     "text": "Your phone might survive. You might not.",
+     "visual_prompt": "A shingle hits the glass, it cracks; she ducks back.",
+     "world_cam": {
+      "target": "window",
+      "move": "push",
+      "size": 0.92,
+      "end_size": 1.0,
+      "dir": [
+       -0.6,
+       -1,
+       0.05
+      ],
+      "in": "continue"
+     },
+     "caption_highlight": [
+      "phone",
+      "not"
+     ],
+     "sfx": [
+      {
+       "sfx": "crack",
+       "word": "survive",
+       "gain_db": 0
+      },
+      {
+       "sfx": "thump",
+       "word": "not",
+       "gain_db": -6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "shelter",
+   "narration": "Get to the lowest floor, into a small room in the middle of the house, like a bathroom. Every wall between you and outside is one more thing debris has to get through.",
+   "shots": [
+    {
+     "text": "Get to the lowest floor, into a small room in the middle of the house, like a bathroom.",
+     "visual_prompt": "Camera glides inside to the bathroom: woman waves the others in.",
+     "world_cam": {
+      "target": "bath",
+      "move": "push",
+      "size": 0.72,
+      "end_size": 0.82,
+      "dir": [
+       -0.15,
+       -1,
+       0.28
+      ],
+      "in": "glide"
+     },
+     "caption_highlight": [
+      "lowest",
+      "bathroom"
+     ],
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "bathroom",
+       "gain_db": -6
+      }
+     ]
+    },
+    {
+     "text": "Every wall between you and outside is one more thing debris has to get through.",
+     "visual_prompt": "Wide cutaway: arrows count two walls; a plank stops in the first.",
+     "world_cam": {
+      "target": "house",
+      "move": "push",
+      "size": 0.82,
+      "end_size": 0.9,
+      "dir": [
+       -0.05,
+       -1,
+       0.45
+      ],
+      "in": "glide"
+     },
+     "caption_highlight": [
+      "wall",
+      "debris"
+     ],
+     "sfx": [
+      {
+       "sfx": "clunk",
+       "word": "debris",
+       "gain_db": -4
+      },
+      {
+       "sfx": "tick",
+       "word": "wall",
+       "gain_db": -4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "cover",
+   "narration": "Then cover your head with a mattress or thick blankets, and wear a helmet if you have one.",
+   "shots": [
+    {
+     "text": "Then cover your head with a mattress or thick blankets, and wear a helmet if you have one.",
+     "visual_prompt": "A mattress drops over the woman and the dad crouching by the tub.",
+     "world_cam": {
+      "target": "bath",
+      "move": "push",
+      "size": 0.85,
+      "end_size": 0.95,
+      "dir": [
+       0.1,
+       -1,
+       0.3
+      ],
+      "in": "whip"
+     },
+     "caption_highlight": [
+      "mattress",
+      "helmet"
+     ],
+     "sfx": [
+      {
+       "sfx": "thump",
+       "word": "mattress",
+       "gain_db": -4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "label": "gag",
+   "narration": "The kid did have one helmet. The cat is wearing it.",
+   "shots": [
+    {
+     "text": "The kid did have one helmet.",
+     "visual_prompt": "The kid in the tub, bare-headed, pointing proudly.",
+     "world_cam": {
+      "target": "kid_face",
+      "move": "push",
+      "size": 0.5,
+      "end_size": 0.56,
+      "dir": [
+       0.05,
+       -1,
+       0.1
+      ],
+      "in": "whip"
+     },
+     "caption_highlight": [
+      "helmet"
+     ]
+    },
+    {
+     "text": "The cat is wearing it.",
+     "visual_prompt": "The cat sits there wearing the bike helmet.",
+     "world_cam": {
+      "target": "cat",
+      "move": "push",
+      "size": 0.8,
+      "end_size": 0.95,
+      "dir": [
+       0.2,
+       -1,
+       0.2
+      ],
+      "in": "whip"
+     },
+     "caption_highlight": [
+      "cat"
+     ],
+     "sfx": [
+      {
+       "sfx": "ding",
+       "word": "wearing",
+       "gain_db": -6
+      },
+      {
+       "sfx": "boing",
+       "word": "it",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "voice_tempo": 1.0,
+ "world": {
+  "set": "Suburban lawn under a storm sky with a tornado behind; a cut-open house (window wall, living room, interior bathroom) beside it. One camera path."
+ },
+ "claims": [
+  "A Missouri teenager was carried 1,307 ft by a tornado in 2006 with minor injuries",
+  "Flying debris causes most tornado injuries",
+  "Wind-driven boards can go through ordinary walls",
+  "Shelter on the lowest floor in a small interior room, cover the head, wear a helmet"
+ ]
 }
