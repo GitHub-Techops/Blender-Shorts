@@ -3,9 +3,10 @@
   "upload_title": "The Wind Isn't A Tornado's Worst Part 🌪️",
   "description": "",
   "idea_id": "tornado",
-  "cast": "man, child, cat",
+  "cast": "man, woman_turquoise, child, cat",
   "status": "draft, waiting for approval",
   "improves_on": "saw_stop (2026-12-11): washed-out, overexposed look -> overcast storm light with real contrast; outdoor scale and fast motion instead of one blue box.",
+  "staging": "The dad gets swept up in the hook; the woman films from the window, then leads everyone to the bathroom; the kid puts the helmet on the cat.",
   "target_seconds": [45, 50],
   "beats": [
     {"label": "hook", "narration": "If a tornado shows up on your street, flying away like a movie cow isn't your biggest problem."},
