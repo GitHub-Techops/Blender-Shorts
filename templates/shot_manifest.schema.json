@@ -41,6 +41,7 @@
       "type": "string",
       "description": "Name of the style profile (config/style_profile.json name)"
     },
+    "finish": {"type": "object"},
     "voice_tempo": {
       "type": "number",
       "minimum": 0.7,
@@ -76,6 +77,7 @@
           "label": {
             "type": "string"
           },
+          "humour": {"type": "string"},
           "narration": {
             "type": "string",
             "minLength": 3

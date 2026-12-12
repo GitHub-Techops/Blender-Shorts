@@ -74,7 +74,8 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
 
 0. **Review the last video** (user rule): watch the newest finished video (`videos/<topic>/<YouTube title>.mp4`) (contact sheet + key frames), read the
    latest "notes for next video" in PLAN.md, and make the new video fix them. After each video, log its own notes.
-1. **Script**: write `videos/<topic>/script.json` (45-50 s from 2026-12-10, our own words) and `research.md`
+1. **Script**: first read `config/narration_style.json` (the channel's funny narration style, user, 2026-12-12; every new
+   video uses it, `make.py voice` checks it). Then write `videos/<topic>/script.json` (45-50 s from 2026-12-10, our own words) and `research.md`
    (each claim, its source URL, what is simplified). Show both; wait for the user's approval.
    Several scripts can be approved as one batch (the channel posts 4 a day).
 2. **Shots**: add manifest fields to each shot in `script.json` (environment, assets from `assets/catalog.json`,

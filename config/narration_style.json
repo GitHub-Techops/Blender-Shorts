@@ -1,0 +1,46 @@
+{
+ "_doc": "The channel's narration and humour style (user, 2026-12-12: the bee_attack script 'was amazing', every new video must get it). Read this BEFORE writing a script. tools/validate_manifest.py enforces the 'check' block and `make.py voice` refuses a script that fails it. Code checks the structure; whether a joke is funny is the writer's and the user's call.",
+ "voice": "Calm soft narrator reading jokes completely dry (voice settings unchanged). Humour comes from the words and the picture.",
+ "shape": [
+  "Hook: second person, 'If...' or 'When...', a real situation, then a cheeky twist ('Your brain is not helping.').",
+  "Each following beat: one true, useful fact, then one joke about it (comparison, aside or deadpan verdict).",
+  "Short punchline sentences after the facts ('Eventually.', 'which is incredibly petty.').",
+  "Exactly one straight safety beat where it matters, and it says so ('That part isn't a joke.').",
+  "Ending: a callback gag or cheeky question that pays off something shown earlier ('So, who brought a banana?')."
+ ],
+ "devices": [
+  "everyday comparison (like a landlord on rent day)",
+  "deadpan verdict (Your brain is not helping)",
+  "absurd record (nobody has ever won a slap fight with an entire hive)",
+  "side effect gag (try not to run into anything)",
+  "friend betrayal (your friend will understand. Eventually.)",
+  "giving the animal or object a personality (incredibly petty)"
+ ],
+ "pictures": "Every beat has a physical gag in visual_prompt (reaction, fail, freeze-frame, x-ray joke, recurring kid and cat).",
+ "rules": "Jokes go around the facts, never into them: research.md sources every claim. Kind humour: nobody is mocked for who they are, no gore.",
+ "script_fields": "Every beat has 'humour': the joke in a few words, or 'serious' for the one straight beat.",
+ "example": "videos/bee_attack/script.json",
+ "check": {
+  "words": [
+   145,
+   180
+  ],
+  "hook_openers": [
+   "If",
+   "When"
+  ],
+  "max_sentence_words": 24,
+  "max_serious_beats": 1
+ },
+ "written_before_the_style": [
+  "bruise",
+  "ear_water",
+  "fever",
+  "knuckles",
+  "saw_stop",
+  "sneeze",
+  "tornado",
+  "wrinkles",
+  "yawn"
+ ]
+}

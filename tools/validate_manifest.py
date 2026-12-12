@@ -4,7 +4,7 @@ Usage: python tools/validate_manifest.py videos/<topic> [--strict]
 Errors (exit 1): schema, shot texts that do not add up to the beat narration, unknown or unavailable catalog ids,
 unknown camera moves / motion presets / lighting / sound effects, subject or motion targets that name no asset,
 highlight words not in the text, shots nobody can build (no director fields, no custom builder).
-Warnings: length outside the target at ~2.8 words/s, missing research.md, placeholders. --strict turns
+Warnings: length outside the target at ~3.4 words/s, missing research.md, placeholders. --strict turns
 warnings into errors.
 """
 from __future__ import annotations
@@ -22,7 +22,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT / "tools"))
 from lib import config  # noqa: E402
 
-WPS = 2.8          # narration pace (CLAUDE.md)
+WPS = 3.4          # measured pace of the narrator voice (words per second)
 BUILD_FIELDS = ("environment", "assets", "camera", "motion")
 
 
@@ -58,6 +58,31 @@ def flat_shots(script: dict):
             yield n, b, s
 
 
+def check_style(topic: str, script: dict) -> list[str]:
+    """The channel's narration/humour shape (config/narration_style.json). Videos made before it are skipped."""
+    style = json.loads((ROOT / "config" / "narration_style.json").read_text(encoding="utf-8"))
+    if topic in style["written_before_the_style"]:
+        return []
+    c, beats, out = style["check"], script["beats"], []
+    text = " ".join(b["narration"] for b in beats)
+    lo, hi = c["words"]
+    if not lo <= len(text.split()) <= hi:
+        out.append(f"style: {len(text.split())} words (want {lo}-{hi})")
+    if beats[0]["narration"].split()[0] not in c["hook_openers"]:
+        out.append(f"style: the hook must start with {' / '.join(c['hook_openers'])} (second person)")
+    for b in beats:
+        if not b.get("humour", "").strip():
+            out.append(f"style: beat {b['index']} has no 'humour' (its joke, or 'serious')")
+    if sum(b.get("humour") == "serious" for b in beats) > c["max_serious_beats"]:
+        out.append("style: only one straight beat allowed")
+    if beats[-1].get("humour") == "serious":
+        out.append("style: end on a callback gag, not on the serious beat")
+    for sentence in re.split(r"(?<=[.?!])\s+", text):
+        if len(sentence.split()) > c["max_sentence_words"]:
+            out.append(f"style: sentence over {c['max_sentence_words']} words: {sentence[:60]}...")
+    return out
+
+
 def validate(vdir: Path) -> tuple[list[str], list[str]]:
     errors, warns = [], []
     script = json.loads((vdir / "script.json").read_text(encoding="utf-8"))
@@ -66,6 +91,7 @@ def validate(vdir: Path) -> tuple[list[str], list[str]]:
         errors.append(f"schema: {'/'.join(map(str, e.path)) or '(root)'}: {e.message}")
     if errors:
         return errors, warns
+    errors += check_style(vdir.name, script)
 
     cat = json.loads((ROOT / "assets" / "catalog.json").read_text(encoding="utf-8"))
     ids = {**cat["characters"], **cat["props"]}

@@ -77,6 +77,9 @@ def main():
     stage, topics = sys.argv[1], sys.argv[2:]
     (ROOT / "tmp").mkdir(exist_ok=True)
     if stage == "voice":
+        for t in topics:                                # schema + the narration style, before the GPU
+            if subprocess.run([sys.executable, "tools/validate_manifest.py", f"videos/{t}"], cwd=ROOT).returncode:
+                raise SystemExit(f"{t}: fix the script errors above before voicing")
         log = ROOT / "tmp" / "make_voice.log"
         t0 = time.time()
         run([sys.executable, "tools/voice.py", *[f"videos/{t}" for t in topics]], log)
