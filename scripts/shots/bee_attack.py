@@ -310,7 +310,7 @@ def build_world(w, quality="final"):
     f_rent = w.word("rent", shot=4)
     f_fight = w.word("fight", shot=5)
     f_bump = w.word("anything", shot=8)
-    f_door = w.word("door", shot=9)
+    f_door = w.word("shut", shot=9) - 3            # slammed while the camera still looks
     f_event = w.word("Eventually", shot=10)
     f_petty = w.word("petty", shot=11)
     f_scrape = w.word("which", shot=11)

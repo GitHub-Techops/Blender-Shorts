@@ -26,17 +26,21 @@ F = next(int(w["start"] * 24) + 1 for w in tl["words"] if w["word"].strip(".,").
 s.frame_set(F)
 man = s.objects["Man"]
 head = man.matrix_world @ man.pose.bones["head"].head
+for o in s.objects:                                      # lift the swarm so the face stays clear
+    if o.name.startswith("Bee."):
+        o.animation_data_clear()
+        o.location.z += 0.52
 cd = bpy.data.cameras.new("ThumbCam")
 cd.lens = 55
 cam = bpy.data.objects.new("ThumbCam", cd)
 s.collection.objects.link(cam)
 s.camera = cam
 cam.location = head + Vector((-0.25, -4.3, 0.85))
-aim = head + Vector((0, 0, 0.12))
+aim = head + Vector((0, 0, 0.3))
 cam.rotation_euler = (aim - cam.location).to_track_quat("-Z", "Y").to_euler()
 bpy.context.view_layer.update()
 pts = {}
-for nm, pt in (("swarm", head + Vector((0, -0.3, 0.55))), ("dad", head)):
+for nm, pt in (("swarm", head + Vector((0, -0.3, 0.92))), ("dad", head)):
     u = world_to_camera_view(s, cam, pt)
     pts[nm] = [u.x, 1 - u.y]
     print("UV", nm, round(u.x, 3), round(1 - u.y, 3), flush=True)

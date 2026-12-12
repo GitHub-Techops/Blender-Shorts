@@ -349,3 +349,17 @@ Notes for next video:
 - The @WhyInsideFilms tee print is unreadable at normal shot sizes: bigger print, or a closer chest shot.
 - The two-by-four's wall hole reads as a black star: model a small ragged hole.
 - Most Shorts will be outdoors: build one reusable street set and test what speeds it up (user, 2026-12-12).
+
+## Video: "Never Jump In A Pool To Escape Bees 🐝" (bee_attack), build notes 2026-12-12
+
+First video under config/narration_style.json. Outdoor world mode, 14 shots, 45.5 s, QC all pass (-14.1 LUFS).
+Render + thumbnail + assembly 33 min. Swarm = one 2.4k-face CC BY bee copied 250 times.
+- Never call frame_set per object per frame: cache per frame and write curves in bulk (build went from 10+ min to ~4).
+- Shirt print fixed in st.tee_print (starts in front of the chest, 4 subdivision levels, never stripped by speed.py).
+- A gag at the very end of a shot is lost in the whip to the next one: land it at least 8 frames before.
+- Keep other shots' keys inside their shot (a dive-under overwrote the next shot's position).
+
+Notes for next video:
+- Trees behind the lawn render almost black: add fill on the background or use a lighter HDRI.
+- Indoor shots run warm/orange under the vibrance grade: cooler area lights.
+- Reusable street set + saved yard .blend to cut build time (user expects mostly outdoor videos).
