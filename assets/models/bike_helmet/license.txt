@@ -1,0 +1,11 @@
+Model Information:
+* title:	Bicycle Helmet
+* source:	https://sketchfab.com/3d-models/bicycle-helmet-a96b92642ebf4f9caf843a9b490dda93
+* author:	AT design studio (https://sketchfab.com/ANDRIANIAINAToky)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Bicycle Helmet" (https://sketchfab.com/3d-models/bicycle-helmet-a96b92642ebf4f9caf843a9b490dda93) by AT design studio (https://sketchfab.com/ANDRIANIAINAToky) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

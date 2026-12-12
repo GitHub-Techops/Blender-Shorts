@@ -1,0 +1,11 @@
+Model Information:
+* title:	Clinical_Oxygen_mask V2
+* source:	https://sketchfab.com/3d-models/clinical-oxygen-mask-v2-c39d0c5393b948208a36cec44c6da3e3
+* author:	Keith_Pamment (https://sketchfab.com/Keith_Pamment)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Clinical_Oxygen_mask V2" (https://sketchfab.com/3d-models/clinical-oxygen-mask-v2-c39d0c5393b948208a36cec44c6da3e3) by Keith_Pamment (https://sketchfab.com/Keith_Pamment) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
