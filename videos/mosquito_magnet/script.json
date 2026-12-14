@@ -1,0 +1,110 @@
+{
+ "youtube_title": "Why Mosquitoes Pick You 🦟",
+ "upload_title": "Why Mosquitoes Pick You 🦟",
+ "description": "",
+ "idea_id": "mosquito_magnet",
+ "cast": "man, woman_turquoise, child",
+ "status": "draft 2026-12-14, waiting for approval",
+ "target_seconds": [
+  25,
+  35
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "If mosquitoes always pick you over your friends, it's not your imagination. You're just delicious.",
+   "humour": "the world's worst compliment",
+   "shots": [
+    {
+     "text": "If mosquitoes always pick you over your friends, it's not your imagination.",
+     "visual_prompt": "Garden evening: a mosquito flies straight past the woman, from frame 1, and lands on the man."
+    },
+    {
+     "text": "You're just delicious.",
+     "visual_prompt": "It ties on a tiny napkin."
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "breath",
+   "narration": "They can detect the carbon dioxide you breathe out, so holding your breath seems smart. Briefly.",
+   "humour": "stop breathing, no",
+   "shots": [
+    {
+     "text": "They can detect the carbon dioxide you breathe out, so holding your breath seems smart. Briefly.",
+     "visual_prompt": "A glowing CO2 trail leads from his mouth; he holds his breath, turns purple, gasps."
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "skin",
+   "narration": "Up close, your skin matters too. Scientists found the favorite people give off more carboxylic acids.",
+   "humour": "skin cologne",
+   "shots": [
+    {
+     "text": "Up close, your skin matters too. Scientists found the favorite people give off more carboxylic acids.",
+     "visual_prompt": "Macro x-ray skin: little scent wisps rise; mosquitoes queue like at a bakery."
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "stable",
+   "narration": "And it stayed that way for years. You're not a guest, you're a regular.",
+   "humour": "a lifetime membership",
+   "shots": [
+    {
+     "text": "And it stayed that way for years. You're not a guest, you're a regular.",
+     "visual_prompt": "Calendar pages fly; the same mosquito family keeps the same table at his arm."
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "female",
+   "narration": "Only the females bite, so every one of your fans is a lady.",
+   "humour": "only the ladies",
+   "shots": [
+    {
+     "text": "Only the females bite, so every one of your fans is a lady.",
+     "visual_prompt": "Line of mosquitoes with tiny bows; the man waves awkwardly."
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "serious",
+   "narration": "Use an EPA registered repellent, because some mosquitoes spread disease. That part isn't a joke.",
+   "humour": "serious",
+   "shots": [
+    {
+     "text": "Use an EPA registered repellent, because some mosquitoes spread disease. That part isn't a joke.",
+     "visual_prompt": "The woman sprays repellent on her arm; mosquitoes bounce off a soft shield."
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "end",
+   "narration": "So, which friend do you stand next to?",
+   "humour": "callback: guess who's next",
+   "shots": [
+    {
+     "text": "So, which friend do you stand next to?",
+     "visual_prompt": "He sneaks behind the child; the mosquito looks at both, then follows him."
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "Mosquitoes detect CO2",
+  "More attractive people have more skin carboxylic acids",
+  "Stable over several years",
+  "Only females bite",
+  "Use EPA-registered repellent; mosquitoes spread disease"
+ ]
+}

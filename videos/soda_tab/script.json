@@ -1,0 +1,96 @@
+{
+ "youtube_title": "Your Soda Tab Has Two Jobs 🥤",
+ "upload_title": "Your Soda Tab Has Two Jobs 🥤",
+ "description": "",
+ "idea_id": "soda_tab",
+ "cast": "man, woman_turquoise, child",
+ "status": "draft 2026-12-14, waiting for approval",
+ "target_seconds": [
+  25,
+  35
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "When you open a soda, that tiny tab changes jobs halfway. Nobody told your thumb.",
+   "humour": "your thumb has no idea",
+   "shots": [
+    {
+     "text": "When you open a soda, that tiny tab changes jobs halfway.",
+     "visual_prompt": "Picnic table: huge close-up of a thumb lifting the tab from frame 1, can filling the screen."
+    },
+    {
+     "text": "Nobody told your thumb.",
+     "visual_prompt": "The man stares at his own thumb, betrayed."
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "fizz",
+   "narration": "The can is full of gas, holding its breath like it's been waiting all week.",
+   "humour": "a can holding its breath",
+   "shots": [
+    {
+     "text": "The can is full of gas, holding its breath like it's been waiting all week.",
+     "visual_prompt": "Cutaway can: bubbles press up against the lid; the lid bulges slightly."
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "job1",
+   "narration": "First, the tab pulls up on the little rivet, which cracks the seal and lets the gas out.",
+   "humour": "job one",
+   "shots": [
+    {
+     "text": "First, the tab pulls up on the little rivet, which cracks the seal and lets the gas out.",
+     "visual_prompt": "Macro x-section of the lid: tab end rises, rivet lifts, a slit opens, a white puff shoots out."
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "job2",
+   "narration": "Then it becomes a seesaw. One end goes up, and the other shoves the door in.",
+   "humour": "promotion to seesaw",
+   "shots": [
+    {
+     "text": "Then it becomes a seesaw. One end goes up, and the other shoves the door in.",
+     "visual_prompt": "Same section: the tab rocks on the rivet, the nose pushes the scored flap down. Two tiny people ride it."
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "stay",
+   "narration": "The flap folds inside and the tab stays on, the clingiest thing at the picnic.",
+   "humour": "the clingy tab",
+   "shots": [
+    {
+     "text": "The flap folds inside and the tab stays on, the clingiest thing at the picnic.",
+     "visual_prompt": "The flap swings into the drink; the tab settles back, still attached; it gets little hearts."
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "end",
+   "narration": "So, who shook this one?",
+   "humour": "callback: shaken can",
+   "shots": [
+    {
+     "text": "So, who shook this one?",
+     "visual_prompt": "The child grins and backs away; the can erupts in the man's face."
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "The tab first lifts the rivet and vents the can",
+  "It then acts as a first-class lever and pushes the scored panel in",
+  "The tab stays on the can"
+ ]
+}

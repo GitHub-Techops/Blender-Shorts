@@ -1,0 +1,110 @@
+{
+ "youtube_title": "When Your Ring Won't Come Off 💍",
+ "upload_title": "When Your Ring Won't Come Off 💍",
+ "description": "",
+ "idea_id": "stuck_ring",
+ "cast": "man, woman_turquoise, cat",
+ "status": "draft 2026-12-14, waiting for approval",
+ "target_seconds": [
+  25,
+  35
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "If your ring won't come off, you'll probably pull harder. Your finger takes that personally.",
+   "humour": "your finger takes it personally",
+   "shots": [
+    {
+     "text": "If your ring won't come off, you'll probably pull harder.",
+     "visual_prompt": "Sunny patio table: extreme close-up, the man yanks at a gold ring from frame 1; the finger turns pink."
+    },
+    {
+     "text": "Your finger takes that personally.",
+     "visual_prompt": "The finger puffs up around the ring; the woman raises an eyebrow."
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "swell",
+   "narration": "Forcing it can make the area swell even more, and now the ring lives there.",
+   "humour": "the ring now lives there",
+   "shots": [
+    {
+     "text": "Forcing it can make the area swell even more, and now the ring lives there.",
+     "visual_prompt": "X-ray finger: tissue swells on both sides of the band. A tiny doormat drops in front of the ring."
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "cool",
+   "narration": "Instead, raise your hand and ice it, like you're asking a very cold question.",
+   "humour": "a vacation for one hand",
+   "shots": [
+    {
+     "text": "Instead, raise your hand and ice it, like you're asking a very cold question.",
+     "visual_prompt": "He holds his hand up with an ice pack; swelling shrinks in x-ray."
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "soap",
+   "narration": "Then add soapy water and twist, don't yank. You're unscrewing yourself.",
+   "humour": "unscrewing yourself",
+   "shots": [
+    {
+     "text": "Then add soapy water and twist, don't yank. You're unscrewing yourself.",
+     "visual_prompt": "Soap drips on the finger; yellow curved arrows circle the ring as it turns."
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "floss",
+   "narration": "Still stuck? Wrap dental floss snugly toward the ring, slip the end under, and unwind.",
+   "humour": "the dentist finally wins",
+   "shots": [
+    {
+     "text": "Still stuck? Wrap dental floss snugly toward the ring, slip the end under, and unwind.",
+     "visual_prompt": "Macro: floss coils from the knuckle side down to the ring, one end goes under, unwinding walks the ring off."
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "serious",
+   "narration": "If your finger turns blue, white or very painful, get medical help now. They can cut it off. The ring.",
+   "humour": "serious",
+   "shots": [
+    {
+     "text": "If your finger turns blue, white or very painful, get medical help now. They can cut it off. The ring.",
+     "visual_prompt": "Plain background, the finger tinted blue-white; a ring cutter opens the band."
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "end",
+   "narration": "So, where did you put it?",
+   "humour": "callback: the cat has the ring",
+   "shots": [
+    {
+     "text": "So, where did you put it?",
+     "visual_prompt": "The ring pops free, spins across the table; the cat bats it off the edge."
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "Do not force a stuck ring; it may swell more",
+  "Elevate and ice",
+  "Soapy water, twist",
+  "Floss method",
+  "Blue/white or severe pain is urgent; ring cutter"
+ ]
+}
