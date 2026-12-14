@@ -14,7 +14,7 @@
   {
    "index": 0,
    "label": "hook",
-   "narration": "If your elevator starts falling, your big plan is probably to jump at the last second. Bold.",
+   "narration": "If your elevator starts falling, your big plan is probably to jump at the last second. Bold. Very bold, for someone holding a coffee.",
    "humour": "your plan is one tiny hop",
    "shots": [
     {
@@ -22,7 +22,7 @@
      "visual_prompt": "Inside the car: it drops from frame 1, coffee floats up, the man crouches ready to hop."
     },
     {
-     "text": "Bold.",
+     "text": "Bold. Very bold, for someone holding a coffee.",
      "visual_prompt": "Freeze-frame on his determined face."
     }
    ]
@@ -70,11 +70,11 @@
   {
    "index": 4,
    "label": "serious",
-   "narration": "So if yours stops, press the alarm and stay inside. Climbing out is the dangerous part.",
+   "narration": "So if yours stops, press the alarm and stay inside until help says you can leave.",
    "humour": "serious",
    "shots": [
     {
-     "text": "So if yours stops, press the alarm and stay inside. Climbing out is the dangerous part.",
+     "text": "So if yours stops, press the alarm and stay inside until help says you can leave.",
      "visual_prompt": "He presses the alarm button calmly; the woman's voice bubble answers."
     }
    ]

@@ -14,7 +14,7 @@
   {
    "index": 0,
    "label": "hook",
-   "narration": "When you open a soda, that tiny tab changes jobs halfway. Nobody told your thumb.",
+   "narration": "When you open a soda, that tiny tab changes jobs halfway. Nobody told your thumb, and it has been doing overtime for years.",
    "humour": "your thumb has no idea",
    "shots": [
     {
@@ -22,7 +22,7 @@
      "visual_prompt": "Picnic table: huge close-up of a thumb lifting the tab from frame 1, can filling the screen."
     },
     {
-     "text": "Nobody told your thumb.",
+     "text": "Nobody told your thumb, and it has been doing overtime for years.",
      "visual_prompt": "The man stares at his own thumb, betrayed."
     }
    ]
