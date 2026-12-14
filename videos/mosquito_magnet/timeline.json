@@ -1,0 +1,680 @@
+{
+  "fps": 24,
+  "total_seconds": 30.355,
+  "total_frames": 729,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "If mosquitoes always pick you over your friends, it's not your imagination.",
+      "start": 0.0,
+      "end": 3.84,
+      "frame_start": 0,
+      "frame_end": 92,
+      "frames": 92
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "You're just delicious.",
+      "start": 3.84,
+      "end": 4.957,
+      "frame_start": 92,
+      "frame_end": 119,
+      "frames": 27
+    },
+    {
+      "shot": 3,
+      "beat": 1,
+      "text": "They can detect the carbon dioxide you breathe out, so holding your breath seems smart. Briefly.",
+      "start": 4.957,
+      "end": 9.579,
+      "frame_start": 119,
+      "frame_end": 230,
+      "frames": 111
+    },
+    {
+      "shot": 4,
+      "beat": 2,
+      "text": "Up close, your skin matters too. Scientists found the favorite people give off more carboxylic acids.",
+      "start": 9.579,
+      "end": 15.677,
+      "frame_start": 230,
+      "frame_end": 376,
+      "frames": 146
+    },
+    {
+      "shot": 5,
+      "beat": 3,
+      "text": "And it stayed that way for years. You're not a guest, you're a regular.",
+      "start": 15.677,
+      "end": 19.135,
+      "frame_start": 376,
+      "frame_end": 459,
+      "frames": 83
+    },
+    {
+      "shot": 6,
+      "beat": 4,
+      "text": "Only the females bite, so every one of your fans is a lady.",
+      "start": 19.135,
+      "end": 22.546,
+      "frame_start": 459,
+      "frame_end": 541,
+      "frames": 82
+    },
+    {
+      "shot": 7,
+      "beat": 5,
+      "text": "Use an EPA registered repellent, because some mosquitoes spread disease. That part isn't a joke.",
+      "start": 22.546,
+      "end": 28.346,
+      "frame_start": 541,
+      "frame_end": 680,
+      "frames": 139
+    },
+    {
+      "shot": 8,
+      "beat": 6,
+      "text": "So, which friend do you stand next to?",
+      "start": 28.346,
+      "end": 30.355,
+      "frame_start": 680,
+      "frame_end": 729,
+      "frames": 49
+    }
+  ],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.16,
+      "beat": 0
+    },
+    {
+      "word": "mosquitoes",
+      "start": 0.16,
+      "end": 0.56,
+      "beat": 0
+    },
+    {
+      "word": "always",
+      "start": 0.56,
+      "end": 1.06,
+      "beat": 0
+    },
+    {
+      "word": "pick",
+      "start": 1.06,
+      "end": 1.36,
+      "beat": 0
+    },
+    {
+      "word": "you",
+      "start": 1.36,
+      "end": 1.54,
+      "beat": 0
+    },
+    {
+      "word": "over",
+      "start": 1.54,
+      "end": 1.7,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 1.7,
+      "end": 1.86,
+      "beat": 0
+    },
+    {
+      "word": "friends,",
+      "start": 1.86,
+      "end": 2.18,
+      "beat": 0
+    },
+    {
+      "word": "it's",
+      "start": 2.4,
+      "end": 2.58,
+      "beat": 0
+    },
+    {
+      "word": "not",
+      "start": 2.58,
+      "end": 2.72,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 2.72,
+      "end": 2.9,
+      "beat": 0
+    },
+    {
+      "word": "imagination.",
+      "start": 2.9,
+      "end": 3.48,
+      "beat": 0
+    },
+    {
+      "word": "You're",
+      "start": 3.84,
+      "end": 3.96,
+      "beat": 0
+    },
+    {
+      "word": "just",
+      "start": 3.96,
+      "end": 4.16,
+      "beat": 0
+    },
+    {
+      "word": "delicious.",
+      "start": 4.16,
+      "end": 4.48,
+      "beat": 0
+    },
+    {
+      "word": "They",
+      "start": 4.957,
+      "end": 5.097,
+      "beat": 1
+    },
+    {
+      "word": "can",
+      "start": 5.097,
+      "end": 5.237,
+      "beat": 1
+    },
+    {
+      "word": "detect",
+      "start": 5.237,
+      "end": 5.557,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 5.557,
+      "end": 5.737,
+      "beat": 1
+    },
+    {
+      "word": "carbon",
+      "start": 5.737,
+      "end": 5.977,
+      "beat": 1
+    },
+    {
+      "word": "dioxide",
+      "start": 5.977,
+      "end": 6.477,
+      "beat": 1
+    },
+    {
+      "word": "you",
+      "start": 6.477,
+      "end": 6.757,
+      "beat": 1
+    },
+    {
+      "word": "breathe",
+      "start": 6.757,
+      "end": 6.957,
+      "beat": 1
+    },
+    {
+      "word": "out,",
+      "start": 6.957,
+      "end": 7.237,
+      "beat": 1
+    },
+    {
+      "word": "so",
+      "start": 7.397,
+      "end": 7.477,
+      "beat": 1
+    },
+    {
+      "word": "holding",
+      "start": 7.477,
+      "end": 7.797,
+      "beat": 1
+    },
+    {
+      "word": "your",
+      "start": 7.797,
+      "end": 7.997,
+      "beat": 1
+    },
+    {
+      "word": "breath",
+      "start": 7.997,
+      "end": 8.237,
+      "beat": 1
+    },
+    {
+      "word": "seems",
+      "start": 8.237,
+      "end": 8.537,
+      "beat": 1
+    },
+    {
+      "word": "smart.",
+      "start": 8.537,
+      "end": 8.917,
+      "beat": 1
+    },
+    {
+      "word": "Briefly.",
+      "start": 9.017,
+      "end": 9.397,
+      "beat": 1
+    },
+    {
+      "word": "Up",
+      "start": 9.629,
+      "end": 9.819,
+      "beat": 2
+    },
+    {
+      "word": "close,",
+      "start": 9.819,
+      "end": 10.269,
+      "beat": 2
+    },
+    {
+      "word": "your",
+      "start": 10.269,
+      "end": 10.553,
+      "beat": 2
+    },
+    {
+      "word": "skin",
+      "start": 10.553,
+      "end": 10.838,
+      "beat": 2
+    },
+    {
+      "word": "matters",
+      "start": 10.838,
+      "end": 11.264,
+      "beat": 2
+    },
+    {
+      "word": "too.",
+      "start": 11.264,
+      "end": 11.691,
+      "beat": 2
+    },
+    {
+      "word": "Scientists",
+      "start": 11.691,
+      "end": 12.259,
+      "beat": 2
+    },
+    {
+      "word": "found",
+      "start": 12.259,
+      "end": 12.591,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 12.591,
+      "end": 12.828,
+      "beat": 2
+    },
+    {
+      "word": "favorite",
+      "start": 12.828,
+      "end": 13.302,
+      "beat": 2
+    },
+    {
+      "word": "people",
+      "start": 13.302,
+      "end": 13.681,
+      "beat": 2
+    },
+    {
+      "word": "give",
+      "start": 13.681,
+      "end": 13.966,
+      "beat": 2
+    },
+    {
+      "word": "off",
+      "start": 13.966,
+      "end": 14.203,
+      "beat": 2
+    },
+    {
+      "word": "more",
+      "start": 14.203,
+      "end": 14.487,
+      "beat": 2
+    },
+    {
+      "word": "carboxylic",
+      "start": 14.487,
+      "end": 15.056,
+      "beat": 2
+    },
+    {
+      "word": "acids.",
+      "start": 15.056,
+      "end": 15.577,
+      "beat": 2
+    },
+    {
+      "word": "And",
+      "start": 15.677,
+      "end": 15.837,
+      "beat": 3
+    },
+    {
+      "word": "it",
+      "start": 15.837,
+      "end": 15.917,
+      "beat": 3
+    },
+    {
+      "word": "stayed",
+      "start": 15.917,
+      "end": 16.137,
+      "beat": 3
+    },
+    {
+      "word": "that",
+      "start": 16.137,
+      "end": 16.377,
+      "beat": 3
+    },
+    {
+      "word": "way",
+      "start": 16.377,
+      "end": 16.537,
+      "beat": 3
+    },
+    {
+      "word": "for",
+      "start": 16.537,
+      "end": 16.697,
+      "beat": 3
+    },
+    {
+      "word": "years.",
+      "start": 16.697,
+      "end": 17.017,
+      "beat": 3
+    },
+    {
+      "word": "You're",
+      "start": 17.337,
+      "end": 17.557,
+      "beat": 3
+    },
+    {
+      "word": "not",
+      "start": 17.557,
+      "end": 17.657,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 17.657,
+      "end": 17.757,
+      "beat": 3
+    },
+    {
+      "word": "guest,",
+      "start": 17.757,
+      "end": 18.077,
+      "beat": 3
+    },
+    {
+      "word": "you're",
+      "start": 18.377,
+      "end": 18.477,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 18.477,
+      "end": 18.537,
+      "beat": 3
+    },
+    {
+      "word": "regular.",
+      "start": 18.537,
+      "end": 18.837,
+      "beat": 3
+    },
+    {
+      "word": "Only",
+      "start": 19.135,
+      "end": 19.395,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 19.395,
+      "end": 19.535,
+      "beat": 4
+    },
+    {
+      "word": "females",
+      "start": 19.535,
+      "end": 19.915,
+      "beat": 4
+    },
+    {
+      "word": "bite,",
+      "start": 19.915,
+      "end": 20.235,
+      "beat": 4
+    },
+    {
+      "word": "so",
+      "start": 20.495,
+      "end": 20.595,
+      "beat": 4
+    },
+    {
+      "word": "every",
+      "start": 20.595,
+      "end": 20.935,
+      "beat": 4
+    },
+    {
+      "word": "one",
+      "start": 20.935,
+      "end": 21.155,
+      "beat": 4
+    },
+    {
+      "word": "of",
+      "start": 21.155,
+      "end": 21.255,
+      "beat": 4
+    },
+    {
+      "word": "your",
+      "start": 21.255,
+      "end": 21.355,
+      "beat": 4
+    },
+    {
+      "word": "fans",
+      "start": 21.355,
+      "end": 21.675,
+      "beat": 4
+    },
+    {
+      "word": "is",
+      "start": 21.675,
+      "end": 21.915,
+      "beat": 4
+    },
+    {
+      "word": "a",
+      "start": 21.915,
+      "end": 22.015,
+      "beat": 4
+    },
+    {
+      "word": "lady.",
+      "start": 22.015,
+      "end": 22.235,
+      "beat": 4
+    },
+    {
+      "word": "Use",
+      "start": 22.546,
+      "end": 22.826,
+      "beat": 5
+    },
+    {
+      "word": "an",
+      "start": 22.826,
+      "end": 23.026,
+      "beat": 5
+    },
+    {
+      "word": "EPA",
+      "start": 23.026,
+      "end": 23.386,
+      "beat": 5
+    },
+    {
+      "word": "registered",
+      "start": 23.386,
+      "end": 23.966,
+      "beat": 5
+    },
+    {
+      "word": "repellent,",
+      "start": 23.966,
+      "end": 24.606,
+      "beat": 5
+    },
+    {
+      "word": "because",
+      "start": 24.746,
+      "end": 24.926,
+      "beat": 5
+    },
+    {
+      "word": "some",
+      "start": 24.926,
+      "end": 25.206,
+      "beat": 5
+    },
+    {
+      "word": "mosquitoes",
+      "start": 25.206,
+      "end": 25.586,
+      "beat": 5
+    },
+    {
+      "word": "spread",
+      "start": 25.586,
+      "end": 25.986,
+      "beat": 5
+    },
+    {
+      "word": "disease.",
+      "start": 25.986,
+      "end": 26.386,
+      "beat": 5
+    },
+    {
+      "word": "That",
+      "start": 26.846,
+      "end": 27.026,
+      "beat": 5
+    },
+    {
+      "word": "part",
+      "start": 27.026,
+      "end": 27.286,
+      "beat": 5
+    },
+    {
+      "word": "isn't",
+      "start": 27.286,
+      "end": 27.746,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 27.746,
+      "end": 27.806,
+      "beat": 5
+    },
+    {
+      "word": "joke.",
+      "start": 27.806,
+      "end": 28.006,
+      "beat": 5
+    },
+    {
+      "word": "So,",
+      "start": 28.346,
+      "end": 28.606,
+      "beat": 6
+    },
+    {
+      "word": "which",
+      "start": 28.826,
+      "end": 28.966,
+      "beat": 6
+    },
+    {
+      "word": "friend",
+      "start": 28.966,
+      "end": 29.226,
+      "beat": 6
+    },
+    {
+      "word": "do",
+      "start": 29.226,
+      "end": 29.366,
+      "beat": 6
+    },
+    {
+      "word": "you",
+      "start": 29.366,
+      "end": 29.446,
+      "beat": 6
+    },
+    {
+      "word": "stand",
+      "start": 29.446,
+      "end": 29.666,
+      "beat": 6
+    },
+    {
+      "word": "next",
+      "start": 29.666,
+      "end": 29.986,
+      "beat": 6
+    },
+    {
+      "word": "to?",
+      "start": 29.986,
+      "end": 30.146,
+      "beat": 6
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "estimate (alignment failed)",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "aligned"
+  }
+}

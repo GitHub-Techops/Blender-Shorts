@@ -1,0 +1,639 @@
+{
+  "fps": 24,
+  "total_seconds": 25.732,
+  "total_frames": 618,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "When you open a soda, that tiny tab changes jobs halfway.",
+      "start": 0.0,
+      "end": 3.9,
+      "frame_start": 0,
+      "frame_end": 94,
+      "frames": 94
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "Nobody told your thumb, and it has been doing overtime for years.",
+      "start": 3.9,
+      "end": 7.319,
+      "frame_start": 94,
+      "frame_end": 176,
+      "frames": 82
+    },
+    {
+      "shot": 3,
+      "beat": 1,
+      "text": "The can is full of gas, holding its breath like it's been waiting all week.",
+      "start": 7.319,
+      "end": 11.095,
+      "frame_start": 176,
+      "frame_end": 266,
+      "frames": 90
+    },
+    {
+      "shot": 4,
+      "beat": 2,
+      "text": "First, the tab pulls up on the little rivet, which cracks the seal and lets the gas out.",
+      "start": 11.095,
+      "end": 15.591,
+      "frame_start": 266,
+      "frame_end": 374,
+      "frames": 108
+    },
+    {
+      "shot": 5,
+      "beat": 3,
+      "text": "Then it becomes a seesaw. One end goes up, and the other shoves the door in.",
+      "start": 15.591,
+      "end": 19.763,
+      "frame_start": 374,
+      "frame_end": 474,
+      "frames": 100
+    },
+    {
+      "shot": 6,
+      "beat": 4,
+      "text": "The flap folds inside and the tab stays on, the clingiest thing at the picnic.",
+      "start": 19.763,
+      "end": 24.047,
+      "frame_start": 474,
+      "frame_end": 577,
+      "frames": 103
+    },
+    {
+      "shot": 7,
+      "beat": 5,
+      "text": "So, who shook this one?",
+      "start": 24.047,
+      "end": 25.732,
+      "frame_start": 577,
+      "frame_end": 618,
+      "frames": 41
+    }
+  ],
+  "words": [
+    {
+      "word": "When",
+      "start": 0.0,
+      "end": 0.16,
+      "beat": 0
+    },
+    {
+      "word": "you",
+      "start": 0.16,
+      "end": 0.28,
+      "beat": 0
+    },
+    {
+      "word": "open",
+      "start": 0.28,
+      "end": 0.58,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 0.58,
+      "end": 0.72,
+      "beat": 0
+    },
+    {
+      "word": "soda,",
+      "start": 0.72,
+      "end": 1.04,
+      "beat": 0
+    },
+    {
+      "word": "that",
+      "start": 1.28,
+      "end": 1.42,
+      "beat": 0
+    },
+    {
+      "word": "tiny",
+      "start": 1.42,
+      "end": 1.76,
+      "beat": 0
+    },
+    {
+      "word": "tab",
+      "start": 1.76,
+      "end": 2.18,
+      "beat": 0
+    },
+    {
+      "word": "changes",
+      "start": 2.18,
+      "end": 2.5,
+      "beat": 0
+    },
+    {
+      "word": "jobs",
+      "start": 2.5,
+      "end": 2.94,
+      "beat": 0
+    },
+    {
+      "word": "halfway.",
+      "start": 2.94,
+      "end": 3.38,
+      "beat": 0
+    },
+    {
+      "word": "Nobody",
+      "start": 3.9,
+      "end": 4.08,
+      "beat": 0
+    },
+    {
+      "word": "told",
+      "start": 4.08,
+      "end": 4.52,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 4.52,
+      "end": 4.66,
+      "beat": 0
+    },
+    {
+      "word": "thumb,",
+      "start": 4.66,
+      "end": 5.02,
+      "beat": 0
+    },
+    {
+      "word": "and",
+      "start": 5.16,
+      "end": 5.24,
+      "beat": 0
+    },
+    {
+      "word": "it",
+      "start": 5.24,
+      "end": 5.34,
+      "beat": 0
+    },
+    {
+      "word": "has",
+      "start": 5.34,
+      "end": 5.48,
+      "beat": 0
+    },
+    {
+      "word": "been",
+      "start": 5.48,
+      "end": 5.62,
+      "beat": 0
+    },
+    {
+      "word": "doing",
+      "start": 5.62,
+      "end": 5.82,
+      "beat": 0
+    },
+    {
+      "word": "overtime",
+      "start": 5.82,
+      "end": 6.34,
+      "beat": 0
+    },
+    {
+      "word": "for",
+      "start": 6.34,
+      "end": 6.64,
+      "beat": 0
+    },
+    {
+      "word": "years.",
+      "start": 6.64,
+      "end": 6.94,
+      "beat": 0
+    },
+    {
+      "word": "The",
+      "start": 7.319,
+      "end": 7.459,
+      "beat": 1
+    },
+    {
+      "word": "can",
+      "start": 7.459,
+      "end": 7.659,
+      "beat": 1
+    },
+    {
+      "word": "is",
+      "start": 7.659,
+      "end": 7.819,
+      "beat": 1
+    },
+    {
+      "word": "full",
+      "start": 7.819,
+      "end": 8.039,
+      "beat": 1
+    },
+    {
+      "word": "of",
+      "start": 8.039,
+      "end": 8.139,
+      "beat": 1
+    },
+    {
+      "word": "gas,",
+      "start": 8.139,
+      "end": 8.479,
+      "beat": 1
+    },
+    {
+      "word": "holding",
+      "start": 8.839,
+      "end": 9.059,
+      "beat": 1
+    },
+    {
+      "word": "its",
+      "start": 9.059,
+      "end": 9.259,
+      "beat": 1
+    },
+    {
+      "word": "breath",
+      "start": 9.259,
+      "end": 9.539,
+      "beat": 1
+    },
+    {
+      "word": "like",
+      "start": 9.539,
+      "end": 9.779,
+      "beat": 1
+    },
+    {
+      "word": "it's",
+      "start": 9.779,
+      "end": 9.939,
+      "beat": 1
+    },
+    {
+      "word": "been",
+      "start": 9.939,
+      "end": 10.059,
+      "beat": 1
+    },
+    {
+      "word": "waiting",
+      "start": 10.059,
+      "end": 10.339,
+      "beat": 1
+    },
+    {
+      "word": "all",
+      "start": 10.339,
+      "end": 10.579,
+      "beat": 1
+    },
+    {
+      "word": "week.",
+      "start": 10.579,
+      "end": 10.779,
+      "beat": 1
+    },
+    {
+      "word": "First,",
+      "start": 11.095,
+      "end": 11.395,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 11.755,
+      "end": 11.895,
+      "beat": 2
+    },
+    {
+      "word": "tab",
+      "start": 11.895,
+      "end": 12.215,
+      "beat": 2
+    },
+    {
+      "word": "pulls",
+      "start": 12.215,
+      "end": 12.455,
+      "beat": 2
+    },
+    {
+      "word": "up",
+      "start": 12.455,
+      "end": 12.695,
+      "beat": 2
+    },
+    {
+      "word": "on",
+      "start": 12.695,
+      "end": 12.835,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 12.835,
+      "end": 12.935,
+      "beat": 2
+    },
+    {
+      "word": "little",
+      "start": 12.935,
+      "end": 13.095,
+      "beat": 2
+    },
+    {
+      "word": "rivet,",
+      "start": 13.095,
+      "end": 13.455,
+      "beat": 2
+    },
+    {
+      "word": "which",
+      "start": 13.495,
+      "end": 13.595,
+      "beat": 2
+    },
+    {
+      "word": "cracks",
+      "start": 13.595,
+      "end": 13.895,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 13.895,
+      "end": 14.135,
+      "beat": 2
+    },
+    {
+      "word": "seal",
+      "start": 14.135,
+      "end": 14.415,
+      "beat": 2
+    },
+    {
+      "word": "and",
+      "start": 14.415,
+      "end": 14.635,
+      "beat": 2
+    },
+    {
+      "word": "lets",
+      "start": 14.635,
+      "end": 14.815,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 14.815,
+      "end": 14.995,
+      "beat": 2
+    },
+    {
+      "word": "gas",
+      "start": 14.995,
+      "end": 15.175,
+      "beat": 2
+    },
+    {
+      "word": "out.",
+      "start": 15.175,
+      "end": 15.415,
+      "beat": 2
+    },
+    {
+      "word": "Then",
+      "start": 15.591,
+      "end": 15.771,
+      "beat": 3
+    },
+    {
+      "word": "it",
+      "start": 15.771,
+      "end": 15.851,
+      "beat": 3
+    },
+    {
+      "word": "becomes",
+      "start": 15.851,
+      "end": 16.151,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 16.151,
+      "end": 16.331,
+      "beat": 3
+    },
+    {
+      "word": "seesaw.",
+      "start": 16.331,
+      "end": 16.851,
+      "beat": 3
+    },
+    {
+      "word": "One",
+      "start": 17.191,
+      "end": 17.311,
+      "beat": 3
+    },
+    {
+      "word": "end",
+      "start": 17.311,
+      "end": 17.591,
+      "beat": 3
+    },
+    {
+      "word": "goes",
+      "start": 17.591,
+      "end": 17.831,
+      "beat": 3
+    },
+    {
+      "word": "up,",
+      "start": 17.831,
+      "end": 18.111,
+      "beat": 3
+    },
+    {
+      "word": "and",
+      "start": 18.351,
+      "end": 18.411,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 18.411,
+      "end": 18.511,
+      "beat": 3
+    },
+    {
+      "word": "other",
+      "start": 18.511,
+      "end": 18.691,
+      "beat": 3
+    },
+    {
+      "word": "shoves",
+      "start": 18.691,
+      "end": 19.111,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 19.111,
+      "end": 19.231,
+      "beat": 3
+    },
+    {
+      "word": "door",
+      "start": 19.231,
+      "end": 19.411,
+      "beat": 3
+    },
+    {
+      "word": "in.",
+      "start": 19.411,
+      "end": 19.571,
+      "beat": 3
+    },
+    {
+      "word": "The",
+      "start": 19.763,
+      "end": 19.883,
+      "beat": 4
+    },
+    {
+      "word": "flap",
+      "start": 19.883,
+      "end": 20.183,
+      "beat": 4
+    },
+    {
+      "word": "folds",
+      "start": 20.183,
+      "end": 20.503,
+      "beat": 4
+    },
+    {
+      "word": "inside",
+      "start": 20.503,
+      "end": 21.003,
+      "beat": 4
+    },
+    {
+      "word": "and",
+      "start": 21.003,
+      "end": 21.303,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 21.303,
+      "end": 21.423,
+      "beat": 4
+    },
+    {
+      "word": "tab",
+      "start": 21.423,
+      "end": 21.723,
+      "beat": 4
+    },
+    {
+      "word": "stays",
+      "start": 21.723,
+      "end": 21.963,
+      "beat": 4
+    },
+    {
+      "word": "on,",
+      "start": 21.963,
+      "end": 22.283,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 22.463,
+      "end": 22.563,
+      "beat": 4
+    },
+    {
+      "word": "clingiest",
+      "start": 22.563,
+      "end": 23.043,
+      "beat": 4
+    },
+    {
+      "word": "thing",
+      "start": 23.043,
+      "end": 23.223,
+      "beat": 4
+    },
+    {
+      "word": "at",
+      "start": 23.223,
+      "end": 23.343,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 23.343,
+      "end": 23.443,
+      "beat": 4
+    },
+    {
+      "word": "picnic.",
+      "start": 23.443,
+      "end": 23.683,
+      "beat": 4
+    },
+    {
+      "word": "So,",
+      "start": 24.047,
+      "end": 24.327,
+      "beat": 5
+    },
+    {
+      "word": "who",
+      "start": 24.727,
+      "end": 24.887,
+      "beat": 5
+    },
+    {
+      "word": "shook",
+      "start": 24.887,
+      "end": 25.127,
+      "beat": 5
+    },
+    {
+      "word": "this",
+      "start": 25.127,
+      "end": 25.387,
+      "beat": 5
+    },
+    {
+      "word": "one?",
+      "start": 25.387,
+      "end": 25.547,
+      "beat": 5
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned"
+  }
+}

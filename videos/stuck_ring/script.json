@@ -4,7 +4,7 @@
  "description": "",
  "idea_id": "stuck_ring",
  "cast": "man, woman_turquoise, cat",
- "status": "draft 2026-12-14, waiting for approval",
+ "status": "approved 2026-12-14 (user: approve)",
  "target_seconds": [
   25,
   35
@@ -19,11 +19,65 @@
    "shots": [
     {
      "text": "If your ring won't come off, you'll probably pull harder.",
-     "visual_prompt": "Sunny patio table: extreme close-up, the man yanks at a gold ring from frame 1; the finger turns pink."
+     "visual_prompt": "Sunny patio table: extreme close-up, the man yanks at a gold ring from frame 1; the finger turns pink.",
+     "world_cam": {
+      "target": "hook",
+      "move": "push",
+      "size": 0.72,
+      "end_size": 0.9,
+      "dir": [
+       0.08,
+       -1,
+       0.05
+      ],
+      "in": "cut"
+     },
+     "caption_highlight": [
+      "harder"
+     ],
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "pull",
+       "gain_db": -10
+      },
+      {
+       "sfx": "thump",
+       "word": "harder",
+       "gain_db": -6
+      }
+     ]
     },
     {
      "text": "Your finger takes that personally.",
-     "visual_prompt": "The finger puffs up around the ring; the woman raises an eyebrow."
+     "visual_prompt": "The finger puffs up around the ring; the woman raises an eyebrow.",
+     "world_cam": {
+      "target": "finger",
+      "move": "push",
+      "size": 0.7,
+      "end_size": 0.85,
+      "dir": [
+       0.12,
+       -1,
+       0.12
+      ],
+      "in": "whip"
+     },
+     "caption_highlight": [
+      "personally"
+     ],
+     "sfx": [
+      {
+       "sfx": "boing",
+       "word": "personally",
+       "gain_db": -9
+      },
+      {
+       "sfx": "pop",
+       "word": "finger",
+       "gain_db": -10
+      }
+     ]
     }
    ]
   },
@@ -35,7 +89,34 @@
    "shots": [
     {
      "text": "Forcing it can make the area swell even more, and now the ring lives there.",
-     "visual_prompt": "X-ray finger: tissue swells on both sides of the band. A tiny doormat drops in front of the ring."
+     "visual_prompt": "X-ray finger: tissue swells on both sides of the band. A tiny doormat drops in front of the ring.",
+     "world_cam": {
+      "target": "finger",
+      "move": "push",
+      "size": 0.75,
+      "end_size": 0.92,
+      "dir": [
+       -0.12,
+       -1,
+       0.1
+      ],
+      "in": "glide"
+     },
+     "caption_highlight": [
+      "lives"
+     ],
+     "sfx": [
+      {
+       "sfx": "bloop",
+       "word": "swell",
+       "gain_db": -8
+      },
+      {
+       "sfx": "stamp",
+       "word": "lives",
+       "gain_db": -7
+      }
+     ]
     }
    ]
   },
@@ -47,7 +128,34 @@
    "shots": [
     {
      "text": "Instead, raise your hand and ice it, like you're asking a very cold question.",
-     "visual_prompt": "He holds his hand up with an ice pack; swelling shrinks in x-ray."
+     "visual_prompt": "He holds his hand up with an ice pack; swelling shrinks in x-ray.",
+     "world_cam": {
+      "target": "finger_text",
+      "move": "push",
+      "size": 0.66,
+      "end_size": 0.72,
+      "dir": [
+       0.05,
+       -1,
+       0.08
+      ],
+      "in": "glide"
+     },
+     "caption_highlight": [
+      "ice"
+     ],
+     "sfx": [
+      {
+       "sfx": "swipe",
+       "word": "raise",
+       "gain_db": -12
+      },
+      {
+       "sfx": "ding",
+       "word": "ice",
+       "gain_db": -10
+      }
+     ]
     }
    ]
   },
@@ -59,7 +167,39 @@
    "shots": [
     {
      "text": "Then add soapy water and twist, don't yank. You're unscrewing yourself.",
-     "visual_prompt": "Soap drips on the finger; yellow curved arrows circle the ring as it turns."
+     "visual_prompt": "Soap drips on the finger; yellow curved arrows circle the ring as it turns.",
+     "world_cam": {
+      "target": "finger_text",
+      "move": "push",
+      "size": 0.7,
+      "end_size": 0.8,
+      "dir": [
+       0.14,
+       -1,
+       0.14
+      ],
+      "in": "glide"
+     },
+     "caption_highlight": [
+      "twist"
+     ],
+     "sfx": [
+      {
+       "sfx": "splash",
+       "word": "soapy",
+       "gain_db": -14
+      },
+      {
+       "sfx": "swipe",
+       "word": "twist",
+       "gain_db": -10
+      },
+      {
+       "sfx": "boing",
+       "word": "unscrewing",
+       "gain_db": -12
+      }
+     ]
     }
    ]
   },
@@ -71,7 +211,39 @@
    "shots": [
     {
      "text": "Still stuck? Wrap dental floss snugly toward the ring, slip the end under, and unwind.",
-     "visual_prompt": "Macro: floss coils from the knuckle side down to the ring, one end goes under, unwinding walks the ring off."
+     "visual_prompt": "Macro: floss coils from the knuckle side down to the ring, one end goes under, unwinding walks the ring off.",
+     "world_cam": {
+      "target": "finger_text",
+      "move": "push",
+      "size": 0.68,
+      "end_size": 0.82,
+      "dir": [
+       -0.1,
+       -1,
+       0.1
+      ],
+      "in": "glide"
+     },
+     "caption_highlight": [
+      "floss"
+     ],
+     "sfx": [
+      {
+       "sfx": "swipe",
+       "word": "Wrap",
+       "gain_db": -10
+      },
+      {
+       "sfx": "tick",
+       "word": "under",
+       "gain_db": -8
+      },
+      {
+       "sfx": "shimmer",
+       "word": "unwind",
+       "gain_db": -12
+      }
+     ]
     }
    ]
   },
@@ -83,7 +255,39 @@
    "shots": [
     {
      "text": "If your finger turns blue, white or very painful, get medical help now. They can cut it off. The ring.",
-     "visual_prompt": "Plain background, the finger tinted blue-white; a ring cutter opens the band."
+     "visual_prompt": "Plain background, the finger tinted blue-white; a ring cutter opens the band.",
+     "world_cam": {
+      "target": "tip",
+      "move": "push",
+      "size": 0.68,
+      "end_size": 0.76,
+      "dir": [
+       0.04,
+       -1,
+       0.08
+      ],
+      "in": "glide"
+     },
+     "caption_highlight": [
+      "help"
+     ],
+     "sfx": [
+      {
+       "sfx": "ding",
+       "word": "help",
+       "gain_db": -9
+      },
+      {
+       "sfx": "whir",
+       "word": "cut",
+       "gain_db": -14
+      },
+      {
+       "sfx": "crack",
+       "word": "ring",
+       "gain_db": -6
+      }
+     ]
     }
    ]
   },
@@ -95,7 +299,39 @@
    "shots": [
     {
      "text": "So, where did you put it?",
-     "visual_prompt": "The ring pops free, spins across the table; the cat bats it off the edge."
+     "visual_prompt": "The ring pops free, spins across the table; the cat bats it off the edge.",
+     "world_cam": {
+      "target": "ending",
+      "move": "push",
+      "size": 0.82,
+      "end_size": 0.95,
+      "dir": [
+       0.06,
+       -1,
+       0.2
+      ],
+      "in": "whip"
+     },
+     "caption_highlight": [
+      "where"
+     ],
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "So",
+       "gain_db": -8
+      },
+      {
+       "sfx": "ding",
+       "word": "you",
+       "gain_db": -12
+      },
+      {
+       "sfx": "boing",
+       "word": "put",
+       "gain_db": -9
+      }
+     ]
     }
    ]
   }
@@ -106,5 +342,8 @@
   "Soapy water, twist",
   "Floss method",
   "Blue/white or severe pain is urgent; ring cutter"
- ]
+ ],
+ "world": {
+  "set": "Sunny backyard with a patio table (hook and ending) and a light-blue close-up stage with a big hand. One camera path."
+ }
 }

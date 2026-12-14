@@ -363,3 +363,20 @@ Notes for next video:
 - Trees behind the lawn render almost black: add fill on the background or use a lighter HDRI.
 - Indoor shots run warm/orange under the vibrance grade: cooler area lights.
 - Reusable street set + saved yard .blend to cut build time (user expects mostly outdoor videos).
+
+## stuck_ring build (2026-12-14), first of the four gap-analysis videos
+
+"When Your Ring Won't Come Off 💍", 30.2 s, `scripts/shots/stuck_ring.py` (man + woman at a patio table, a macro
+hand stage for the x-ray finger, cat gag at the end). QC passes except the soft 45-50 s target (25-35 s asked).
+
+- A small object on a real-size character (a ring) needs its own framing: the first pass was a waist-up shot and the
+  hook was unreadable.
+- A head tilt on the woman model makes the eyes look rolled up: keep tilt near 0.
+
+Notes for next video:
+1. Render time was ~4.7 s/frame (earlier videos 2-3): hide whatever each shot's camera cannot see (the whole yard
+   during macro shots) and time a few frames before and after.
+2. Macro hands are static apart from the ring: give the hand a small motion (drift, finger flex).
+3. Under the vibrant grade the noon_grass yard reads neon lawn + black trees (same in bee_attack): pick a lighter
+   backdrop.
+4. Check the first frame of shot 1 for the hook before the full render.

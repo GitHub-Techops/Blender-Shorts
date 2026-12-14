@@ -1,0 +1,667 @@
+{
+  "fps": 24,
+  "total_seconds": 27.866,
+  "total_frames": 669,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "If your elevator starts falling, your big plan is probably to jump at the last second.",
+      "start": 0.0,
+      "end": 4.44,
+      "frame_start": 0,
+      "frame_end": 107,
+      "frames": 107
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "Bold. Very bold, for someone holding a coffee.",
+      "start": 4.44,
+      "end": 7.169,
+      "frame_start": 107,
+      "frame_end": 172,
+      "frames": 65
+    },
+    {
+      "shot": 3,
+      "beat": 1,
+      "text": "From fifteen floors, you'd hit at about seventy two miles an hour.",
+      "start": 7.169,
+      "end": 10.369,
+      "frame_start": 172,
+      "frame_end": 249,
+      "frames": 77
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "Jump perfectly, and it's sixty five. Congratulations.",
+      "start": 10.369,
+      "end": 13.375,
+      "frame_start": 249,
+      "frame_end": 321,
+      "frames": 72
+    },
+    {
+      "shot": 5,
+      "beat": 2,
+      "text": "And you can't see the ground, so jump early and the ceiling gets you first.",
+      "start": 13.375,
+      "end": 17.168,
+      "frame_start": 321,
+      "frame_end": 412,
+      "frames": 91
+    },
+    {
+      "shot": 6,
+      "beat": 3,
+      "text": "The good news is that elevators have backup brakes that grab on by themselves.",
+      "start": 17.168,
+      "end": 21.232,
+      "frame_start": 412,
+      "frame_end": 510,
+      "frames": 98
+    },
+    {
+      "shot": 7,
+      "beat": 4,
+      "text": "So if yours stops, press the alarm and stay inside until help says you can leave.",
+      "start": 21.232,
+      "end": 25.634,
+      "frame_start": 510,
+      "frame_end": 615,
+      "frames": 105
+    },
+    {
+      "shot": 8,
+      "beat": 5,
+      "text": "Still, go ahead and practice your hop.",
+      "start": 25.634,
+      "end": 27.866,
+      "frame_start": 615,
+      "frame_end": 669,
+      "frames": 54
+    }
+  ],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.18,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 0.18,
+      "end": 0.28,
+      "beat": 0
+    },
+    {
+      "word": "elevator",
+      "start": 0.28,
+      "end": 0.62,
+      "beat": 0
+    },
+    {
+      "word": "starts",
+      "start": 0.62,
+      "end": 0.96,
+      "beat": 0
+    },
+    {
+      "word": "falling,",
+      "start": 0.96,
+      "end": 1.38,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 1.56,
+      "end": 1.64,
+      "beat": 0
+    },
+    {
+      "word": "big",
+      "start": 1.64,
+      "end": 1.86,
+      "beat": 0
+    },
+    {
+      "word": "plan",
+      "start": 1.86,
+      "end": 2.16,
+      "beat": 0
+    },
+    {
+      "word": "is",
+      "start": 2.16,
+      "end": 2.34,
+      "beat": 0
+    },
+    {
+      "word": "probably",
+      "start": 2.34,
+      "end": 2.64,
+      "beat": 0
+    },
+    {
+      "word": "to",
+      "start": 2.64,
+      "end": 2.94,
+      "beat": 0
+    },
+    {
+      "word": "jump",
+      "start": 2.94,
+      "end": 3.2,
+      "beat": 0
+    },
+    {
+      "word": "at",
+      "start": 3.2,
+      "end": 3.38,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 3.38,
+      "end": 3.46,
+      "beat": 0
+    },
+    {
+      "word": "last",
+      "start": 3.46,
+      "end": 3.72,
+      "beat": 0
+    },
+    {
+      "word": "second.",
+      "start": 3.72,
+      "end": 4.12,
+      "beat": 0
+    },
+    {
+      "word": "Bold.",
+      "start": 4.44,
+      "end": 4.66,
+      "beat": 0
+    },
+    {
+      "word": "Very",
+      "start": 4.92,
+      "end": 5.12,
+      "beat": 0
+    },
+    {
+      "word": "bold,",
+      "start": 5.12,
+      "end": 5.44,
+      "beat": 0
+    },
+    {
+      "word": "for",
+      "start": 5.68,
+      "end": 5.8,
+      "beat": 0
+    },
+    {
+      "word": "someone",
+      "start": 5.8,
+      "end": 6.1,
+      "beat": 0
+    },
+    {
+      "word": "holding",
+      "start": 6.1,
+      "end": 6.42,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 6.42,
+      "end": 6.58,
+      "beat": 0
+    },
+    {
+      "word": "coffee.",
+      "start": 6.58,
+      "end": 6.88,
+      "beat": 0
+    },
+    {
+      "word": "From",
+      "start": 7.169,
+      "end": 7.329,
+      "beat": 1
+    },
+    {
+      "word": "fifteen",
+      "start": 7.329,
+      "end": 7.709,
+      "beat": 1
+    },
+    {
+      "word": "floors,",
+      "start": 7.709,
+      "end": 8.109,
+      "beat": 1
+    },
+    {
+      "word": "you'd",
+      "start": 8.309,
+      "end": 8.429,
+      "beat": 1
+    },
+    {
+      "word": "hit",
+      "start": 8.429,
+      "end": 8.569,
+      "beat": 1
+    },
+    {
+      "word": "at",
+      "start": 8.569,
+      "end": 8.649,
+      "beat": 1
+    },
+    {
+      "word": "about",
+      "start": 8.649,
+      "end": 8.829,
+      "beat": 1
+    },
+    {
+      "word": "seventy",
+      "start": 8.829,
+      "end": 9.189,
+      "beat": 1
+    },
+    {
+      "word": "two",
+      "start": 9.189,
+      "end": 9.529,
+      "beat": 1
+    },
+    {
+      "word": "miles",
+      "start": 9.529,
+      "end": 9.729,
+      "beat": 1
+    },
+    {
+      "word": "an",
+      "start": 9.729,
+      "end": 9.969,
+      "beat": 1
+    },
+    {
+      "word": "hour.",
+      "start": 9.969,
+      "end": 10.149,
+      "beat": 1
+    },
+    {
+      "word": "Jump",
+      "start": 10.369,
+      "end": 10.509,
+      "beat": 1
+    },
+    {
+      "word": "perfectly,",
+      "start": 10.509,
+      "end": 10.969,
+      "beat": 1
+    },
+    {
+      "word": "and",
+      "start": 11.269,
+      "end": 11.349,
+      "beat": 1
+    },
+    {
+      "word": "it's",
+      "start": 11.349,
+      "end": 11.549,
+      "beat": 1
+    },
+    {
+      "word": "sixty",
+      "start": 11.549,
+      "end": 11.769,
+      "beat": 1
+    },
+    {
+      "word": "five.",
+      "start": 11.769,
+      "end": 12.129,
+      "beat": 1
+    },
+    {
+      "word": "Congratulations.",
+      "start": 12.309,
+      "end": 12.549,
+      "beat": 1
+    },
+    {
+      "word": "And",
+      "start": 13.375,
+      "end": 13.535,
+      "beat": 2
+    },
+    {
+      "word": "you",
+      "start": 13.535,
+      "end": 13.655,
+      "beat": 2
+    },
+    {
+      "word": "can't",
+      "start": 13.655,
+      "end": 13.995,
+      "beat": 2
+    },
+    {
+      "word": "see",
+      "start": 13.995,
+      "end": 14.095,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 14.095,
+      "end": 14.215,
+      "beat": 2
+    },
+    {
+      "word": "ground,",
+      "start": 14.215,
+      "end": 14.495,
+      "beat": 2
+    },
+    {
+      "word": "so",
+      "start": 14.715,
+      "end": 14.835,
+      "beat": 2
+    },
+    {
+      "word": "jump",
+      "start": 14.835,
+      "end": 15.115,
+      "beat": 2
+    },
+    {
+      "word": "early",
+      "start": 15.115,
+      "end": 15.475,
+      "beat": 2
+    },
+    {
+      "word": "and",
+      "start": 15.475,
+      "end": 15.795,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 15.795,
+      "end": 15.915,
+      "beat": 2
+    },
+    {
+      "word": "ceiling",
+      "start": 15.915,
+      "end": 16.195,
+      "beat": 2
+    },
+    {
+      "word": "gets",
+      "start": 16.195,
+      "end": 16.435,
+      "beat": 2
+    },
+    {
+      "word": "you",
+      "start": 16.435,
+      "end": 16.575,
+      "beat": 2
+    },
+    {
+      "word": "first.",
+      "start": 16.575,
+      "end": 16.815,
+      "beat": 2
+    },
+    {
+      "word": "The",
+      "start": 17.168,
+      "end": 17.308,
+      "beat": 3
+    },
+    {
+      "word": "good",
+      "start": 17.308,
+      "end": 17.508,
+      "beat": 3
+    },
+    {
+      "word": "news",
+      "start": 17.508,
+      "end": 17.728,
+      "beat": 3
+    },
+    {
+      "word": "is",
+      "start": 17.728,
+      "end": 17.928,
+      "beat": 3
+    },
+    {
+      "word": "that",
+      "start": 17.928,
+      "end": 18.088,
+      "beat": 3
+    },
+    {
+      "word": "elevators",
+      "start": 18.088,
+      "end": 18.668,
+      "beat": 3
+    },
+    {
+      "word": "have",
+      "start": 18.668,
+      "end": 18.848,
+      "beat": 3
+    },
+    {
+      "word": "backup",
+      "start": 18.848,
+      "end": 19.208,
+      "beat": 3
+    },
+    {
+      "word": "brakes",
+      "start": 19.208,
+      "end": 19.528,
+      "beat": 3
+    },
+    {
+      "word": "that",
+      "start": 19.528,
+      "end": 19.768,
+      "beat": 3
+    },
+    {
+      "word": "grab",
+      "start": 19.768,
+      "end": 20.048,
+      "beat": 3
+    },
+    {
+      "word": "on",
+      "start": 20.048,
+      "end": 20.248,
+      "beat": 3
+    },
+    {
+      "word": "by",
+      "start": 20.248,
+      "end": 20.428,
+      "beat": 3
+    },
+    {
+      "word": "themselves.",
+      "start": 20.428,
+      "end": 20.788,
+      "beat": 3
+    },
+    {
+      "word": "So",
+      "start": 21.232,
+      "end": 21.412,
+      "beat": 4
+    },
+    {
+      "word": "if",
+      "start": 21.412,
+      "end": 21.552,
+      "beat": 4
+    },
+    {
+      "word": "yours",
+      "start": 21.552,
+      "end": 21.712,
+      "beat": 4
+    },
+    {
+      "word": "stops,",
+      "start": 21.712,
+      "end": 22.112,
+      "beat": 4
+    },
+    {
+      "word": "press",
+      "start": 22.492,
+      "end": 22.612,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 22.612,
+      "end": 22.812,
+      "beat": 4
+    },
+    {
+      "word": "alarm",
+      "start": 22.812,
+      "end": 23.132,
+      "beat": 4
+    },
+    {
+      "word": "and",
+      "start": 23.132,
+      "end": 23.352,
+      "beat": 4
+    },
+    {
+      "word": "stay",
+      "start": 23.352,
+      "end": 23.592,
+      "beat": 4
+    },
+    {
+      "word": "inside",
+      "start": 23.592,
+      "end": 23.892,
+      "beat": 4
+    },
+    {
+      "word": "until",
+      "start": 23.892,
+      "end": 24.252,
+      "beat": 4
+    },
+    {
+      "word": "help",
+      "start": 24.252,
+      "end": 24.572,
+      "beat": 4
+    },
+    {
+      "word": "says",
+      "start": 24.572,
+      "end": 24.772,
+      "beat": 4
+    },
+    {
+      "word": "you",
+      "start": 24.772,
+      "end": 24.972,
+      "beat": 4
+    },
+    {
+      "word": "can",
+      "start": 24.972,
+      "end": 25.112,
+      "beat": 4
+    },
+    {
+      "word": "leave.",
+      "start": 25.112,
+      "end": 25.312,
+      "beat": 4
+    },
+    {
+      "word": "Still,",
+      "start": 25.634,
+      "end": 25.954,
+      "beat": 5
+    },
+    {
+      "word": "go",
+      "start": 26.294,
+      "end": 26.474,
+      "beat": 5
+    },
+    {
+      "word": "ahead",
+      "start": 26.474,
+      "end": 26.714,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 26.714,
+      "end": 26.854,
+      "beat": 5
+    },
+    {
+      "word": "practice",
+      "start": 26.854,
+      "end": 27.134,
+      "beat": 5
+    },
+    {
+      "word": "your",
+      "start": 27.134,
+      "end": 27.414,
+      "beat": 5
+    },
+    {
+      "word": "hop.",
+      "start": 27.414,
+      "end": 27.614,
+      "beat": 5
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned"
+  }
+}

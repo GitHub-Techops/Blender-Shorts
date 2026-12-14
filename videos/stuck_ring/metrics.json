@@ -1,0 +1,62 @@
+{
+ "stages": [
+  {
+   "stage": "voice (batch of 4)",
+   "minutes": 1.86,
+   "at": "2026-12-14 12:47"
+  },
+  {
+   "stage": "render",
+   "minutes": 61.31,
+   "at": "2026-12-14 14:23"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 3.19,
+   "at": "2026-12-14 14:27"
+  },
+  {
+   "stage": "render",
+   "minutes": 6.14,
+   "at": "2026-12-14 14:40"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 0.64,
+   "at": "2026-12-14 14:41"
+  }
+ ],
+ "render": {
+  "final_minutes": 0.0,
+  "build_minutes": 0.0,
+  "frames": 0,
+  "s_per_frame": 0.0,
+  "rerendered_shots": []
+ },
+ "assets": {
+  "used": [
+   "anatomy/hand_textured",
+   "characters/man",
+   "characters/woman_turquoise",
+   "hdri/noon_grass",
+   "models/american_house",
+   "models/car_pack",
+   "models/cat",
+   "models/polyhaven",
+   "models/suburban_house"
+  ],
+  "reused": [
+   "characters/man",
+   "characters/woman_turquoise",
+   "hdri/noon_grass",
+   "models/american_house",
+   "models/car_pack",
+   "models/cat",
+   "models/polyhaven",
+   "models/suburban_house"
+  ],
+  "new": [
+   "anatomy/hand_textured"
+  ]
+ }
+}
