@@ -157,11 +157,16 @@ def render_world():
             print(f"[render] shot {n}: check frames in {out_dir}", flush=True)
             continue
         done = {f for f in os.listdir(out_dir) if f.startswith("f_") and f.endswith(".png")}
-        missing = [f for f in range(1, frames + 1) if f"f_{f:04}.png" not in done]
+        # script.json "frame_step": 2 renders every 2nd timeline frame (a 12 fps video, same timing); the
+        # shot's files are numbered 1.. over the frames actually rendered.
+        step = int(script.get("frame_step", 1))
+        gl = [g for g in range(fs + 1, fs + frames + 1) if (g - 1) % step == 0]
+        missing = [k for k in range(1, len(gl) + 1) if f"f_{k:04}.png" not in done]
         if not missing:
             print(f"[render] shot {n}: complete, skipped", flush=True)
             continue
-        g0, g1 = fs + missing[0], fs + frames
+        g0, g1 = gl[missing[0] - 1], gl[-1]
+        scene.frame_step = step
         segs = [(a, b, bool(v)) for a, b, v in scene.get("blur_ranges", [])] or [(1, tl["total_frames"], scene.render.use_motion_blur)]
         t1 = time.time()
         scene.render.filepath = os.path.join(out_dir, "g_####")
@@ -169,20 +174,21 @@ def render_world():
         scene.render.use_overwrite = True
         for a, b, blur in segs:
             a, b = max(a, g0), min(b, g1)
+            a += -(a - 1) % step                       # stay on the same frame grid across blur ranges
             if a > b:
                 continue
             scene.frame_start, scene.frame_end = a, b
             scene.render.use_motion_blur = blur
             bpy.ops.render.render(animation=True)
-        for g in range(g0, g1 + 1):                    # global numbers -> per-shot numbers
+        for k, g in enumerate(gl, 1):                  # global numbers -> per-shot numbers
             src = os.path.join(out_dir, f"g_{g:04}.png")
             if os.path.exists(src):
-                os.replace(src, os.path.join(out_dir, f"f_{g - fs:04}.png"))
-        rec = {"shot": n, "mode": "world", "profile": scene.get("render_profile"), "frames": g1 - g0 + 1,
+                os.replace(src, os.path.join(out_dir, f"f_{k:04}.png"))
+        rec = {"shot": n, "mode": "world", "profile": scene.get("render_profile"), "frames": len(missing),
                "build_s": round(build_s, 1), "render_s": round(time.time() - t1, 1), "samples": scene.cycles.samples,
-               "pct": scene.render.resolution_percentage,
+               "pct": scene.render.resolution_percentage, "frame_step": step,
                "blur_frames": sum(max(0, min(b, g1) - max(a, g0) + 1) for a, b, v in segs if v),
-               "s_per_frame": round((time.time() - t1) / (g1 - g0 + 1), 2)}
+               "s_per_frame": round((time.time() - t1) / len(missing), 2)}
         build_s = 0.0
         with open(log_path, "a") as fh:
             fh.write(json.dumps(rec) + "\n")
