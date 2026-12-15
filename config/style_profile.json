@@ -478,7 +478,8 @@
    "sigma": 22,
    "opacity": 0.35
   },
-  "grade": "vibrance=intensity=0.4,format=yuv420p,eq=saturation=1.22:contrast=1.07:gamma=1.02",
+  "grade": "format=yuv420p",
+  "_grade_doc": "Natural colour, exactly as rendered (user, 2026-12-15: no vibrant grade). Was vibrance=intensity=0.4,eq=saturation=1.22:contrast=1.07:gamma=1.02 (2026-12-09).",
   "vignette": "angle=PI/5",
   "grain": 4
  },

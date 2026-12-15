@@ -198,7 +198,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 # ------------------------------------------------------------------ look
 # Camera finish: soft bloom on highlights (blended in RGB), the studio colour grade, vignette, fine grain.
-# GRADE = "vibrant" (user, 2026-12-09): chosen from a 4-step comparison on frames of videos 1 and 2.
+# GRADE: natural, as rendered (user, 2026-12-15); was "vibrant" (2026-12-09).
 GRADE = FIN["grade"]
 BLOOM = ("format=gbrp,split[base][glow];[glow]curves=all='0/0 " + str(FIN["bloom"]["threshold"]) + "/0 1/1',gblur=sigma={sigma}[bl];"
          "[base][bl]blend=all_mode=screen:all_opacity=" + str(FIN["bloom"]["opacity"]))

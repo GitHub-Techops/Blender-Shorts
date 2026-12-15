@@ -123,7 +123,7 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
 Keep: full-quality render settings in `config/render_profiles.json` (never trade quality for speed: user, 2026-12-09;
 one exception the user chose on 2026-12-11: every Short renders at 720x1280 and `tools/assemble.py` upscales to the
 1080x1920 output, about 30 % faster),
-vibrant grade, captions and x264 in `config/style_profile.json` (read by `tools/assemble.py`), credits from `tools/credits.py` (CC BY lines only; an unknown license stops the build).
+natural colour (no grade, user 2026-12-15), captions and x264 in `config/style_profile.json` (read by `tools/assemble.py`), credits from `tools/credits.py` (CC BY lines only; an unknown license stops the build).
 Free ComfyUI (`POST http://127.0.0.1:8188/free`) or stop it before voice or Blender work.
 
 ## Channel and posting
