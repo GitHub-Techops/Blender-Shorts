@@ -6,34 +6,34 @@
  "cast": "man, woman_turquoise, child",
  "status": "approved 2026-12-14 (user: approve)",
  "target_seconds": [
-  25,
-  35
+  22,
+  30
  ],
  "voice_tempo": 1.0,
  "beats": [
   {
    "index": 0,
    "label": "hook",
-   "narration": "When you open a soda, that tiny tab changes jobs halfway. Nobody told your thumb, and it has been doing overtime for years.",
-   "humour": "your thumb has no idea",
+   "narration": "When you open a soda, that tab does two jobs, and you've only noticed one. Your thumb never got the memo.",
+   "humour": "your thumb never got the memo",
    "shots": [
     {
-     "text": "When you open a soda, that tiny tab changes jobs halfway.",
-     "visual_prompt": "Picnic table: huge close-up of a thumb lifting the tab from frame 1, can filling the screen.",
+     "text": "When you open a soda, that tab does two jobs, and you've only noticed one.",
+     "visual_prompt": "Hook frame: from above, the lid, tab and thumb fill the picture; the tab is already lifting on frame 1.",
      "world_cam": {
       "target": "thumb",
       "move": "push",
-      "size": 0.72,
+      "size": 0.75,
       "end_size": 0.86,
       "dir": [
-       -0.12,
-       -1,
-       0.62
+       -0.1,
+       -0.5,
+       1.0
       ],
       "in": "cut"
      },
      "caption_highlight": [
-      "halfway"
+      "two"
      ],
      "sfx": [
       {
@@ -43,13 +43,13 @@
       },
       {
        "sfx": "whoosh",
-       "word": "halfway",
+       "word": "two",
        "gain_db": -10
       }
      ]
     },
     {
-     "text": "Nobody told your thumb, and it has been doing overtime for years.",
+     "text": "Your thumb never got the memo.",
      "visual_prompt": "The man stares at his own thumb, betrayed.",
      "world_cam": {
       "target": "betrayed",
@@ -64,7 +64,7 @@
       "in": "whip"
      },
      "caption_highlight": [
-      "overtime"
+      "memo"
      ],
      "sfx": [
       {
@@ -79,11 +79,11 @@
   {
    "index": 1,
    "label": "fizz",
-   "narration": "The can is full of gas, holding its breath like it's been waiting all week.",
+   "narration": "The can is full of gas, holding its breath.",
    "humour": "a can holding its breath",
    "shots": [
     {
-     "text": "The can is full of gas, holding its breath like it's been waiting all week.",
+     "text": "The can is full of gas, holding its breath.",
      "visual_prompt": "Cutaway can: bubbles press up against the lid; the lid bulges slightly.",
      "world_cam": {
       "target": "can",
@@ -118,11 +118,11 @@
   {
    "index": 2,
    "label": "job1",
-   "narration": "First, the tab pulls up on the little rivet, which cracks the seal and lets the gas out.",
+   "narration": "Job one: the tab pulls up the rivet, cracks the seal and lets the gas out.",
    "humour": "job one",
    "shots": [
     {
-     "text": "First, the tab pulls up on the little rivet, which cracks the seal and lets the gas out.",
+     "text": "Job one: the tab pulls up the rivet, cracks the seal and lets the gas out.",
      "visual_prompt": "Macro x-section of the lid: tab end rises, rivet lifts, a slit opens, a white puff shoots out.",
      "world_cam": {
       "target": "lid",
@@ -157,11 +157,11 @@
   {
    "index": 3,
    "label": "job2",
-   "narration": "Then it becomes a seesaw. One end goes up, and the other shoves the door in.",
+   "narration": "Job two: it's a seesaw. One end goes up, the other shoves the door in.",
    "humour": "promotion to seesaw",
    "shots": [
     {
-     "text": "Then it becomes a seesaw. One end goes up, and the other shoves the door in.",
+     "text": "Job two: it's a seesaw. One end goes up, the other shoves the door in.",
      "visual_prompt": "Same section: the tab rocks on the rivet, the nose pushes the scored flap down. Two tiny people ride it.",
      "world_cam": {
       "target": "lid",
@@ -279,5 +279,12 @@
  ],
  "world": {
   "set": "backyard picnic table + macro cut-open can"
+ },
+ "story": {
+  "situation": "you open a soda",
+  "object": "that tab",
+  "secret": "does two jobs",
+  "payoff_beat": 3,
+  "hook_anchor": "thumb"
  }
 }

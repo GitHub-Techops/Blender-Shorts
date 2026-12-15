@@ -231,7 +231,8 @@ def build_world(w, quality="final"):
 
     f_tab = W("tab", 1)
     hand_small, hm = thumb_hand("ThumbSmall", tail_small(0), 0.19, (0.85, 0.25, 0.3), (0.05, 0.45, -1.0))
-    for f, deg in ((1, 3), (10, 11), (16, 7), (f_tab, 24), (f_tab + 6, 19), (s[1][1] - 6, 30), (s[1][1] + 8, 30)):
+    # already lifting on frame 1: movement in the first frame, not a still can
+    for f, deg in ((1, 10), (8, 17), (14, 13), (f_tab, 24), (f_tab + 6, 19), (s[1][1] - 6, 30), (s[1][1] + 8, 30)):
         key(tab_small, "rotation_euler", f, Euler((0, math.radians(deg), 0)))
         key(hand_small, "location", f, tail_small(deg))
     show([hm], None, s[2][0] - 2)
@@ -429,7 +430,9 @@ def build_world(w, quality="final"):
                (macro, [(s[3][0] - 8, s[7][0] + 8)])], total)
 
     # ------------------------------------------------ camera targets
-    w.anchor("thumb", tuple(CAN_AT + Vector((-0.012, 0, CAN_H - 0.012))), 0.058)
+    # the hook frame (2026-12-15 analytics: the swipe is decided in the first second): lid, tab and thumb fill
+    # the picture from frame 1, seen from above against the plain tabletop
+    w.anchor("thumb", tuple(CAN_AT + Vector((-0.006, 0, CAN_H + 0.004))), 0.036)
     w.anchor("betrayed", tuple(MAN_AT + Vector((-0.04, -0.18, 1.47))), 0.23)
     w.anchor("can", tuple(MACRO + Vector((0, 0, H - 0.5))), 0.66)
     w.anchor("lid", tuple(MACRO + Vector((-0.03, 0, H + 0.02))), 0.43)

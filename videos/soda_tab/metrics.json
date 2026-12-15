@@ -14,6 +14,21 @@
    "stage": "assemble",
    "minutes": 0.46,
    "at": "2026-12-14 18:19"
+  },
+  {
+   "stage": "voice (batch of 1)",
+   "minutes": 1.58,
+   "at": "2026-12-15 12:24"
+  },
+  {
+   "stage": "render",
+   "minutes": 10.01,
+   "at": "2026-12-15 12:40"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 0.59,
+   "at": "2026-12-15 12:41"
   }
  ],
  "render": {

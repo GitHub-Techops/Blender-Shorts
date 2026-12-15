@@ -5,3 +5,10 @@
 {"shot": 5, "mode": "world", "profile": "standard", "frames": 50, "build_s": 0.0, "render_s": 29.7, "samples": 24, "pct": 100, "frame_step": 2, "blur_frames": 99, "s_per_frame": 0.59}
 {"shot": 6, "mode": "world", "profile": "standard", "frames": 52, "build_s": 0.0, "render_s": 34.5, "samples": 24, "pct": 100, "frame_step": 2, "blur_frames": 103, "s_per_frame": 0.66}
 {"shot": 7, "mode": "world", "profile": "standard", "frames": 20, "build_s": 0.0, "render_s": 36.2, "samples": 24, "pct": 100, "frame_step": 2, "blur_frames": 39, "s_per_frame": 1.81}
+{"shot": 1, "mode": "world", "profile": "standard", "frames": 105, "build_s": 77.1, "render_s": 176.0, "samples": 24, "pct": 100, "blur_frames": 6, "s_per_frame": 1.68}
+{"shot": 2, "mode": "world", "profile": "standard", "frames": 37, "build_s": 0.0, "render_s": 57.5, "samples": 24, "pct": 100, "blur_frames": 11, "s_per_frame": 1.55}
+{"shot": 3, "mode": "world", "profile": "standard", "frames": 60, "build_s": 0.0, "render_s": 38.7, "samples": 24, "pct": 100, "blur_frames": 60, "s_per_frame": 0.64}
+{"shot": 4, "mode": "world", "profile": "standard", "frames": 94, "build_s": 0.0, "render_s": 53.0, "samples": 24, "pct": 100, "blur_frames": 13, "s_per_frame": 0.56}
+{"shot": 5, "mode": "world", "profile": "standard", "frames": 93, "build_s": 0.0, "render_s": 55.1, "samples": 24, "pct": 100, "blur_frames": 12, "s_per_frame": 0.59}
+{"shot": 6, "mode": "world", "profile": "standard", "frames": 103, "build_s": 0.0, "render_s": 82.3, "samples": 24, "pct": 100, "blur_frames": 29, "s_per_frame": 0.8}
+{"shot": 7, "mode": "world", "profile": "standard", "frames": 40, "build_s": 0.0, "render_s": 59.3, "samples": 24, "pct": 100, "blur_frames": 18, "s_per_frame": 1.48}
