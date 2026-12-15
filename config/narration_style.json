@@ -42,5 +42,20 @@
   "tornado",
   "wrinkles",
   "yawn"
+ ],
+ "hook": {
+  "_doc": "Hook rules from the channel's Studio analytics (2026-12-15): explainers stalled at ~1K views (the first test batch) with 48-63 % stayed-to-watch (breakouts 61-78 %); retention fell 106 % -> 44 % between 0:04 and 0:17 where a joke or slow setup came before the first fact. Every new script has a 'story' block; tools/hook.py generates hook lines from it and checks these rules (validate_manifest runs it).",
+  "max_words": 22,
+  "min_frame_size": 0.72,
+  "shape": [
+   "Frame 1 shows the story object close, already moving (no establishing shot, no title card, no slow push-in from wide).",
+   "The hook line names that object and opens a gap the video pays off (a hidden job, a wrong instinct, a number).",
+   "At most one short joke in the hook beat; the first fact starts by ~6 s.",
+   "Beat 1 is a fact, not another gag."
+  ]
+ },
+ "written_before_hooks": [
+  "bee_attack",
+  "stuck_ring"
  ]
 }

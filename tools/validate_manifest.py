@@ -83,6 +83,9 @@ def check_style(topic: str, script: dict) -> list[str]:
     for sentence in re.split(r"(?<=[.?!])\s+", text):
         if len(sentence.split()) > c["max_sentence_words"]:
             out.append(f"style: sentence over {c['max_sentence_words']} words: {sentence[:60]}...")
+    if topic not in style.get("written_before_hooks", []):
+        import hook
+        out += hook.check(script)
     return out
 
 

@@ -14,16 +14,30 @@
   {
    "index": 0,
    "label": "hook",
-   "narration": "If your elevator starts falling, your big plan is probably to jump at the last second. Bold. Very bold, for someone holding a coffee.",
-   "humour": "your plan is one tiny hop",
+   "narration": "If your elevator starts falling, your plan is to jump right before it hits. Bold plan. Here's the math.",
+   "humour": "bold plan",
    "shots": [
     {
-     "text": "If your elevator starts falling, your big plan is probably to jump at the last second.",
-     "visual_prompt": "Inside the car: it drops from frame 1, coffee floats up, the man crouches ready to hop."
+     "text": "If your elevator starts falling, your plan is to jump right before it hits.",
+     "visual_prompt": "Hook frame: inside the car, it is already dropping on frame 1, coffee floats up, the man crouches ready to hop.",
+     "caption_highlight": [
+      "jump"
+     ],
+     "sfx": []
     },
     {
-     "text": "Bold. Very bold, for someone holding a coffee.",
-     "visual_prompt": "Freeze-frame on his determined face."
+     "text": "Bold plan. Here's the math.",
+     "visual_prompt": "Freeze-frame on his determined face.",
+     "caption_highlight": [
+      "math"
+     ],
+     "sfx": [
+      {
+       "sfx": "boing",
+       "word": "Bold",
+       "gain_db": -9
+      }
+     ]
     }
    ]
   },
@@ -97,5 +111,11 @@
   "Timing is nearly impossible",
   "Backup brakes engage automatically",
   "Stay inside a stopped elevator and use the alarm"
- ]
+ ],
+ "story": {
+  "situation": "your elevator starts falling",
+  "object": "your elevator",
+  "instinct": "jump right before it hits",
+  "payoff_beat": 3
+ }
 }

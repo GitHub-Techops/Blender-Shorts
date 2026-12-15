@@ -78,6 +78,12 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
    video uses it, `make.py voice` checks it). Then write `videos/<topic>/script.json` (45-50 s from 2026-12-10, our own words) and `research.md`
    (each claim, its source URL, what is simplified). Show both; wait for the user's approval.
    Several scripts can be approved as one batch (the channel posts 4 a day).
+   **Hook from the story** (2026-12-15, from the channel's Studio analytics: explainers stall at ~1K views because
+   only ~50-60 % stay past the swipe and retention falls hard from 0:04 to 0:17): give script.json a `story` block
+   (situation, object, secret / instinct, payoff_beat, hook_anchor), run `python tools/hook.py videos/<topic>` for
+   hook lines built from it, and pick or rewrite one. The validator enforces the hook rules
+   (config/narration_style.json "hook"): first fact by ~6 s (hook beat ≤ 22 words), the hook names the object,
+   frame 1 shows that object close and already moving, shot 1 opens on a cut.
 2. **Shots**: add manifest fields to each shot in `script.json` (environment, assets from `assets/catalog.json`,
    camera, motion, sfx, caption_highlight, transition_out; see `docs/SHOT_MANIFEST.md`): `lib/director.py` builds
    those. Only shots the director can't do go in `scripts/shots/<topic>.py` (`"custom": true`).

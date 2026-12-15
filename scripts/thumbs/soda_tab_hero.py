@@ -23,6 +23,10 @@ s.render.use_motion_blur = False
 tl = json.load(open(bpy.path.abspath("//../timeline.json"), encoding="utf-8"))
 F = tl["shots"][4]["frame_start"] + 60                # the seesaw tipped, the flap pushed in
 s.frame_set(F)
+# the scene's own 3D labels (JOB 2: PUSH ...) sat under the thumbnail's big text: not in the thumbnail
+# (their visibility is keyframed, so they are removed rather than hidden)
+for o in [o for o in s.objects if o.name.split(".")[0] in ("Pressure", "Job1", "Job2", "Stays")]:
+    bpy.data.objects.remove(o, do_unlink=True)
 tab = s.objects["TabBig"]
 c = tab.matrix_world.translation.copy()
 cd = bpy.data.cameras.new("ThumbCam")

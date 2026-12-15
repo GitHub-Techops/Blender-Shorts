@@ -119,7 +119,8 @@ def build_key(quality):
                    + glob.glob(os.path.join(ROOT, "config", "*.json"))
                    + [os.path.join(vdir, "script.json"), os.path.join(vdir, "timeline.json")])
     for f in files:
-        if "__pycache__" in f or os.path.basename(f) == "render_shots.py":
+        if ("__pycache__" in f or os.path.basename(f) == "render_shots.py"
+                or os.sep + "thumbs" + os.sep in f):               # thumbnail scripts do not touch the world
             continue
         h.update(os.path.relpath(f, ROOT).encode())
         with open(f, "rb") as fh:

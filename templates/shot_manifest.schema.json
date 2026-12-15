@@ -41,7 +41,9 @@
       "type": "string",
       "description": "Name of the style profile (config/style_profile.json name)"
     },
-    "finish": {"type": "object"},
+    "finish": {
+      "type": "object"
+    },
     "voice_tempo": {
       "type": "number",
       "minimum": 0.7,
@@ -77,7 +79,9 @@
           "label": {
             "type": "string"
           },
-          "humour": {"type": "string"},
+          "humour": {
+            "type": "string"
+          },
           "narration": {
             "type": "string",
             "minLength": 3
@@ -104,6 +108,37 @@
         },
         "notes": {
           "type": "string"
+        }
+      }
+    },
+    "story": {
+      "type": "object",
+      "description": "The story the hook is built from (tools/hook.py).",
+      "additionalProperties": false,
+      "required": [
+        "situation",
+        "object",
+        "payoff_beat"
+      ],
+      "properties": {
+        "situation": {
+          "type": "string"
+        },
+        "object": {
+          "type": "string"
+        },
+        "secret": {
+          "type": "string"
+        },
+        "instinct": {
+          "type": "string"
+        },
+        "hook_anchor": {
+          "type": "string"
+        },
+        "payoff_beat": {
+          "type": "integer",
+          "minimum": 1
         }
       }
     }
