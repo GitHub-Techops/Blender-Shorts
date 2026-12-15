@@ -112,5 +112,9 @@
   "object": "mosquitoes",
   "secret": "choose you by the smell of your skin",
   "payoff_beat": 2
+ },
+ "roster": {
+  "male": "mike",
+  "female": "rosalynx"
  }
 }

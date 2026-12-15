@@ -117,5 +117,9 @@
   "object": "your elevator",
   "instinct": "jump right before it hits",
   "payoff_beat": 3
+ },
+ "roster": {
+  "male": "manuel",
+  "female": "claudia"
  }
 }

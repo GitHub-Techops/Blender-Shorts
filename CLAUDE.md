@@ -82,6 +82,10 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
    video uses it, `make.py voice` checks it). Then write `videos/<topic>/script.json` (45-50 s from 2026-12-10, our own words) and `research.md`
    (each claim, its source URL, what is simplified). Show both; wait for the user's approval.
    Several scripts can be approved as one batch (the channel posts 4 a day).
+   **Cast** (user, 2026-12-15): run `python tools/cast.py videos/<topic>`: one man and one woman at random from the
+   downloaded roster (`scripts/lib/people.py`: nathan, manuel, mike / carla, claudia, sophia, rosalynx; never the previous
+   Short's pair) into script.json `roster`; topic modules load them with `people.load(key)`. Character downloads only
+   after the user picks them.
    **Hook from the story** (2026-12-15, from the channel's Studio analytics: explainers stall at ~1K views because
    only ~50-60 % stay past the swipe and retention falls hard from 0:04 to 0:17): give script.json a `story` block
    (situation, object, secret / instinct, payoff_beat, hook_anchor), run `python tools/hook.py videos/<topic>` for

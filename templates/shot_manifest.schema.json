@@ -23,9 +23,6 @@
     "style_prefix": {
       "type": "string"
     },
-    "cast": {
-      "type": "string"
-    },
     "status": {
       "type": "string"
     },
@@ -143,6 +140,33 @@
         "payoff_beat": {
           "type": "integer",
           "minimum": 1
+        }
+      }
+    },
+    "cast": {
+      "type": "string"
+    },
+    "roster": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Characters for this Short, picked by tools/cast.py from lib/people.py (one man, one woman; never the previous Short's pair)",
+      "properties": {
+        "male": {
+          "type": "string",
+          "enum": [
+            "nathan",
+            "manuel",
+            "mike"
+          ]
+        },
+        "female": {
+          "type": "string",
+          "enum": [
+            "carla",
+            "claudia",
+            "sophia",
+            "rosalynx"
+          ]
         }
       }
     }

@@ -66,7 +66,7 @@ CAST = {
 
 # Rotating roster (user, 2026-12-15): 4 men + 4 women, all CC0 MakeHuman, rigged the same way as "man".
 # tools/cast.py picks one man and one woman per new Short (never the previous video's), stored as
-# script.json "cast": {"male": "m2", "female": "f3"}; topic modules ask cast_key(script, "male").
+# script.json "roster": {"male": "m2", "female": "f3"}; topic modules ask cast_key(script, "male").
 def _p(gender, age, race, muscle=0.5, weight=0.5, height=0.5):
     return {"gender": gender, "age": age, "muscle": muscle, "weight": weight, "height": height,
             "proportions": 0.6, "cupsize": 0.5, "firmness": 0.5,
@@ -121,7 +121,7 @@ CAST.update(ROSTER)
 
 def cast_key(script, role):
     """Roster key for 'male' / 'female' from script.json "cast" (falls back to the classic man / woman)."""
-    return script.get("cast", {}).get(role, {"male": "man", "female": "woman"}[role])
+    return script.get("roster", {}).get(role, {"male": "man", "female": "woman"}[role])
 
 
 def build_character(key, location=(0, 0, 0), rig="default", subdiv_levels=1):

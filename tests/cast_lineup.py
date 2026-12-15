@@ -14,7 +14,8 @@ OUT = os.path.join(ROOT, "renders", "tests", "cast")
 def sheet():
     from PIL import Image, ImageDraw, ImageFont
     sys.path.insert(0, os.path.join(ROOT, "scripts"))
-    keys = sorted({f.split("_")[0] for f in os.listdir(OUT) if f.endswith("_body.png")})
+    only = [a for a in sys.argv[1:] if not a.startswith("-")]
+    keys = only or sorted({f.split("_")[0] for f in os.listdir(OUT) if f.endswith("_body.png")})
     cw, ch = 300, 533
     im = Image.new("RGB", (len(keys) * cw, 2 * ch + 40), "white")
     d = ImageDraw.Draw(im)
@@ -28,7 +29,7 @@ def sheet():
             if os.path.exists(p):
                 im.paste(Image.open(p).convert("RGB").resize((cw, ch)), (i * cw, 40 + j * ch))
         d.text((i * cw + 8, 8), k, fill="black", font=font)
-    path = os.path.join(ROOT, "renders", "tests", "cast_lineup.png")
+    path = os.path.join(ROOT, "renders", "tests", "cast_lineup.png" if not only else "cast_lineup_people.png")
     im.save(path)
     print("sheet", path)
 
@@ -45,11 +46,17 @@ def render(keys):
         bpy.context.scene.render.film_transparent = False
         stage.cyclorama()
         stage.studio_lights(target=(0, 0, 1.2))
-        body, rig = character.build_character(key)
-        if rig:
-            character.relax_arms(rig)
+        from lib import people
+        if key in people.PEOPLE:
+            person = people.load(key)
+            meshes = person.meshes
+        else:
+            body, rig = character.build_character(key)
+            if rig:
+                character.relax_arms(rig)
+            meshes = [body]
         bpy.context.view_layer.update()
-        top = max((body.matrix_world @ Vector(c)).z for c in body.bound_box)
+        top = max((m.matrix_world @ Vector(c)).z for m in meshes for c in m.bound_box)
         head = Vector((0, 0, top - 0.12))
         for kind, loc, aim, lens in (("body", (0.9, -4.6, 1.0), (0, 0, top * 0.5), 50),
                                      ("face", (0.25, -1.1, head.z + 0.02), tuple(head), 70)):
@@ -69,4 +76,3 @@ if __name__ == "__main__":
         sys.path.insert(0, os.path.join(ROOT, "scripts"))
         from lib import character
         render([a for a in args if not a.startswith("-")] or list(character.ROSTER))
-        sheet()
