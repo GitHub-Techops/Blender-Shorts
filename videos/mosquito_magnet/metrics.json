@@ -4,6 +4,47 @@
    "stage": "voice (batch of 4)",
    "minutes": 1.86,
    "at": "2026-12-14 12:47"
+  },
+  {
+   "stage": "render",
+   "minutes": 7.54,
+   "at": "2026-12-15 15:18"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 3.31,
+   "at": "2026-12-15 15:21"
   }
- ]
+ ],
+ "render": {
+  "final_minutes": 0.0,
+  "build_minutes": 0.0,
+  "frames": 0,
+  "s_per_frame": 0.0,
+  "rerendered_shots": []
+ },
+ "assets": {
+  "used": [
+   "characters/mike",
+   "characters/rosalynx",
+   "hdri/noon_grass",
+   "models/american_house",
+   "models/car_pack",
+   "models/mosquito",
+   "models/polyhaven",
+   "models/suburban_house"
+  ],
+  "reused": [
+   "hdri/noon_grass",
+   "models/american_house",
+   "models/car_pack",
+   "models/polyhaven",
+   "models/suburban_house"
+  ],
+  "new": [
+   "characters/mike",
+   "characters/rosalynx",
+   "models/mosquito"
+  ]
+ }
 }
