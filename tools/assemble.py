@@ -329,8 +329,20 @@ def main(video_dir: str):
     vdir = (ROOT / video_dir).resolve()
     if "--preview" in sys.argv:
         return preview(vdir)
-    work = vdir / "work"
+    # --frames-dir NAME --out FILE: assemble test frames (render_shots.py --frames-dir) into a side file,
+    # in their own work folder; the real video, work files and upload.txt are not touched.
+    fdir = sys.argv[sys.argv.index("--frames-dir") + 1] if "--frames-dir" in sys.argv else "frames"
+    side = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else None
+    if (fdir == "frames") != (side is None):
+        raise SystemExit("--frames-dir and --out go together")
+    work = vdir / ("work" if side is None else f"work_{fdir}")
     work.mkdir(exist_ok=True)
+    if side:
+        import shutil
+        for wav in (vdir / "work").glob("*.wav"):          # reuse the voice/sfx mix pieces if present
+            shutil.copy2(wav, work / wav.name)
+        if (vdir / "work" / "sfx").is_dir() and not (work / "sfx").exists():
+            shutil.copytree(vdir / "work" / "sfx", work / "sfx")
     script = json.loads((vdir / "script.json").read_text(encoding="utf-8"))
     tl = json.loads((vdir / "timeline.json").read_text(encoding="utf-8"))
     total = tl["total_seconds"]
@@ -342,13 +354,13 @@ def main(video_dir: str):
     parts = []
     for s in tl["shots"]:
         n = s["shot"]
-        src = vdir / "frames" / f"shot{n:02}"
+        src = vdir / fdir / f"shot{n:02}"
         have = len(list(src.glob("f_*.png")))
         if have < s["frames"]:
             raise SystemExit(f"shot {n}: only {have}/{s['frames']} frames rendered")
         out = work / f"shot{n:02}.mp4"
         if not out.exists() or out.stat().st_mtime < max(p.stat().st_mtime for p in src.glob("f_*.png")):
-            ff(["-framerate", FPS, "-i", f"../frames/shot{n:02}/f_%04d.png", "-frames:v", s["frames"],
+            ff(["-framerate", FPS, "-i", f"../{fdir}/shot{n:02}/f_%04d.png", "-frames:v", s["frames"],
                 "-vf", f"scale={W}:{H}:flags=lanczos", "-c:v", "libx264", "-preset", "medium", "-crf", ENC["shot_crf"], "-pix_fmt", "yuv420p",
                 out.name], cwd=work)
         parts.append(out.name)
@@ -379,6 +391,10 @@ def main(video_dir: str):
         "-map", "1:a", "-af", ln, "-c:v", "libx264", "-preset", ENC["preset"], "-crf", ENC["crf"], "-profile:v", "high", "-pix_fmt", "yuv420p",
         "-r", FPS, "-c:a", "alac", "-sample_fmt", "s32p", "-ar", "48000", "-movflags", "+faststart", "-shortest",
         "final.mp4"], cwd=work)
+    if side:
+        os.replace(work / "final.mp4", vdir / side)
+        print(f"{side} written (test copy; final video and upload.txt untouched)")
+        return
     out_file = video_file(vdir, script)
     os.replace(work / "final.mp4", out_file)           # encode to an ASCII name, then give it the title
 

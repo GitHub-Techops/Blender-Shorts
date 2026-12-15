@@ -108,6 +108,10 @@
         },
         "notes": {
           "type": "string"
+        },
+        "rhythm": {
+          "type": "boolean",
+          "description": "false: no automatic re-framing inside shots (config camera.rhythm)"
         }
       }
     },
@@ -351,6 +355,59 @@
                 "out",
                 "in_out"
               ]
+            },
+            "rhythm": {
+              "type": "boolean",
+              "description": "false: keep one framing for the whole shot (no automatic re-framing)"
+            },
+            "reframe": {
+              "type": "array",
+              "description": "Re-framings inside the shot, each from a spoken word (lib/world.py); fields as world_cam (target, size, end_size, dir, move, in, in_frames, lens)",
+              "items": {
+                "type": "object",
+                "required": [
+                  "word"
+                ],
+                "properties": {
+                  "word": {
+                    "type": "string"
+                  },
+                  "occurrence": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "target": {
+                    "type": "string"
+                  },
+                  "size": {
+                    "type": "number"
+                  },
+                  "end_size": {
+                    "type": "number"
+                  },
+                  "dir": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 3,
+                    "maxItems": 3
+                  },
+                  "move": {
+                    "type": "string"
+                  },
+                  "in": {
+                    "type": "string"
+                  },
+                  "in_frames": {
+                    "type": "integer"
+                  },
+                  "lens": {
+                    "type": "number"
+                  }
+                },
+                "additionalProperties": false
+              }
             }
           }
         }

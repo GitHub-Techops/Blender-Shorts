@@ -23,6 +23,10 @@ Arrival from the previous shot (`in`):
   glide (18 frames)          a slower carry
   continue                   starts exactly where the previous shot ended (no blend needed)
   cut                        a real hard cut (rare: the genre uses about none)
+Rhythm inside a shot (2026-12-15, reference/IrsHFsVhL8o/breakdown.md): a new framing about every 1.3 s at
+phrase boundaries, shot size / angle / push-pull from config camera.rhythm cycles, each reached with a quick glide.
+  world_cam "reframe": [{"word": "rivet", "target": "rivet", "size": 0.8}, ...]  framings by hand (any target)
+  world_cam "rhythm": false / script world "rhythm": false                    one framing per shot
 Global frames: shot n covers timeline frames frame_start+1 .. frame_end (Blender frame = timeline frame).
 """
 import json
@@ -110,9 +114,9 @@ def _rot_z(v, deg):
 class ShotPath:
     """Pose function for one shot: pose(frame) -> (loc, aim, lens)."""
 
-    def __init__(self, w, n, spec):
+    def __init__(self, w, n, spec, frames=None):
         self.n, self.spec = n, spec
-        self.f0, self.f1 = w.shot_frames(n)
+        self.f0, self.f1 = frames or w.shot_frames(n)
         self.move = spec.get("move", "push")
         self.lens = spec.get("lens", config.style()["camera"]["lens_mm"])
         self.curve = ease.timing(EASE[spec.get("easing", "smooth")], None)
@@ -159,10 +163,70 @@ def _blend(a, b, k):
     return loc, loc + d * dist, lens
 
 
+def _phrase_starts(w, n, every, min_part):
+    """Frames inside shot n where a new framing starts: at word starts about every `every` s, preferring the word
+    after a comma or full stop, never leaving a part shorter than `min_part` s."""
+    s = w.tl["shots"][n - 1]
+    ws = [x for x in w.tl["words"] if s["start"] - 1e-3 <= x["start"] < s["end"]]
+    out, last = [], s["start"]
+    for i, x in enumerate(ws[1:], 1):
+        gap = x["start"] - last
+        after_punct = ws[i - 1]["word"].rstrip().endswith((",", ".", ";", ":", "?", "!"))
+        if s["end"] - x["start"] < min_part:
+            break
+        if gap >= every or (after_punct and gap >= min_part):
+            out.append(w.f(x["start"]))
+            last = x["start"]
+    return out
+
+
+def _parts(w, n, spec, rhythm):
+    """(frames, spec) per framing inside shot n: the shot's own world_cam first, then the re-framings
+    (world_cam 'reframe' by hand, else the automatic rhythm from config camera.rhythm)."""
+    f0, f1 = w.shot_frames(n)
+    marks = []
+    if spec.get("reframe"):
+        for i, r in enumerate(spec["reframe"]):
+            marks.append((w.word(r["word"], r.get("occurrence", 1), shot=n), dict(r)))
+    elif rhythm.get("enabled") and spec.get("rhythm", True) and spec.get("move") not in ("follow", "travel", "orbit"):
+        k = len(rhythm["size_mult"])
+        for i, f in enumerate(_phrase_starts(w, n, rhythm["every_s"], rhythm["min_part_s"]), 1):
+            j = (i + n) % k                                  # the cycle moves on from shot to shot
+            marks.append((f, {"_auto": j}))
+    if not marks:
+        return [((f0, f1), spec)]
+    starts = [f0] + [f for f, _ in marks]
+    ends = [f - 1 for f, _ in marks] + [f1]
+    out = [((starts[0], ends[0]), spec)]
+    base_dir = Vector(spec.get("dir", (1, -0.3, 0.1))).normalized()
+    for (f, r), a, b in zip(marks, starts[1:], ends[1:]):
+        sub = {k: v for k, v in spec.items() if k not in ("reframe", "in", "in_frames", "end_dir")}
+        if "_auto" in r:
+            j = r["_auto"]
+            m = rhythm["size_mult"][j]
+            size = spec.get("size", 0.5) * m
+            mv = rhythm["move"][j]
+            d = _rot_z(base_dir, rhythm["yaw_deg"][j]) + Vector((0, 0, rhythm["tilt"][j]))
+            sub.update({"size": size, "end_size": size * (1.12 if mv == "push" else 0.9), "move": mv,
+                        "dir": tuple(d.normalized()), "in": "glide", "in_frames": rhythm["in_frames"]})
+        else:
+            sub.update({k: v for k, v in r.items() if k not in ("word", "occurrence")})
+            sub.setdefault("in", "glide")
+            sub.setdefault("in_frames", rhythm.get("in_frames", 9))
+        out.append(((a, b), sub))
+    return out
+
+
 def camera_path(w, script):
     """Bake the whole video's camera (one key per frame) from every shot's world_cam. Returns the camera."""
     shots = [s for b in script["beats"] for s in b["shots"]]
-    paths = [ShotPath(w, n, s["world_cam"]) for n, s in enumerate(shots, 1)]
+    rhythm = dict(config.style()["camera"].get("rhythm", {}))
+    if script.get("world", {}).get("rhythm") is False:
+        rhythm["enabled"] = False
+    paths = [ShotPath(w, n, sp, frames) for n, s in enumerate(shots, 1)
+             for frames, sp in _parts(w, n, s["world_cam"], rhythm)]
+    _log(f"camera: {len(paths)} framings for {len(shots)} shots "
+         f"(rhythm {'on' if rhythm.get('enabled') else 'off'})")
     first = paths[0].pose(1)
     rig = camera.Rig.create(location=tuple(first[0]), target=tuple(first[1]), lens=first[2], clip_start=0.003)
     cam = rig.cam
@@ -173,7 +237,7 @@ def camera_path(w, script):
         cam.data.dof.aperture_fstop = fstop["fstop"]
         cam.data.dof.focus_object = None
     for k, p in enumerate(paths):
-        kind = p.spec.get("in", "whip" if k else "cut")
+        kind = p.spec.get("in", "whip" if k else "cut") if k else "cut"
         n_in = p.spec.get("in_frames", IN_FRAMES[kind])
         # the swing starts a little before the shot so it lands about on the shot's first word
         lead = n_in // 2 if kind in ("whip", "glide") else 0

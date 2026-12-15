@@ -57,6 +57,10 @@ videos/) into temp dirs or worktrees: a junction + `git worktree remove --force`
 
 ## Look (measured from the genre, see PLAN.md)
 
+- Camera rhythm (2026-12-15, measured on a genre leader's Short, reference/IrsHFsVhL8o/breakdown.md): the camera
+  is almost never still and re-frames on every 2-4 word phrase (~1.2 s): shot size, angle and push/pull alternate,
+  and the frame shows the noun being spoken (register an anchor for each one and use world_cam `reframe`).
+  lib/world.py does the automatic part (config camera.rhythm).
 - Camera: straight slow dolly in, hold, eased pull-out. No sideways drift; orbit/arc only when a shot must show a
   mechanism from several sides (user, 2026-12-10). Motion transitions
   (zoom-through, whip pan); hard cuts only about 1 in 7.

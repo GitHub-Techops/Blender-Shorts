@@ -64,6 +64,66 @@ CAST = {
 }
 
 
+# Rotating roster (user, 2026-12-15): 4 men + 4 women, all CC0 MakeHuman, rigged the same way as "man".
+# tools/cast.py picks one man and one woman per new Short (never the previous video's), stored as
+# script.json "cast": {"male": "m2", "female": "f3"}; topic modules ask cast_key(script, "male").
+def _p(gender, age, race, muscle=0.5, weight=0.5, height=0.5):
+    return {"gender": gender, "age": age, "muscle": muscle, "weight": weight, "height": height,
+            "proportions": 0.6, "cupsize": 0.5, "firmness": 0.5,
+            "race": dict(zip(("asian", "caucasian", "african"), race))}
+
+
+ROSTER = {
+    "m1": {"name": "Marco", "look": "30s, olive skin, short dark hair, casual tee",
+           "phenotype": _p(1.0, 0.55, (0.15, 0.75, 0.10), muscle=0.55, height=0.55),
+           "skin": "middleage_caucasian_male.mhmat", "hair": "short02.mhclo", "eyebrows": "eyebrow010.mhclo",
+           "eyelashes": "eyelashes02.mhclo", "eyes_material": "brown",
+           "clothes": ["male_casualsuit01.mhclo", "shoes03.mhclo"]},
+    "m2": {"name": "Kofi", "look": "late 20s, dark skin, short curls, work shirt",
+           "phenotype": _p(1.0, 0.5, (0.05, 0.10, 0.85), muscle=0.6, height=0.6),
+           "skin": "young_african_male.mhmat", "hair": "short03.mhclo", "eyebrows": "eyebrow009.mhclo",
+           "eyelashes": "eyelashes02.mhclo", "eyes_material": "brown",
+           "clothes": ["male_worksuit01.mhclo", "shoes02.mhclo"]},
+    "m3": {"name": "Arjun", "look": "early 30s, South Asian, neat hair, casual shirt",
+           "phenotype": _p(1.0, 0.53, (0.55, 0.35, 0.10), muscle=0.5, weight=0.45),
+           "skin": "young_asian_male.mhmat", "hair": "short04.mhclo", "eyebrows": "eyebrow010.mhclo",
+           "eyelashes": "eyelashes02.mhclo", "eyes_material": "brown",
+           "clothes": ["male_casualsuit02.mhclo", "shoes03.mhclo"]},
+    "m4": {"name": "Walt", "look": "60s, grey hair, heavier build, cardigan look",
+           "phenotype": _p(1.0, 0.8, (0.05, 0.9, 0.05), muscle=0.45, weight=0.65),
+           "skin": "old_caucasian_male.mhmat", "hair": "short01.mhclo", "eyebrows": "eyebrow009.mhclo",
+           "eyelashes": "eyelashes02.mhclo", "eyes_material": "grey",
+           "clothes": ["male_casualsuit05.mhclo", "shoes02.mhclo"]},
+    "f1": {"name": "Maya", "look": "mid 20s, light skin, ponytail, casual",
+           "phenotype": _p(0.0, 0.48, (0.10, 0.85, 0.05), weight=0.42, height=0.45),
+           "skin": "young_caucasian_female.mhmat", "hair": "ponytail01.mhclo", "eyebrows": "eyebrow001.mhclo",
+           "eyelashes": "eyelashes01.mhclo", "eyes_material": "brown",
+           "clothes": ["female_casualsuit02.mhclo", "shoes01.mhclo"]},
+    "f2": {"name": "Amara", "look": "late 20s, dark skin, afro, sporty",
+           "phenotype": _p(0.0, 0.5, (0.05, 0.10, 0.85), muscle=0.55, height=0.5),
+           "skin": "young_african_female.mhmat", "hair": "afro01.mhclo", "eyebrows": "eyebrow001.mhclo",
+           "eyelashes": "eyelashes01.mhclo", "eyes_material": "brown",
+           "clothes": ["female_sportsuit01.mhclo", "shoes06.mhclo"]},
+    "f3": {"name": "Priya", "look": "early 30s, South Asian, long hair, casual",
+           "phenotype": _p(0.0, 0.53, (0.60, 0.30, 0.10), weight=0.45, height=0.42),
+           "skin": "cutoff3d_indian_female_skin.mhmat", "hair": "long01.mhclo", "eyebrows": "eyebrow001.mhclo",
+           "eyelashes": "eyelashes01.mhclo", "eyes_material": "brown",
+           "clothes": ["female_casualsuit01.mhclo", "shoes01.mhclo"],
+           "texture_swaps": {"female_casualsuit01_diffuse": "characters/woman/woman_outfit_diffuse.png"}},
+    "f4": {"name": "Helen", "look": "50s, East Asian, bob cut, smart top",
+           "phenotype": _p(0.0, 0.72, (0.85, 0.10, 0.05), weight=0.5, height=0.42),
+           "skin": "middleage_asian_female.mhmat", "hair": "bob02.mhclo", "eyebrows": "eyebrow001.mhclo",
+           "eyelashes": "eyelashes01.mhclo", "eyes_material": "brown",
+           "clothes": ["female_elegantsuit01.mhclo", "shoes05.mhclo"]},
+}
+CAST.update(ROSTER)
+
+
+def cast_key(script, role):
+    """Roster key for 'male' / 'female' from script.json "cast" (falls back to the classic man / woman)."""
+    return script.get("cast", {}).get(role, {"male": "man", "female": "woman"}[role])
+
+
 def build_character(key, location=(0, 0, 0), rig="default", subdiv_levels=1):
     """Create the character, return (basemesh, armature or None)."""
     spec = CAST[key]
