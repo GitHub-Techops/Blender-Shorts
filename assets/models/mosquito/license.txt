@@ -1,0 +1,13 @@
+Model Information:
+* title:	MOSQUITO
+* source:	https://sketchfab.com/3d-models/mosquito-120237636bc14d6fa28dbd86b1095c42
+* author:	ICUC 3D (https://sketchfab.com/herenciablanes)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "MOSQUITO" (https://sketchfab.com/3d-models/mosquito-120237636bc14d6fa28dbd86b1095c42) by ICUC 3D (https://sketchfab.com/herenciablanes) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Downloaded 2026-12-15 (GLB 4 MB) for mosquito_magnet (standing OK for free props).

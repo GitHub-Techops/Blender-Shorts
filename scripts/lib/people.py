@@ -33,13 +33,24 @@ class Person:
         self.height = max(zs) - min(zs)
 
     def bone(self, short):
-        """Pose bone whose name ends with `short` (+ optional _NN index), e.g. 'head', 'upperarm_l', 'Head'."""
+        """Pose bone whose name ends with `short` (+ optional _NN index), e.g. 'head', 'upperarm_l', 'Head'.
+        Renderpeople short names also work on Mixamo rigs (Mike): upperarm_l -> mixamorig_LeftArm_011."""
         import re
-        pat = re.compile(rf"(^|_){re.escape(short)}(_\d+)?$")
-        for b in self.rig.pose.bones:
-            if pat.search(b.name):
-                return b
+        for name in (short, MIXAMO.get(short)):
+            if not name:
+                continue
+            pat = re.compile(rf"(^|_){re.escape(name)}(_\d+)?$")
+            for b in self.rig.pose.bones:
+                if pat.search(b.name):
+                    return b
         raise KeyError(f"{self.key}: no bone '{short}'")
+
+
+MIXAMO = {"hip": "Hips", "spine_01": "Spine", "spine_02": "Spine1", "spine_03": "Spine2", "neck": "Neck", "head": "Head",
+          "upperarm_l": "LeftArm", "lowerarm_l": "LeftForeArm", "hand_l": "LeftHand",
+          "upperarm_r": "RightArm", "lowerarm_r": "RightForeArm", "hand_r": "RightHand",
+          "upperleg_l": "LeftUpLeg", "lowerleg_l": "LeftLeg", "foot_l": "LeftFoot",
+          "upperleg_r": "RightUpLeg", "lowerleg_r": "RightLeg", "foot_r": "RightFoot"}
 
 
 def load(key, location=(0, 0, 0), rot_z=0.0, keep_action=False):
@@ -108,6 +119,16 @@ class Poser:
     def pose(self, frame, **bones):
         for short, deg in bones.items():
             self._set(short, deg).keyframe_insert("rotation_quaternion", frame=frame)
+
+    @staticmethod
+    def after(parent_deg, world_deg):
+        """Child turn (for pose()) that rotates the child by world_deg about world axes AFTER its parent was turned by
+        parent_deg: e.g. an elbow bend about world X on an arm that already hangs down."""
+        from math import degrees, radians
+        from mathutils import Euler
+        qp = Euler([radians(v) for v in parent_deg]).to_quaternion()
+        q = Euler([radians(v) for v in world_deg]).to_quaternion()
+        return tuple(degrees(v) for v in (qp.inverted() @ q @ qp).to_euler())
 
     def hold(self, frame):
         """Key every bone posed so far at its current value (holds a pose until the next keys)."""
