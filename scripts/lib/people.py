@@ -77,3 +77,69 @@ def load(key, location=(0, 0, 0), rot_z=0.0, keep_action=False):
     root.location = Vector(location) - Vector((0, 0, zmin))
     root.rotation_euler.z = rot_z
     return Person(key, root, rig, meshes)
+
+
+# ================================================================ posing (world-axis turns on the rest pose)
+class Poser:
+    """pose(frame, upperarm_l=(rx, ry, rz), ...): degrees about WORLD axes (XYZ order) on top of the rest pose,
+    so the same numbers work on every Renderpeople/Mixamo rig. Solvers find arm poses numerically:
+    arms_down() hangs the arms from the T/A pose, reach() points an arm's hand at a world point."""
+
+    def __init__(self, person):
+        import math  # noqa: F401
+        self.p, self.rig = person, person.rig
+        bpy.context.view_layer.update()
+        self.rest = {}
+        for b in self.rig.pose.bones:
+            b.rotation_mode = "QUATERNION"
+            self.rest[b.name] = (b.rotation_quaternion.copy(), (self.rig.matrix_world @ b.matrix).to_quaternion())
+        self.cur = {}
+
+    def _set(self, short, deg):
+        from math import radians
+        from mathutils import Euler
+        b = self.p.bone(short)
+        q0, m = self.rest[b.name]
+        qw = Euler([radians(v) for v in deg]).to_quaternion()
+        b.rotation_quaternion = (m.inverted() @ qw @ m) @ q0
+        self.cur[short] = tuple(deg)
+        return b
+
+    def pose(self, frame, **bones):
+        for short, deg in bones.items():
+            self._set(short, deg).keyframe_insert("rotation_quaternion", frame=frame)
+
+    def hold(self, frame):
+        """Key every bone posed so far at its current value (holds a pose until the next keys)."""
+        self.pose(frame, **dict(self.cur))
+
+    def _tip(self, side):
+        bpy.context.view_layer.update()
+        h = self.p.bone(f"hand_{side}")
+        return self.rig.matrix_world @ h.tail
+
+    def solve_down(self, side, deg=None):
+        """(rx, ry, rz) that hangs the upper arm nearly straight down (about 8 degrees out from the body)."""
+        best = None
+        for ry in range(-90, 91, 6):
+            self._set(f"upperarm_{side}", (0, ry, 0))
+            z = self._tip(side).z
+            if best is None or z < best[0]:
+                best = (z, ry)
+        ry = best[1] - (8 if best[1] > 0 else -8)
+        self._set(f"upperarm_{side}", (0, 0, 0))
+        return (0, ry, 0)
+
+    def solve_reach(self, side, target, bend=20):
+        """Upper-arm turn (and a small elbow bend) that brings the hand tip closest to `target` (world point)."""
+        target = Vector(target)
+        best = None
+        for rx in range(-90, 91, 10):
+            for rz in range(-90, 91, 10):
+                for ry in (-60, -30, 0, 30, 60):
+                    self._set(f"upperarm_{side}", (rx, ry, rz))
+                    d = (self._tip(side) - target).length
+                    if best is None or d < best[0]:
+                        best = (d, (rx, ry, rz))
+        self._set(f"upperarm_{side}", (0, 0, 0))
+        return best[1]

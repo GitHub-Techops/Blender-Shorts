@@ -134,6 +134,9 @@ class ShotPath:
         # follow re-reads the anchor every frame.
         self.p0 = w.point(t, self.f0)
         self.p1 = w.point(spec["to"], self.f1) if self.move == "travel" else self.p0
+        # an anchor given as a function of the frame is a moving place (a falling elevator car): track it every
+        # frame, or the subject slides out of a fixed frame and smears in motion blur
+        self.track = callable(w.anchors[t][0]) or (self.move == "travel" and callable(w.anchors[spec["to"]][0]))
 
     def u(self, f):
         return self.curve(max(0.0, min(1.0, (f - self.f0) / max(1, self.f1 - self.f0))))
@@ -142,6 +145,9 @@ class ShotPath:
         u = self.u(f)
         if self.move == "follow":
             p = self.w.point(self.spec["target"], f)
+        elif self.track:
+            a = self.w.point(self.spec["target"], f)
+            p = a.lerp(self.w.point(self.spec["to"], f), u) if self.move == "travel" else a
         else:
             p = self.p0.lerp(self.p1, u)
         size = self.size0 + (self.size1 - self.size0) * u
