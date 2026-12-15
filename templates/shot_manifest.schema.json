@@ -93,7 +93,6 @@
         "additionalProperties": false
       }
     },
-    "frame_step": { "type": "integer", "minimum": 1, "maximum": 3, "description": "Render every Nth timeline frame (2 = a 12 fps video, same timing)." },
     "world": {
       "type": "object",
       "additionalProperties": false,

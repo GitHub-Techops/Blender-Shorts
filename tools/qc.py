@@ -56,9 +56,7 @@ def checks(vdir: Path) -> tuple[list[dict], dict]:
     num, den = map(int, v["r_frame_rate"].split("/"))
     fps = num / den
     add("resolution", (v["width"], v["height"]) == (OUT["width"], OUT["height"]), f"{v['width']}x{v['height']}", True)
-    sj = vdir / "script.json"
-    step = int(json.loads(sj.read_text(encoding="utf-8")).get("frame_step", 1)) if sj.exists() else 1
-    add("frame rate", abs(fps - OUT["fps"] / step) < 0.01, f"{fps:g} fps", True)
+    add("frame rate", abs(fps - OUT["fps"]) < 0.01, f"{fps:g} fps", True)
     add("video codec", v["codec_name"] == "h264" and v.get("pix_fmt") == "yuv420p", f"{v['codec_name']} {v.get('pix_fmt')}", True)
     add("audio stream", a is not None and a["codec_name"] in ("alac",) and int(a["sample_rate"]) == 48000 and a["channels"] == 2,
         "none" if a is None else f"{a['codec_name']} {a['sample_rate']} Hz {a['channels']} ch", True)
@@ -90,9 +88,8 @@ def checks(vdir: Path) -> tuple[list[dict], dict]:
     missing = []
     for s in tl["shots"]:
         have = len(list((fr_dir / f"shot{s['shot']:02}").glob("f_*.png"))) if fr_dir.exists() else 0
-        need = sum(1 for g in range(s["frame_start"] + 1, s["frame_start"] + s["frames"] + 1) if (g - 1) % step == 0)
-        if have < need:
-            missing.append(f"shot {s['shot']} {have}/{need}")
+        if have < s["frames"]:
+            missing.append(f"shot {s['shot']} {have}/{s['frames']}")
     add("rendered frames", not missing, "all present" if not missing else "; ".join(missing))
 
     ass = vdir / "work" / "captions.ass"

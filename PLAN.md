@@ -380,3 +380,16 @@ Notes for next video:
 3. Under the vibrant grade the noon_grass yard reads neon lawn + black trees (same in bee_attack): pick a lighter
    backdrop.
 4. Check the first frame of shot 1 for the hook before the full render.
+
+## soda_tab (2026-12-14/15)
+
+"Your Soda Tab Has Two Jobs 🥤", built as a 12 fps test (every 2nd frame, then the user's frame-generation tool).
+The user judged the low-fps result as not looking good (2026-12-15): **all videos stay 24 fps**; the frame_step
+option was removed from the pipeline again. Keep the real speed-up: hiding the set the camera is not in
+(`hide_sets` in soda_tab.py) took render time from 4.7 to ~1 s per frame.
+
+Notes for next video:
+1. Use hide_sets from the start in every two-set world (yard + macro).
+2. The soda_tab video file is still the 12 fps build: re-render at 24 fps before upload (`make.py final soda_tab`
+   after clearing frames/).
+3. Thumbnail: the scene's "JOB 2: PUSH" label sits under the "THE TAB" text; hide scene labels in the hero shot.

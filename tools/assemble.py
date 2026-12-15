@@ -340,18 +340,15 @@ def main(video_dir: str):
 
     # 1. Picture: each shot's frames -> one clip (scaled to the output size; shots render at 100 %), then join.
     parts = []
-    step = int(script.get("frame_step", 1))             # 2 = every 2nd timeline frame was rendered (12 fps)
-    vfps = FPS // step if FPS % step == 0 else FPS / step
     for s in tl["shots"]:
         n = s["shot"]
         src = vdir / "frames" / f"shot{n:02}"
         have = len(list(src.glob("f_*.png")))
-        need = sum(1 for g in range(s["frame_start"] + 1, s["frame_start"] + s["frames"] + 1) if (g - 1) % step == 0)
-        if have < need:
-            raise SystemExit(f"shot {n}: only {have}/{need} frames rendered")
+        if have < s["frames"]:
+            raise SystemExit(f"shot {n}: only {have}/{s['frames']} frames rendered")
         out = work / f"shot{n:02}.mp4"
         if not out.exists() or out.stat().st_mtime < max(p.stat().st_mtime for p in src.glob("f_*.png")):
-            ff(["-framerate", vfps, "-i", f"../frames/shot{n:02}/f_%04d.png", "-frames:v", need,
+            ff(["-framerate", FPS, "-i", f"../frames/shot{n:02}/f_%04d.png", "-frames:v", s["frames"],
                 "-vf", f"scale={W}:{H}:flags=lanczos", "-c:v", "libx264", "-preset", "medium", "-crf", ENC["shot_crf"], "-pix_fmt", "yuv420p",
                 out.name], cwd=work)
         parts.append(out.name)
@@ -371,16 +368,16 @@ def main(video_dir: str):
     if tail and not thumb.exists() and "--no-thumb" not in sys.argv:
         raise SystemExit(f"{thumb} missing: run `python tools/make.py thumb {vdir.name}` first (or --no-thumb)")
     if tail and thumb.exists() and "--no-thumb" not in sys.argv:
-        vin = ["-loop", "1", "-framerate", vfps, "-t", f"{tail:.3f}", "-i", os.path.relpath(thumb, work)]
+        vin = ["-loop", "1", "-framerate", FPS, "-t", f"{tail:.3f}", "-i", os.path.relpath(thumb, work)]
         vfc = (f"[0:v]{look(fonts, finish=script.get('finish'))},setsar=1,format=yuv420p[m];"
                f"[2:v]scale={W}:{H}:flags=lanczos:in_range=pc:out_range=tv,setsar=1,format=yuv420p,setparams=range=tv,"
-               f"fps={vfps}[t];[m][t]concat=n=2:v=1:a=0,setparams=range=tv[v]")   # the JPEG is full range
+               f"fps={FPS}[t];[m][t]concat=n=2:v=1:a=0,setparams=range=tv[v]")   # the JPEG is full range
         ln = f"{ln},apad=pad_dur={tail:.3f}"
     else:
         vin, vfc = [], f"[0:v]{look(fonts, finish=script.get('finish'))}[v]"
     ff(["-i", "picture.mp4", "-i", "mix.wav", *vin, "-filter_complex", vfc, "-map", "[v]",
         "-map", "1:a", "-af", ln, "-c:v", "libx264", "-preset", ENC["preset"], "-crf", ENC["crf"], "-profile:v", "high", "-pix_fmt", "yuv420p",
-        "-r", vfps, "-c:a", "alac", "-sample_fmt", "s32p", "-ar", "48000", "-movflags", "+faststart", "-shortest",
+        "-r", FPS, "-c:a", "alac", "-sample_fmt", "s32p", "-ar", "48000", "-movflags", "+faststart", "-shortest",
         "final.mp4"], cwd=work)
     out_file = video_file(vdir, script)
     os.replace(work / "final.mp4", out_file)           # encode to an ASCII name, then give it the title
