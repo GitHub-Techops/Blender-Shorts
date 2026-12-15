@@ -57,7 +57,15 @@ def generate(story: dict) -> list[tuple[str, str]]:
             need = set(re.findall(r"{(\w+)}", t)) - {"opener"}
             if not all(story.get(k) for k in need):
                 continue
-            line = t.format(opener=opener, **{k: story[k] for k in need})
+            vals = {k: story[k] for k in need}
+            if "object" in need and "situation" in need and _stem(story["object"].split()[-1]) in \
+                    {_stem(w) for w in story["situation"].split()}:
+                if t.rstrip(".").endswith("{object}"):
+                    continue                                       # a line ending on a pronoun reads wrong
+                vals["object"] = "they" if _plural(story["object"]) else "it"     # no "mosquitoes ... mosquitoes"
+            line = t.format(opener=opener, **vals)
+            if _plural(story.get("object", "")) or vals.get("object") == "they":
+                line = line.replace(" decides ", " decide ")
             line = line[0].upper() + line[1:]
             if len(words(line)) <= r["max_words"] and line not in [x for _, x in out]:
                 out.append((kind, line))
@@ -65,6 +73,11 @@ def generate(story: dict) -> list[tuple[str, str]]:
     hypo = bool(story.get("instinct"))
     out.sort(key=lambda kl: (kl[1].startswith("When") == hypo, kl[0] != ("instinct" if hypo else "hidden")))
     return out
+
+
+def _plural(obj: str) -> bool:
+    last = obj.split()[-1].lower() if obj.split() else ""
+    return last.endswith("s") and not last.endswith("ss")
 
 
 def _stem(w: str) -> str:

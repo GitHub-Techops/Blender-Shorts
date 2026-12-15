@@ -106,5 +106,11 @@
   "Stable over several years",
   "Only females bite",
   "Use EPA-registered repellent; mosquitoes spread disease"
- ]
+ ],
+ "story": {
+  "situation": "mosquitoes always pick you over your friends",
+  "object": "mosquitoes",
+  "secret": "choose you by the smell of your skin",
+  "payoff_beat": 2
+ }
 }
