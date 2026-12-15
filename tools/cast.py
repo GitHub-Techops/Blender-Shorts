@@ -21,11 +21,16 @@ ROSTER = {"male": ["nathan", "manuel", "mike"],
 
 
 def pick(topic, hist):
-    last = hist[-1]["cast"] if hist else {}
+    """Random per role, least-recently-used first: people not seen yet (or longest ago) win, so the roster
+    rotates through everyone and never repeats the previous Short's person."""
     cast = {}
     for role, keys in ROSTER.items():
-        pool = [k for k in keys if k != last.get(role)] or keys
-        cast[role] = random.choice(pool)
+        age = {k: len(hist) + 1 for k in keys}              # never used = oldest
+        for i, h in enumerate(hist):
+            if h["cast"].get(role) in age:
+                age[h["cast"][role]] = len(hist) - 1 - i    # 0 = the previous Short
+        oldest = max(age.values())
+        cast[role] = random.choice([k for k in keys if age[k] == oldest])
     return cast
 
 

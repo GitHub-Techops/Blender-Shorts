@@ -1,0 +1,124 @@
+{
+ "youtube_title": "How The Pump Knows Your Tank Is Full ⛽",
+ "upload_title": "How The Pump Knows Your Tank Is Full ⛽",
+ "description": "",
+ "idea_id": "gas_pump",
+ "cast": "man (pumps gas), woman (in the car)",
+ "status": "draft 2026-12-15, waiting for the user's approval",
+ "target_seconds": [
+  25,
+  35
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "When the gas pump clicks off right as your tank fills, nobody was watching. The nozzle was.",
+   "humour": "the nozzle is the real attendant",
+   "shots": [
+    {
+     "text": "When the gas pump clicks off right as your tank fills,",
+     "visual_prompt": "Frame 1: close on the nozzle in the filler neck, fuel already gushing, the counter spinning; the man stares at his phone."
+    },
+    {
+     "text": "nobody was watching. The nozzle was.",
+     "visual_prompt": "Push to the nozzle; it seems to 'look' back at camera (a glint on the spout)."
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "snorkel",
+   "narration": "Near the tip is a tiny hole. While you pump, it sips air through a thin tube, like a snorkel.",
+   "humour": "the nozzle has a snorkel",
+   "shots": [
+    {
+     "text": "Near the tip is a tiny hole.",
+     "visual_prompt": "X-ray: the spout turns translucent; a yellow ring circles the tiny hole near the tip."
+    },
+    {
+     "text": "While you pump, it sips air through a thin tube, like a snorkel.",
+     "visual_prompt": "Glowing blue air dots stream into the hole and up a thin tube inside the nozzle; a tiny snorkel mask pops onto the spout."
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "suction",
+   "narration": "The rushing fuel sucks on that tube, but air keeps refilling it, so nothing happens. Very relaxed.",
+   "humour": "the relaxed nozzle",
+   "shots": [
+    {
+     "text": "The rushing fuel sucks on that tube, but air keeps refilling it, so nothing happens. Very relaxed.",
+     "visual_prompt": "Cutaway of the nozzle body: amber fuel rushes through a narrow throat, arrows pull on the tube; air dots keep flowing in; a little rubber diaphragm sits still with a 'zzz'."
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "click",
+   "narration": "When fuel rises over the hole, the air runs out. Suction yanks a rubber diaphragm, the latch lets go, and click. That's a nozzle panicking.",
+   "humour": "the nozzle panics",
+   "shots": [
+    {
+     "text": "When fuel rises over the hole, the air runs out.",
+     "visual_prompt": "Inside the tank: the fuel level climbs and swallows the hole; the air dots stop, the snorkel mask fills."
+    },
+    {
+     "text": "Suction yanks a rubber diaphragm, the latch lets go, and click. That's a nozzle panicking.",
+     "visual_prompt": "The diaphragm snaps up (magenta glow), the latch flips, the valve slams shut; the handle jumps in the man's hand and he flinches."
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "top_off",
+   "narration": "Don't keep squeezing after the click. Extra fuel can flood the part that traps gas fumes, or spill. That part isn't a joke.",
+   "humour": "serious",
+   "shots": [
+    {
+     "text": "Don't keep squeezing after the click. Extra fuel can flood the part that traps gas fumes, or spill.",
+     "visual_prompt": "X-ray car: a fuel line to a charcoal canister; red fuel creeps toward it while he squeezes again; a red X and he lets go."
+    },
+    {
+     "text": "That part isn't a joke.",
+     "visual_prompt": "He hangs up the nozzle carefully; the woman nods from the car window."
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "ending",
+   "narration": "So the click isn't your car saying thanks. It's the nozzle holding its breath.",
+   "humour": "callback to the snorkel",
+   "shots": [
+    {
+     "text": "So the click isn't your car saying thanks.",
+     "visual_prompt": "He pats the car roof; a speech bubble 'THANKS!' pops and bursts."
+    },
+    {
+     "text": "It's the nozzle holding its breath.",
+     "visual_prompt": "Close on the hung-up nozzle with its tiny snorkel mask, cheeks puffed."
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "Automatic shutoff nozzles have a sensing hole near the spout tip connected by a tube",
+  "Fuel flowing through a venturi creates suction on that tube; air entering the hole keeps the pressure equal",
+  "When fuel covers the hole, suction moves a diaphragm that releases the latch and the valve closes",
+  "Topping off after the click can flood the vapor (charcoal) canister and spill fuel"
+ ],
+ "story": {
+  "situation": "the gas pump clicks off right as your tank fills",
+  "object": "the gas pump nozzle",
+  "secret": "a tiny hole near its tip breathes air until fuel covers it",
+  "payoff_beat": 3,
+  "hook_anchor": "hook"
+ },
+ "roster": {
+  "male": "nathan",
+  "female": "sophia"
+ }
+}
