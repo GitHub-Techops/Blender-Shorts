@@ -4,6 +4,7 @@
   python tools/make.py final   kneecap sneeze ...   final render -> thumbnail -> "<YouTube title>.mp4" (thumbnail as its
                                                     last second, user 2026-12-11) / upload.txt + QC
   python tools/make.py thumb   kneecap ...          thumbnail only (hero render + design -> videos/<topic>/thumbnail.jpg)
+  python tools/make.py leadin  kneecap ...          only the Veyra copy with the 2 s silent lead-in (tools/lead_in.py)
   python tools/make.py qc      kneecap ...          QC only: checks, contact_sheet.png, metrics.json (tools/qc.py)
 
 Batch workflow (4 videos a day): write and approve several scripts together -> voice them together ->
@@ -67,6 +68,11 @@ def thumb(topic: str, log: Path):
     print(f"{topic}: thumbnail {dst}")
 
 
+def lead_in(topic: str, log: Path):
+    """Every finished video also gets "<title> (2s lead-in for Veyra).mp4" (tools/lead_in.py)."""
+    run([sys.executable, "tools/lead_in.py", f"videos/{topic}"], log)
+
+
 def qc(topic: str) -> bool:
     sys.path.insert(0, str(ROOT / "tools"))
     import qc as qc_mod
@@ -97,13 +103,17 @@ def main():
             t1 = time.time()
             run([sys.executable, "tools/assemble.py", f"videos/{t}"], log)
             log_stage(t, "assemble", time.time() - t1)
+            lead_in(t, log)                     # Veyra copy with a silent lead-in (user, 2026-12-15)
             print(f"{t}: final ready in {(time.time() - t0) / 60:.1f} min")
             qc(t)
         elif stage == "thumb":
             thumb(t, log)
         elif stage == "assemble":
             run([sys.executable, "tools/assemble.py", f"videos/{t}"], log)
+            lead_in(t, log)
             qc(t)
+        elif stage == "leadin":
+            lead_in(t, log)
         elif stage == "qc":
             print(t)
             qc(t)

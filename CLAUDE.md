@@ -20,6 +20,9 @@ copying, never by importing.
 - **The user uploads the videos themselves** (2026-12-09). Claude's job ends with the finished video named exactly
   like its YouTube title (`videos/<topic>/<YouTube title>.mp4`) plus `upload.txt` (title, CC BY credits). Don't upload
   unless the user asks for it in that message.
+  Every finished video also gets `<YouTube title> (2s lead-in for Veyra).mp4` (user, 2026-12-15): first frame held
+  silent for 2 s so the user's Veyra upscale doesn't cut the first words; they trim it in Premiere. `tools/lead_in.py`,
+  run automatically by `make.py final`/`assemble` (`make.py leadin <topic>` alone); length in config `lead_in.seconds`.
 
 ## Machine and tools
 
