@@ -97,21 +97,23 @@ def ranges(flags):
     return [tuple(r) for r in out]
 
 
-def screen_fill(scene, cam, obj, frames):
-    """Largest fraction of the frame HEIGHT the object's bounding box covers over a few sampled frames."""
-    best = 0.0
+def screen_fills(scene, cam, objs, frames):
+    """{object name: largest fraction of the frame HEIGHT its bounding box covers} over a few sampled frames,
+    all objects in one pass over the timeline (one pass per object cost 64 s of a 208 s build, 2026-12-15)."""
+    best = {o.name: 0.0 for o in objs}
     # a few frames for one shot; about every 10th frame over a long single-set video (lib/world.py), where a
     # subject can be far away most of the time and fill the frame in one close-up
     picks = {1, frames // 2, frames} | set(range(1, frames + 1, 10) if frames > 200 else ())
     for f in sorted(picks):
         scene.frame_set(f)
-        ys = []
-        for c in obj.bound_box:
-            v = world_to_camera_view(scene, cam, obj.matrix_world @ Vector(c))
-            if v.z > 0:
-                ys.append(v.y)
-        if ys:
-            best = max(best, max(ys) - min(ys))
+        for obj in objs:
+            ys = []
+            for c in obj.bound_box:
+                v = world_to_camera_view(scene, cam, obj.matrix_world @ Vector(c))
+                if v.z > 0:
+                    ys.append(v.y)
+            if ys:
+                best[obj.name] = max(best[obj.name], max(ys) - min(ys))
     return best
 
 
@@ -128,9 +130,10 @@ def optimize(frames, blur_px=4.0, subdiv_fill=0.45):        # a streak under ~4 
         px = {f: m * width * shutter for f, m in mo.items()}
         # the shutter is centred on the frame: it sees the move into the frame and the move out of it
         need = {f: max(px[f], px.get(f + 1, 0.0)) >= blur_px for f in px}
-        for f in [f for f in need if not need[f]]:         # one frame of margin either side of a fast move
-            if need.get(f - 1) or need.get(f + 1):
-                need[f] = True
+        fast = dict(need)                                  # read the unpadded flags: padding in place cascaded
+        for f in need:                                     # over the whole timeline (blur on every frame until
+            if fast.get(f - 1) or fast.get(f + 1):         # 2026-12-15, about 2x render time)
+                need[f] = True                             # one frame of margin either side of a fast move
         on = sum(need.values())
         if on == 0:
             scene.render.use_motion_blur = False
@@ -140,18 +143,54 @@ def optimize(frames, blur_px=4.0, subdiv_fill=0.45):        # a streak under ~4 
         else:
             scene["blur_ranges"] = [[a, b, int(v)] for a, b, v in ranges(need)]
             _log(f"motion blur on {on}/{len(need)} frames: {[(a, b) for a, b, v in ranges(need) if v]}")
+    cands = []
     for o in scene.objects:
         if o.type != "MESH" or o.hide_render or o.name.startswith("TeePrint"):   # the print needs its vertices
             continue
-        subs = [m for m in o.modifiers if m.type == "SUBSURF" and m.show_render and m.render_levels > 0]
-        if not subs:
-            continue
-        fill = screen_fill(scene, cam, o, frames)
-        if fill < subdiv_fill:
-            for m in subs:
-                m.render_levels = 0
-            _log(f"{o.name}: subdivision off (fills {fill:.0%} of the frame height at most)")
+        if any(m.type == "SUBSURF" and m.show_render and m.render_levels > 0 for m in o.modifiers):
+            cands.append(o)
+    fills = screen_fills(scene, cam, cands, frames)
+    for o in cands:
+        if fills[o.name] < subdiv_fill:
+            for m in o.modifiers:
+                if m.type == "SUBSURF" and m.show_render and m.render_levels > 0:
+                    m.render_levels = 0
+            _log(f"{o.name}: subdivision off (fills {fills[o.name]:.0%} of the frame height at most)")
+    emitters_not_lights(scene)
     scene.frame_set(1)
+
+
+def _emits(m):
+    if not m or not m.use_nodes:
+        return False
+    for n in m.node_tree.nodes:
+        if n.type == "EMISSION":
+            return True
+        if n.type == "BSDF_PRINCIPLED":
+            s, c = n.inputs["Emission Strength"], n.inputs["Emission Color"]
+            if (s.is_linked or s.default_value > 0) and (c.is_linked or any(x > 0 for x in c.default_value[:3])):
+                return True
+    return False
+
+
+def emitters_not_lights(scene, max_tris=20000):
+    """A faintly glowing big mesh (scanned model textures, the tee print) made Cycles rebuild a light tree over
+    ~290k emitting triangles every frame (2026-12-15). Its glow still shows to the camera and in bounces; it is
+    just not sampled as a light. Small glows (x-ray parts, glints) stay real lights."""
+    dg = bpy.context.evaluated_depsgraph_get()
+    done = set()
+    for o in scene.objects:
+        if o.type != "MESH" or o.hide_render:
+            continue
+        mats = [s.material for s in o.material_slots if s.material and s.material.name not in done and _emits(s.material)]
+        if not mats:
+            continue
+        tris = sum(len(p.vertices) - 2 for p in o.evaluated_get(dg).data.polygons)
+        if tris > max_tris:
+            for m in mats:
+                m.cycles.emission_sampling = "NONE"
+                done.add(m.name)
+            _log(f"{o.name}: glow is not sampled as a light ({tris} triangles; {[m.name for m in mats]})")
 
 
 def blur_for(scene, frame):

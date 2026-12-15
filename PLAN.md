@@ -393,3 +393,25 @@ Notes for next video:
 2. The soda_tab video file is still the 12 fps build: re-render at 24 fps before upload (`make.py final soda_tab`
    after clearing frames/).
 3. Thumbnail: the scene's "JOB 2: PUSH" label sits under the "THE TAB" text; hide scene labels in the hero shot.
+
+## Render speed pass (2026-12-15)
+
+The user found ~1 h per 30 s Short too expensive. Measured on stuck_ring's saved world.blend with Cycles debug
+timing: of 2.07 s per frame only 0.42 s was GPU path tracing; the rest was CPU scene sync + BVH/light-tree
+rebuilds (GPU idle most of the time). Fixes, none of which change the picture (frames compared side by side):
+
+1. **Motion blur bug** (lib/speed.py): the one-frame padding loop read flags it had just set, so it cascaded and
+   blur was on for ~95 % of frames in every video. Correct: stuck_ring needs it on ~150 of 701 frames, soda_tab on
+   156 of 618. Blur doubles a frame (2.07 vs 0.9-1.2 s).
+2. **Tee print** subdivision 4 -> 2 (982k -> 61k triangles, shrink-wrapped every frame, 3x with blur).
+3. **Big faint emitters are not lights** (speed.emitters_not_lights): WomanScan and the tee print put ~290k
+   emitting triangles into a light tree rebuilt every frame.
+   2 + 3 together: 2.07 -> 1.66 s/frame with blur, 0.9 without.
+4. **Build** 208 -> ~85 s on soda_tab: bmesh primitives instead of bpy.ops in saw_stop.box/cyl/ball (208 balls cost
+   46 s), one timeline pass for the subdivision screen-fill test (was one per object, 64 s).
+5. **Saved scene reuse**: render_shots.py loads blend/world.blend when blend/world.key matches the hash of
+   scripts/, config/, script.json and timeline.json (check -> final no longer builds twice; 16 s vs 101 s for a
+   3-frame check). `--rebuild` forces a build.
+
+Not the bottleneck (measured): grass count, object count, samples (12 vs 24: 1.90 vs 2.07 s), joining static meshes.
+Expected for a stuck_ring-sized video: ~13 min render + ~1.5 min build + assembly, instead of ~65 min.

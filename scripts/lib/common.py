@@ -22,6 +22,16 @@ def reset_scene():
     bpy.ops.wm.read_factory_settings(use_empty=True)
 
 
+def use_gpu():
+    """Cycles on the RTX card through OptiX (a preference, not saved in .blend files: set again after loading one)."""
+    prefs = bpy.context.preferences.addons["cycles"].preferences
+    prefs.compute_device_type = "OPTIX"
+    prefs.get_devices()
+    for dev in prefs.devices:
+        dev.use = dev.type == "OPTIX"
+    bpy.context.scene.cycles.device = "GPU"
+
+
 def setup_render(engine="CYCLES", width=None, height=None, samples=128, fps=None):
     """Size, fps and colour management default to config/style_profile.json (1080x1920, 24 fps,
     Khronos PBR Neutral: highlight-safe and keeps saturated blues blue; AgX greys them out)."""
@@ -36,12 +46,7 @@ def setup_render(engine="CYCLES", width=None, height=None, samples=128, fps=None
     scene.view_settings.look = cm["look"]
     if engine == "CYCLES":
         scene.render.engine = "CYCLES"
-        prefs = bpy.context.preferences.addons["cycles"].preferences
-        prefs.compute_device_type = "OPTIX"
-        prefs.get_devices()
-        for dev in prefs.devices:
-            dev.use = dev.type == "OPTIX"
-        scene.cycles.device = "GPU"
+        use_gpu()
         scene.cycles.samples = samples
         scene.cycles.use_denoising = True
         scene.cycles.denoiser = "OPTIX"

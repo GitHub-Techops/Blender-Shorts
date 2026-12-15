@@ -152,13 +152,40 @@ def keep(o, parent):
     yw.parent_keep(o, parent)
 
 
+def _prim(name, fill, loc=(0, 0, 0), smooth=False):
+    """A primitive built with bmesh and linked like the bpy.ops adders do (active collection, selected, active).
+    bpy.ops primitives cost ~0.2 s each in a big scene (undo push + full update): 208 balls were 46 s of the
+    soda_tab build (2026-12-15). Same vertices, faces and UVs as the ops versions."""
+    import bmesh
+    bm = bmesh.new()
+    bm.loops.layers.uv.new("UVMap")
+    fill(bm)
+    me = bpy.data.meshes.new(name)
+    bm.to_mesh(me)
+    bm.free()
+    if smooth:
+        me.shade_smooth()
+    o = bpy.data.objects.new(name, me)
+    bpy.context.collection.objects.link(o)
+    o.location = tuple(loc)
+    vl = bpy.context.view_layer
+    for x in vl.objects.selected:
+        x.select_set(False)
+    o.select_set(True)
+    vl.objects.active = o
+    return o
+
+
 def box(name, lo, hi, mat, parent=None, bevel=0.0):
+    import bmesh
     lo, hi = Vector(lo), Vector(hi)
-    bpy.ops.mesh.primitive_cube_add(size=1, location=tuple((lo + hi) / 2))
-    o = bpy.context.active_object
-    o.name = name
-    o.scale = tuple(hi - lo)
-    bpy.ops.object.transform_apply(scale=True)
+    size = hi - lo
+
+    def fill(bm):
+        bmesh.ops.create_cube(bm, size=1.0, calc_uvs=True)
+        for v in bm.verts:
+            v.co = Vector((v.co.x * size.x, v.co.y * size.y, v.co.z * size.z))
+    o = _prim(name, fill, (lo + hi) / 2)
     if bevel:
         bv = o.modifiers.new("Bevel", "BEVEL")
         bv.width, bv.segments = bevel, 3
@@ -170,13 +197,15 @@ def box(name, lo, hi, mat, parent=None, bevel=0.0):
 
 
 def cyl(name, r, depth, loc, axis, mat, verts=48, parent=None):
-    bpy.ops.mesh.primitive_cylinder_add(radius=r, depth=depth, vertices=verts, location=tuple(loc))
-    o = bpy.context.active_object
-    o.name = name
-    o.rotation_mode = "QUATERNION"
-    o.rotation_quaternion = Vector(axis).normalized().to_track_quat("Z", "Y")
-    bpy.ops.object.transform_apply(location=False, rotation=True, scale=False)
-    bpy.ops.object.shade_smooth()
+    import bmesh
+    rot = Vector(axis).normalized().to_track_quat("Z", "Y").to_matrix().to_4x4()
+
+    def fill(bm):
+        bmesh.ops.create_cone(bm, cap_ends=True, cap_tris=False, segments=verts, radius1=r, radius2=r,
+                              depth=depth, calc_uvs=True)
+        bmesh.ops.transform(bm, matrix=rot, verts=bm.verts)
+    o = _prim(name, fill, loc, smooth=True)
+    o.rotation_mode = "QUATERNION"                          # as the ops version left it (identity, applied)
     o.data.materials.append(mat)
     if parent is not None:
         keep(o, parent)
@@ -184,10 +213,11 @@ def cyl(name, r, depth, loc, axis, mat, verts=48, parent=None):
 
 
 def ball(name, r, loc, mat, parent=None, seg=24):
-    bpy.ops.mesh.primitive_uv_sphere_add(radius=r, location=tuple(loc), segments=seg, ring_count=seg // 2)
-    o = bpy.context.active_object
-    o.name = name
-    bpy.ops.object.shade_smooth()
+    import bmesh
+
+    def fill(bm):
+        bmesh.ops.create_uvsphere(bm, u_segments=seg, v_segments=seg // 2, radius=r, calc_uvs=True)
+    o = _prim(name, fill, loc, smooth=True)
     o.data.materials.append(mat)
     if parent is not None:
         keep(o, parent)
@@ -688,7 +718,9 @@ def tee_print(rig, text, size=0.034):
     o.location = (0, front_y - 0.004, z)
     o.modifiers.new("Tri", "TRIANGULATE")
     ss = o.modifiers.new("Dense", "SUBSURF")                # enough vertices to follow the cloth folds
-    ss.subdivision_type, ss.levels, ss.render_levels = "SIMPLE", 4, 4
+    # level 2 (61k tris) looks the same as 4 (982k) even in a chest close-up, and 4 cost ~0.2 s per frame of
+    # shrink-wrapping (x3 with motion blur) (2026-12-15, renders compared side by side)
+    ss.subdivision_type, ss.levels, ss.render_levels = "SIMPLE", 2, 2
     sw = o.modifiers.new("OnTee", "SHRINKWRAP")
     sw.target = tee
     sw.wrap_method = "PROJECT"                              # straight onto the tee along the text normal

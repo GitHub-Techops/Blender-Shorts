@@ -9,6 +9,8 @@ Usage: blender.exe -b --python scripts/render_shots.py -- <topic or folder> [sho
   --check    full quality, only the first, middle and last frame (into frames_check/; for fixing a shot fast)
   --redo     delete the shot's frames first, then render them all again
   --scan     build every shot without rendering, only to record which asset folders each shot loads.
+  --rebuild  single-set mode: build the scene again even if blend/world.blend matches the code and script
+             (it is otherwise reused: blend/world.key holds the hash of scripts/, config/, script + timeline).
 
 Every build records the asset folders the shot loaded in videos/<topic>/assets_used.json
 (tools/credits.py turns that into the licence credits). A shot whose folder already holds all its frames
@@ -54,7 +56,7 @@ if not save_blend:
     args.remove("--no-blend")
 check = "--check" in args                  # full quality, only first / middle / last frame -> frames_check/
 redo = "--redo" in args                    # delete this shot's frames first (after a fix)
-for flag in ("--check", "--redo"):
+for flag in ("--check", "--redo", "--rebuild"):
     if flag in args:
         args.remove(flag)
 mode = "final"
@@ -107,24 +109,56 @@ def record_assets(n):
         print(f"[render] shot {n}: scene saved to {path}", flush=True)
 
 
+def build_key(quality):
+    """Hash of everything a world build reads apart from the asset files: all scripts, config, the video's
+    script.json + timeline.json, and the quality profile."""
+    import glob
+    import hashlib
+    h = hashlib.sha1(quality.encode())
+    files = sorted(glob.glob(os.path.join(ROOT, "scripts", "**", "*.py"), recursive=True)
+                   + glob.glob(os.path.join(ROOT, "config", "*.json"))
+                   + [os.path.join(vdir, "script.json"), os.path.join(vdir, "timeline.json")])
+    for f in files:
+        if "__pycache__" in f or os.path.basename(f) == "render_shots.py":
+            continue
+        h.update(os.path.relpath(f, ROOT).encode())
+        with open(f, "rb") as fh:
+            h.update(fh.read())
+    return h.hexdigest()
+
+
 def render_world():
     """Single-set mode (script.json "world", lib/world.py): build the one scene once, then render each wanted
     shot's stretch of the global timeline into frames/shotNN/f_####.png (numbered from 1 per shot as before)."""
     from lib import world
     common.USED_ASSETS.clear()
     t0 = time.time()
-    w = world.build(script, tl, vdir, shots_mod, quality=profile or ("final" if mode == "scan" else mode))
-    world.check(w)
-    for s in tl["shots"]:
-        used[str(s["shot"])] = sorted(common.USED_ASSETS)
-    with open(used_path, "w") as fh:
-        json.dump(used, fh, indent=1, sort_keys=True)
+    quality = profile or ("final" if mode == "scan" else mode)
+    bdir = os.path.join(vdir, "blend")
+    bpath, kpath = os.path.join(bdir, "world.blend"), os.path.join(bdir, "world.key")
+    key = build_key(quality)
+    if (mode != "scan" and "--rebuild" not in sys.argv and os.path.exists(bpath) and os.path.exists(kpath)
+            and open(kpath).read().strip() == key):
+        # same code, config, script and timeline as the saved scene (e.g. the last --check run): load it instead
+        # of building again (2.5-7 min per build, 2026-12-15). --rebuild forces a fresh build.
+        bpy.ops.wm.open_mainfile(filepath=bpath, load_ui=False)
+        common.use_gpu()
+        print(f"[render] world: reused {bpath} (unchanged code and script) in {time.time() - t0:.0f} s", flush=True)
+    else:
+        w = world.build(script, tl, vdir, shots_mod, quality=quality)
+        world.check(w)
+        for s in tl["shots"]:
+            used[str(s["shot"])] = sorted(common.USED_ASSETS)
+        with open(used_path, "w") as fh:
+            json.dump(used, fh, indent=1, sort_keys=True)
+        if save_blend and mode != "scan":
+            os.makedirs(bdir, exist_ok=True)
+            if os.path.exists(kpath):
+                os.remove(kpath)
+            bpy.ops.wm.save_as_mainfile(filepath=bpath, copy=True, compress=True, relative_remap=False)
+            with open(kpath, "w") as fh:
+                fh.write(key)
     scene = bpy.context.scene
-    if save_blend and mode != "scan":
-        bdir = os.path.join(vdir, "blend")
-        os.makedirs(bdir, exist_ok=True)
-        bpy.ops.wm.save_as_mainfile(filepath=os.path.join(bdir, "world.blend"), copy=True, compress=True,
-                                    relative_remap=False)
     if mode == "scan":
         print(f"[render] world: assets {sorted(common.USED_ASSETS)}", flush=True)
         return
