@@ -1,7 +1,13 @@
-Manuel Animated 001 - 3D Dancing Man
-Author: Renderpeople (@renderpeople)
-Source: https://sketchfab.com/3d-models/manuel-animated-001-3d-dancing-man-e65e0fef4e0743868c8d5bff36d61116
-License: CC Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/)
-CREDIT: "Manuel Animated 001 - 3D Dancing Man" by Renderpeople (Sketchfab, @renderpeople), CC BY 4.0, https://sketchfab.com/3d-models/manuel-animated-001-3d-dancing-man-e65e0fef4e0743868c8d5bff36d61116
-Downloaded 2026-12-15 (GLB, Sketchfab converted format), chosen by the user.
-NoAI flag on Sketchfab: not used for AI training/datasets.
+Model Information:
+* title:	Manuel Animated 001 - 3D Dancing Man
+* source:	https://sketchfab.com/3d-models/manuel-animated-001-3d-dancing-man-e65e0fef4e0743868c8d5bff36d61116
+* author:	Renderpeople (https://sketchfab.com/renderpeople)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Manuel Animated 001 - 3D Dancing Man" (https://sketchfab.com/3d-models/manuel-animated-001-3d-dancing-man-e65e0fef4e0743868c8d5bff36d61116) by Renderpeople (https://sketchfab.com/renderpeople) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Downloaded 2026-12-15 (GLB), chosen by the user. Sketchfab NoAI flag: not used for AI training or datasets.

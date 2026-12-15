@@ -1,7 +1,13 @@
-ROSALYNX // The Pink Riot
-Author: Atahan3D (@Atahan3D)
-Source: https://sketchfab.com/3d-models/rosalynx-the-pink-riot-532ced6a160847b58e0b86e37d064358
-License: CC Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/)
-CREDIT: "ROSALYNX // The Pink Riot" by Atahan3D (Sketchfab, @Atahan3D), CC BY 4.0, https://sketchfab.com/3d-models/rosalynx-the-pink-riot-532ced6a160847b58e0b86e37d064358
-Downloaded 2026-12-15 (GLB, Sketchfab converted format), chosen by the user.
-NoAI flag on Sketchfab: not used for AI training/datasets.
+Model Information:
+* title:	ROSALYNX // The Pink Riot
+* source:	https://sketchfab.com/3d-models/rosalynx-the-pink-riot-532ced6a160847b58e0b86e37d064358
+* author:	Atahan3D (https://sketchfab.com/Atahan3D)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "ROSALYNX // The Pink Riot" (https://sketchfab.com/3d-models/rosalynx-the-pink-riot-532ced6a160847b58e0b86e37d064358) by Atahan3D (https://sketchfab.com/Atahan3D) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Downloaded 2026-12-15 (GLB), chosen by the user. Sketchfab NoAI flag: not used for AI training or datasets.
