@@ -4,7 +4,7 @@
  "description": "",
  "idea_id": "stitches",
  "cast": "man (gets stitches), woman (doctor stitching him)",
- "status": "draft 2026-12-17, waiting for the user's approval",
+ "status": "approved 2026-12-17 (user: approve)",
  "target_seconds": [
   45,
   50
@@ -19,11 +19,68 @@
    "shots": [
     {
      "text": "When a doctor gives you stitches,",
-     "visual_prompt": "Frame 1: extreme close-up of a forearm cut being closed, the curved needle pulling blue thread through and the knot snugging tight, already moving."
+     "visual_prompt": "Frame 1: extreme close-up of a forearm cut being closed, the curved needle pulling blue thread through and the knot snugging tight, already moving.",
+     "world_cam": {
+      "target": "hook",
+      "size": 0.85,
+      "end_size": 0.95,
+      "dir": [
+       -0.3,
+       -1,
+       0.45
+      ],
+      "in": "cut",
+      "lens": 50
+     },
+     "caption_highlight": [
+      "stitches"
+     ],
+     "sfx": [
+      {
+       "sfx": "rip",
+       "word": "stitches",
+       "gain_db": -14
+      }
+     ]
     },
     {
      "text": "the thread isn't healing anything. It's just holding the door shut.",
-     "visual_prompt": "Pull out: he sits on the exam bed wincing, she ties the last knot; the stitched cut gets a tiny cartoon 'door' slam as the edges meet."
+     "visual_prompt": "Pull out: he sits on the exam bed wincing, she ties the last knot; the stitched cut gets a tiny cartoon 'door' slam as the edges meet.",
+     "world_cam": {
+      "target": "both",
+      "size": 0.9,
+      "end_size": 0.8,
+      "dir": [
+       0.1,
+       -1,
+       0.15
+      ],
+      "in": "glide",
+      "lens": 35,
+      "reframe": [
+       {
+        "word": "door",
+        "target": "hook",
+        "size": 0.9,
+        "dir": [
+         -0.2,
+         -1,
+         0.4
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "thread"
+     ],
+     "sfx": [
+      {
+       "sfx": "thump",
+       "word": "shut",
+       "gain_db": -8
+      }
+     ]
     }
    ]
   },
@@ -35,11 +92,61 @@
    "shots": [
     {
      "text": "Skin heals fastest when its edges touch.",
-     "visual_prompt": "Whip into the light-blue cutaway: a block of skin layers, x5 life size, the cut as a gap with the thread loops across it."
+     "visual_prompt": "Whip into the light-blue cutaway: a block of skin layers, x5 life size, the cut as a gap with the thread loops across it.",
+     "world_cam": {
+      "target": "block",
+      "size": 0.9,
+      "end_size": 0.8,
+      "dir": [
+       0,
+       -1,
+       0.35
+      ],
+      "in": "whip",
+      "lens": 40
+     },
+     "caption_highlight": [
+      "edges"
+     ],
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "Skin",
+       "gain_db": -12
+      }
+     ]
     },
     {
      "text": "Stitches pull them together, so cells cross a crack, not a canyon.",
-     "visual_prompt": "The loops tighten and the gap closes to a hairline; a ghost of the wide gap shows the 'canyon', a tiny cell on its edge looks down and gulps."
+     "visual_prompt": "The loops tighten and the gap closes to a hairline; a ghost of the wide gap shows the 'canyon', a tiny cell on its edge looks down and gulps.",
+     "world_cam": {
+      "target": "gap",
+      "size": 0.9,
+      "end_size": 0.8,
+      "dir": [
+       0.1,
+       -1,
+       0.3
+      ],
+      "in": "glide",
+      "lens": 40
+     },
+     "caption_highlight": [
+      "crack",
+      "canyon"
+     ],
+     "sfx": [
+      {
+       "sfx": "suck",
+       "word": "together",
+       "gain_db": -12
+      },
+      {
+       "sfx": "pop",
+       "word": "crack",
+       "gain_db": -10
+      }
+     ]
     }
    ]
   },
@@ -51,11 +158,56 @@
    "shots": [
     {
      "text": "Within a day or two, new skin cells crawl over the top.",
-     "visual_prompt": "Glowing blue skin cells creep over the top of the closed cut from both sides; a day counter ticks 1, 2."
+     "visual_prompt": "Glowing blue skin cells creep over the top of the closed cut from both sides; a day counter ticks 1, 2.",
+     "world_cam": {
+      "target": "top",
+      "size": 0.9,
+      "end_size": 0.8,
+      "dir": [
+       0,
+       -1,
+       0.7
+      ],
+      "in": "glide",
+      "lens": 40
+     },
+     "caption_highlight": [
+      "day"
+     ],
+     "sfx": [
+      {
+       "sfx": "tick",
+       "word": "day",
+       "gain_db": -10
+      }
+     ]
     },
     {
      "text": "Like a road crew that actually shows up.",
-     "visual_prompt": "Two cells wear tiny hard hats; they meet in the middle and the surface seals smooth."
+     "visual_prompt": "Two cells wear tiny hard hats; they meet in the middle and the surface seals smooth.",
+     "world_cam": {
+      "target": "crew",
+      "size": 0.85,
+      "end_size": 0.75,
+      "dir": [
+       -0.2,
+       -1,
+       0.5
+      ],
+      "in": "glide",
+      "lens": 45
+     },
+     "caption_highlight": [
+      "road",
+      "crew"
+     ],
+     "sfx": [
+      {
+       "sfx": "ding",
+       "word": "shows",
+       "gain_db": -12
+      }
+     ]
     }
    ]
   },
@@ -67,11 +219,56 @@
    "shots": [
     {
      "text": "Underneath, cells called fibroblasts spin collagen fibres across the gap.",
-     "visual_prompt": "Camera dips under the surface: magenta fibroblasts shoot pink collagen strands back and forth across the gap, weaving a mesh."
+     "visual_prompt": "Camera dips under the surface: magenta fibroblasts shoot pink collagen strands back and forth across the gap, weaving a mesh.",
+     "world_cam": {
+      "target": "under",
+      "size": 0.9,
+      "end_size": 0.8,
+      "dir": [
+       0,
+       -1,
+       0.05
+      ],
+      "in": "glide",
+      "lens": 40
+     },
+     "caption_highlight": [
+      "fibroblasts",
+      "collagen"
+     ],
+     "sfx": [
+      {
+       "sfx": "shimmer",
+       "word": "fibroblasts",
+       "gain_db": -12
+      }
+     ]
     },
     {
      "text": "Your body is doing the actual sewing.",
-     "visual_prompt": "The doctor's blue thread loops sit idle on top while the strands do all the work; yellow arrows on the strands."
+     "visual_prompt": "The doctor's blue thread loops sit idle on top while the strands do all the work; yellow arrows on the strands.",
+     "world_cam": {
+      "target": "strands",
+      "size": 0.85,
+      "end_size": 0.75,
+      "dir": [
+       0.2,
+       -1,
+       0.15
+      ],
+      "in": "glide",
+      "lens": 45
+     },
+     "caption_highlight": [
+      "sewing"
+     ],
+     "sfx": [
+      {
+       "sfx": "stamp",
+       "word": "sewing",
+       "gain_db": -12
+      }
+     ]
     }
    ]
   },
@@ -83,11 +280,66 @@
    "shots": [
     {
      "text": "That's why stitches come out in days.",
-     "visual_prompt": "Back in the room a week later: she snips and slides the thread out of his healed forearm."
+     "visual_prompt": "Back in the room a week later: she snips and slides the thread out of his healed forearm.",
+     "world_cam": {
+      "target": "arm",
+      "size": 0.9,
+      "end_size": 0.85,
+      "dir": [
+       -0.3,
+       -1,
+       0.4
+      ],
+      "in": "whip",
+      "lens": 45
+     },
+     "caption_highlight": [
+      "days"
+     ],
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "That's",
+       "gain_db": -12
+      },
+      {
+       "sfx": "scratch",
+       "word": "out",
+       "gain_db": -12
+      }
+     ]
     },
     {
      "text": "Face ones in three to five. Legs take up to two weeks, because nobody stops walking.",
-     "visual_prompt": "Labels pop on a body diagram (face 3-5 days, legs 10-14); he walks across the room, bending a knee with a stitched bandage."
+     "visual_prompt": "Labels pop on a body diagram (face 3-5 days, legs 10-14); he walks across the room, bending a knee with a stitched bandage.",
+     "world_cam": {
+      "target": "body",
+      "size": 0.85,
+      "end_size": 0.9,
+      "dir": [
+       0.1,
+       -1,
+       0.1
+      ],
+      "in": "glide",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "face",
+      "legs"
+     ],
+     "sfx": [
+      {
+       "sfx": "pop",
+       "word": "Face",
+       "gain_db": -12
+      },
+      {
+       "sfx": "pop",
+       "word": "Legs",
+       "gain_db": -12
+      }
+     ]
     }
    ]
   },
@@ -99,7 +351,35 @@
    "shots": [
     {
      "text": "Some stitches dissolve. Your body slowly breaks the thread down, like a houseguest eating the furniture.",
-     "visual_prompt": "Cutaway: a violet dissolvable stitch inside the skin; tiny cells nibble it into fading pieces until it is gone."
+     "visual_prompt": "Cutaway: a violet dissolvable stitch inside the skin; tiny cells nibble it into fading pieces until it is gone.",
+     "world_cam": {
+      "target": "buried",
+      "size": 0.9,
+      "end_size": 0.8,
+      "dir": [
+       0,
+       -1,
+       0.2
+      ],
+      "in": "whip",
+      "lens": 45
+     },
+     "caption_highlight": [
+      "dissolve",
+      "furniture"
+     ],
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "Some",
+       "gain_db": -12
+      },
+      {
+       "sfx": "bloop",
+       "word": "eating",
+       "gain_db": -12
+      }
+     ]
     }
    ]
   },
@@ -111,7 +391,30 @@
    "shots": [
     {
      "text": "If a cut won't stop bleeding, is very deep, or longer than about five centimetres, get it checked. That part isn't a joke.",
-     "visual_prompt": "Straight shot: she presses a clean cloth on a fresh cut (no gore), a 5 cm ruler appears beside it, a clinic sign glows."
+     "visual_prompt": "Straight shot: she presses a clean cloth on a fresh cut (no gore), a 5 cm ruler appears beside it, a clinic sign glows.",
+     "world_cam": {
+      "target": "press",
+      "size": 0.9,
+      "end_size": 0.85,
+      "dir": [
+       0.05,
+       -1,
+       0.25
+      ],
+      "in": "whip",
+      "lens": 40
+     },
+     "caption_highlight": [
+      "bleeding",
+      "checked"
+     ],
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "If",
+       "gain_db": -14
+      }
+     ]
     }
    ]
   },
@@ -123,11 +426,55 @@
    "shots": [
     {
      "text": "Even fully healed, a scar only gets back about eighty percent of the old strength.",
-     "visual_prompt": "Cutaway: the healed collagen mesh; a strength bar fills to 80 % and stops."
+     "visual_prompt": "Cutaway: the healed collagen mesh; a strength bar fills to 80 % and stops.",
+     "world_cam": {
+      "target": "bar",
+      "size": 0.9,
+      "end_size": 0.8,
+      "dir": [
+       0,
+       -1,
+       0.2
+      ],
+      "in": "whip",
+      "lens": 40
+     },
+     "caption_highlight": [
+      "eighty"
+     ],
+     "sfx": [
+      {
+       "sfx": "whir",
+       "word": "eighty",
+       "gain_db": -12
+      }
+     ]
     },
     {
      "text": "It's a patch. A very loyal patch.",
-     "visual_prompt": "The faint scar line on his forearm; he pats it fondly."
+     "visual_prompt": "The faint scar line on his forearm; he admires it fondly, head tilting.",
+     "world_cam": {
+      "target": "arm",
+      "size": 0.9,
+      "end_size": 0.8,
+      "dir": [
+       -0.25,
+       -1,
+       0.35
+      ],
+      "in": "whip",
+      "lens": 45
+     },
+     "caption_highlight": [
+      "patch"
+     ],
+     "sfx": [
+      {
+       "sfx": "thump",
+       "word": "loyal",
+       "gain_db": -12
+      }
+     ]
     }
    ]
   },
@@ -139,7 +486,43 @@
    "shots": [
     {
      "text": "So when everyone admires your stitches, the thread is taking credit for your cells' work.",
-     "visual_prompt": "He shows off the stitches to her proudly; she leans in, unimpressed; x-ray flash shows the cells waving under the skin; end close on the knot."
+     "visual_prompt": "He shows off the stitches to her proudly; she leans in, unimpressed; x-ray flash shows the cells waving under the skin; end close on the knot.",
+     "world_cam": {
+      "target": "show",
+      "size": 0.9,
+      "end_size": 0.85,
+      "dir": [
+       0.15,
+       -1,
+       0.15
+      ],
+      "in": "glide",
+      "lens": 35,
+      "reframe": [
+       {
+        "word": "taking",
+        "target": "hook",
+        "size": 0.9,
+        "end_size": 1.0,
+        "dir": [
+         -0.3,
+         -1,
+         0.4
+        ],
+        "in_frames": 10
+       }
+      ]
+     },
+     "caption_highlight": [
+      "credit"
+     ],
+     "sfx": [
+      {
+       "sfx": "shimmer",
+       "word": "work",
+       "gain_db": -12
+      }
+     ]
     }
    ]
   }
@@ -163,5 +546,8 @@
  "roster": {
   "male": "manuel",
   "female": "carla"
+ },
+ "world": {
+  "set": "clinic exam room (Manuel + Carla, DotBow's room) and a light-blue cutaway stage (skin block x30: cut, stitches, cells, collagen, dissolving stitch, strength bar); one camera path"
  }
 }

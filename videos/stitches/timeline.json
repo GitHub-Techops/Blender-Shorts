@@ -1,0 +1,1202 @@
+{
+  "fps": 24,
+  "total_seconds": 52.703,
+  "total_frames": 1265,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "When a doctor gives you stitches,",
+      "start": 0.0,
+      "end": 1.6,
+      "frame_start": 0,
+      "frame_end": 38,
+      "frames": 38
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "the thread isn't healing anything. It's just holding the door shut.",
+      "start": 1.6,
+      "end": 4.557,
+      "frame_start": 38,
+      "frame_end": 109,
+      "frames": 71
+    },
+    {
+      "shot": 3,
+      "beat": 1,
+      "text": "Skin heals fastest when its edges touch.",
+      "start": 4.557,
+      "end": 7.097,
+      "frame_start": 109,
+      "frame_end": 170,
+      "frames": 61
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "Stitches pull them together, so cells cross a crack, not a canyon.",
+      "start": 7.097,
+      "end": 10.678,
+      "frame_start": 170,
+      "frame_end": 256,
+      "frames": 86
+    },
+    {
+      "shot": 5,
+      "beat": 2,
+      "text": "Within a day or two, new skin cells crawl over the top.",
+      "start": 10.678,
+      "end": 13.758,
+      "frame_start": 256,
+      "frame_end": 330,
+      "frames": 74
+    },
+    {
+      "shot": 6,
+      "beat": 2,
+      "text": "Like a road crew that actually shows up.",
+      "start": 13.758,
+      "end": 15.945,
+      "frame_start": 330,
+      "frame_end": 383,
+      "frames": 53
+    },
+    {
+      "shot": 7,
+      "beat": 3,
+      "text": "Underneath, cells called fibroblasts spin collagen fibres across the gap.",
+      "start": 15.945,
+      "end": 20.465,
+      "frame_start": 383,
+      "frame_end": 491,
+      "frames": 108
+    },
+    {
+      "shot": 8,
+      "beat": 3,
+      "text": "Your body is doing the actual sewing.",
+      "start": 20.465,
+      "end": 22.344,
+      "frame_start": 491,
+      "frame_end": 536,
+      "frames": 45
+    },
+    {
+      "shot": 9,
+      "beat": 4,
+      "text": "That's why stitches come out in days.",
+      "start": 22.344,
+      "end": 24.444,
+      "frame_start": 536,
+      "frame_end": 587,
+      "frames": 51
+    },
+    {
+      "shot": 10,
+      "beat": 4,
+      "text": "Face ones in three to five. Legs take up to two weeks, because nobody stops walking.",
+      "start": 24.444,
+      "end": 29.363,
+      "frame_start": 587,
+      "frame_end": 705,
+      "frames": 118
+    },
+    {
+      "shot": 11,
+      "beat": 5,
+      "text": "Some stitches dissolve. Your body slowly breaks the thread down, like a houseguest eating the furniture.",
+      "start": 29.363,
+      "end": 34.77,
+      "frame_start": 705,
+      "frame_end": 834,
+      "frames": 129
+    },
+    {
+      "shot": 12,
+      "beat": 6,
+      "text": "If a cut won't stop bleeding, is very deep, or longer than about five centimetres, get it checked. That part isn't a joke.",
+      "start": 34.77,
+      "end": 41.652,
+      "frame_start": 834,
+      "frame_end": 1000,
+      "frames": 166
+    },
+    {
+      "shot": 13,
+      "beat": 7,
+      "text": "Even fully healed, a scar only gets back about eighty percent of the old strength.",
+      "start": 41.652,
+      "end": 45.952,
+      "frame_start": 1000,
+      "frame_end": 1103,
+      "frames": 103
+    },
+    {
+      "shot": 14,
+      "beat": 7,
+      "text": "It's a patch. A very loyal patch.",
+      "start": 45.952,
+      "end": 48.153,
+      "frame_start": 1103,
+      "frame_end": 1156,
+      "frames": 53
+    },
+    {
+      "shot": 15,
+      "beat": 8,
+      "text": "So when everyone admires your stitches, the thread is taking credit for your cells' work.",
+      "start": 48.153,
+      "end": 52.703,
+      "frame_start": 1156,
+      "frame_end": 1265,
+      "frames": 109
+    }
+  ],
+  "words": [
+    {
+      "word": "When",
+      "start": 0.0,
+      "end": 0.18,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 0.18,
+      "end": 0.26,
+      "beat": 0
+    },
+    {
+      "word": "doctor",
+      "start": 0.26,
+      "end": 0.52,
+      "beat": 0
+    },
+    {
+      "word": "gives",
+      "start": 0.52,
+      "end": 0.78,
+      "beat": 0
+    },
+    {
+      "word": "you",
+      "start": 0.78,
+      "end": 0.92,
+      "beat": 0
+    },
+    {
+      "word": "stitches,",
+      "start": 0.92,
+      "end": 1.26,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 1.6,
+      "end": 1.62,
+      "beat": 0
+    },
+    {
+      "word": "thread",
+      "start": 1.62,
+      "end": 1.88,
+      "beat": 0
+    },
+    {
+      "word": "isn't",
+      "start": 1.88,
+      "end": 2.18,
+      "beat": 0
+    },
+    {
+      "word": "healing",
+      "start": 2.18,
+      "end": 2.42,
+      "beat": 0
+    },
+    {
+      "word": "anything.",
+      "start": 2.42,
+      "end": 2.82,
+      "beat": 0
+    },
+    {
+      "word": "It's",
+      "start": 3.04,
+      "end": 3.2,
+      "beat": 0
+    },
+    {
+      "word": "just",
+      "start": 3.2,
+      "end": 3.34,
+      "beat": 0
+    },
+    {
+      "word": "holding",
+      "start": 3.34,
+      "end": 3.62,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 3.62,
+      "end": 3.82,
+      "beat": 0
+    },
+    {
+      "word": "door",
+      "start": 3.82,
+      "end": 4.02,
+      "beat": 0
+    },
+    {
+      "word": "shut.",
+      "start": 4.02,
+      "end": 4.26,
+      "beat": 0
+    },
+    {
+      "word": "Skin",
+      "start": 4.557,
+      "end": 4.857,
+      "beat": 1
+    },
+    {
+      "word": "heals",
+      "start": 4.857,
+      "end": 5.177,
+      "beat": 1
+    },
+    {
+      "word": "fastest",
+      "start": 5.177,
+      "end": 5.677,
+      "beat": 1
+    },
+    {
+      "word": "when",
+      "start": 5.677,
+      "end": 5.977,
+      "beat": 1
+    },
+    {
+      "word": "its",
+      "start": 5.977,
+      "end": 6.117,
+      "beat": 1
+    },
+    {
+      "word": "edges",
+      "start": 6.117,
+      "end": 6.337,
+      "beat": 1
+    },
+    {
+      "word": "touch.",
+      "start": 6.337,
+      "end": 6.817,
+      "beat": 1
+    },
+    {
+      "word": "Stitches",
+      "start": 7.097,
+      "end": 7.597,
+      "beat": 1
+    },
+    {
+      "word": "pull",
+      "start": 7.597,
+      "end": 7.797,
+      "beat": 1
+    },
+    {
+      "word": "them",
+      "start": 7.797,
+      "end": 7.937,
+      "beat": 1
+    },
+    {
+      "word": "together,",
+      "start": 7.937,
+      "end": 8.317,
+      "beat": 1
+    },
+    {
+      "word": "so",
+      "start": 8.537,
+      "end": 8.677,
+      "beat": 1
+    },
+    {
+      "word": "cells",
+      "start": 8.677,
+      "end": 8.937,
+      "beat": 1
+    },
+    {
+      "word": "cross",
+      "start": 8.937,
+      "end": 9.237,
+      "beat": 1
+    },
+    {
+      "word": "a",
+      "start": 9.237,
+      "end": 9.417,
+      "beat": 1
+    },
+    {
+      "word": "crack,",
+      "start": 9.417,
+      "end": 9.697,
+      "beat": 1
+    },
+    {
+      "word": "not",
+      "start": 9.897,
+      "end": 9.997,
+      "beat": 1
+    },
+    {
+      "word": "a",
+      "start": 9.997,
+      "end": 10.117,
+      "beat": 1
+    },
+    {
+      "word": "canyon.",
+      "start": 10.117,
+      "end": 10.437,
+      "beat": 1
+    },
+    {
+      "word": "Within",
+      "start": 10.678,
+      "end": 10.878,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 10.878,
+      "end": 11.038,
+      "beat": 2
+    },
+    {
+      "word": "day",
+      "start": 11.038,
+      "end": 11.218,
+      "beat": 2
+    },
+    {
+      "word": "or",
+      "start": 11.218,
+      "end": 11.338,
+      "beat": 2
+    },
+    {
+      "word": "two,",
+      "start": 11.338,
+      "end": 11.618,
+      "beat": 2
+    },
+    {
+      "word": "new",
+      "start": 11.758,
+      "end": 11.938,
+      "beat": 2
+    },
+    {
+      "word": "skin",
+      "start": 11.938,
+      "end": 12.198,
+      "beat": 2
+    },
+    {
+      "word": "cells",
+      "start": 12.198,
+      "end": 12.518,
+      "beat": 2
+    },
+    {
+      "word": "crawl",
+      "start": 12.518,
+      "end": 12.838,
+      "beat": 2
+    },
+    {
+      "word": "over",
+      "start": 12.838,
+      "end": 13.118,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 13.118,
+      "end": 13.258,
+      "beat": 2
+    },
+    {
+      "word": "top.",
+      "start": 13.258,
+      "end": 13.558,
+      "beat": 2
+    },
+    {
+      "word": "Like",
+      "start": 13.758,
+      "end": 13.898,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 13.898,
+      "end": 13.998,
+      "beat": 2
+    },
+    {
+      "word": "road",
+      "start": 13.998,
+      "end": 14.258,
+      "beat": 2
+    },
+    {
+      "word": "crew",
+      "start": 14.258,
+      "end": 14.498,
+      "beat": 2
+    },
+    {
+      "word": "that",
+      "start": 14.498,
+      "end": 14.698,
+      "beat": 2
+    },
+    {
+      "word": "actually",
+      "start": 14.698,
+      "end": 15.098,
+      "beat": 2
+    },
+    {
+      "word": "shows",
+      "start": 15.098,
+      "end": 15.378,
+      "beat": 2
+    },
+    {
+      "word": "up.",
+      "start": 15.378,
+      "end": 15.638,
+      "beat": 2
+    },
+    {
+      "word": "Underneath,",
+      "start": 15.945,
+      "end": 16.505,
+      "beat": 3
+    },
+    {
+      "word": "cells",
+      "start": 16.665,
+      "end": 16.945,
+      "beat": 3
+    },
+    {
+      "word": "called",
+      "start": 16.945,
+      "end": 17.285,
+      "beat": 3
+    },
+    {
+      "word": "fibroblasts",
+      "start": 17.285,
+      "end": 18.145,
+      "beat": 3
+    },
+    {
+      "word": "spin",
+      "start": 18.145,
+      "end": 18.565,
+      "beat": 3
+    },
+    {
+      "word": "collagen",
+      "start": 18.565,
+      "end": 19.005,
+      "beat": 3
+    },
+    {
+      "word": "fibres",
+      "start": 19.005,
+      "end": 19.545,
+      "beat": 3
+    },
+    {
+      "word": "across",
+      "start": 19.545,
+      "end": 19.765,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 19.765,
+      "end": 20.045,
+      "beat": 3
+    },
+    {
+      "word": "gap.",
+      "start": 20.045,
+      "end": 20.225,
+      "beat": 3
+    },
+    {
+      "word": "Your",
+      "start": 20.465,
+      "end": 20.505,
+      "beat": 3
+    },
+    {
+      "word": "body",
+      "start": 20.505,
+      "end": 20.785,
+      "beat": 3
+    },
+    {
+      "word": "is",
+      "start": 20.785,
+      "end": 20.965,
+      "beat": 3
+    },
+    {
+      "word": "doing",
+      "start": 20.965,
+      "end": 21.165,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 21.165,
+      "end": 21.345,
+      "beat": 3
+    },
+    {
+      "word": "actual",
+      "start": 21.345,
+      "end": 21.705,
+      "beat": 3
+    },
+    {
+      "word": "sewing.",
+      "start": 21.705,
+      "end": 22.065,
+      "beat": 3
+    },
+    {
+      "word": "That's",
+      "start": 22.344,
+      "end": 22.624,
+      "beat": 4
+    },
+    {
+      "word": "why",
+      "start": 22.624,
+      "end": 22.764,
+      "beat": 4
+    },
+    {
+      "word": "stitches",
+      "start": 22.764,
+      "end": 23.104,
+      "beat": 4
+    },
+    {
+      "word": "come",
+      "start": 23.104,
+      "end": 23.424,
+      "beat": 4
+    },
+    {
+      "word": "out",
+      "start": 23.424,
+      "end": 23.584,
+      "beat": 4
+    },
+    {
+      "word": "in",
+      "start": 23.584,
+      "end": 23.724,
+      "beat": 4
+    },
+    {
+      "word": "days.",
+      "start": 23.724,
+      "end": 24.004,
+      "beat": 4
+    },
+    {
+      "word": "Face",
+      "start": 24.444,
+      "end": 24.724,
+      "beat": 4
+    },
+    {
+      "word": "ones",
+      "start": 24.724,
+      "end": 24.984,
+      "beat": 4
+    },
+    {
+      "word": "in",
+      "start": 24.984,
+      "end": 25.224,
+      "beat": 4
+    },
+    {
+      "word": "three",
+      "start": 25.224,
+      "end": 25.444,
+      "beat": 4
+    },
+    {
+      "word": "to",
+      "start": 25.444,
+      "end": 25.544,
+      "beat": 4
+    },
+    {
+      "word": "five.",
+      "start": 25.544,
+      "end": 25.844,
+      "beat": 4
+    },
+    {
+      "word": "Legs",
+      "start": 26.144,
+      "end": 26.484,
+      "beat": 4
+    },
+    {
+      "word": "take",
+      "start": 26.484,
+      "end": 26.644,
+      "beat": 4
+    },
+    {
+      "word": "up",
+      "start": 26.644,
+      "end": 26.804,
+      "beat": 4
+    },
+    {
+      "word": "to",
+      "start": 26.804,
+      "end": 26.924,
+      "beat": 4
+    },
+    {
+      "word": "two",
+      "start": 26.924,
+      "end": 27.164,
+      "beat": 4
+    },
+    {
+      "word": "weeks,",
+      "start": 27.164,
+      "end": 27.424,
+      "beat": 4
+    },
+    {
+      "word": "because",
+      "start": 27.664,
+      "end": 27.884,
+      "beat": 4
+    },
+    {
+      "word": "nobody",
+      "start": 27.884,
+      "end": 28.244,
+      "beat": 4
+    },
+    {
+      "word": "stops",
+      "start": 28.244,
+      "end": 28.604,
+      "beat": 4
+    },
+    {
+      "word": "walking.",
+      "start": 28.604,
+      "end": 29.024,
+      "beat": 4
+    },
+    {
+      "word": "Some",
+      "start": 29.363,
+      "end": 29.603,
+      "beat": 5
+    },
+    {
+      "word": "stitches",
+      "start": 29.603,
+      "end": 29.963,
+      "beat": 5
+    },
+    {
+      "word": "dissolve.",
+      "start": 29.963,
+      "end": 30.463,
+      "beat": 5
+    },
+    {
+      "word": "Your",
+      "start": 30.903,
+      "end": 31.003,
+      "beat": 5
+    },
+    {
+      "word": "body",
+      "start": 31.003,
+      "end": 31.283,
+      "beat": 5
+    },
+    {
+      "word": "slowly",
+      "start": 31.283,
+      "end": 31.663,
+      "beat": 5
+    },
+    {
+      "word": "breaks",
+      "start": 31.663,
+      "end": 32.003,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 32.003,
+      "end": 32.223,
+      "beat": 5
+    },
+    {
+      "word": "thread",
+      "start": 32.223,
+      "end": 32.503,
+      "beat": 5
+    },
+    {
+      "word": "down,",
+      "start": 32.503,
+      "end": 32.723,
+      "beat": 5
+    },
+    {
+      "word": "like",
+      "start": 32.923,
+      "end": 33.063,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 33.063,
+      "end": 33.183,
+      "beat": 5
+    },
+    {
+      "word": "houseguest",
+      "start": 33.183,
+      "end": 33.743,
+      "beat": 5
+    },
+    {
+      "word": "eating",
+      "start": 33.743,
+      "end": 33.923,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 33.923,
+      "end": 34.123,
+      "beat": 5
+    },
+    {
+      "word": "furniture.",
+      "start": 34.123,
+      "end": 34.403,
+      "beat": 5
+    },
+    {
+      "word": "If",
+      "start": 34.77,
+      "end": 34.93,
+      "beat": 6
+    },
+    {
+      "word": "a",
+      "start": 34.93,
+      "end": 35.01,
+      "beat": 6
+    },
+    {
+      "word": "cut",
+      "start": 35.01,
+      "end": 35.27,
+      "beat": 6
+    },
+    {
+      "word": "won't",
+      "start": 35.27,
+      "end": 35.59,
+      "beat": 6
+    },
+    {
+      "word": "stop",
+      "start": 35.59,
+      "end": 35.75,
+      "beat": 6
+    },
+    {
+      "word": "bleeding,",
+      "start": 35.75,
+      "end": 36.11,
+      "beat": 6
+    },
+    {
+      "word": "is",
+      "start": 36.35,
+      "end": 36.47,
+      "beat": 6
+    },
+    {
+      "word": "very",
+      "start": 36.47,
+      "end": 36.77,
+      "beat": 6
+    },
+    {
+      "word": "deep,",
+      "start": 36.77,
+      "end": 37.07,
+      "beat": 6
+    },
+    {
+      "word": "or",
+      "start": 37.35,
+      "end": 37.45,
+      "beat": 6
+    },
+    {
+      "word": "longer",
+      "start": 37.45,
+      "end": 37.79,
+      "beat": 6
+    },
+    {
+      "word": "than",
+      "start": 37.79,
+      "end": 37.99,
+      "beat": 6
+    },
+    {
+      "word": "about",
+      "start": 37.99,
+      "end": 38.19,
+      "beat": 6
+    },
+    {
+      "word": "five",
+      "start": 38.19,
+      "end": 38.53,
+      "beat": 6
+    },
+    {
+      "word": "centimetres,",
+      "start": 38.53,
+      "end": 39.25,
+      "beat": 6
+    },
+    {
+      "word": "get",
+      "start": 39.43,
+      "end": 39.57,
+      "beat": 6
+    },
+    {
+      "word": "it",
+      "start": 39.57,
+      "end": 39.67,
+      "beat": 6
+    },
+    {
+      "word": "checked.",
+      "start": 39.67,
+      "end": 39.93,
+      "beat": 6
+    },
+    {
+      "word": "That",
+      "start": 40.31,
+      "end": 40.47,
+      "beat": 6
+    },
+    {
+      "word": "part",
+      "start": 40.47,
+      "end": 40.69,
+      "beat": 6
+    },
+    {
+      "word": "isn't",
+      "start": 40.69,
+      "end": 41.09,
+      "beat": 6
+    },
+    {
+      "word": "a",
+      "start": 41.09,
+      "end": 41.13,
+      "beat": 6
+    },
+    {
+      "word": "joke.",
+      "start": 41.13,
+      "end": 41.33,
+      "beat": 6
+    },
+    {
+      "word": "Even",
+      "start": 41.652,
+      "end": 41.912,
+      "beat": 7
+    },
+    {
+      "word": "fully",
+      "start": 41.912,
+      "end": 42.232,
+      "beat": 7
+    },
+    {
+      "word": "healed,",
+      "start": 42.232,
+      "end": 42.652,
+      "beat": 7
+    },
+    {
+      "word": "a",
+      "start": 42.852,
+      "end": 42.892,
+      "beat": 7
+    },
+    {
+      "word": "scar",
+      "start": 42.892,
+      "end": 43.112,
+      "beat": 7
+    },
+    {
+      "word": "only",
+      "start": 43.112,
+      "end": 43.432,
+      "beat": 7
+    },
+    {
+      "word": "gets",
+      "start": 43.432,
+      "end": 43.652,
+      "beat": 7
+    },
+    {
+      "word": "back",
+      "start": 43.652,
+      "end": 43.872,
+      "beat": 7
+    },
+    {
+      "word": "about",
+      "start": 43.872,
+      "end": 44.132,
+      "beat": 7
+    },
+    {
+      "word": "eighty",
+      "start": 44.132,
+      "end": 44.412,
+      "beat": 7
+    },
+    {
+      "word": "percent",
+      "start": 44.412,
+      "end": 44.832,
+      "beat": 7
+    },
+    {
+      "word": "of",
+      "start": 44.832,
+      "end": 45.052,
+      "beat": 7
+    },
+    {
+      "word": "the",
+      "start": 45.052,
+      "end": 45.152,
+      "beat": 7
+    },
+    {
+      "word": "old",
+      "start": 45.152,
+      "end": 45.332,
+      "beat": 7
+    },
+    {
+      "word": "strength.",
+      "start": 45.332,
+      "end": 45.672,
+      "beat": 7
+    },
+    {
+      "word": "It's",
+      "start": 45.952,
+      "end": 46.192,
+      "beat": 7
+    },
+    {
+      "word": "a",
+      "start": 46.192,
+      "end": 46.212,
+      "beat": 7
+    },
+    {
+      "word": "patch.",
+      "start": 46.212,
+      "end": 46.492,
+      "beat": 7
+    },
+    {
+      "word": "A",
+      "start": 46.812,
+      "end": 46.932,
+      "beat": 7
+    },
+    {
+      "word": "very",
+      "start": 46.932,
+      "end": 47.152,
+      "beat": 7
+    },
+    {
+      "word": "loyal",
+      "start": 47.152,
+      "end": 47.452,
+      "beat": 7
+    },
+    {
+      "word": "patch.",
+      "start": 47.452,
+      "end": 47.792,
+      "beat": 7
+    },
+    {
+      "word": "So",
+      "start": 48.153,
+      "end": 48.333,
+      "beat": 8
+    },
+    {
+      "word": "when",
+      "start": 48.333,
+      "end": 48.493,
+      "beat": 8
+    },
+    {
+      "word": "everyone",
+      "start": 48.493,
+      "end": 48.893,
+      "beat": 8
+    },
+    {
+      "word": "admires",
+      "start": 48.893,
+      "end": 49.493,
+      "beat": 8
+    },
+    {
+      "word": "your",
+      "start": 49.493,
+      "end": 49.613,
+      "beat": 8
+    },
+    {
+      "word": "stitches,",
+      "start": 49.613,
+      "end": 49.953,
+      "beat": 8
+    },
+    {
+      "word": "the",
+      "start": 50.293,
+      "end": 50.373,
+      "beat": 8
+    },
+    {
+      "word": "thread",
+      "start": 50.373,
+      "end": 50.653,
+      "beat": 8
+    },
+    {
+      "word": "is",
+      "start": 50.653,
+      "end": 50.813,
+      "beat": 8
+    },
+    {
+      "word": "taking",
+      "start": 50.813,
+      "end": 51.053,
+      "beat": 8
+    },
+    {
+      "word": "credit",
+      "start": 51.053,
+      "end": 51.433,
+      "beat": 8
+    },
+    {
+      "word": "for",
+      "start": 51.433,
+      "end": 51.673,
+      "beat": 8
+    },
+    {
+      "word": "your",
+      "start": 51.673,
+      "end": 51.793,
+      "beat": 8
+    },
+    {
+      "word": "cells'",
+      "start": 51.793,
+      "end": 52.073,
+      "beat": 8
+    },
+    {
+      "word": "work.",
+      "start": 52.233,
+      "end": 52.373,
+      "beat": 8
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "aligned",
+    "7": "aligned",
+    "8": "aligned"
+  }
+}
