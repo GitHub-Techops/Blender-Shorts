@@ -122,3 +122,17 @@ Previews of every catalog id: `assets/previews/<id>.png` (`tests/asset_previews.
 | [downloaded] Gas Pump Nozzle (ghostbusterjeffrey) (glTF 125 kB) | https://sketchfab.com/3d-models/5343a980106c41609a4ba34786d8a088 | CC BY, CREDIT "Gas Pump Nozzle by ghostbusterjeffrey (Sketchfab), CC BY 4.0" | 125 kB | assets/models/gas_pump_nozzle/ | gas_pump hero nozzle (close-ups + x-ray shell) |
 | [downloaded] Ace '11 - Low Poly model (Daniel Zhabotinsky) (glTF 9 MB) | https://sketchfab.com/3d-models/055ff8a21b8d4d279debca089e2fafcd | CC BY, CREDIT "Ace '11 - Low Poly model by Daniel Zhabotinsky (Sketchfab), CC BY 4.0" | 9 MB | assets/models/ace_11_car/ | gas_pump hero car |
 | [downloaded] Medical Examination Room (DotBow) (GLB 2k, 27 MB) | https://sketchfab.com/3d-models/107a137acfb243bea28c76daa7064670 | CC BY, CREDIT "Medical Examination Room by DotBow (Sketchfab), CC BY 4.0" | 27 MB | assets/models/exam_room/ | stitches set |
+
+## Outdoor kit (2026-12-17, user: "from now on we'll be creating outdoor videos only"; Poly Haven API via tools/polyhaven_get.py)
+
+All CC0 (no credit needed), 2k, about 1.2 GB. Log with exact files: assets/polyhaven_downloads.json.
+Used by scripts/lib/outdoor.py (sets: park, backyard, street, city, forest, beach); test renders: tests/outdoor_kit.py.
+
+| Type | Assets | Folder |
+|---|---|---|
+| [downloaded] HDRI | meadow_2 (6 MB), kloofendal_48d_partly_cloudy_puresky (5 MB), wide_street_01 (6 MB), wide_street_02 (6 MB), autumn_park (6 MB), spiaggia_di_mondello (6 MB), rural_asphalt_road (6 MB), je_gray_park (6 MB), green_point_park (7 MB), golden_gate_hills (7 MB), symmetrical_garden_02 (7 MB), clarens_midday (6 MB) | assets/hdri/<id>/ |
+| [downloaded] Ground textures (diff, nor_gl, rough, disp, ao) | leafy_grass (20 MB), grass_path_2 (9 MB), sparse_grass (18 MB), asphalt_02 (13 MB), aerial_asphalt_01 (9 MB), asphalt_04 (15 MB), pavement_02 (17 MB), concrete_pavement (17 MB), hexagonal_concrete_paving (15 MB), forest_ground_04 (16 MB), forest_leaves_02 (6 MB), dirt_floor (15 MB), sand_01 (7 MB), coast_sand_01 (13 MB), cobblestone_floor_04 (9 MB), red_brick_03 (10 MB), rocky_trail (17 MB) | assets/textures/<id>/ |
+| [downloaded] Models | jacaranda_tree (230 MB), island_tree_01 (80 MB), tree_small_02 (115 MB), shrub_01 (11 MB), shrub_02 (5 MB), shrub_03 (4 MB), shrub_04 (4 MB), grass_medium_02 (2 MB), grass_bermuda_01 (5 MB), dandelion_01 (6 MB), boulder_01 (14 MB), rock_07 (6 MB), rock_09 (6 MB), stone_01 (10 MB), tree_stump_01 (11 MB), tree_stump_02 (13 MB), street_lamp_01 (6 MB), street_lamp_02 (5 MB), painted_wooden_bench (8 MB), wooden_picnic_table (18 MB), outdoor_table_chair_set_01 (3 MB), garden_gnome (6 MB), garden_sprinkler_01 (10 MB), garden_hose_wall_mounted_01 (10 MB), planter_box_01 (8 MB), potted_plant_02 (5 MB), stone_fire_pit (10 MB), modular_urban_apartments_facade (41 MB), modular_chainlink_fence (16 MB), modular_street_seating (26 MB), concrete_road_barrier (11 MB), covered_car (8 MB), street_rat (10 MB), fir_sapling (35 MB), pine_sapling_small (32 MB), fern_02 (3 MB), moss_01 (3 MB), dead_tree_trunk_02 (13 MB), rock_moss_set_01 (3 MB), dry_branches_medium_01 (11 MB), Lantern_01 (3 MB), sand_rocks_small_01 (31 MB), coast_rocks_05 (34 MB) | assets/models/polyhaven/<id>/ |
+
+Not usable as-is: modular_urban_apartments_facade and modular_street_seating are kits of loose parts (render as
+floating blocks); assemble them before use.

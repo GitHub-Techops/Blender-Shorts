@@ -60,6 +60,11 @@ videos/) into temp dirs or worktrees: a junction + `git worktree remove --force`
 
 ## Look (measured from the genre, see PLAN.md)
 
+- **Outdoor videos only** (user, 2026-12-17). Start every set from `scripts/lib/outdoor.py` (`outdoor.build(kind)`:
+  park, backyard, street, city, forest, beach: real PBR ground with 3D grass, matching daylight HDRI whose horizon the
+  ground fades into, Poly Haven trees/shrubs/props). Add topic hero models on top; never primitives. New CC0 kit
+  items: `python tools/polyhaven_get.py model|hdri|texture <id> ...`. Check a set with `tests/outdoor_kit.py`.
+
 - Camera rhythm (2026-12-15, measured on a genre leader's Short, reference/IrsHFsVhL8o/breakdown.md): the camera
   is almost never still and re-frames on every 2-4 word phrase (~1.2 s): shot size, angle and push/pull alternate,
   and the frame shows the noun being spoken (register an anchor for each one and use world_cam `reframe`).
