@@ -426,3 +426,22 @@ Notes for next video (gas_pump):
 2. Shot 4 opens on an empty blue frame before the skin stage fills in: every cutaway starts with its subject in view.
 3. Whips land on empty grass (end of shot 3, shot 5): end a whip on a subject, not on the lawn.
 4. The woman spends most of the video in the back or turned away: give the second person a real beat on camera.
+
+## gas_pump (2026-12-17)
+
+"How The Pump Knows Your Tank Is Full ⛽", 34.8 s, Nathan + Sophia. QC passes except the soft 45-50 s target.
+Final stage (build + render + thumbnail + assembly) 17.5 min. Forecourt set + x5 cutaway nozzle built from primitives
+(no new downloads); the top-off tank diagram is stacked vertically to fit the 9:16 frame.
+- Pose people in their own frame (load at rot 0, solve, THEN turn the root): Poser.solve_down/solve_reach search
+  world axes and fail on a person turned 90 degrees. Map reach targets with char_pt().
+- solve_reach's 10-degree grid left hands 20-40 cm short: fine_reach() refines it, and man_for() places the body
+  from the grip point so the target is in reach (hands now ~1-14 cm off).
+- Objects built in a prop's local units (the snorkel mask) are parented with an identity parent inverse, not keep().
+- Don't key the same object twice with mm.write_keys: it overwrites every existing key on the curve.
+
+Notes for next video:
+1. Two contact-sheet samples land mid-whip (grey ground in shot 2, a blur at the end of shot 8): shorten the whip
+   or land it on the subject sooner.
+2. The hung-nozzle ending sits against a plain white pump face: give the last close-up a coloured background.
+3. Macro fuel/air dots blur into blobs in motion: fewer, bigger, slower dots read better.
+4. Still under the 45-50 s target (34.8 s): decide with the user whether 25-35 s stays the norm.

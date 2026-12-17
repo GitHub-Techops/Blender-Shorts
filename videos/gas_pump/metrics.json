@@ -1,0 +1,48 @@
+{
+ "stages": [
+  {
+   "stage": "voice (batch of 1)",
+   "minutes": 2.8,
+   "at": "2026-12-17 12:49"
+  },
+  {
+   "stage": "render",
+   "minutes": 12.4,
+   "at": "2026-12-17 13:21"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 3.69,
+   "at": "2026-12-17 13:25"
+  }
+ ],
+ "render": {
+  "final_minutes": 0.0,
+  "build_minutes": 0.0,
+  "frames": 0,
+  "s_per_frame": 0.0,
+  "rerendered_shots": []
+ },
+ "assets": {
+  "used": [
+   "characters/nathan",
+   "characters/sophia",
+   "hdri/noon_grass",
+   "models/american_house",
+   "models/car_pack",
+   "models/polyhaven",
+   "models/suburban_house"
+  ],
+  "reused": [
+   "hdri/noon_grass",
+   "models/american_house",
+   "models/car_pack",
+   "models/polyhaven",
+   "models/suburban_house"
+  ],
+  "new": [
+   "characters/nathan",
+   "characters/sophia"
+  ]
+ }
+}
