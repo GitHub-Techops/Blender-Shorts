@@ -191,6 +191,18 @@ def render_world():
                 bpy.ops.render.render(write_still=True)
             print(f"[render] shot {n}: check frames in {out_dir}", flush=True)
             continue
+        # frames from an older build of the world are stale: resuming must not keep them (2026-12-17: gas_pump's
+        # rebuilt final silently reused the first build's frames). frames/shotNN/.key = the world key they came from
+        fkey = os.path.join(out_dir, ".key")
+        old = open(fkey).read().strip() if os.path.exists(fkey) else None
+        if old != key:
+            stale = [f for f in os.listdir(out_dir) if f.endswith(".png")]
+            for f in stale:
+                os.remove(os.path.join(out_dir, f))
+            if stale:
+                print(f"[render] shot {n}: {len(stale)} frames from an older build removed", flush=True)
+            with open(fkey, "w") as fh:
+                fh.write(key)
         done = {f for f in os.listdir(out_dir) if f.startswith("f_") and f.endswith(".png")}
         missing = [f for f in range(1, frames + 1) if f"f_{f:04}.png" not in done]
         if not missing:

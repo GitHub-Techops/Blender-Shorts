@@ -1,45 +1,57 @@
 """'How The Pump Knows Your Tank Is Full' (gas_pump): single set, one camera path (lib/world.py).
 
-A bright gas station forecourt (concrete pad, pump island, canopy, the Comrade1280 sedan, CC BY) with the roster cast
-(tools/cast.py: Nathan fills up while staring at his phone, Sophia waits at the back of the car with a coffee), and a
-light-blue cutaway stage (MACRO) with the nozzle five times life size: x-ray shell, sensing hole, air tube, venturi,
-diaphragm, latch and valve, a cut-open filler neck whose fuel rises over the hole. A second spot on the same stage
-(TANK) is the top-off diagram: tank, vent line, charcoal canister. Each shot renders only its own set (hide_sets).
-The nozzle is built from primitives (no download): the same builder makes the life-size and the cutaway one.
+A gas station forecourt built from downloaded models (all CC BY, credited): Elbolillo's "Gas station Props" (canopy,
+pump islands, shop, toilet block, price sign, bins), alvaro932's "Gas pump" as the hero dispenser, Daniel Zhabotinsky's
+"Ace '11" car, and ghostbusterjeffrey's "Gas Pump Nozzle" as the hero nozzle; ground textures from Elbolillo's
+"Gas station". Roster cast (tools/cast.py): Nathan fills up while staring at his phone, Sophia waits with a coffee.
+A light-blue cutaway stage (MACRO) shows the same nozzle model five times life size with an x-ray shell and the
+mechanism inside (sensing hole, air tube, venturi port, diaphragm, latch, valve), in a cut-open filler neck whose fuel
+rises over the hole. TANK is the top-off diagram (tank, vent line, charcoal canister). hide_sets: each shot renders
+only its own set. (The first build used primitives for the nozzle and pump and looked cheap: user, 2026-12-17.)
 """
 import math
 import random
 
 import bpy
-from mathutils import Matrix, Vector
+from mathutils import Euler, Matrix, Vector
 
 from lib import anim, common, people, stage, xray
 from shots import falling_elevator as fe
 from shots import mosquito_magnet as mm
 from shots import saw_stop as st
-from shots import sneeze
+from shots import sneeze  # noqa: F401
 from shots import soda_tab as stb
 from shots import stuck_ring as sr
 from shots import tornado as tn
+from shots import yawn as yw
 
 principled, box, ball, cyl, empty, keep = st.principled, st.box, st.ball, st.cyl, st.empty, st.keep
 key, show = tn.key, tn.show
 
 CAR_AT = Vector((0.0, 0.0, 0.0))
-MAN_AT = Vector((-1.33, -1.24, 0.0))
+MAN_AT = Vector((-1.11, -1.24, 0.0))              # set in build_world from the nozzle grip (man_for)
 MAN_ROT = -100.0                                  # faces -X (the camera side), the car and nozzle on his right
 WOMAN_AT = Vector((0.75, -1.32, 0.0))
 WOMAN_ROT = -100.0
-PUMP_AT = Vector((0.55, -2.8, 0.0))
+PUMP_AT = Vector((0.55, -2.75, 0.0))
+PACK_ROT, PACK_AT = -90.0, Vector((-4.8, -1.15, 0.0))   # props pack: island 'Sidewalk_01' becomes y = -2.75, its
+                                                        # canopy pillar 2.5 m past the hero pump (out of the cameras)
 MACRO = Vector((40.0, -40.0, 5.0))                # the cutaway nozzle (K x life size)
 TANK = Vector((52.0, -40.0, 5.0))                 # the top-off diagram
 K = 5.0
-SPOUT_DIR = Vector((math.cos(math.radians(-30)), 0, math.sin(math.radians(-30))))
+NOZ_SCALE = 0.1                                   # model units -> metres (handle + spout about 31 cm)
+SPOUT_ANGLE = -50.0
+SPOUT_DIR = Vector((math.cos(math.radians(SPOUT_ANGLE)), 0, math.sin(math.radians(SPOUT_ANGLE))))
 SPOUT_BASE = Vector((0.155, 0.0, -0.006))
-SPOUT_LEN = 0.2
+SPOUT_LEN = 0.12                                  # replaced from the model by NozzleModel()
+NOZ = {}                                          # key points of the nozzle model in the nozzle's local frame
 AMBER = (1.0, 0.55, 0.08)
 AIR = (0.45, 0.85, 1.0)
 YELLOW = (1.0, 0.82, 0.05)
+LOOKS = {"Material.003": ("red", (0.62, 0.02, 0.02), 0.0, 0.28),      # body + collar: glossy red plastic
+         "Material.002": ("chrome", (0.86, 0.87, 0.88), 1.0, 0.14),   # spout, guard pieces
+         "Material.004": ("black", (0.03, 0.03, 0.035), 0.0, 0.45),   # lever, spring, details
+         "Material.001": ("rubber", (0.025, 0.025, 0.028), 0.0, 0.6)} # hose stub
 
 
 def smooth(x):
@@ -67,7 +79,102 @@ def fuel_mat(name="Fuel", strength=2.2, alpha=0.75, color=AMBER):
     return xray.glow(name, color, strength=strength, alpha=alpha)
 
 
-# ================================================================ the nozzle
+def tile_material(name, image_parts, scale=0.25, rough=0.85, tint=None):
+    """Image texture tiled in world space (object coordinates x scale), for big flat ground boxes."""
+    m = principled(name, (0.5, 0.5, 0.5), rough=rough)
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    mp = nt.nodes.new("ShaderNodeMapping")
+    mp.inputs["Scale"].default_value = (scale, scale, scale)
+    tex = nt.nodes.new("ShaderNodeTexImage")
+    tex.image = bpy.data.images.load(common.asset(*image_parts), check_existing=True)
+    nt.links.new(tc.outputs["Object"], mp.inputs["Vector"])
+    nt.links.new(mp.outputs["Vector"], tex.inputs["Vector"])
+    out = tex.outputs["Color"]
+    if tint:
+        mix = nt.nodes.new("ShaderNodeMix")
+        mix.data_type, mix.blend_type = "RGBA", "MULTIPLY"
+        mix.inputs["Factor"].default_value = 1.0
+        nt.links.new(out, mix.inputs["A"])
+        mix.inputs["B"].default_value = (*tint, 1)
+        out = mix.outputs["Result"]
+    nt.links.new(out, b.inputs["Base Color"])
+    bump = nt.nodes.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = 0.25
+    nt.links.new(tex.outputs["Color"], bump.inputs["Height"])
+    nt.links.new(bump.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+# ================================================================ the nozzle (downloaded model)
+def liquid_mat(name, flow_dir=(1, 0, 0), keys=None, scale=3.0, strength=1.6, alpha=0.88, color=AMBER):
+    """Glowing amber liquid whose streaks travel along flow_dir: a noise texture in object space slid by keyed
+    mapping offsets (keys = [(frame, distance)], linear). Reads as running fuel, not as dots."""
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    mp = nt.nodes.new("ShaderNodeMapping")
+    mp.inputs["Scale"].default_value = (scale, scale, scale)
+    nz = nt.nodes.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = 2.2
+    nz.inputs["Detail"].default_value = 4.0
+    nz.inputs["Roughness"].default_value = 0.55
+    ramp = nt.nodes.new("ShaderNodeValToRGB")
+    ramp.color_ramp.elements[0].position, ramp.color_ramp.elements[1].position = 0.35, 0.7
+    ramp.color_ramp.elements[0].color = (0.45, 0.45, 0.45, 1)
+    ramp.color_ramp.elements[1].color = (1.6, 1.6, 1.6, 1)
+    nt.links.new(tc.outputs["Object"], mp.inputs["Vector"])
+    nt.links.new(mp.outputs["Vector"], nz.inputs["Vector"])
+    nt.links.new(nz.outputs["Fac"], ramp.inputs["Fac"])
+    b = nt.nodes.new("ShaderNodeBsdfPrincipled")
+    b.inputs["Base Color"].default_value = (*color, 1)
+    b.inputs["Roughness"].default_value = 0.06
+    b.inputs["Coat Weight"].default_value = 1.0
+    b.inputs["Emission Color"].default_value = (*color, 1)
+    mul = nt.nodes.new("ShaderNodeMath")
+    mul.operation = "MULTIPLY"
+    mul.inputs[1].default_value = strength
+    nt.links.new(ramp.outputs["Color"], mul.inputs[0])
+    nt.links.new(mul.outputs[0], b.inputs["Emission Strength"])
+    bump = nt.nodes.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = 0.35
+    nt.links.new(nz.outputs["Fac"], bump.inputs["Height"])
+    nt.links.new(bump.outputs["Normal"], b.inputs["Normal"])
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    mix = nt.nodes.new("ShaderNodeMixShader")
+    mix.inputs["Fac"].default_value = alpha
+    nt.links.new(tr.outputs[0], mix.inputs[1])
+    nt.links.new(b.outputs[0], mix.inputs[2])
+    nt.links.new(mix.outputs[0], out.inputs["Surface"])
+    m.surface_render_method = "BLENDED"
+    d = Vector(flow_dir).normalized()
+    for f, dist in (keys or []):
+        mp.inputs["Location"].default_value = tuple(-d * dist)
+        mp.inputs["Location"].keyframe_insert("default_value", frame=f)
+    if keys and m.node_tree.animation_data and m.node_tree.animation_data.action:
+        for fc in anim_fcurves(m.node_tree.animation_data.action):
+            for kp in fc.keyframe_points:
+                kp.interpolation = "LINEAR"
+    return m
+
+
+def anim_fcurves(action):
+    """F-curves of an action (Blender 5 keeps them in layers/strips/channelbags)."""
+    try:
+        return list(action.fcurves)
+    except AttributeError:
+        out = []
+        for layer in action.layers:
+            for strip in layer.strips:
+                for cb in strip.channelbags:
+                    out.extend(cb.fcurves)
+        return out
+
+
 def tip_point():
     return SPOUT_BASE + SPOUT_DIR * SPOUT_LEN
 
@@ -76,91 +183,178 @@ def hole_point():
     n = Vector((SPOUT_DIR.z, 0.0, -SPOUT_DIR.x))          # perpendicular to the spout in XZ, pointing down
     if n.z > 0:
         n = -n
-    return tip_point() - SPOUT_DIR * 0.016 + n * 0.0105, n
+    return tip_point() - SPOUT_DIR * 0.016 + n * NOZ.get("spout_r", 0.0105), n
+
+
+class NozzleModel:
+    """Imports ghostbusterjeffrey's nozzle once, bakes it into the nozzle's local frame (metres; spout from SPOUT_BASE
+    along SPOUT_DIR) and fills NOZ with its key points. make() builds light copies sharing the mesh data."""
+
+    def __init__(self):
+        global SPOUT_LEN
+        before = set(bpy.data.objects)
+        bpy.ops.import_scene.gltf(filepath=common.asset("models", "gas_pump_nozzle", "scene.gltf"))
+        new = [o for o in bpy.data.objects if o not in before]
+        for o in new:
+            o.select_set(False)
+        bpy.context.view_layer.objects.active = None
+        bpy.context.view_layer.update()
+        meshes = [o for o in new if o.type == "MESH"]
+        for m in meshes:
+            mw = m.matrix_world.copy()
+            m.parent = None
+            m.data.transform(mw)
+            m.matrix_world = Matrix.Identity(4)
+        for o in new:
+            if o.type != "MESH":
+                bpy.data.objects.remove(o, do_unlink=True)
+        by = {m.name.split(".")[0]: m for m in meshes}
+
+        def centre(o):
+            vs = [v.co for v in o.data.vertices]
+            return sum(vs, Vector()) / len(vs)
+
+        def bbox_c(o):
+            vs = [v.co for v in o.data.vertices]
+            return Vector([(min(v[i] for v in vs) + max(v[i] for v in vs)) / 2 for i in range(3)])
+
+        spout = by["Object_24"]
+        zs = sorted(v.co.z for v in spout.data.vertices)
+        low = [v.co for v in spout.data.vertices if v.co.z < zs[0] + 0.12]
+        A = bbox_c(by["Object_12"])                       # where the spout leaves the head
+        B = sum(low, Vector()) / len(low)                 # spout tip
+        phi = math.degrees(math.atan2(B.z - A.z, B.x - A.x))
+        theta = math.radians(phi - SPOUT_ANGLE)           # Ry(theta) turns the spout to SPOUT_ANGLE
+        R = Matrix.Rotation(theta, 4, "Y")
+        S = Matrix.Scale(NOZ_SCALE, 4)
+        Ap = (R @ S @ A.to_4d()).to_3d()
+        T = Matrix.Translation(SPOUT_BASE - Ap) @ R @ S
+        self.M = T
+        SPOUT_LEN = (B - A).length * NOZ_SCALE
+        # spout radius: half the spout tube's thickness across its axis
+        NOZ["spout_r"] = NOZ_SCALE * min(spout.dimensions.y, 0.25) / 2 + 0.0005
+        mp = lambda p: (T @ Vector(p).to_4d()).to_3d()    # noqa: E731
+        hose = by["Object_14"]
+        xs = sorted(v.co.x for v in hose.data.vertices)
+        end = [v.co for v in hose.data.vertices if v.co.x < xs[0] + 0.15]
+        NOZ.update({"body": mp(bbox_c(by["Object_4"])), "inlet": mp(bbox_c(by["Object_15"])),
+                    "grip": mp(bbox_c(by["Object_18"])), "hose_end": mp(sum(end, Vector()) / len(end)),
+                    "spout_base": SPOUT_BASE.copy(), "tip": tip_point()})
+        lever = by["Object_8"]
+        lz = sorted(v.co.z for v in lever.data.vertices)
+        top = [v.co for v in lever.data.vertices if v.co.z > lz[-1] - 0.12]
+        NOZ["lever_pivot"] = mp(sum(top, Vector()) / len(top))
+        for m in meshes:
+            m.data.transform(T)
+            me = m.data
+            me.shade_smooth()
+            try:
+                me.set_sharp_from_angle(angle=math.radians(40))
+            except Exception:
+                pass
+            m.hide_render = m.hide_viewport = True
+        self.parts = [(m.name.split(".")[0], m.data, (m.data.materials[0].name if m.data.materials else "")) for m in meshes]
+        self.mats = {}
+        print(f"[gas_pump] nozzle model: spout {phi:.0f} deg -> {SPOUT_ANGLE:.0f}, length {SPOUT_LEN * 100:.1f} cm, "
+              f"points { {k: tuple(round(x, 3) for x in v) for k, v in NOZ.items() if hasattr(v, 'x')} }", flush=True)
+
+    def material(self, src, xray_on):
+        look = LOOKS.get(src, ("grey", (0.5, 0.5, 0.5), 0.3, 0.4))
+        if src == "spout":
+            look = ("spout", (0.78, 0.79, 0.8), 1.0, 0.22)
+        k = (look[0], xray_on)
+        if k not in self.mats:
+            nm, col, metal, rough = look
+            if xray_on:
+                self.mats[k] = xr_mat(f"BigNoz.{nm}", col, metal=metal, rough=rough)
+            else:
+                m = principled(f"Noz.{nm}", col, metal=metal, rough=rough, coat=0.5 if nm == "red" else 0.0)
+                self.mats[k] = m
+        return self.mats[k]
+
+    def make(self, name, root, xray_on):
+        """Copies of the model's meshes under root (object-level materials). Returns {part name: object}."""
+        out = {}
+        for pname, data, src in self.parts:
+            o = bpy.data.objects.new(f"{name}.{pname}", data)
+            bpy.context.scene.collection.objects.link(o)
+            o.parent = root
+            if o.material_slots:
+                o.material_slots[0].link = "OBJECT"
+                o.material_slots[0].material = self.material("spout" if pname == "Object_24" else src, xray_on)
+            out[pname] = o
+        return out
+
+
+MODEL = {}
 
 
 def build_nozzle(name, xray_on=False, internals=False):
-    """Nozzle in local metres at the origin: hose inlet at x=0, body along +X, spout down 30 degrees.
-    Returns dict of parts; everything is parented to parts['root'] (move/turn/scale the root)."""
+    """Nozzle in local metres at the origin (hose stub up-left, spout down SPOUT_ANGLE). Everything is parented to
+    parts['root'] (move/turn/scale the root)."""
+    if "m" not in MODEL:
+        MODEL["m"] = NozzleModel()
+    nm = MODEL["m"]
     P = {}
     root = empty(name)
     P["root"] = root
-    mk = xr_mat if xray_on else (lambda n, c, metal=0.0, rough=0.4: principled(n, c, metal=metal, rough=rough))
-    body_m = mk(f"{name}Body", (0.62, 0.64, 0.66), metal=0.85, rough=0.32)
-    grip_m = mk(f"{name}Grip", (0.03, 0.03, 0.035), rough=0.55)
-    boot_m = mk(f"{name}Boot", (0.05, 0.42, 0.14), rough=0.5)
-    spout_m = mk(f"{name}Spout", (0.78, 0.79, 0.8), metal=0.9, rough=0.25)
-    parts = []
-    parts.append(cyl(f"{name}.Body", 0.031, 0.125, (0.088, 0, 0.002), (1, 0, 0), body_m, verts=40))
-    parts.append(cyl(f"{name}.Hump", 0.024, 0.09, (0.085, 0, 0.022), (1, 0, 0), body_m, verts=32))
-    parts.append(cyl(f"{name}.Inlet", 0.022, 0.06, (0.0, 0, 0.0), (1, 0, 0), grip_m, verts=32))
-    parts.append(cyl(f"{name}.Boot", 0.027, 0.035, (0.162, 0, -0.004), SPOUT_DIR, boot_m, verts=32))
-    sp = cyl(f"{name}.Spout", 0.011, SPOUT_LEN, SPOUT_BASE + SPOUT_DIR * SPOUT_LEN / 2, SPOUT_DIR, spout_m, verts=32)
-    parts.append(sp)
-    P["spout"] = sp
-    # trigger lever under the body, hinged at its back end
-    piv = empty(f"{name}.LeverPivot", (0.035, 0, -0.03))
-    lev = box(f"{name}.Lever", (0.035, -0.011, -0.04), (0.14, 0.011, -0.03), grip_m, bevel=0.003)
-    keep(lev, piv)
+    objs = nm.make(name, root, xray_on)
+    # the lever (trigger) swings about its top end
+    piv = empty(f"{name}.LeverPivot", NOZ["lever_pivot"])
     piv.rotation_mode = "XYZ"
+    lev = objs["Object_8"]
+    lev.parent = piv
+    lev.matrix_parent_inverse = Matrix.Translation(-NOZ["lever_pivot"])
+    piv.parent = root
     P["lever"] = piv
-    gpts = [Vector((0.025, 0, -0.026)), Vector((0.03, 0, -0.06)), Vector((0.06, 0, -0.072)), Vector((0.12, 0, -0.072)),
-            Vector((0.148, 0, -0.06)), Vector((0.15, 0, -0.03))]
-    parts.append(sr.tube(f"{name}.Guard", gpts, 0.0042, grip_m))
-    # the sensing hole (a dark dot on the underside near the tip)
     hp, n = hole_point()
-    hole_m = principled(f"{name}Hole", (0.01, 0.01, 0.01), rough=0.9)
-    hole = cyl(f"{name}.Hole", 0.0042, 0.0016, hp, n, hole_m, verts=20)
-    parts.append(hole)
-    P["hole"] = hp
-    P["hole_n"] = n
+    hole = cyl(f"{name}.Hole", 0.0042, 0.0016, hp, n, principled(f"{name}Hole", (0.01, 0.01, 0.01), rough=0.9), verts=20)
+    keep(hole, root)
+    P["hole"], P["hole_n"] = hp, n
     if internals:
+        body, inlet, sb = NOZ["body"], NOZ["inlet"], SPOUT_BASE
+        throat = inlet.lerp(sb, 0.6)
+        cham_c = body + Vector((0.01, 0, 0.012))
         air_m = principled(f"{name}AirTube", (0.75, 0.92, 1.0), rough=0.3, emit=2.0)
-        cham_c = Vector((0.1, 0, 0.03))
-        inner = [hp - n * 0.006, tip_point() - SPOUT_DIR * 0.03 - n * 0.006,
-                 SPOUT_BASE + SPOUT_DIR * 0.02 - n * 0.006, Vector((0.14, 0, 0.012)), Vector((0.12, 0, 0.024)), cham_c]
+        inner = [hp - n * 0.006, tip_point() - SPOUT_DIR * 0.03 - n * 0.005, sb + SPOUT_DIR * 0.012 - n * 0.005,
+                 sb.lerp(cham_c, 0.5) + Vector((0, 0, 0.01)), cham_c]
         P["air_path"] = inner
-        parts.append(sr.tube(f"{name}.AirTube", inner, 0.0021, air_m))
-        # venturi side port: from the throat up to the chamber
-        ven = [Vector((0.095, 0, -0.004)), Vector((0.095, 0, 0.022))]
+        P["parts_air"] = sr.tube(f"{name}.AirTube", inner, 0.0021, air_m)
+        ven = [throat, cham_c - Vector((0, 0, 0.007))]
         P["venturi_port"] = ven
-        parts.append(sr.tube(f"{name}.VenturiPort", ven, 0.0018, air_m))
-        # diaphragm chamber + diaphragm + stem/latch + main valve
-        cham_m = principled(f"{name}Chamber", (0.85, 0.9, 1.0), rough=0.2, emit=0.15)
-        ch = cyl(f"{name}.Chamber", 0.021, 0.012, cham_c + Vector((0, 0, 0.002)), (0, 0, 1), cham_m, verts=32)
-        ch.data.materials.clear()
-        ch.data.materials.append(xray.glow(f"{name}ChamberGlass", (0.75, 0.9, 1.0), strength=0.4, alpha=0.25))
-        parts.append(ch)
+        vt = sr.tube(f"{name}.VenturiPort", ven, 0.0018, air_m)
+        cham = cyl(f"{name}.Chamber", 0.021, 0.012, cham_c + Vector((0, 0, 0.002)), (0, 0, 1),
+                   xray.glow(f"{name}ChamberGlass", (0.75, 0.9, 1.0), strength=0.4, alpha=0.25), verts=32)
         dia_m = principled(f"{name}Diaphragm", (0.45, 0.06, 0.12), rough=0.6, emit=0.2)
         dia_e = empty(f"{name}.DiaphragmMove", cham_c)
         dia = cyl(f"{name}.Diaphragm", 0.019, 0.0024, cham_c, (0, 0, 1), dia_m, verts=32)
-        stem = cyl(f"{name}.Stem", 0.0022, 0.03, cham_c + Vector((0, 0, -0.016)), (0, 0, 1), grip_m, verts=12)
+        stem = cyl(f"{name}.Stem", 0.0022, 0.022, cham_c + Vector((0, 0, -0.012)), (0, 0, 1),
+                   principled(f"{name}StemMat", (0.1, 0.1, 0.1), rough=0.4), verts=12)
         keep(dia, dia_e)
         keep(stem, dia_e)
-        P["diaphragm"] = dia_e
-        P["diaphragm_mat"] = dia_m
-        latch_piv = empty(f"{name}.LatchPivot", (0.1, 0, -0.016))
-        latch = box(f"{name}.Latch", (0.05, -0.003, -0.019), (0.1, 0.003, -0.013),
-                    principled(f"{name}LatchMat", (0.95, 0.7, 0.1), metal=0.6, rough=0.3, emit=0.3))
-        keep(latch, latch_piv)
+        P["diaphragm"], P["diaphragm_mat"] = dia_e, dia_m
+        lp = cham_c + Vector((0, 0, -0.024))
+        latch_piv = empty(f"{name}.LatchPivot", lp)
         latch_piv.rotation_mode = "XYZ"
+        to_lev = (NOZ["lever_pivot"] - lp)
+        latch = sr.tube(f"{name}.Latch", [lp, lp + to_lev * 0.8], 0.0028,
+                        principled(f"{name}LatchMat", (0.95, 0.7, 0.1), metal=0.6, rough=0.3, emit=0.3))
+        keep(latch, latch_piv)
         P["latch"] = latch_piv
+        axis = (sb - inlet).normalized()
+        vpos = inlet.lerp(sb, 0.3)
         seat = sr.torus(f"{name}.Seat", 0.012, 0.0025, principled(f"{name}SeatMat", (0.3, 0.3, 0.32), metal=0.8, rough=0.3),
-                        loc=(0.04, 0, -0.002))
-        seat.rotation_euler = (0, math.pi / 2, 0)
-        parts.append(seat)
-        valve_e = empty(f"{name}.ValveMove", (0.05, 0, -0.002))
-        valve = cyl(f"{name}.Valve", 0.0115, 0.008, (0.05, 0, -0.002), (1, 0, 0),
+                        loc=tuple(vpos - axis * 0.01))
+        seat.rotation_mode = "QUATERNION"
+        seat.rotation_quaternion = axis.to_track_quat("Z", "Y")
+        valve_e = empty(f"{name}.ValveMove", vpos)
+        valve = cyl(f"{name}.Valve", 0.0115, 0.008, vpos, axis,
                     principled(f"{name}ValveMat", (0.25, 0.27, 0.3), metal=0.8, rough=0.3), verts=24)
         keep(valve, valve_e)
-        P["valve"] = valve_e
-        # fuel path (inlet -> throat -> spout tip)
-        P["fuel_path"] = [Vector((-0.02, 0, 0.0)), Vector((0.05, 0, -0.002)), Vector((0.095, 0, -0.004)),
-                          Vector((0.15, 0, -0.006)), SPOUT_BASE + SPOUT_DIR * 0.05, tip_point()]
-        for o in (dia_e, latch_piv, valve_e):
+        P["valve"], P["valve_axis"] = valve_e, axis
+        P["fuel_path"] = [NOZ["hose_end"], inlet, vpos, throat, sb, sb + SPOUT_DIR * 0.03, tip_point()]
+        for o in (P["parts_air"], vt, cham, seat, dia_e, latch_piv, valve_e):
             keep(o, root)
-    for o in parts + [piv]:
-        keep(o, root)
     P["parts"] = [o for o in tn.tree_of(root)]
     return P
 
@@ -205,7 +399,7 @@ def flow(name, pts, n, f0, f1, speed_fn, radius, mat, seed=0, jitter=0.0):
     for i in range(n):
         off = i / n
         jit = Vector((r.uniform(-1, 1), r.uniform(-1, 1), r.uniform(-1, 1))) * jitter
-        o = ball(f"{name}{i}", radius, pts[0], mat, seg=10)
+        o = ball(f"{name}{i}", radius, pts[0], mat, seg=12)
         locs = [path_point(pts, (p + off) % 1.0) + jit for p in phases]
         write_keys(o, "location", frames, locs)
         show([o], f0, f1 + 1)
@@ -214,130 +408,164 @@ def flow(name, pts, n, f0, f1, speed_fn, radius, mat, seed=0, jitter=0.0):
 
 
 # ================================================================ the forecourt
+CLUTTER = ("Candy", "Boxs", "Cigars", "Checker", "Board", "Desk", "Fusible", "Management_0", "Pack_lighters", "Others",
+           "Coffee_machine", "ice_slush", "Shelving", "Fridge_D", "Fuel_pump_02", "Dispenser_Fuel")
+
+
 def build_forecourt(sc):
     common.world_hdri(common.asset("hdri", "noon_grass", "noon_grass_2k.hdr"), strength=1.0)
     sun = bpy.data.lights.new("Sun", "SUN")
-    sun.energy, sun.color, sun.angle = 2.2, (1.0, 0.92, 0.8), math.radians(4)
+    sun.energy, sun.color, sun.angle = 2.4, (1.0, 0.92, 0.8), math.radians(3)
     so = bpy.data.objects.new("Sun", sun)
     sc.collection.objects.link(so)
-    so.rotation_euler = (math.radians(48), 0, math.radians(-35))
-    conc = tn.noisy("Concrete", (0.27, 0.265, 0.25), (0.36, 0.35, 0.33), 4.0, rough=0.85, bump=0.15)
-    box("Pad", (-40, -30, -0.1), (40, 9.0, 0.0), conc)
-    for x in range(-12, 12, 3):                                   # expansion joints
-        box(f"Joint{x}", (x, -30, 0.0), (x + 0.02, 9.0, 0.002), principled("Joint", (0.25, 0.25, 0.24), rough=0.9))
-    box("Road", (-60, 9.0, -0.1), (60, 14.5, 0.012), tn.noisy("Asphalt", (0.05, 0.05, 0.055), (0.08, 0.08, 0.085), 30))
-    for x in range(-30, 30, 3):
-        box("Lane", (x, 11.68, 0.012), (x + 1.4, 11.82, 0.016), principled("LaneW", (0.85, 0.83, 0.75)))
-    box("Verge", (-60, 14.5, -0.1), (60, 40, 0.01), tn.noisy("Verge", (0.07, 0.14, 0.03), (0.13, 0.22, 0.05), 3.0))
-    tn.load_model(("models", "american_house", "scene.gltf"), "HouseA", (-12.5, 20.5, 0), size=12.0, axis=0)
-    tn.load_model(("models", "suburban_house", "scene.gltf"), "HouseB", (4.0, 22.0, 0), size=11.0, axis=0, rot=90)
-    tn.load_model(("models", "polyhaven", "island_tree_02", "island_tree_02_2k.gltf"), "TreeA", (-5.0, 16.5, 0), size=6.0)
-    tn.load_model(("models", "polyhaven", "island_tree_02", "island_tree_02_2k.gltf"), "TreeB", (12.0, 17.0, 0), size=5.5)
-    # canopy: four posts, a deck with a red fascia, bright light panels underneath
-    white = principled("CanopyWhite", (0.92, 0.92, 0.9), rough=0.5)
-    red = principled("CanopyRed", (0.8, 0.06, 0.05), rough=0.4, emit=0.15)
-    for x in (-4.5, 4.5):
-        for y in (-4.6, 2.6):
-            box("CanopyPost", (x - 0.15, y - 0.15, 0), (x + 0.15, y + 0.15, 5.2), white, bevel=0.02)
-    box("CanopyDeck", (-6.5, -6.0, 5.2), (6.5, 4.0, 5.6), white)
-    for (a, b) in (((-6.55, -6.05, 5.2), (6.55, -5.95, 5.75)), ((-6.55, 3.95, 5.2), (6.55, 4.05, 5.75)),
-                   ((-6.55, -6.05, 5.2), (-6.45, 4.05, 5.75)), ((6.45, -6.05, 5.2), (6.55, 4.05, 5.75))):
-        box("Fascia", a, b, red)
-    panel = principled("CanopyPanel", (1.0, 0.98, 0.94), emit=3.0)
-    for x in (-3.0, 0.0, 3.0):
-        for y in (-3.6, -1.0, 1.6):
-            box("Panel", (x - 0.5, y - 0.35, 5.17), (x + 0.5, y + 0.35, 5.2), panel)
-    common.add_area_light((0.0, -1.0, 5.1), (0.0, -1.0, 0.0), power=700, size=7.0, color=(1.0, 0.97, 0.92),
+    so.rotation_euler = (math.radians(50), 0, math.radians(-40))
+    # the props pack: canopy, islands, pumps, shop, toilets, price sign, bins; the shop clutter display goes
+    root, meshes = st.import_any(("models", "gas_station_props", "scene.gltf"), "StationPack")
+    for m in meshes:
+        if any(m.name.startswith(c) for c in CLUTTER):
+            bpy.data.objects.remove(m, do_unlink=True)
+    root.rotation_euler = (0, 0, math.radians(PACK_ROT))
+    root.location = tuple(PACK_AT)
+    bpy.context.view_layer.update()
+    # ground: textured concrete forecourt, asphalt beyond, grass verge, from the Gas station pack's textures
+    conc = tile_material("ForecourtConcrete", ("models", "gas_station", "textures", "Concrete_baseColor.jpeg"),
+                         scale=0.22)
+    asph = tile_material("RoadAsphalt", ("models", "gas_station", "textures", "AsphaltDamaged_baseColor.jpeg"),
+                         scale=0.12)
+    box("Pad", (-14, -24, -0.1), (16, 8.0, 0.0), conc)
+    box("Road", (-60, -60, -0.12), (60, 60, -0.005), asph)
+    tn.load_model(("models", "polyhaven", "island_tree_02", "island_tree_02_2k.gltf"), "TreeA", (-9.0, 22.0, 0), size=8.0)
+    tn.load_model(("models", "polyhaven", "island_tree_02", "island_tree_02_2k.gltf"), "TreeB", (16.0, 18.0, 0), size=7.0)
+    tn.load_model(("models", "polyhaven", "island_tree_02", "island_tree_02_2k.gltf"), "TreeC", (-14.0, -6.0, 0), size=7.5)
+    # canopy downlight (the pack's panels are textures) + a soft face fill
+    common.add_area_light((1.0, -2.0, 6.3), (1.0, -2.0, 0.0), power=900, size=8.0, color=(1.0, 0.97, 0.92),
                           name="CanopyLight")
-    common.add_area_light((-3.6, -2.9, 2.0), (-1.2, -1.5, 1.3), power=120, size=2.0, color=(1.0, 0.95, 0.88),
+    common.add_area_light((-3.8, -2.9, 2.0), (-1.1, -1.3, 1.3), power=110, size=2.0, color=(1.0, 0.95, 0.88),
                           name="FaceFill")
-    # price sign at the road
-    box("SignPole", (-7.1, 7.6, 0), (-6.9, 7.8, 3.2), principled("SignPole", (0.3, 0.3, 0.32), metal=0.6, rough=0.4))
-    box("SignBoard", (-7.9, 7.55, 3.0), (-6.1, 7.85, 4.4), white, bevel=0.03)
-    fe.text_box("SignGas", "GAS", Vector((-7.0, 7.5, 3.85)), 0.32, (1, 1, 1),
-                principled("SignPlate", (0.8, 0.06, 0.05), rough=0.4, emit=0.4))
 
 
 def build_car(sc):
-    root, meshes = st.import_any(("models", "car_pack", "scene.gltf"), "CarSrc")
-    keep_ = lambda n: n.startswith("Sedan") or (n.startswith("Wheel_A") and not n.endswith(".001"))  # noqa: E731
-    mine = [m for m in meshes if keep_(m.name)]
+    """Daniel Zhabotinsky's Ace '11 (real size, front to +X), repainted a deep blue by a hue shift of its texture."""
+    root, meshes = st.import_any(("models", "ace_11_car", "scene.gltf"), "Car")
+    root.location = tuple(CAR_AT)
+    bpy.context.view_layer.update()
     for m in meshes:
-        if m not in mine:
-            bpy.data.objects.remove(m, do_unlink=True)
-    bpy.context.view_layer.update()
-    mn, mx = tn.yw.bounds(mine)
-    c = Vector(((mn.x + mx.x) / 2, (mn.y + mx.y) / 2, mn.z))
-    car = empty("Car", c)
-    for m in mine:
-        keep(m, car)
-    car.rotation_euler = (0, 0, math.radians(-90))               # front (+Y in the pack) now points +X
-    car.location = tuple(CAR_AT)
-    bpy.context.view_layer.update()
-    # repaint: a deep blue instead of the pack's taxi yellow
-    for m in mine:
         for slot in m.material_slots:
             mat = slot.material
-            if mat and "body" in mat.name.lower() and mat.use_nodes:
-                b = mat.node_tree.nodes.get("Principled BSDF")
-                if b:
-                    for l in list(b.inputs["Base Color"].links):
-                        mat.node_tree.links.remove(l)
-                    b.inputs["Base Color"].default_value = (0.02, 0.07, 0.3, 1)
-                    b.inputs["Coat Weight"].default_value = 0.6
-                    b.inputs["Roughness"].default_value = 0.3
-    return car, mine
+            if not (mat and mat.name.startswith("Ace11_Bodymat") and mat.use_nodes) or mat.get("_repaint"):
+                continue
+            nt = mat.node_tree
+            b = nt.nodes.get("Principled BSDF")
+            src = b.inputs["Base Color"].links[0].from_socket if b.inputs["Base Color"].links else None
+            hs = nt.nodes.new("ShaderNodeHueSaturation")
+            hs.inputs["Hue"].default_value = 0.97                  # yellow -> deep blue
+            hs.inputs["Saturation"].default_value = 1.1
+            hs.inputs["Value"].default_value = 0.55
+            if src:
+                nt.links.new(src, hs.inputs["Color"])
+            else:
+                hs.inputs["Color"].default_value = b.inputs["Base Color"].default_value
+            nt.links.new(hs.outputs["Color"], b.inputs["Base Color"])
+            b.inputs["Coat Weight"].default_value = 0.8
+            b.inputs["Coat Roughness"].default_value = 0.05
+            mat["_repaint"] = 1
+    return root, meshes
 
 
-def side_point(x, z, y_from=-3.0):
+def side_point(x, z, y_from=-1.6):
     """Where a ray from -Y hits the car's side at (x, z)."""
     dg = bpy.context.evaluated_depsgraph_get()
     hit, loc, nrm, *_ = bpy.context.scene.ray_cast(dg, Vector((x, y_from, z)), Vector((0, 1, 0)))
-    return (loc, nrm) if hit else (Vector((x, -0.95, z)), Vector((0, -1, 0)))
+    return (loc, nrm) if hit else (Vector((x, -0.9, z)), Vector((0, -1, 0)))
 
 
 def build_pump(sc):
-    """Dispenser on an island, display on its -Y face, nozzle holster on its -X face."""
-    white = principled("PumpWhite", (0.93, 0.93, 0.92), rough=0.4)
-    red = principled("PumpRed", (0.82, 0.06, 0.05), rough=0.35, emit=0.1)
-    dark = principled("PumpDark", (0.04, 0.05, 0.06), rough=0.3)
-    P = PUMP_AT
-    box("Island", P + Vector((-1.6, -0.55, 0)), P + Vector((1.6, 0.55, 0.16)),
-        principled("IslandCurb", (0.75, 0.74, 0.7), rough=0.8), bevel=0.04)
-    box("Pump", P + Vector((-0.38, -0.27, 0.16)), P + Vector((0.38, 0.27, 1.75)), white, bevel=0.03)
-    box("PumpTop", P + Vector((-0.4, -0.29, 1.75)), P + Vector((0.4, 0.29, 2.05)), red, bevel=0.03)
-    box("PumpScreen", P + Vector((-0.28, -0.285, 1.2)), P + Vector((0.28, -0.27, 1.6)), dark, bevel=0.01)
-    box("PumpStripe", P + Vector((-0.385, -0.28, 0.5)), P + Vector((0.385, -0.27, 0.6)), red)
-    fe.text_box("PumpBrand", "FUEL", P + Vector((0.0, -0.3, 1.86)), 0.09, (1, 1, 1),
-                principled("PumpBrandPlate", (0.82, 0.06, 0.05), rough=0.35, emit=0.3))
-    # holster on the -X face: a cradle the nozzle hangs in, spout down
-    hol = P + Vector((-0.4, -0.05, 1.12))
-    box("Holster", hol + Vector((-0.09, -0.06, -0.06)), hol + Vector((0.0, 0.06, 0.02)), dark, bevel=0.01)
-    return hol
+    """alvaro932's dispenser on the island, turned so its screen and holsters face +Y (the car). Returns the hang
+    point for the hero nozzle: in front of the face at its -X end, beside the pump's own nozzles."""
+    root, meshes = st.import_any(("models", "gas_pump", "scene.gltf"), "HeroPump")
+    root.rotation_euler.z += math.pi                      # screen and holsters face +Y: the car and the driver
+    bpy.context.view_layer.update()
+    mn, mx = yw.bounds(meshes)
+    root.location += PUMP_AT + Vector((0, 0, 0.12)) - Vector(((mn.x + mx.x) / 2, (mn.y + mx.y) / 2, mn.z))
+    bpy.context.view_layer.update()
+    mn, mx = yw.bounds(meshes)
+    print(f"[gas_pump] hero pump {tuple(round(v, 2) for v in mn)} - {tuple(round(v, 2) for v in mx)}", flush=True)
+    return Vector((mn.x - 0.06, mx.y + 0.08, mn.z + 1.0)), (mn, mx)
 
 
-def counter_display(f_on, f_stop, f_end, rate):
-    """Litre counter on the pump screen: '$ 4X.YZ' digits flip with the flow, stop at f_stop."""
-    P = PUMP_AT
-    base = P + Vector((0.0, -0.3, 1.3))
-    sr.label("CounterSign", "$", base + Vector((-0.2, 0, 0)), size=0.09, color=(0.3, 1.0, 0.4), strength=2.5)
-    sr.label("Counter4", "4", base + Vector((-0.1, 0, 0)), size=0.09, color=(0.3, 1.0, 0.4), strength=2.5)
-    sr.label("CounterDot", ".", base + Vector((0.035, 0, 0)), size=0.09, color=(0.3, 1.0, 0.4), strength=2.5)
-    xs = {"tens": -0.025, "tenths": 0.09, "hund": 0.16}
+def chest_print(person, text, size=0.034, color=(0.05, 0.09, 0.22)):
+    """@WhyInsideFilms on a roster person's tee: text shrink-wrapped onto the body mesh, riding a spine bone.
+    Call at the rest pose, standing at the origin of its own frame facing -Y (before any pose keys)."""
+    import os
+    rig = person.rig
+    nk = rig.matrix_world @ person.bone("neck").head if any("neck" in b.name for b in rig.pose.bones) else None
+    hd = rig.matrix_world @ person.bone("head").head
+    z = (nk.z if nk else hd.z - 0.1) - 0.2
+    x0 = person.root.location.x
+    dg = bpy.context.evaluated_depsgraph_get()
+    hit, loc, nrm, idx, obj, _ = bpy.context.scene.ray_cast(dg, Vector((x0, person.root.location.y - 1.0, z)),
+                                                           Vector((0, 1, 0)))
+    if not hit:
+        print("[gas_pump] chest print: no hit", flush=True)
+        return None
+    spines = [b for b in rig.pose.bones if "spine" in b.name]
+    bone = min(spines, key=lambda b: abs((rig.matrix_world @ b.head).z - z))
+    fr = yw.bone_frame(rig, bone.name, f"{person.key}ChestFrame")
+    cu = bpy.data.curves.new("ChestPrint", "FONT")
+    cu.body, cu.size, cu.align_x, cu.align_y = text, size, "CENTER", "CENTER"
+    cu.font = bpy.data.fonts.load(os.path.join(common.ROOT, "assets", "fonts", "Montserrat-Black.ttf"), check_existing=True)
+    tmp = bpy.data.objects.new("ChestPrint.tmp", cu)
+    bpy.context.scene.collection.objects.link(tmp)
+    bpy.context.view_layer.update()
+    me = bpy.data.meshes.new_from_object(tmp.evaluated_get(bpy.context.evaluated_depsgraph_get()))
+    bpy.data.objects.remove(tmp)
+    o = bpy.data.objects.new("ChestPrint", me)
+    bpy.context.scene.collection.objects.link(o)
+    o.rotation_euler = (math.pi / 2, 0, 0)
+    o.location = (x0, loc.y - 0.004, z)
+    o.modifiers.new("Tri", "TRIANGULATE")
+    ss = o.modifiers.new("Dense", "SUBSURF")
+    ss.subdivision_type, ss.levels, ss.render_levels = "SIMPLE", 2, 2
+    sw = o.modifiers.new("OnTee", "SHRINKWRAP")
+    sw.target = obj
+    sw.wrap_method = "PROJECT"
+    sw.use_project_z = True
+    sw.use_negative_direction = sw.use_positive_direction = True
+    sw.offset = 0.003
+    for v in o.data.vertices:
+        v.co.z += 0.06
+    o.data.materials.append(principled("ChestPrint.mat", color, rough=0.7))
+    bpy.context.view_layer.update()
+    yw.parent_keep(o, fr)
+    print(f"[gas_pump] chest print on {obj.name}/{bone.name} at z {z:.2f}", flush=True)
+    return o
+
+
+def counter_display(pump_bb, f_on, f_stop, f_end, rate):
+    """Price counter on the hero pump's screen: '$ 4X.YZ' digits flip with the flow, stop at f_stop."""
+    mn, mx = pump_bb
+    base = Vector(((mn.x + mx.x) / 2 + SCREEN[0], mn.y + SCREEN[1], mn.z + SCREEN[2]))
+    g = (0.3, 1.0, 0.4)
+    sz = SCREEN[3]
+    sr.label("CounterSign", "$", base + Vector((-2.2 * sz, 0, 0)), size=sz, color=g, strength=2.5)
+    sr.label("Counter4", "4", base + Vector((-1.1 * sz, 0, 0)), size=sz, color=g, strength=2.5)
+    sr.label("CounterDot", ".", base + Vector((0.39 * sz, 0, 0)), size=sz, color=g, strength=2.5)
+    xs = {"tens": -0.28 * sz, "tenths": 1.0 * sz, "hund": 1.78 * sz}
     period = {"tens": rate * 100, "tenths": rate * 10, "hund": rate}
     start = {"tens": 3, "tenths": 1, "hund": 7}
     for col, x in xs.items():
         for d in range(10):
-            o = sr.label(f"Digit.{col}.{d}", str(d), base + Vector((x, 0, 0)), size=0.09, color=(0.3, 1.0, 0.4),
-                         strength=2.5)
+            o = sr.label(f"Digit.{col}.{d}", str(d), base + Vector((x, 0, 0)), size=sz, color=g, strength=2.5)
             keys = []
             for f in range(1, f_end + 1):
                 ff = min(f, f_stop) - f_on
                 val = (start[col] + max(0, ff) // period[col]) % 10
                 keys.append((f, val != d))
-            # compress
             comp = [keys[0]] + [k for a, k in zip(keys, keys[1:]) if a[1] != k[1]]
             sneeze.hide_keys([o], comp)
+
+
+SCREEN = (0.0, -0.01, 1.55, 0.07)                 # counter on the pump: x off centre, y off front, z up, size
 
 
 # ================================================================ the world
@@ -354,33 +582,34 @@ def build_world(w, quality="final"):
     before = set(bpy.data.objects)
     build_forecourt(sc)
     car, car_meshes = build_car(sc)
-    holster = build_pump(sc)
+    holster, pump_bb = build_pump(sc)
 
     # ------------------------------------------------ filler + life-size nozzle
-    fill_p, fill_n = side_point(-1.52, 0.86)
-    flap_m = principled("FuelFlap", (0.02, 0.07, 0.3), rough=0.3, coat=0.6)
+    fill_p, fill_n = side_point(-1.36, 0.93)
+    flap_m = principled("FuelFlap", (0.01, 0.36, 0.48), rough=0.25, coat=0.8)
     cap_m = principled("FillerCap", (0.02, 0.02, 0.02), rough=0.6)
     cyl("FillerHole", 0.05, 0.01, fill_p + Vector((0, 0.002, 0)), (0, 1, 0), cap_m, verts=32)
-    flap = box("FuelFlap", fill_p + Vector((-0.11, -0.012, -0.055)), fill_p + Vector((-0.005, -0.004, 0.055)), flap_m,
-               bevel=0.006)
+    flap = box("FuelFlap", fill_p + Vector((-0.11, -0.008, -0.055)), fill_p + Vector((-0.005, -0.003, 0.055)), flap_m,
+               bevel=0.004)
     flap.rotation_euler = (0, 0, math.radians(-70))
     # the nozzle: local +X turned to world +Y (into the car), the spout entry on the filler point
     N = build_nozzle("Nozzle")
-    entry_local = SPOUT_BASE + SPOUT_DIR * 0.07
+    entry_local = SPOUT_BASE + SPOUT_DIR * (SPOUT_LEN * 0.55)
     rot = Matrix.Rotation(math.radians(90), 4, "Z")
     in_filler = fill_p - (rot @ entry_local.to_4d()).to_3d()
     place(N, in_filler, (0, 0, 90))
     nroot = N["root"]
-    GRIP = Vector((0.085, 0.0, 0.03))
+    GRIP = NOZ["body"] + Vector((0.0, 0.0, -0.01))
 
     # nozzle transform over the whole video (one bake): vibration while it flows, the jump on the click, the trip
     # to the holster in shot 9 (filler -> lifted out -> hung, spout down)
     f_jump = f_thats
     f_lift, f_hang = f9 - 4, f9 + 22
-    hang_loc = holster + Vector((-0.03, 0, -0.02))
+    hang_r = Euler((0, math.radians(25), math.radians(-90))).to_matrix().to_4x4()
+    hang_loc = holster - (hang_r @ entry_local.to_4d()).to_3d()      # the spout rests in front of the holster
     rot0 = Vector((0, 0, math.radians(90)))
-    rot_mid = Vector((0, math.radians(30), math.radians(0)))
-    rot_hang = Vector((0, math.radians(70), math.radians(-90)))
+    rot_mid = Vector((0, math.radians(20), math.radians(0)))
+    rot_hang = Vector((0, math.radians(25), math.radians(-90)))
     loc0 = Vector(in_filler)
     loc_mid = loc0.lerp(hang_loc, 0.5) + Vector((0, -0.25, 0.25))
     rnd = random.Random(7)
@@ -410,13 +639,13 @@ def build_world(w, quality="final"):
 
     def grip_at(f):
         loc, r_ = tf[f - 1]
-        from mathutils import Euler
         return Matrix.Translation(loc) @ Euler(r_).to_matrix().to_4x4() @ GRIP
 
     # ------------------------------------------------ people (posed in their own frame: facing -Y, then turned)
     man = mm.place_person(roster["male"], MAN_AT, 0.0, height=1.8)
     woman = mm.place_person(roster["female"], WOMAN_AT, 0.0, height=1.68)
     rig = man.rig
+    chest_print(man, "@WhyInsideFilms")
     pm = people.Poser(man)
     after = people.Poser.after
     dl, dr = pm.solve_down("l"), pm.solve_down("r")
@@ -459,7 +688,7 @@ def build_world(w, quality="final"):
     reach_hang = fine_reach(pm, "r", char_pt(grip_at(f_hang), hang_at, yaw_hang, MAN_AT))
     back_at = MAN_AT + Vector((-0.05, -0.05, 0))
     yaw_back = MAN_ROT + 10
-    pat_pt = side_point(-1.75, 1.0)[0] + Vector((0.0, 0.1, 0.03))
+    pat_pt = side_point(-1.5, 1.05)[0] + Vector((0.0, -0.02, 0.03))
     reach_pat = fine_reach(pm, "r", char_pt(pat_pt, back_at, yaw_back, MAN_AT))
     pat_up = (reach_pat[0] - 14, reach_pat[1], reach_pat[2])
 
@@ -568,19 +797,19 @@ def build_world(w, quality="final"):
                                       (s[8][0] + 4, (0, lev_off, 0)), (s[8][0] + 8, (0, lev_on, 0)),
                                       (f_extra - 2, (0, lev_on, 0)), (f_extra + 2, (0, lev_off, 0))])
     # hose: pump -> nozzle inlet, a sagging NURBS curve whose last points ride the nozzle
-    hose_m = principled("Hose", (0.03, 0.03, 0.035), rough=0.55)
-    hose_out = PUMP_AT + Vector((-0.39, 0.12, 1.5))
+    hose_m = principled("Hose", (0.025, 0.025, 0.028), rough=0.6)
+    hose_out = Vector((pump_bb[0].x + 0.1, pump_bb[1].y - 0.05, pump_bb[0].z + 1.7))
     sc.frame_set(1)
     bpy.context.view_layer.update()
-    end_e = empty("HoseEnd", to_world(N, (-0.03, 0, 0)))
+    end_e = empty("HoseEnd", to_world(N, NOZ["hose_end"]))
     keep(end_e, nroot)
-    near_e = empty("HoseNear", to_world(N, (-0.16, 0, -0.08)))
+    near_e = empty("HoseNear", to_world(N, NOZ["hose_end"] + Vector((-0.1, 0, 0.04))))
     keep(near_e, nroot)
     bpy.context.view_layer.update()
     p_end, p_near = end_e.matrix_world.translation.copy(), near_e.matrix_world.translation.copy()
     pts = [hose_out, hose_out + Vector((-0.12, 0, -0.4)), hose_out.lerp(p_near, 0.5) + Vector((0, 0, -0.95)), p_near, p_end]
     cu = bpy.data.curves.new("Hose", "CURVE")
-    cu.dimensions, cu.bevel_depth, cu.bevel_resolution, cu.resolution_u = "3D", 0.017, 4, 24
+    cu.dimensions, cu.bevel_depth, cu.bevel_resolution, cu.resolution_u = "3D", 0.014, 6, 32
     sp = cu.splines.new("NURBS")
     sp.points.add(len(pts) - 1)
     for p_, c in zip(sp.points, pts):
@@ -597,7 +826,8 @@ def build_world(w, quality="final"):
         hk.matrix_inverse = e.matrix_world.inverted()
         hk.center = e.matrix_world.translation
     key(mid_e, "location", f_lift, mid_e.location.copy())
-    key(mid_e, "location", f_hang, hose_out.lerp(hang_loc, 0.5) + Vector((-0.15, -0.2, -0.75)))
+    key(mid_e, "location", f_hang, hang_loc + Vector((-0.05, 0.3, -0.75)))     # loops down under the hung nozzle
+    show([hose], 1, f11)                                  # the closing close-up: its loop would cross the lens
 
     # glint on the nozzle (shot 2: "The nozzle was.")
     f_was = W("was", 2, 2)
@@ -613,7 +843,6 @@ def build_world(w, quality="final"):
         show([o], f_was - 2, f_was + 11)
         glint.append(o)
     # the pump counter
-    counter_display(1, f_click, total, rate=2)
 
     # ------------------------------------------------ "THANKS!" bubble over the car (pops, then bursts)
     f_burst = f_thx + 14
@@ -659,6 +888,9 @@ def build_world(w, quality="final"):
         return objs, lens, cheeks, c
 
     mask_objs, mask_lens, cheeks, mask_c = snorkel("LifeMask", N, 1.0)
+    for o in mask_objs:                                   # cartoon size: readable in the closing close-up
+        o.location = mask_c + (Vector(o.location) - mask_c) * 2.0
+        o.scale = tuple(v * 2.0 for v in o.scale)
     f_breath = W("breath", 11)
     sr.pop_in(mask_objs[:3], f11 + 2, total + 1)
     for ch in cheeks:
@@ -686,7 +918,7 @@ def build_world(w, quality="final"):
     f_hole = W("hole", 3)
     # x-ray fade: solid at the whip, glass by the "hole"
     for fac in XR_FACS:
-        anim.socket_keys(fac, [(f3 + 4, 0.0), (f_hole - 2, 0.62)])
+        anim.socket_keys(fac, [(f3 + 4, 0.0), (f_hole - 2, 0.8)])
     # yellow ring round the hole
     ring_m = xray.glow("HoleRing", YELLOW, strength=4.0, alpha=0.95)
     hpw = L(X["hole"])
@@ -705,7 +937,8 @@ def build_world(w, quality="final"):
     neck_rim = sr.torus("NeckRim", neck_r, 0.012, principled("NeckRim", (0.35, 0.37, 0.4), metal=0.8, rough=0.3),
                         loc=(tipw.x, tipw.y, neck_top))
     lvl0, lvl1 = tipw.z - 0.5, tipw.z + 0.09
-    fuel_pool_m = fuel_mat("FuelPool", strength=1.6, alpha=0.7)
+    fuel_pool_m = liquid_mat("FuelPool", (0, 0, 1), [(f3 - 8, 0.0), (s[8][0], (s[8][0] - f3 + 8) * 0.01)],
+                             scale=2.0, strength=1.2, alpha=0.8)
     fuel_e = empty("FuelLevel", (tipw.x, tipw.y, neck_bot))
     fuel = cyl("FuelPool", neck_r - 0.01, 1.0, (tipw.x, tipw.y, neck_bot + 0.5), (0, 0, 1), fuel_pool_m, verts=48)
     keep(fuel, fuel_e)
@@ -714,17 +947,26 @@ def build_world(w, quality="final"):
     anim.keys(fuel_e, "scale", [(f3, (1, 1, h0)), (f_rise - 4, (1, 1, h0 + 0.06)), (f_over + 4, (1, 1, h1)),
                                 (total, (1, 1, h1 + 0.02))])
     # fuel pouring out of the tip into the neck while it flows
-    jet_m = fuel_mat("Jet", strength=2.4, alpha=0.8)
-    jet_pts = [tipw + Vector((0.01, 0, -0.01)), tipw + Vector((0.08, 0, -0.18)), Vector((tipw.x + 0.1, tipw.y, lvl0 + 0.02))]
-    rate = lambda f: 0.0 if f >= f_click else 0.06                   # noqa: E731
-    flow("JetDrop", jet_pts, 16, f3, f_click + 12, rate, 0.04, jet_m, seed=2, jitter=0.014)
-    jet = sr.tube("Jet", jet_pts, 0.028, fuel_mat("JetCore", strength=1.8, alpha=0.55))
-    show([jet], f3 - 8, f_click + 2)
-    # fuel rushing through the body (shots 3-7), stops on the click
-    fuel_flow_m = fuel_mat("FuelFlow", strength=2.6, alpha=0.85)
+    run = [(f3 - 8, 0.0), (f_click, (f_click - f3 + 8) * 0.06), (f_click + 3, (f_click - f3 + 11) * 0.06 - 0.06)]
+    sdw = L(tip_point()) - L(SPOUT_BASE)
+    jet_pts = [tipw + sdw.normalized() * 0.01, tipw + sdw.normalized() * 0.12 + Vector((0, 0, -0.06)),
+               Vector((tipw.x + sdw.x * 0.25, tipw.y, lvl0 + 0.02))]
+    jet = sr.tube("Jet", jet_pts, 0.032, liquid_mat("JetLiquid", (0, 0, -1), run, scale=4.0, strength=1.8, alpha=0.8))
+    jet.data.resolution_u = 16
+    show([jet], f3 - 8, f_click + 3)
+    droplet_m = liquid_mat("Droplet", strength=1.4, alpha=0.9)
+    flow("JetDrop", jet_pts, 6, f_click + 1, f_click + 14, lambda f: 0.05, 0.022, droplet_m, seed=2, jitter=0.02)
+    # fuel rushing through the body (shots 3-7), stops on the click: one liquid column with travelling streaks,
+    # plus a few bubbles riding it
     fp = [L(p) for p in X["fuel_path"]]
-    flow("Fuel", fp, 44, f3, f_click + 2, lambda f: 0.0 if f >= f_click else 0.03, 0.034, fuel_flow_m, seed=1,
-         jitter=0.022)
+    fuel_dir = (fp[-1] - fp[0]).normalized()
+    fuel_r = NOZ.get("spout_r", 0.01) * K * 0.72
+    fuel_col = sr.tube("FuelColumn", fp, fuel_r, liquid_mat("FuelLiquid", fuel_dir, run, scale=3.0, strength=1.7))
+    fuel_col.data.resolution_u = 16
+    show([fuel_col], f3 - 8, s[8][0] + 2)
+    bub_m = xray.glow("FuelBubble", (1.0, 0.93, 0.75), strength=2.0, alpha=0.6)
+    flow("Fuel", fp, 9, f3, f_click + 2, lambda f: 0.0 if f >= f_click else 0.03, fuel_r * 0.3, bub_m, seed=1,
+         jitter=fuel_r * 0.4)
     # air dots: in through the hole, up the tube to the chamber, out the venturi port into the fuel (shots 4-6)
     air_m = xray.glow("AirDot", AIR, strength=3.0, alpha=0.95)
     nw = (L(X["hole_n"]) - L(Vector())).normalized()
@@ -866,7 +1108,7 @@ def build_world(w, quality="final"):
     w.anchor("canister", tuple(can_c + Vector((-0.1, 0, 0.1))), 0.6)
     w.anchor("both", tuple((MAN_AT + WOMAN_AT) / 2 + Vector((0.0, -0.1, 1.05))), 1.3)
     w.anchor("pat", tuple(Vector((-1.6, -1.15, 1.2))), 0.8)
-    w.anchor("hung", lambda f: (sc.frame_set(f), nroot.matrix_world @ (mask_c + Vector((-0.03, 0, 0.03))))[1], 0.15)
+    w.anchor("hung", lambda f: (sc.frame_set(f), nroot.matrix_world @ (mask_c + Vector((-0.03, 0, 0.03))))[1], 0.3)
     w.anchor("joke", tuple(hang_at.lerp(WOMAN_AT, 0.5) + Vector((0.0, 0.0, 1.1))), 1.05)
     w.anchor("hang", tuple(hang_at.lerp(MAN_AT, 0.5) + Vector((0.0, -0.1, 1.15))), 0.8)
 

@@ -233,11 +233,37 @@ def empty(name, loc=(0, 0, 0), parent=None):
     return e
 
 
+def _cached_import(src):
+    """Objects of a glTF/GLB, appended from a .blend cache (assets/_cache/blend) that is written on the first import:
+    appending is several times faster than the glTF importer (2026-12-17, user asked why scene builds are slow).
+    The cache name carries the source's size and mtime, so a changed model is imported again."""
+    import hashlib
+    st_ = os.stat(src)
+    tag = hashlib.md5(f"{os.path.abspath(src)}|{st_.st_size}|{int(st_.st_mtime)}".encode()).hexdigest()[:12]
+    cdir = os.path.join(common.ROOT, "assets", "_cache", "blend")
+    cache = os.path.join(cdir, f"{os.path.splitext(os.path.basename(os.path.dirname(src)))[0]}_{tag}.blend")
+    if os.path.exists(cache):
+        with bpy.data.libraries.load(cache, link=False) as (src_d, dst_d):
+            dst_d.objects = list(src_d.objects)
+        new = [o for o in dst_d.objects if o is not None]
+        for o in new:
+            bpy.context.scene.collection.objects.link(o)
+        bpy.context.view_layer.update()
+        return new
+    before = set(bpy.data.objects)
+    bpy.ops.import_scene.gltf(filepath=src)
+    new = [o for o in bpy.data.objects if o not in before]
+    try:
+        os.makedirs(cdir, exist_ok=True)
+        bpy.data.libraries.write(cache, set(new), path_remap="ABSOLUTE", fake_user=False, compress=False)
+    except Exception as e:                                   # a cache miss only costs time
+        print(f"[import_any] cache write failed: {e}", flush=True)
+    return new
+
+
 def import_any(path_parts, name):
     """Import a glTF/GLB (through common.asset so credits are tracked) under one root empty."""
-    before = set(bpy.data.objects)
-    bpy.ops.import_scene.gltf(filepath=common.asset(*path_parts))
-    new = [o for o in bpy.data.objects if o not in before]
+    new = _cached_import(common.asset(*path_parts))
     root = empty(name)
     for o in new:
         if o.parent is None:

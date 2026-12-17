@@ -445,3 +445,17 @@ Notes for next video:
 2. The hung-nozzle ending sits against a plain white pump face: give the last close-up a coloured background.
 3. Macro fuel/air dots blur into blobs in motion: fewer, bigger, slower dots read better.
 4. Still under the 45-50 s target (34.8 s): decide with the user whether 25-35 s stays the norm.
+
+### gas_pump rebuild (2026-12-17, user: "looks so cheap")
+- First build used primitive nozzle/pump/canopy: user called it cheap. Rebuilt on downloaded CC BY models:
+  Elbolillo "Gas station Props" (canopy, islands, shop, toilets, signs; shop clutter dropped), alvaro932 "Gas pump"
+  (turned to face the car), ghostbusterjeffrey "Gas Pump Nozzle" (life size AND the x5 x-ray cutaway shell),
+  Daniel Zhabotinsky "Ace '11" car (hue-shifted to teal), ground textures from Elbolillo "Gas station".
+- Cutaway fuel is now a liquid column (liquid_mat: noise streaks slid along the flow by keyed mapping), not dots.
+- @WhyInsideFilms print on Nathan via chest_print (ray-cast chest, shrink-wrap, spine bone frame).
+- Pipeline bugs found: make.py final reused the first build's frames (fixed: frames/shotNN/.key, stale frames are
+  removed); metrics.json still reports render 0.0 min. st.import_any now caches glTF imports as .blend
+  (assets/_cache/blend) - the user asked why scene builds are CPU-bound (bpy is single-threaded; GPU only renders).
+- Notes for next video: the red nozzle x-rays to a purple block (tint the shell glass, not red+blue); the hand rests
+  under the nozzle instead of gripping it (finger pose); shot 9 opens on a white blur (whip passes the canopy
+  pillar); the snorkel-mask payoff is still small in shot 11; video is 34.8 s (target 45-50).
