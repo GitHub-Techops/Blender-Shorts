@@ -415,3 +415,14 @@ rebuilds (GPU idle most of the time). Fixes, none of which change the picture (f
 
 Not the bottleneck (measured): grass count, object count, samples (12 vs 24: 1.90 vs 2.07 s), joining static meshes.
 Expected for a stuck_ring-sized video: ~13 min render + ~1.5 min build + assembly, instead of ~65 min.
+
+## mosquito_magnet review (2026-12-17, before gas_pump)
+
+"Why Mosquitoes Pick You 🦟", 31.4 s, QC passes (soft length target only). Reviewed from the contact sheet.
+
+Notes for next video (gas_pump):
+1. The ending is a static wide: the last three samples of shot 8 are the same frame. Keep the camera moving
+   (slow push or pull) to the last frame.
+2. Shot 4 opens on an empty blue frame before the skin stage fills in: every cutaway starts with its subject in view.
+3. Whips land on empty grass (end of shot 3, shot 5): end a whip on a subject, not on the lawn.
+4. The woman spends most of the video in the back or turned away: give the second person a real beat on camera.
