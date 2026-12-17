@@ -26,5 +26,12 @@
    "male": "manuel",
    "female": "carla"
   }
+ },
+ {
+  "topic": "power_line",
+  "cast": {
+   "male": "mike",
+   "female": "claudia"
+  }
  }
 ]
