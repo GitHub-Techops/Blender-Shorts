@@ -14,14 +14,14 @@ import os
 import random
 
 import bpy
-from mathutils import Vector
+from mathutils import Matrix, Vector
 
 from lib import common
 
 # set -> HDRI, ground texture (+ tile size in m), path texture, scatter lists
 SETS = {
     "park": dict(hdri="green_point_park", ground=("leafy_grass", 3.0), tint=(0.56, 1.35, 0.8), lawn=True, path=("hexagonal_concrete_paving", 2.0),
-                 trees=["jacaranda_tree", "island_tree_01", "tree_small_02"],
+                 trees=["jacaranda_tree", "island_tree_01", "tree_small_02"], tree_count=14, tree_ring=(7, 26),
                  shrubs=["shrub_01", "shrub_02", "shrub_03", "shrub_04"],
                  props=[("painted_wooden_bench", (-2.6, 1.6), 10), ("street_lamp_01", (3.2, 2.4), 0),
                         ("wooden_picnic_table", (5.5, 6.0), 25), ("rock_07", (-5.0, 4.0), 40)]),
@@ -40,7 +40,8 @@ SETS = {
                         ("fire_hydrant", (2.6, 1.4), 0), ("painted_wooden_bench", (-4.5, 5.0), 0),
                         ("modular_chainlink_fence", (5.0, 4.0), 90), ("street_rat", (1.4, 2.8), 140)]),
     "forest": dict(hdri="autumn_park", ground=("forest_ground_04", 3.0), path=("forest_leaves_02", 2.5),
-                   trees=["fir_sapling", "pine_sapling_small", "dead_tree_trunk_02", "tree_small_02"],
+                   trees=["fir_tree_01", "fir_tree_01", "fir_tree_01", "fir_sapling", "pine_sapling_small",
+                          "dead_tree_trunk_02"], tree_count=30, tree_ring=(6, 30), shrub_count=24,
                    shrubs=["fern_02", "moss_01", "rock_moss_set_01", "dry_branches_medium_01"],
                    props=[("tree_stump_01", (-2.4, 2.0), 0), ("stone_fire_pit", (2.4, 2.6), 0),
                           ("Lantern_01", (2.0, 1.6), 0), ("boulder_01", (-5.5, 6.0), 20)]),
@@ -176,6 +177,41 @@ def _place(folder, name, loc, rot=0.0, scale=1.0):
     return st.place_prop(folder, name, (loc[0], loc[1], 0.0), rot_z=rot, scale=scale)
 
 
+_VARIANTS = {}
+
+
+def _variants(folder):
+    """Each mesh of a Poly Haven nature asset (tree_a, tree_b, ...) as a hidden source: (mesh object, matrix that
+    puts its base centre at the origin). Imported once per scene; placements share the mesh data."""
+    key = (bpy.context.scene.name, folder)
+    srcs = _VARIANTS.get(key)
+    if srcs and all(o.name in bpy.data.objects for o, _ in srcs):
+        return srcs
+    from shots import saw_stop as st
+    _root, meshes = st.import_any(("models", "polyhaven", folder, f"{folder}_2k.gltf"), f"src_{folder}")
+    bpy.context.view_layer.update()
+    srcs = []
+    for m in meshes:
+        if m.name.lower().startswith("icosphere"):
+            continue
+        pts = [m.matrix_world @ Vector(c) for c in m.bound_box]
+        base = Vector((sum(q.x for q in pts) / 8, sum(q.y for q in pts) / 8, min(q.z for q in pts)))
+        srcs.append((m, Matrix.Translation(-base) @ m.matrix_world))
+        m.hide_render = m.hide_viewport = True
+    _VARIANTS[key] = srcs
+    return srcs
+
+
+def scatter_one(folder, name, loc, rot_deg, scale, rng):
+    """One random variant of a nature asset at loc (shared mesh: 20 firs cost the memory of one)."""
+    m, mat = rng.choice(_variants(folder))
+    o = bpy.data.objects.new(name, m.data)
+    bpy.context.scene.collection.objects.link(o)
+    o.matrix_world = (Matrix.Translation((loc[0], loc[1], 0.0)) @ Matrix.Rotation(math.radians(rot_deg), 4, "Z")
+                      @ Matrix.Scale(scale, 4) @ mat)
+    return o
+
+
 def build(kind="park", seed=1, ground_size=120.0, scatter=True, sun=True):
     """Build an outdoor set at the origin. Returns {"objects", "anchors", "hdri", "kind"}."""
     cfg = SETS[kind]
@@ -198,18 +234,19 @@ def build(kind="park", seed=1, ground_size=120.0, scatter=True, sun=True):
         objs.append(root)
     if scatter:
         # trees in a ring 9-25 m away behind and beside the action area (never in front of the camera)
-        for i, t in enumerate(cfg["trees"] * 3):
+        r0, r1 = cfg.get("tree_ring", (9, 25))
+        for i in range(cfg.get("tree_count", 3 * len(cfg["trees"]))):
+            t = cfg["trees"][i % len(cfg["trees"])]
             a = rng.uniform(math.radians(20), math.radians(160))
-            r = rng.uniform(9, 25)
-            root, _ = _place(t, f"{kind}_tree{i}", (math.cos(a) * r, math.sin(a) * r), rng.uniform(0, 360),
-                             rng.uniform(0.85, 1.15))
-            objs.append(root)
-        for i, s in enumerate(cfg["shrubs"] * 3):
+            r = rng.uniform(r0, r1)
+            objs.append(scatter_one(t, f"{kind}_tree{i}", (math.cos(a) * r, math.sin(a) * r), rng.uniform(0, 360),
+                                    rng.uniform(0.85, 1.15), rng))
+        for i in range(cfg.get("shrub_count", 3 * len(cfg["shrubs"]))):
+            sh = cfg["shrubs"][i % len(cfg["shrubs"])]
             a = rng.uniform(math.radians(10), math.radians(170))
             r = rng.uniform(4.5, 12)
-            root, _ = _place(s, f"{kind}_shrub{i}", (math.cos(a) * r, math.sin(a) * r), rng.uniform(0, 360),
-                             rng.uniform(0.8, 1.3))
-            objs.append(root)
+            objs.append(scatter_one(sh, f"{kind}_shrub{i}", (math.cos(a) * r, math.sin(a) * r), rng.uniform(0, 360),
+                                    rng.uniform(0.8, 1.3), rng))
     if sun:  # a crisp key sun on top of the HDRI (bright genre look, readable shadows)
         ld = bpy.data.lights.new(f"Sun_{kind}", "SUN")
         ld.energy = 3.0
