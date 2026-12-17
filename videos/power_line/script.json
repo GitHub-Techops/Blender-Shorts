@@ -1,0 +1,151 @@
+{
+ "youtube_title": "Never Step Near A Fallen Power Line ⚡",
+ "upload_title": "Never Step Near A Fallen Power Line ⚡",
+ "description": "",
+ "idea_id": "power_line",
+ "cast": "man (walks toward the fallen line, then shuffles away), woman (stays back, later sits in the car the line falls on)",
+ "status": "draft 2026-12-17 (waiting for approval)",
+ "target_seconds": [
+  45,
+  50
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "If a power line falls on your street, the wire isn't the only danger. The ground around it might be live too.",
+   "humour": "the ground is in on it",
+   "shots": [
+    {
+     "text": "If a power line falls on your street,",
+     "visual_prompt": "Frame 1: close on the snapped line lying across the wet asphalt, its end twitching and spitting a few sparks, already moving."
+    },
+    {
+     "text": "the wire isn't the only danger. The ground around it might be live too.",
+     "visual_prompt": "Pull back: he walks toward it with his phone out, she stops on the sidewalk; a faint glow creeps out of the wire into the road under his feet."
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "rings",
+   "narration": "Electricity spreads through the ground in rings, strongest near the wire, and it can reach thirty-five feet out. A pond ripple that bites.",
+   "humour": "a pond ripple that bites",
+   "shots": [
+    {
+     "text": "Electricity spreads through the ground in rings, strongest near the wire,",
+     "visual_prompt": "X-ray ground view: glowing magenta rings spread out from the wire across the street like a ripple, bright in the middle, fading outward."
+    },
+    {
+     "text": "and it can reach thirty-five feet out. A pond ripple that bites.",
+     "visual_prompt": "Crane up: a yellow 35 FT ring marks the edge; a rubber duck floats past on a puddle and leaves fast."
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "step",
+   "narration": "Take a normal step and each foot lands on a different ring. Current goes up one leg, down the other. Your legs are the shortcut.",
+   "humour": "your legs are the shortcut",
+   "shots": [
+    {
+     "text": "Take a normal step and each foot lands on a different ring.",
+     "visual_prompt": "Low side angle: he takes a big stride, one shoe on a bright ring, the other on a dimmer one; yellow arrows on each ring."
+    },
+    {
+     "text": "Current goes up one leg, down the other. Your legs are the shortcut.",
+     "visual_prompt": "X-ray legs: a blue current zips up one leg and down the other; a tiny 'SHORTCUT' road sign pops up between his knees. He freezes mid-stride."
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "quiet",
+   "narration": "And quiet doesn't mean off. No sparks, no buzzing, and some lines switch back on by themselves. It's not dead. It's napping.",
+   "humour": "the wire is napping",
+   "shots": [
+    {
+     "text": "And quiet doesn't mean off. No sparks, no buzzing,",
+     "visual_prompt": "The wire lies still and silent; she leans in from far away and squints at it."
+    },
+    {
+     "text": "and some lines switch back on by themselves. It's not dead. It's napping.",
+     "visual_prompt": "Cut up the pole to a small grey switch box that clicks; the wire jolts and sparks again; a cartoon 'Z' above the wire pops."
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "shuffle",
+   "narration": "So if you're close, shuffle away. Tiny steps, feet together, both shoes on the ground. You'll look like a nervous penguin. Worth it.",
+   "humour": "penguin shuffle",
+   "shots": [
+    {
+     "text": "So if you're close, shuffle away. Tiny steps, feet together, both shoes on the ground.",
+     "visual_prompt": "Feet close-up: his sneakers side by side shuffle a few centimetres at a time across the rings; both stay inside one ring each step."
+    },
+    {
+     "text": "You'll look like a nervous penguin. Worth it.",
+     "visual_prompt": "Wide: he waddles away arms out, stiff as a penguin; she films him from the sidewalk."
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "car",
+   "narration": "If it falls on your car, stay inside and call 911. Only get out for fire: jump clear, feet together, never touching car and ground at once. That part isn't a joke.",
+   "humour": "serious",
+   "shots": [
+    {
+     "text": "If it falls on your car, stay inside and call 911.",
+     "visual_prompt": "The line drapes over a parked car with her inside; she stays seated, phone to her ear, calm."
+    },
+    {
+     "text": "Only get out for fire: jump clear, feet together, never touching car and ground at once. That part isn't a joke.",
+     "visual_prompt": "Diagram replay with a ghost figure: hop out of the door with feet together, hands off the car, land, then shuffle; a red X over a hand on the door with a foot on the ground."
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "ending",
+   "narration": "Then call the power company. The neighbors can laugh at your penguin shuffle. From thirty-five feet away.",
+   "humour": "callback: laugh from 35 ft",
+   "shots": [
+    {
+     "text": "Then call the power company.",
+     "visual_prompt": "She calls from far down the sidewalk; a utility truck light flashes at the end of the street."
+    },
+    {
+     "text": "The neighbors can laugh at your penguin shuffle. From thirty-five feet away.",
+     "visual_prompt": "Slow push out: he is still shuffling, the 35 FT ring glows on the road, and two neighbors giggle way behind the line."
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "A downed line can energize the ground around it, up to about 35 feet away",
+  "Ground voltage forms rings, highest at the contact point and falling with distance",
+  "Step potential: a step bridges two voltage levels so current flows through the legs",
+  "Assume every downed line is live; reclosers re-energize lines automatically after a fault",
+  "Move away with small shuffling steps, feet together and on the ground",
+  "Line on your car: stay inside, call 911; exit only for fire by jumping clear with feet together without touching car and ground at once",
+  "Call the utility and keep others away"
+ ],
+ "story": {
+  "situation": "a power line falls on your street",
+  "object": "a power line",
+  "secret": "the ground around it might be live too",
+  "instinct": "walk over to look at it",
+  "payoff_beat": 2,
+  "hook_anchor": "wire_end"
+ },
+ "world": {
+  "set": "outdoor.build('street') after a storm: wet asphalt, a snapped line from a pole lying across the road, a parked car, sidewalk; an x-ray ground view of the voltage rings; one camera path"
+ },
+ "roster": {
+  "male": "mike",
+  "female": "claudia"
+ }
+}

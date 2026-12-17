@@ -17,7 +17,8 @@ from lib import anim, character, common, config, director, fx, motion, room, ski
 
 ROOT = common.ROOT
 VDIR = os.path.join(ROOT, "videos", "fever")
-SCRIPT = json.load(open(os.path.join(VDIR, "script.json"), encoding="utf-8"))
+_SP = os.path.join(VDIR, "script.json")   # old video folders are archived in git tag old-videos
+SCRIPT = json.load(open(_SP, encoding="utf-8")) if os.path.exists(_SP) else {}
 MANIFEST = director.flat_shots(SCRIPT)
 FPS = config.output()["fps"]
 
