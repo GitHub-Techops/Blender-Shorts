@@ -81,7 +81,9 @@ videos/) into temp dirs or worktrees: a junction + `git worktree remove --force`
 ## Making a new video (the working pipeline, 2026-12-09)
 
 Read `PLAN.md` (progress log) and copy the newest finished videos as templates:
-`videos/<topic>/script.json` + `sfx.json`, and `scripts/shots/<topic>.py` (`build(n, frames, quality="final")`,
+`videos/<topic>/script.json` + `sfx.json`, and `scripts/shots/<topic>.py`. Uploaded videos' folders are deleted
+(user, 2026-12-17: keep videos/ clean); the 16 videos up to stitches live in git tag `old-videos`
+(`git show old-videos:videos/stitches/script.json`) (`build(n, frames, quality="final")`,
 reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, common).
 
 0. **Review the last video** (user rule): watch the newest finished video (`videos/<topic>/<YouTube title>.mp4`) (contact sheet + key frames), read the

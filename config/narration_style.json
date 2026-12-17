@@ -19,7 +19,7 @@
  "pictures": "Every beat has a physical gag in visual_prompt (reaction, fail, freeze-frame, x-ray joke, recurring kid and cat).",
  "rules": "Jokes go around the facts, never into them: research.md sources every claim. Kind humour: nobody is mocked for who they are, no gore.",
  "script_fields": "Every beat has 'humour': the joke in a few words, or 'serious' for the one straight beat.",
- "example": "videos/bee_attack/script.json",
+ "example": "git show old-videos:videos/bee_attack/script.json",
  "check": {
   "words": [
    145,
