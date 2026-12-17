@@ -1,0 +1,167 @@
+{
+ "youtube_title": "How Stitches Actually Heal You 🧵",
+ "upload_title": "How Stitches Actually Heal You 🧵",
+ "description": "",
+ "idea_id": "stitches",
+ "cast": "man (gets stitches), woman (doctor stitching him)",
+ "status": "draft 2026-12-17, waiting for the user's approval",
+ "target_seconds": [
+  45,
+  50
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "When a doctor gives you stitches, the thread isn't healing anything. It's just holding the door shut.",
+   "humour": "the thread is a doorstop",
+   "shots": [
+    {
+     "text": "When a doctor gives you stitches,",
+     "visual_prompt": "Frame 1: extreme close-up of a forearm cut being closed, the curved needle pulling blue thread through and the knot snugging tight, already moving."
+    },
+    {
+     "text": "the thread isn't healing anything. It's just holding the door shut.",
+     "visual_prompt": "Pull out: he sits on the exam bed wincing, she ties the last knot; the stitched cut gets a tiny cartoon 'door' slam as the edges meet."
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "crack",
+   "narration": "Skin heals fastest when its edges touch. Stitches pull them together, so cells cross a crack, not a canyon.",
+   "humour": "crack, not a canyon",
+   "shots": [
+    {
+     "text": "Skin heals fastest when its edges touch.",
+     "visual_prompt": "Whip into the light-blue cutaway: a block of skin layers, x5 life size, the cut as a gap with the thread loops across it."
+    },
+    {
+     "text": "Stitches pull them together, so cells cross a crack, not a canyon.",
+     "visual_prompt": "The loops tighten and the gap closes to a hairline; a ghost of the wide gap shows the 'canyon', a tiny cell on its edge looks down and gulps."
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "crew",
+   "narration": "Within a day or two, new skin cells crawl over the top. Like a road crew that actually shows up.",
+   "humour": "the road crew that shows up",
+   "shots": [
+    {
+     "text": "Within a day or two, new skin cells crawl over the top.",
+     "visual_prompt": "Glowing blue skin cells creep over the top of the closed cut from both sides; a day counter ticks 1, 2."
+    },
+    {
+     "text": "Like a road crew that actually shows up.",
+     "visual_prompt": "Two cells wear tiny hard hats; they meet in the middle and the surface seals smooth."
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "sewing",
+   "narration": "Underneath, cells called fibroblasts spin collagen fibres across the gap. Your body is doing the actual sewing.",
+   "humour": "the body sews, not the thread",
+   "shots": [
+    {
+     "text": "Underneath, cells called fibroblasts spin collagen fibres across the gap.",
+     "visual_prompt": "Camera dips under the surface: magenta fibroblasts shoot pink collagen strands back and forth across the gap, weaving a mesh."
+    },
+    {
+     "text": "Your body is doing the actual sewing.",
+     "visual_prompt": "The doctor's blue thread loops sit idle on top while the strands do all the work; yellow arrows on the strands."
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "removal",
+   "narration": "That's why stitches come out in days. Face ones in three to five. Legs take up to two weeks, because nobody stops walking.",
+   "humour": "nobody stops walking",
+   "shots": [
+    {
+     "text": "That's why stitches come out in days.",
+     "visual_prompt": "Back in the room a week later: she snips and slides the thread out of his healed forearm."
+    },
+    {
+     "text": "Face ones in three to five. Legs take up to two weeks, because nobody stops walking.",
+     "visual_prompt": "Labels pop on a body diagram (face 3-5 days, legs 10-14); he walks across the room, bending a knee with a stitched bandage."
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "dissolve",
+   "narration": "Some stitches dissolve. Your body slowly breaks the thread down, like a houseguest eating the furniture.",
+   "humour": "houseguest eats the furniture",
+   "shots": [
+    {
+     "text": "Some stitches dissolve. Your body slowly breaks the thread down, like a houseguest eating the furniture.",
+     "visual_prompt": "Cutaway: a violet dissolvable stitch inside the skin; tiny cells nibble it into fading pieces until it is gone."
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "serious",
+   "narration": "If a cut won't stop bleeding, is very deep, or longer than about five centimetres, get it checked. That part isn't a joke.",
+   "humour": "serious",
+   "shots": [
+    {
+     "text": "If a cut won't stop bleeding, is very deep, or longer than about five centimetres, get it checked. That part isn't a joke.",
+     "visual_prompt": "Straight shot: she presses a clean cloth on a fresh cut (no gore), a 5 cm ruler appears beside it, a clinic sign glows."
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "label": "patch",
+   "narration": "Even fully healed, a scar only gets back about eighty percent of the old strength. It's a patch. A very loyal patch.",
+   "humour": "the loyal patch",
+   "shots": [
+    {
+     "text": "Even fully healed, a scar only gets back about eighty percent of the old strength.",
+     "visual_prompt": "Cutaway: the healed collagen mesh; a strength bar fills to 80 % and stops."
+    },
+    {
+     "text": "It's a patch. A very loyal patch.",
+     "visual_prompt": "The faint scar line on his forearm; he pats it fondly."
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "label": "credit",
+   "narration": "So when everyone admires your stitches, the thread is taking credit for your cells' work.",
+   "humour": "callback: the thread takes the credit",
+   "shots": [
+    {
+     "text": "So when everyone admires your stitches, the thread is taking credit for your cells' work.",
+     "visual_prompt": "He shows off the stitches to her proudly; she leans in, unimpressed; x-ray flash shows the cells waving under the skin; end close on the knot."
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "Sutures hold wound edges together (primary intention); closed wounds heal faster with less scarring than open ones",
+  "Skin cells start migrating over the wound within a day or two",
+  "Fibroblasts lay down collagen in the proliferative phase",
+  "Suture removal: face 3-5 days, legs 10-14 days",
+  "Absorbable sutures are broken down by the body (hydrolysis or proteolysis)",
+  "See a doctor for cuts that won't stop bleeding, are very deep, or longer than about 5 cm",
+  "Maximum scar strength is about 80% of unwounded skin"
+ ],
+ "story": {
+  "situation": "a doctor gives you stitches",
+  "object": "stitches",
+  "secret": "the thread only holds the edges shut; your own cells do the sewing",
+  "payoff_beat": 3,
+  "hook_anchor": "hook"
+ },
+ "roster": {
+  "male": "manuel",
+  "female": "carla"
+ }
+}

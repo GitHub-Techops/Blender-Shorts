@@ -19,5 +19,12 @@
    "male": "nathan",
    "female": "sophia"
   }
+ },
+ {
+  "topic": "stitches",
+  "cast": {
+   "male": "manuel",
+   "female": "carla"
+  }
  }
 ]
