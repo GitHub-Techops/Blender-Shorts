@@ -1,0 +1,42 @@
+{
+ "stages": [
+  {
+   "stage": "voice (batch of 1)",
+   "minutes": 1.6,
+   "at": "2026-12-17 15:05"
+  },
+  {
+   "stage": "render",
+   "minutes": 13.32,
+   "at": "2026-12-17 16:08"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 6.01,
+   "at": "2026-12-17 16:14"
+  }
+ ],
+ "render": {
+  "final_minutes": 0.0,
+  "build_minutes": 0.0,
+  "frames": 0,
+  "s_per_frame": 0.0,
+  "rerendered_shots": []
+ },
+ "assets": {
+  "used": [
+   "characters/carla",
+   "characters/manuel",
+   "hdri/noon_grass",
+   "models/exam_room"
+  ],
+  "reused": [
+   "characters/manuel",
+   "hdri/noon_grass"
+  ],
+  "new": [
+   "characters/carla",
+   "models/exam_room"
+  ]
+ }
+}

@@ -459,3 +459,14 @@ Notes for next video:
 - Notes for next video: the red nozzle x-rays to a purple block (tint the shell glass, not red+blue); the hand rests
   under the nozzle instead of gripping it (finger pose); shot 9 opens on a white blur (whip passes the canopy
   pillar); the snorkel-mask payoff is still small in shot 11; video is 34.8 s (target 45-50).
+
+## stitches (2026-12-17): "How Stitches Actually Heal You 🧵"
+- Built: DotBow exam room (CC BY, front wall cut away), Manuel (tee print) holding his cut forearm, Carla stitching from
+  behind the arm; 4 blue sutures + wound on a lowerarm bone frame, snipped out in shot 9, faint scar after. Light-blue
+  macro stage: two skin halves slide shut (CANYON/CRACK), hard-hat skin cells crawl over the top (DAY 1/2), magenta
+  fibroblasts + collagen strands (bevel grow), violet dissolving stitch nibbled away, 80 % strength bar.
+  World camera-ray background = cutaway blue, so whips between sets pass through blue, not the HDRI field.
+- QC: 1080x1920 24 fps, -14 LUFS, -1.4 dBTP, 53.7 s (voice 52.7 s, over the 45-50 s target), render 23.7 min.
+- Notes for next video: Carla's hands end inside her blazer sleeve (black blob) when reaching; the needle is barely
+  visible; whips leave 1-3 flat blue frames; shot 14 has no pat (right hand can't reach the left forearm); the macro
+  stage is clean but plain (no cell texture or detail); script ran 172 words (52.7 s), so aim for ~160.
