@@ -508,7 +508,7 @@ def chest_print(person, text, size=0.034, color=(0.05, 0.09, 0.22)):
     if not hit:
         print("[gas_pump] chest print: no hit", flush=True)
         return None
-    spines = [b for b in rig.pose.bones if "spine" in b.name]
+    spines = [b for b in rig.pose.bones if "spine" in b.name.lower()]
     bone = min(spines, key=lambda b: abs((rig.matrix_world @ b.head).z - z))
     fr = yw.bone_frame(rig, bone.name, f"{person.key}ChestFrame")
     cu = bpy.data.curves.new("ChestPrint", "FONT")

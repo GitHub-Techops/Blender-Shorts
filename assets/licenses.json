@@ -1,88 +1,262 @@
 {
-  "characters/woman": {
-    "license": "CC0",
-    "title": "MakeHuman / MPFB character assets",
-    "note": "MakeHuman system assets, skins01, poses01, faceunits01 are CC0"
-  },
-  "hdri/noon_grass": {
-    "license": "CC0",
-    "title": "noon_grass HDRI",
-    "author": "Poly Haven",
-    "url": "polyhaven.com/a/noon_grass"
-  },
-  "fonts/Montserrat": {
-    "license": "OFL-1.1",
-    "title": "Montserrat",
-    "note": "font, no on-screen credit required"
-  },
-  "characters/man": {
-    "license": "CC0",
-    "title": "MakeHuman / MPFB character assets",
-    "note": "MakeHuman CC0 system assets; outfit texture derived by tools/make_outfit.py man"
-  },
-  "characters/child": {
-    "license": "CC0",
-    "title": "MakeHuman / MPFB character assets",
-    "note": "MakeHuman CC0 system assets; outfit texture derived by tools/make_outfit.py child"
-  },
-  "models/polyhaven": {
-    "license": "CC0",
-    "title": "Poly Haven models (workshop props)",
-    "author": "Poly Haven",
-    "url": "polyhaven.com/models"
-  },
-  "models/american_house": {
-    "license": "CC-BY-4.0",
-    "title": "American House",
-    "author": "AleixoAlonso",
-    "url": "https://sketchfab.com/3d-models/798ffaeadacf4e08a2665785422fb45d"
-  },
-  "models/suburban_house": {
-    "license": "CC-BY-4.0",
-    "title": "Suburban House",
-    "author": "Bogdan Strielecki",
-    "url": "https://sketchfab.com/3d-models/efcc220c62f641d29a1480e8b221c7b3"
-  },
-  "models/car_pack": {
-    "license": "CC-BY-4.0",
-    "title": "Generic passenger car pack",
-    "author": "Comrade1280",
-    "url": "https://sketchfab.com/3d-models/20f9af9b8a404d5cb022ac6fe87f21f5"
-  },
-  "models/bathtub": {
-    "license": "CC-BY-4.0",
-    "title": "Bathtub with Shower",
-    "author": "HippoStance",
-    "url": "https://sketchfab.com/3d-models/22e187363dd14bc3a3e1b4611830236a"
-  },
-  "models/lawn_chair": {
-    "license": "CC-BY-4.0",
-    "title": "Plastic Lawn Chair",
-    "author": "Ping",
-    "url": "https://sketchfab.com/3d-models/f956fa8ce5ed4bd692072847c9fada49"
-  },
-  "models/bike_helmet": {
-    "license": "CC-BY-4.0",
-    "title": "Bicycle Helmet",
-    "author": "AT design studio",
-    "url": "https://sketchfab.com/3d-models/a96b92642ebf4f9caf843a9b490dda93"
-  },
-  "hdri/approaching_storm": {
-    "license": "CC0",
-    "title": "approaching_storm HDRI",
-    "author": "Poly Haven",
-    "url": "polyhaven.com/a/approaching_storm"
-  },
-  "characters/woman_turquoise": {
-    "license": "CC-BY-4.0",
-    "title": "Turquoise Crop Top Confidence",
-    "author": "restore50",
-    "url": "https://sketchfab.com/3d-models/turquoise-crop-top-confidence-fd835b64283f433796089315603af73a"
-  },
-  "models/bee": {
-    "license": "CC-BY-4.0",
-    "title": "Bee (Low Poly)",
-    "author": "EsiHere",
-    "url": "https://sketchfab.com/3d-models/0416f30815d6422791746b379f802405"
-  }
+ "characters/woman": {
+  "license": "CC0",
+  "title": "MakeHuman / MPFB character assets",
+  "note": "MakeHuman system assets, skins01, poses01, faceunits01 are CC0"
+ },
+ "hdri/noon_grass": {
+  "license": "CC0",
+  "title": "noon_grass HDRI",
+  "author": "Poly Haven",
+  "url": "polyhaven.com/a/noon_grass"
+ },
+ "fonts/Montserrat": {
+  "license": "OFL-1.1",
+  "title": "Montserrat",
+  "note": "font, no on-screen credit required"
+ },
+ "characters/man": {
+  "license": "CC0",
+  "title": "MakeHuman / MPFB character assets",
+  "note": "MakeHuman CC0 system assets; outfit texture derived by tools/make_outfit.py man"
+ },
+ "characters/child": {
+  "license": "CC0",
+  "title": "MakeHuman / MPFB character assets",
+  "note": "MakeHuman CC0 system assets; outfit texture derived by tools/make_outfit.py child"
+ },
+ "models/polyhaven": {
+  "license": "CC0",
+  "title": "Poly Haven models (workshop props)",
+  "author": "Poly Haven",
+  "url": "polyhaven.com/models"
+ },
+ "models/american_house": {
+  "license": "CC-BY-4.0",
+  "title": "American House",
+  "author": "AleixoAlonso",
+  "url": "https://sketchfab.com/3d-models/798ffaeadacf4e08a2665785422fb45d"
+ },
+ "models/suburban_house": {
+  "license": "CC-BY-4.0",
+  "title": "Suburban House",
+  "author": "Bogdan Strielecki",
+  "url": "https://sketchfab.com/3d-models/efcc220c62f641d29a1480e8b221c7b3"
+ },
+ "models/car_pack": {
+  "license": "CC-BY-4.0",
+  "title": "Generic passenger car pack",
+  "author": "Comrade1280",
+  "url": "https://sketchfab.com/3d-models/20f9af9b8a404d5cb022ac6fe87f21f5"
+ },
+ "models/bathtub": {
+  "license": "CC-BY-4.0",
+  "title": "Bathtub with Shower",
+  "author": "HippoStance",
+  "url": "https://sketchfab.com/3d-models/22e187363dd14bc3a3e1b4611830236a"
+ },
+ "models/lawn_chair": {
+  "license": "CC-BY-4.0",
+  "title": "Plastic Lawn Chair",
+  "author": "Ping",
+  "url": "https://sketchfab.com/3d-models/f956fa8ce5ed4bd692072847c9fada49"
+ },
+ "models/bike_helmet": {
+  "license": "CC-BY-4.0",
+  "title": "Bicycle Helmet",
+  "author": "AT design studio",
+  "url": "https://sketchfab.com/3d-models/a96b92642ebf4f9caf843a9b490dda93"
+ },
+ "hdri/approaching_storm": {
+  "license": "CC0",
+  "title": "approaching_storm HDRI",
+  "author": "Poly Haven",
+  "url": "polyhaven.com/a/approaching_storm"
+ },
+ "characters/woman_turquoise": {
+  "license": "CC-BY-4.0",
+  "title": "Turquoise Crop Top Confidence",
+  "author": "restore50",
+  "url": "https://sketchfab.com/3d-models/turquoise-crop-top-confidence-fd835b64283f433796089315603af73a"
+ },
+ "models/bee": {
+  "license": "CC-BY-4.0",
+  "title": "Bee (Low Poly)",
+  "author": "EsiHere",
+  "url": "https://sketchfab.com/3d-models/0416f30815d6422791746b379f802405"
+ },
+ "hdri/meadow_2": {
+  "license": "CC0",
+  "title": "meadow_2",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/meadow_2"
+ },
+ "hdri/kloofendal_48d_partly_cloudy_puresky": {
+  "license": "CC0",
+  "title": "kloofendal_48d_partly_cloudy_puresky",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky"
+ },
+ "hdri/wide_street_01": {
+  "license": "CC0",
+  "title": "wide_street_01",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/wide_street_01"
+ },
+ "hdri/wide_street_02": {
+  "license": "CC0",
+  "title": "wide_street_02",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/wide_street_02"
+ },
+ "hdri/autumn_park": {
+  "license": "CC0",
+  "title": "autumn_park",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/autumn_park"
+ },
+ "hdri/spiaggia_di_mondello": {
+  "license": "CC0",
+  "title": "spiaggia_di_mondello",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/spiaggia_di_mondello"
+ },
+ "hdri/rural_asphalt_road": {
+  "license": "CC0",
+  "title": "rural_asphalt_road",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/rural_asphalt_road"
+ },
+ "hdri/je_gray_park": {
+  "license": "CC0",
+  "title": "je_gray_park",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/je_gray_park"
+ },
+ "hdri/green_point_park": {
+  "license": "CC0",
+  "title": "green_point_park",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/green_point_park"
+ },
+ "hdri/golden_gate_hills": {
+  "license": "CC0",
+  "title": "golden_gate_hills",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/golden_gate_hills"
+ },
+ "hdri/symmetrical_garden_02": {
+  "license": "CC0",
+  "title": "symmetrical_garden_02",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/symmetrical_garden_02"
+ },
+ "hdri/clarens_midday": {
+  "license": "CC0",
+  "title": "clarens_midday",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/clarens_midday"
+ },
+ "textures/leafy_grass": {
+  "license": "CC0",
+  "title": "leafy_grass",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/leafy_grass"
+ },
+ "textures/grass_path_2": {
+  "license": "CC0",
+  "title": "grass_path_2",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/grass_path_2"
+ },
+ "textures/sparse_grass": {
+  "license": "CC0",
+  "title": "sparse_grass",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/sparse_grass"
+ },
+ "textures/asphalt_02": {
+  "license": "CC0",
+  "title": "asphalt_02",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/asphalt_02"
+ },
+ "textures/aerial_asphalt_01": {
+  "license": "CC0",
+  "title": "aerial_asphalt_01",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/aerial_asphalt_01"
+ },
+ "textures/asphalt_04": {
+  "license": "CC0",
+  "title": "asphalt_04",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/asphalt_04"
+ },
+ "textures/pavement_02": {
+  "license": "CC0",
+  "title": "pavement_02",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/pavement_02"
+ },
+ "textures/concrete_pavement": {
+  "license": "CC0",
+  "title": "concrete_pavement",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/concrete_pavement"
+ },
+ "textures/hexagonal_concrete_paving": {
+  "license": "CC0",
+  "title": "hexagonal_concrete_paving",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/hexagonal_concrete_paving"
+ },
+ "textures/forest_ground_04": {
+  "license": "CC0",
+  "title": "forest_ground_04",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/forest_ground_04"
+ },
+ "textures/forest_leaves_02": {
+  "license": "CC0",
+  "title": "forest_leaves_02",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/forest_leaves_02"
+ },
+ "textures/dirt_floor": {
+  "license": "CC0",
+  "title": "dirt_floor",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/dirt_floor"
+ },
+ "textures/sand_01": {
+  "license": "CC0",
+  "title": "sand_01",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/sand_01"
+ },
+ "textures/coast_sand_01": {
+  "license": "CC0",
+  "title": "coast_sand_01",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/coast_sand_01"
+ },
+ "textures/cobblestone_floor_04": {
+  "license": "CC0",
+  "title": "cobblestone_floor_04",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/cobblestone_floor_04"
+ },
+ "textures/red_brick_03": {
+  "license": "CC0",
+  "title": "red_brick_03",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/red_brick_03"
+ },
+ "textures/rocky_trail": {
+  "license": "CC0",
+  "title": "rocky_trail",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/rocky_trail"
+ }
 }

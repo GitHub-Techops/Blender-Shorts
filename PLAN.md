@@ -470,3 +470,21 @@ Notes for next video:
 - Notes for next video: Carla's hands end inside her blazer sleeve (black blob) when reaching; the needle is barely
   visible; whips leave 1-3 flat blue frames; shot 14 has no pat (right hand can't reach the left forearm); the macro
   stage is clean but plain (no cell texture or detail); script ran 172 words (52.7 s), so aim for ~160.
+
+
+## power_line (2026-12-18): "Never Step Near A Fallen Power Line ⚡"
+- First Short on the outdoor kit (street set): raised sidewalks, verge, puddles, utility pole, snapped wire, voltage
+  rings (ripple shader, copies clipped onto the sidewalks), Mike + Claudia, Ace '11 car, Nathan + Sophia as neighbours.
+- Bugs fixed on the way: `Poser.after()` is for CHILD bones only (on the upper arm it drops the arms-down turn: arms
+  stuck out); use `Actor.arm/off/ear` in scripts/shots/power_line.py, a two-joint solver. yaw -90 faces -X.
+  Hook modifiers on keyed empties must be bound at frame 1 (`frame_set(1)` first) or the wire never falls. A fresh
+  object's matrix_world is stale until `view_layer.update()`. Spark instances need `cycles.use_motion_blur = False`.
+- Check motion with motion blur ON (every ~8th finished frame), not only with blur-free stills: sparks looked fine in
+  stills and like confetti in the render.
+- Pick the HDRI rotation on purpose (outdoor.build picks it at random): the photo's sun goes behind the camera.
+
+Notes for next video:
+1. Phones are held with an open palm (no finger curl): add a grip pose for hands.
+2. Shots 6 and 8 hold one framing for 2.5 s or more: add a reframe.
+3. Claudia's face goes dark red over the glowing rings: add a fill light on faces near glowing ground.
+4. The wide finale shows a lot of flat lawn: use outdoor.lawn() grass or a lower camera.

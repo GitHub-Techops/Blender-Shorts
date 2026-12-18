@@ -138,3 +138,10 @@ Added the same day: fir_tree_01 (510 MB, 3 tall firs, forest set; placed as shar
 
 Not usable as-is: modular_urban_apartments_facade and modular_street_seating are kits of loose parts (render as
 floating blocks); assemble them before use.
+
+## power_line (2026-12-17; Sketchfab via the user's logged-in Chrome)
+
+| Asset | Link | License | Size | Folder | Purpose |
+|---|---|---|---|---|---|
+| [downloaded] Utility Pole (PBR) (SLASH-RENDAR) (GLB, 5.6K faces, crossarm, insulators, transformer) | https://sketchfab.com/3d-models/92f4d3b0ef38472d8c1c62a28fe15135 | CC BY, CREDIT "Utility Pole (PBR) by SLASH-RENDAR (Sketchfab), CC BY 4.0" | 14 MB | assets/models/utility_pole/ | power_line hero pole |
+| [downloaded] Rubber duck (ikki_3d) (GLB, 3.5K faces) | https://sketchfab.com/3d-models/f1de4fc390db4266a509b9739350512a | CC BY, CREDIT "Rubber duck by ikki_3d (Sketchfab), CC BY 4.0" | 5 MB | assets/models/rubber_duck/ | power_line ripple gag |

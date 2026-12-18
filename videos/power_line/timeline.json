@@ -1,0 +1,1142 @@
+{
+  "fps": 24,
+  "total_seconds": 47.402,
+  "total_frames": 1138,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "If a power line falls on your street,",
+      "start": 0.0,
+      "end": 1.88,
+      "frame_start": 0,
+      "frame_end": 45,
+      "frames": 45
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "the wire isn't the only danger. The ground around it might be live too.",
+      "start": 1.88,
+      "end": 5.712,
+      "frame_start": 45,
+      "frame_end": 137,
+      "frames": 92
+    },
+    {
+      "shot": 3,
+      "beat": 1,
+      "text": "Electricity spreads through the ground in rings, strongest near the wire,",
+      "start": 5.712,
+      "end": 9.452,
+      "frame_start": 137,
+      "frame_end": 227,
+      "frames": 90
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "and it can reach thirty-five feet out. A pond ripple that bites.",
+      "start": 9.452,
+      "end": 12.845,
+      "frame_start": 227,
+      "frame_end": 308,
+      "frames": 81
+    },
+    {
+      "shot": 5,
+      "beat": 2,
+      "text": "Take a normal step and each foot lands on a different ring.",
+      "start": 12.845,
+      "end": 15.845,
+      "frame_start": 308,
+      "frame_end": 380,
+      "frames": 72
+    },
+    {
+      "shot": 6,
+      "beat": 2,
+      "text": "Current goes up one leg, down the other. Your legs are the shortcut.",
+      "start": 15.845,
+      "end": 19.284,
+      "frame_start": 380,
+      "frame_end": 463,
+      "frames": 83
+    },
+    {
+      "shot": 7,
+      "beat": 3,
+      "text": "And quiet doesn't mean off. No sparks, no buzzing,",
+      "start": 19.284,
+      "end": 22.544,
+      "frame_start": 463,
+      "frame_end": 541,
+      "frames": 78
+    },
+    {
+      "shot": 8,
+      "beat": 3,
+      "text": "and some lines switch back on by themselves. It's not dead. It's napping.",
+      "start": 22.544,
+      "end": 26.609,
+      "frame_start": 541,
+      "frame_end": 639,
+      "frames": 98
+    },
+    {
+      "shot": 9,
+      "beat": 4,
+      "text": "So if you're close, shuffle away. Tiny steps, feet together, both shoes on the ground.",
+      "start": 26.609,
+      "end": 31.229,
+      "frame_start": 639,
+      "frame_end": 749,
+      "frames": 110
+    },
+    {
+      "shot": 10,
+      "beat": 4,
+      "text": "You'll look like a nervous penguin. Worth it.",
+      "start": 31.229,
+      "end": 33.367,
+      "frame_start": 749,
+      "frame_end": 801,
+      "frames": 52
+    },
+    {
+      "shot": 11,
+      "beat": 5,
+      "text": "If it falls on your car, stay inside and call 911.",
+      "start": 33.367,
+      "end": 36.487,
+      "frame_start": 801,
+      "frame_end": 876,
+      "frames": 75
+    },
+    {
+      "shot": 12,
+      "beat": 5,
+      "text": "Only get out for fire: jump clear, feet together, never touching car and ground at once. That part isn't a joke.",
+      "start": 36.487,
+      "end": 42.396,
+      "frame_start": 876,
+      "frame_end": 1018,
+      "frames": 142
+    },
+    {
+      "shot": 13,
+      "beat": 6,
+      "text": "Then call the power company.",
+      "start": 42.396,
+      "end": 43.916,
+      "frame_start": 1018,
+      "frame_end": 1054,
+      "frames": 36
+    },
+    {
+      "shot": 14,
+      "beat": 6,
+      "text": "The neighbors can laugh at your penguin shuffle. From thirty-five feet away.",
+      "start": 43.916,
+      "end": 47.402,
+      "frame_start": 1054,
+      "frame_end": 1138,
+      "frames": 84
+    }
+  ],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.16,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 0.16,
+      "end": 0.22,
+      "beat": 0
+    },
+    {
+      "word": "power",
+      "start": 0.22,
+      "end": 0.5,
+      "beat": 0
+    },
+    {
+      "word": "line",
+      "start": 0.5,
+      "end": 0.8,
+      "beat": 0
+    },
+    {
+      "word": "falls",
+      "start": 0.8,
+      "end": 1.04,
+      "beat": 0
+    },
+    {
+      "word": "on",
+      "start": 1.04,
+      "end": 1.26,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 1.26,
+      "end": 1.36,
+      "beat": 0
+    },
+    {
+      "word": "street,",
+      "start": 1.36,
+      "end": 1.64,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 1.88,
+      "end": 1.96,
+      "beat": 0
+    },
+    {
+      "word": "wire",
+      "start": 1.96,
+      "end": 2.22,
+      "beat": 0
+    },
+    {
+      "word": "isn't",
+      "start": 2.22,
+      "end": 2.6,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 2.6,
+      "end": 2.7,
+      "beat": 0
+    },
+    {
+      "word": "only",
+      "start": 2.7,
+      "end": 2.92,
+      "beat": 0
+    },
+    {
+      "word": "danger.",
+      "start": 2.92,
+      "end": 3.3,
+      "beat": 0
+    },
+    {
+      "word": "The",
+      "start": 3.66,
+      "end": 3.8,
+      "beat": 0
+    },
+    {
+      "word": "ground",
+      "start": 3.8,
+      "end": 4.06,
+      "beat": 0
+    },
+    {
+      "word": "around",
+      "start": 4.06,
+      "end": 4.32,
+      "beat": 0
+    },
+    {
+      "word": "it",
+      "start": 4.32,
+      "end": 4.52,
+      "beat": 0
+    },
+    {
+      "word": "might",
+      "start": 4.52,
+      "end": 4.74,
+      "beat": 0
+    },
+    {
+      "word": "be",
+      "start": 4.74,
+      "end": 4.92,
+      "beat": 0
+    },
+    {
+      "word": "live",
+      "start": 4.92,
+      "end": 5.18,
+      "beat": 0
+    },
+    {
+      "word": "too.",
+      "start": 5.18,
+      "end": 5.46,
+      "beat": 0
+    },
+    {
+      "word": "Electricity",
+      "start": 5.712,
+      "end": 6.392,
+      "beat": 1
+    },
+    {
+      "word": "spreads",
+      "start": 6.392,
+      "end": 6.592,
+      "beat": 1
+    },
+    {
+      "word": "through",
+      "start": 6.592,
+      "end": 6.992,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 6.992,
+      "end": 7.112,
+      "beat": 1
+    },
+    {
+      "word": "ground",
+      "start": 7.112,
+      "end": 7.392,
+      "beat": 1
+    },
+    {
+      "word": "in",
+      "start": 7.392,
+      "end": 7.612,
+      "beat": 1
+    },
+    {
+      "word": "rings,",
+      "start": 7.612,
+      "end": 7.952,
+      "beat": 1
+    },
+    {
+      "word": "strongest",
+      "start": 8.132,
+      "end": 8.512,
+      "beat": 1
+    },
+    {
+      "word": "near",
+      "start": 8.512,
+      "end": 8.812,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 8.812,
+      "end": 8.992,
+      "beat": 1
+    },
+    {
+      "word": "wire,",
+      "start": 8.992,
+      "end": 9.272,
+      "beat": 1
+    },
+    {
+      "word": "and",
+      "start": 9.452,
+      "end": 9.532,
+      "beat": 1
+    },
+    {
+      "word": "it",
+      "start": 9.532,
+      "end": 9.612,
+      "beat": 1
+    },
+    {
+      "word": "can",
+      "start": 9.612,
+      "end": 9.732,
+      "beat": 1
+    },
+    {
+      "word": "reach",
+      "start": 9.732,
+      "end": 9.932,
+      "beat": 1
+    },
+    {
+      "word": "thirty-five",
+      "start": 9.932,
+      "end": 10.532,
+      "beat": 1
+    },
+    {
+      "word": "feet",
+      "start": 10.532,
+      "end": 10.772,
+      "beat": 1
+    },
+    {
+      "word": "out.",
+      "start": 10.772,
+      "end": 11.032,
+      "beat": 1
+    },
+    {
+      "word": "A",
+      "start": 11.392,
+      "end": 11.512,
+      "beat": 1
+    },
+    {
+      "word": "pond",
+      "start": 11.512,
+      "end": 11.772,
+      "beat": 1
+    },
+    {
+      "word": "ripple",
+      "start": 11.772,
+      "end": 12.012,
+      "beat": 1
+    },
+    {
+      "word": "that",
+      "start": 12.012,
+      "end": 12.252,
+      "beat": 1
+    },
+    {
+      "word": "bites.",
+      "start": 12.252,
+      "end": 12.432,
+      "beat": 1
+    },
+    {
+      "word": "Take",
+      "start": 12.845,
+      "end": 13.025,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 13.025,
+      "end": 13.145,
+      "beat": 2
+    },
+    {
+      "word": "normal",
+      "start": 13.145,
+      "end": 13.385,
+      "beat": 2
+    },
+    {
+      "word": "step",
+      "start": 13.385,
+      "end": 13.765,
+      "beat": 2
+    },
+    {
+      "word": "and",
+      "start": 13.765,
+      "end": 13.985,
+      "beat": 2
+    },
+    {
+      "word": "each",
+      "start": 13.985,
+      "end": 14.245,
+      "beat": 2
+    },
+    {
+      "word": "foot",
+      "start": 14.245,
+      "end": 14.465,
+      "beat": 2
+    },
+    {
+      "word": "lands",
+      "start": 14.465,
+      "end": 14.805,
+      "beat": 2
+    },
+    {
+      "word": "on",
+      "start": 14.805,
+      "end": 14.965,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 14.965,
+      "end": 15.085,
+      "beat": 2
+    },
+    {
+      "word": "different",
+      "start": 15.085,
+      "end": 15.305,
+      "beat": 2
+    },
+    {
+      "word": "ring.",
+      "start": 15.305,
+      "end": 15.605,
+      "beat": 2
+    },
+    {
+      "word": "Current",
+      "start": 15.845,
+      "end": 16.085,
+      "beat": 2
+    },
+    {
+      "word": "goes",
+      "start": 16.085,
+      "end": 16.345,
+      "beat": 2
+    },
+    {
+      "word": "up",
+      "start": 16.345,
+      "end": 16.505,
+      "beat": 2
+    },
+    {
+      "word": "one",
+      "start": 16.505,
+      "end": 16.785,
+      "beat": 2
+    },
+    {
+      "word": "leg,",
+      "start": 16.785,
+      "end": 17.045,
+      "beat": 2
+    },
+    {
+      "word": "down",
+      "start": 17.185,
+      "end": 17.305,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 17.305,
+      "end": 17.485,
+      "beat": 2
+    },
+    {
+      "word": "other.",
+      "start": 17.485,
+      "end": 17.665,
+      "beat": 2
+    },
+    {
+      "word": "Your",
+      "start": 17.885,
+      "end": 17.985,
+      "beat": 2
+    },
+    {
+      "word": "legs",
+      "start": 17.985,
+      "end": 18.245,
+      "beat": 2
+    },
+    {
+      "word": "are",
+      "start": 18.245,
+      "end": 18.425,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 18.425,
+      "end": 18.525,
+      "beat": 2
+    },
+    {
+      "word": "shortcut.",
+      "start": 18.525,
+      "end": 18.845,
+      "beat": 2
+    },
+    {
+      "word": "And",
+      "start": 19.284,
+      "end": 19.444,
+      "beat": 3
+    },
+    {
+      "word": "quiet",
+      "start": 19.444,
+      "end": 19.824,
+      "beat": 3
+    },
+    {
+      "word": "doesn't",
+      "start": 19.824,
+      "end": 20.244,
+      "beat": 3
+    },
+    {
+      "word": "mean",
+      "start": 20.244,
+      "end": 20.364,
+      "beat": 3
+    },
+    {
+      "word": "off.",
+      "start": 20.364,
+      "end": 20.724,
+      "beat": 3
+    },
+    {
+      "word": "No",
+      "start": 21.024,
+      "end": 21.124,
+      "beat": 3
+    },
+    {
+      "word": "sparks,",
+      "start": 21.124,
+      "end": 21.504,
+      "beat": 3
+    },
+    {
+      "word": "no",
+      "start": 21.884,
+      "end": 22.024,
+      "beat": 3
+    },
+    {
+      "word": "buzzing,",
+      "start": 22.024,
+      "end": 22.324,
+      "beat": 3
+    },
+    {
+      "word": "and",
+      "start": 22.544,
+      "end": 22.624,
+      "beat": 3
+    },
+    {
+      "word": "some",
+      "start": 22.624,
+      "end": 22.804,
+      "beat": 3
+    },
+    {
+      "word": "lines",
+      "start": 22.804,
+      "end": 23.184,
+      "beat": 3
+    },
+    {
+      "word": "switch",
+      "start": 23.184,
+      "end": 23.504,
+      "beat": 3
+    },
+    {
+      "word": "back",
+      "start": 23.504,
+      "end": 23.784,
+      "beat": 3
+    },
+    {
+      "word": "on",
+      "start": 23.784,
+      "end": 24.044,
+      "beat": 3
+    },
+    {
+      "word": "by",
+      "start": 24.044,
+      "end": 24.244,
+      "beat": 3
+    },
+    {
+      "word": "themselves.",
+      "start": 24.244,
+      "end": 24.724,
+      "beat": 3
+    },
+    {
+      "word": "It's",
+      "start": 24.984,
+      "end": 25.164,
+      "beat": 3
+    },
+    {
+      "word": "not",
+      "start": 25.164,
+      "end": 25.364,
+      "beat": 3
+    },
+    {
+      "word": "dead.",
+      "start": 25.364,
+      "end": 25.664,
+      "beat": 3
+    },
+    {
+      "word": "It's",
+      "start": 25.904,
+      "end": 26.044,
+      "beat": 3
+    },
+    {
+      "word": "napping.",
+      "start": 26.044,
+      "end": 26.384,
+      "beat": 3
+    },
+    {
+      "word": "So",
+      "start": 26.609,
+      "end": 26.789,
+      "beat": 4
+    },
+    {
+      "word": "if",
+      "start": 26.789,
+      "end": 26.929,
+      "beat": 4
+    },
+    {
+      "word": "you're",
+      "start": 26.929,
+      "end": 27.049,
+      "beat": 4
+    },
+    {
+      "word": "close,",
+      "start": 27.049,
+      "end": 27.329,
+      "beat": 4
+    },
+    {
+      "word": "shuffle",
+      "start": 27.649,
+      "end": 27.929,
+      "beat": 4
+    },
+    {
+      "word": "away.",
+      "start": 27.929,
+      "end": 28.229,
+      "beat": 4
+    },
+    {
+      "word": "Tiny",
+      "start": 28.289,
+      "end": 28.569,
+      "beat": 4
+    },
+    {
+      "word": "steps,",
+      "start": 28.569,
+      "end": 28.889,
+      "beat": 4
+    },
+    {
+      "word": "feet",
+      "start": 29.129,
+      "end": 29.249,
+      "beat": 4
+    },
+    {
+      "word": "together,",
+      "start": 29.249,
+      "end": 29.709,
+      "beat": 4
+    },
+    {
+      "word": "both",
+      "start": 29.969,
+      "end": 30.129,
+      "beat": 4
+    },
+    {
+      "word": "shoes",
+      "start": 30.129,
+      "end": 30.449,
+      "beat": 4
+    },
+    {
+      "word": "on",
+      "start": 30.449,
+      "end": 30.669,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 30.669,
+      "end": 30.749,
+      "beat": 4
+    },
+    {
+      "word": "ground.",
+      "start": 30.749,
+      "end": 31.009,
+      "beat": 4
+    },
+    {
+      "word": "You'll",
+      "start": 31.229,
+      "end": 31.429,
+      "beat": 4
+    },
+    {
+      "word": "look",
+      "start": 31.429,
+      "end": 31.589,
+      "beat": 4
+    },
+    {
+      "word": "like",
+      "start": 31.589,
+      "end": 31.729,
+      "beat": 4
+    },
+    {
+      "word": "a",
+      "start": 31.729,
+      "end": 31.829,
+      "beat": 4
+    },
+    {
+      "word": "nervous",
+      "start": 31.829,
+      "end": 32.069,
+      "beat": 4
+    },
+    {
+      "word": "penguin.",
+      "start": 32.069,
+      "end": 32.489,
+      "beat": 4
+    },
+    {
+      "word": "Worth",
+      "start": 32.849,
+      "end": 32.969,
+      "beat": 4
+    },
+    {
+      "word": "it.",
+      "start": 32.969,
+      "end": 33.189,
+      "beat": 4
+    },
+    {
+      "word": "If",
+      "start": 33.367,
+      "end": 33.527,
+      "beat": 5
+    },
+    {
+      "word": "it",
+      "start": 33.527,
+      "end": 33.647,
+      "beat": 5
+    },
+    {
+      "word": "falls",
+      "start": 33.647,
+      "end": 33.887,
+      "beat": 5
+    },
+    {
+      "word": "on",
+      "start": 33.887,
+      "end": 34.087,
+      "beat": 5
+    },
+    {
+      "word": "your",
+      "start": 34.087,
+      "end": 34.207,
+      "beat": 5
+    },
+    {
+      "word": "car,",
+      "start": 34.207,
+      "end": 34.487,
+      "beat": 5
+    },
+    {
+      "word": "stay",
+      "start": 34.687,
+      "end": 34.907,
+      "beat": 5
+    },
+    {
+      "word": "inside",
+      "start": 34.907,
+      "end": 35.247,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 35.247,
+      "end": 35.487,
+      "beat": 5
+    },
+    {
+      "word": "call",
+      "start": 35.487,
+      "end": 35.687,
+      "beat": 5
+    },
+    {
+      "word": "911.",
+      "start": 35.687,
+      "end": 36.187,
+      "beat": 5
+    },
+    {
+      "word": "Only",
+      "start": 36.487,
+      "end": 36.687,
+      "beat": 5
+    },
+    {
+      "word": "get",
+      "start": 36.687,
+      "end": 36.887,
+      "beat": 5
+    },
+    {
+      "word": "out",
+      "start": 36.887,
+      "end": 37.027,
+      "beat": 5
+    },
+    {
+      "word": "for",
+      "start": 37.027,
+      "end": 37.167,
+      "beat": 5
+    },
+    {
+      "word": "fire:",
+      "start": 37.167,
+      "end": 37.467,
+      "beat": 5
+    },
+    {
+      "word": "jump",
+      "start": 37.687,
+      "end": 37.867,
+      "beat": 5
+    },
+    {
+      "word": "clear,",
+      "start": 37.867,
+      "end": 38.167,
+      "beat": 5
+    },
+    {
+      "word": "feet",
+      "start": 38.287,
+      "end": 38.447,
+      "beat": 5
+    },
+    {
+      "word": "together,",
+      "start": 38.447,
+      "end": 38.827,
+      "beat": 5
+    },
+    {
+      "word": "never",
+      "start": 39.027,
+      "end": 39.167,
+      "beat": 5
+    },
+    {
+      "word": "touching",
+      "start": 39.167,
+      "end": 39.647,
+      "beat": 5
+    },
+    {
+      "word": "car",
+      "start": 39.647,
+      "end": 39.887,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 39.887,
+      "end": 40.047,
+      "beat": 5
+    },
+    {
+      "word": "ground",
+      "start": 40.047,
+      "end": 40.267,
+      "beat": 5
+    },
+    {
+      "word": "at",
+      "start": 40.267,
+      "end": 40.467,
+      "beat": 5
+    },
+    {
+      "word": "once.",
+      "start": 40.467,
+      "end": 40.667,
+      "beat": 5
+    },
+    {
+      "word": "That",
+      "start": 41.067,
+      "end": 41.247,
+      "beat": 5
+    },
+    {
+      "word": "part",
+      "start": 41.247,
+      "end": 41.447,
+      "beat": 5
+    },
+    {
+      "word": "isn't",
+      "start": 41.447,
+      "end": 41.827,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 41.827,
+      "end": 41.887,
+      "beat": 5
+    },
+    {
+      "word": "joke.",
+      "start": 41.887,
+      "end": 42.087,
+      "beat": 5
+    },
+    {
+      "word": "Then",
+      "start": 42.396,
+      "end": 42.556,
+      "beat": 6
+    },
+    {
+      "word": "call",
+      "start": 42.556,
+      "end": 42.856,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 42.856,
+      "end": 42.996,
+      "beat": 6
+    },
+    {
+      "word": "power",
+      "start": 42.996,
+      "end": 43.276,
+      "beat": 6
+    },
+    {
+      "word": "company.",
+      "start": 43.276,
+      "end": 43.636,
+      "beat": 6
+    },
+    {
+      "word": "The",
+      "start": 43.916,
+      "end": 44.016,
+      "beat": 6
+    },
+    {
+      "word": "neighbors",
+      "start": 44.016,
+      "end": 44.256,
+      "beat": 6
+    },
+    {
+      "word": "can",
+      "start": 44.256,
+      "end": 44.516,
+      "beat": 6
+    },
+    {
+      "word": "laugh",
+      "start": 44.516,
+      "end": 44.816,
+      "beat": 6
+    },
+    {
+      "word": "at",
+      "start": 44.816,
+      "end": 44.976,
+      "beat": 6
+    },
+    {
+      "word": "your",
+      "start": 44.976,
+      "end": 45.076,
+      "beat": 6
+    },
+    {
+      "word": "penguin",
+      "start": 45.076,
+      "end": 45.436,
+      "beat": 6
+    },
+    {
+      "word": "shuffle.",
+      "start": 45.436,
+      "end": 45.816,
+      "beat": 6
+    },
+    {
+      "word": "From",
+      "start": 45.816,
+      "end": 46.156,
+      "beat": 6
+    },
+    {
+      "word": "thirty-five",
+      "start": 46.156,
+      "end": 46.676,
+      "beat": 6
+    },
+    {
+      "word": "feet",
+      "start": 46.676,
+      "end": 46.896,
+      "beat": 6
+    },
+    {
+      "word": "away.",
+      "start": 46.896,
+      "end": 47.116,
+      "beat": 6
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "aligned"
+  }
+}

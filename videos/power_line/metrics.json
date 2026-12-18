@@ -1,0 +1,57 @@
+{
+ "stages": [
+  {
+   "stage": "voice (batch of 1)",
+   "minutes": 3.19,
+   "at": "2026-12-17 17:32"
+  },
+  {
+   "stage": "render",
+   "minutes": 13.1,
+   "at": "2026-12-18 16:29"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 5.82,
+   "at": "2026-12-18 16:35"
+  }
+ ],
+ "render": {
+  "final_minutes": 0.0,
+  "build_minutes": 0.0,
+  "frames": 0,
+  "s_per_frame": 0.0,
+  "rerendered_shots": []
+ },
+ "assets": {
+  "used": [
+   "characters/claudia",
+   "characters/mike",
+   "characters/nathan",
+   "characters/sophia",
+   "hdri/wide_street_02",
+   "models/ace_11_car",
+   "models/polyhaven",
+   "models/rubber_duck",
+   "models/utility_pole",
+   "textures/asphalt_02",
+   "textures/concrete_pavement",
+   "textures/leafy_grass"
+  ],
+  "reused": [],
+  "new": [
+   "characters/claudia",
+   "characters/mike",
+   "characters/nathan",
+   "characters/sophia",
+   "hdri/wide_street_02",
+   "models/ace_11_car",
+   "models/polyhaven",
+   "models/rubber_duck",
+   "models/utility_pole",
+   "textures/asphalt_02",
+   "textures/concrete_pavement",
+   "textures/leafy_grass"
+  ]
+ }
+}

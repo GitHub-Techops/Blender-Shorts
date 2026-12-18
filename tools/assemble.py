@@ -97,6 +97,11 @@ SFX = {
     # tornado (2026-12-12): a long gusting wind
     "buzz": ("aevalsrc=0.5*(2*mod(t*228+3*sin(2*PI*5*t)\\,1)-1)+0.35*(2*mod(t*241\\,1)-1):d=2.6:s=48000",
              "highpass=f=180,lowpass=f=3200,tremolo=f=11:d=0.35,afade=t=in:d=0.35,afade=t=out:st=1.8:d=0.8,volume=1.5", 2.6),
+    # power_line (2026-12-17): electric arc crackle, a rubber-duck squeak
+    "sizzle": ("anoisesrc=d=1.2:c=white:a=1", "highpass=f=1400,lowpass=f=9000,tremolo=f=37:d=0.95,"
+               "afade=t=in:d=0.01,afade=t=out:st=0.55:d=0.65,volume=0.9", 1.2),
+    "quack": ("sine=f=520:d=0.28", "vibrato=f=28:d=0.9,afade=t=in:d=0.01,afade=t=out:st=0.08:d=0.2,"
+              "asetrate=48000*1.3,aresample=48000,volume=0.7", 0.28),
     "wind": ("anoisesrc=d=3.2:c=brown:a=1", "highpass=f=90,lowpass=f=1100,tremolo=f=1.7:d=0.6,"
              "afade=t=in:d=0.6,afade=t=out:st=2.2:d=1.0,volume=2.6", 3.2),
 }
