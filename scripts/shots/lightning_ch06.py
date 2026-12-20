@@ -42,8 +42,9 @@ def phone_prop(at, f_on, yaw=0.0):
     b = m.node_tree.nodes["Principled BSDF"]
     b.inputs["Emission Color"].default_value = (0.35, 0.9, 0.5, 1)
     anim.socket_keys(b.inputs["Emission Strength"], [(1, 0.0), (f_on - 1, 0.0), (f_on, 1.0)])
-    for t, z, q in (("112", 0.022, 0.024), ("calling...", -0.004, 0.011)):
+    for t, z, q in (("112", 0.020, 0.034), ("calling...", -0.018, 0.014)):
         e = L.sr.label("Dial" + t, t, (0, 0, 0), size=q, color=(0.01, 0.03, 0.02), strength=0.0)
+        e.data.offset = e.data.bevel_depth = 0.0                 # the big labels' fattening fills tiny letters
         e.parent = ph
         e.matrix_parent_inverse.identity()
         e.location = (0.0, -0.0062, z)
@@ -143,7 +144,7 @@ def build_world(w, quality="final"):
     # ---- 6: phone, then compressions
     f6, f_sp, f_push = s[6][0], W("speaker", 6), W("pushing", 6)
     spot = V((chest.x + 0.30, chest.y - 0.36, 0.10))
-    ph = phone_prop(spot, f6 + 8, yaw=0.3 + math.pi)
+    ph = phone_prop(spot, f6 + 8, yaw=0.3)
     L.windows(L.everything(ph), [(f6 + 1, T + 1)])
     maya.freeze(f6)
     maya.kneel(f6 + 12, k0, 0.0, lean=50, head=(0, 0, -16))

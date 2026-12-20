@@ -113,7 +113,7 @@ def build_world(w, quality="final"):
     maya.kneel(f_pop, k0, 0.0, lean=30, head=(0, 0, 6))
     # ---- 5, 6: Maya does not know
     f_see, f_stop = W("see", 6), W("stop", 6)
-    c6.phone_prop(V((chest.x + 0.30, chest.y - 0.36, 0.10)), 1, yaw=0.3 + math.pi)
+    c6.phone_prop(V((chest.x + 0.30, chest.y - 0.36, 0.10)), 1, yaw=0.3)
     c6.compressions(maya, leo, f4, s[6][1] - 2, k0, chest)
     # ---- 7: head tilt, two breaths, back to pushing
     f_tilt, f_br, f_back = W("tilts", 7), W("breathes", 7), W("pushing", 7)
