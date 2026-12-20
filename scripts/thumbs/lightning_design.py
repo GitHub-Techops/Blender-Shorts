@@ -14,10 +14,11 @@ ImageDraw.Draw(v).ellipse((-W * 0.15, -H * 0.3, W * 1.15, H * 1.3), fill=255)
 v = v.filter(ImageFilter.GaussianBlur(150))
 im = Image.composite(im, ImageEnhance.Brightness(im).enhance(0.55), v)
 d = ImageDraw.Draw(im)
-cx, cy = info['shoulder'][0] * W, info['shoulder'][1] * H
-r = 84
-for w in range(9):
-    d.ellipse((cx - r - w, cy - r - w, cx + r + w, cy + r + w), outline=(255, 214, 0))
+cx, cy = info['shoulder'][0] * W + 2, info['shoulder'][1] * H + 70      # where the arc meets the sleeve
+r, k = 78, 4
+m = Image.new('L', (W * k, H * k), 0)                                   # drawn 4x larger, so the ring is smooth
+ImageDraw.Draw(m).ellipse([v * k for v in (cx - r, cy - r, cx + r, cy + r)], outline=255, width=10 * k)
+im.paste((255, 214, 0), (0, 0), m.resize((W, H), Image.LANCZOS))
 
 
 def text(x, y, s, size, fill, stroke=9):
@@ -33,8 +34,8 @@ def right(y, s, size, fill):
     text(W - 40 - d.textlength(s, font=f), y, s, size, fill)
 
 
-right(40, 'SECOND', 150, (255, 255, 255))
-right(205, 'ZERO', 215, (255, 214, 0))
+right(44, 'SECOND', 122, (255, 255, 255))
+right(176, 'ZERO', 188, (255, 214, 0))
 im.save(T + 'thumbnail.png', optimize=True)
 im.save(T + 'thumbnail.jpg', quality=93)
 im.save('longs/lightning/thumbnail.jpg', quality=93)
