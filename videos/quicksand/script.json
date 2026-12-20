@@ -1,0 +1,694 @@
+{
+ "youtube_title": "Quicksand Won't Swallow You Whole 😨",
+ "upload_title": "Quicksand Won't Swallow You Whole 😨",
+ "description": "",
+ "idea_id": "quicksand",
+ "cast": "man (steps in the quicksand and gets stuck), woman (tries the rope, then calls for rescue)",
+ "status": "approved 2026-12-20 (user: approve, go ahead and build it)",
+ "target_seconds": [
+  45,
+  50
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "If you step in quicksand, it won't swallow you whole. It grabs your legs, and waits.",
+   "humour": "the sand is patient",
+   "shots": [
+    {
+     "text": "If you step in quicksand,",
+     "visual_prompt": "Frame 1: close on his sneaker already sinking into wet, jiggling sand; the surface ripples and bubbles around the ankle.",
+     "world_cam": {
+      "target": "foot",
+      "size": 0.8,
+      "end_size": 0.95,
+      "dir": [
+       0.5,
+       -1,
+       0.4
+      ],
+      "in": "cut",
+      "lens": 50
+     },
+     "caption_highlight": [
+      "quicksand"
+     ],
+     "sfx": [
+      {
+       "sfx": "suck",
+       "word": "step",
+       "gain_db": -8
+      }
+     ]
+    },
+    {
+     "text": "it won't swallow you whole. It grabs your legs, and waits.",
+     "visual_prompt": "Pull up his body: he is knee-deep, arms out, looking down; she freezes on firm sand a few metres away.",
+     "world_cam": {
+      "target": "man",
+      "size": 0.7,
+      "end_size": 0.8,
+      "dir": [
+       0.35,
+       -1,
+       0.15
+      ],
+      "in": "glide",
+      "lens": 35,
+      "reframe": [
+       {
+        "word": "grabs",
+        "target": "legs",
+        "size": 0.8,
+        "dir": [
+         -0.4,
+         -1,
+         0.25
+        ],
+        "in_frames": 9
+       },
+       {
+        "word": "waits",
+        "target": "man_face",
+        "size": 0.6,
+        "dir": [
+         0.2,
+         -1,
+         0.05
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "waits"
+     ],
+     "sfx": [
+      {
+       "sfx": "bloop",
+       "word": "grabs",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "float",
+   "narration": "You'd sink to about your waist, then stop. Quicksand is twice as dense as you are. So you float, like a very worried cork.",
+   "humour": "a very worried cork",
+   "shots": [
+    {
+     "text": "You'd sink to about your waist, then stop.",
+     "visual_prompt": "Cutaway: the beach is sliced open like an aquarium on signature light blue; he slides down to the waist and bobs to a halt at a yellow line.",
+     "world_cam": {
+      "target": "cutaway",
+      "size": 0.85,
+      "end_size": 0.95,
+      "dir": [
+       0,
+       -1,
+       0.08
+      ],
+      "in": "cut",
+      "lens": 35,
+      "reframe": [
+       {
+        "word": "stop",
+        "target": "waist",
+        "size": 0.75,
+        "dir": [
+         0.25,
+         -1,
+         0.12
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "waist"
+     ],
+     "sfx": [
+      {
+       "sfx": "ding",
+       "word": "stop",
+       "gain_db": -14
+      }
+     ]
+    },
+    {
+     "text": "Quicksand is twice as dense as you are. So you float, like a very worried cork.",
+     "visual_prompt": "In the cutaway two cubes of equal size appear, YOU 1x and SAND 2x; the YOU cube bobs on the sand. Reframe to his worried face as he bobs.",
+     "world_cam": {
+      "target": "cubes",
+      "size": 0.75,
+      "end_size": 0.85,
+      "dir": [
+       -0.15,
+       -1,
+       0.1
+      ],
+      "in": "glide",
+      "lens": 40,
+      "reframe": [
+       {
+        "word": "float",
+        "target": "cutaway",
+        "size": 0.85,
+        "dir": [
+         0.2,
+         -1,
+         0.1
+        ],
+        "in_frames": 9
+       },
+       {
+        "word": "worried",
+        "target": "cut_face",
+        "size": 0.65,
+        "dir": [
+         0.15,
+         -1,
+         0.05
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "float"
+     ],
+     "sfx": [
+      {
+       "sfx": "pop",
+       "word": "twice",
+       "gain_db": -10
+      },
+      {
+       "sfx": "boing",
+       "word": "cork",
+       "gain_db": -12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "soup",
+   "narration": "It's just sand and water, barely holding together. Kick, and it turns to soup. So the harder you fight, the deeper you go.",
+   "humour": "beach soup",
+   "shots": [
+    {
+     "text": "It's just sand and water, barely holding together.",
+     "visual_prompt": "Macro cutaway: big golden grains stacked loosely with bright blue water in the gaps, trembling slightly.",
+     "world_cam": {
+      "target": "grains",
+      "size": 0.85,
+      "end_size": 0.95,
+      "dir": [
+       0,
+       -1,
+       0.1
+      ],
+      "in": "cut",
+      "lens": 50
+     },
+     "caption_highlight": [
+      "water"
+     ],
+     "sfx": [
+      {
+       "sfx": "drip",
+       "word": "water",
+       "gain_db": -8
+      }
+     ]
+    },
+    {
+     "text": "Kick, and it turns to soup. So the harder you fight, the deeper you go.",
+     "visual_prompt": "The grains lose contact and swirl as blue floods the gaps; back to the cutaway, he kicks and drops another notch, then stops kicking very suddenly.",
+     "world_cam": {
+      "target": "grains",
+      "size": 0.9,
+      "end_size": 0.8,
+      "dir": [
+       0.2,
+       -1,
+       0.15
+      ],
+      "in": "glide",
+      "lens": 45,
+      "reframe": [
+       {
+        "word": "harder",
+        "target": "legs_cut",
+        "size": 0.8,
+        "dir": [
+         -0.3,
+         -1,
+         0.1
+        ],
+        "in": "cut"
+       },
+       {
+        "word": "deeper",
+        "target": "cutaway",
+        "size": 0.85,
+        "dir": [
+         0.15,
+         -1,
+         0.1
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "soup",
+      "deeper"
+     ],
+     "sfx": [
+      {
+       "sfx": "splash",
+       "word": "soup",
+       "gain_db": -10
+      },
+      {
+       "sfx": "suck",
+       "word": "deeper",
+       "gain_db": -8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "grip",
+   "narration": "Then the sand packs down around your legs. Pulling a foot out, even slowly, can take the force of lifting a car.",
+   "humour": "the car comparison, then the shoe",
+   "shots": [
+    {
+     "text": "Then the sand packs down around your legs.",
+     "visual_prompt": "X-ray legs in the cutaway glow blue; grains settle in a dense magenta layer around both shins.",
+     "world_cam": {
+      "target": "legs_cut",
+      "size": 0.85,
+      "end_size": 0.95,
+      "dir": [
+       0.35,
+       -1,
+       0.08
+      ],
+      "in": "whip",
+      "lens": 40
+     },
+     "caption_highlight": [
+      "packs"
+     ],
+     "sfx": [
+      {
+       "sfx": "crack",
+       "word": "packs",
+       "gain_db": -12
+      }
+     ]
+    },
+    {
+     "text": "Pulling a foot out, even slowly, can take the force of lifting a car.",
+     "visual_prompt": "Yellow up-arrow on the trapped foot; the teal car hangs on the other end of a giant balance scale on the beach, level with one sneaker.",
+     "world_cam": {
+      "target": "foot_cut",
+      "size": 0.75,
+      "end_size": 0.85,
+      "dir": [
+       -0.3,
+       -1,
+       0.1
+      ],
+      "in": "glide",
+      "lens": 45,
+      "reframe": [
+       {
+        "word": "force",
+        "target": "scale",
+        "size": 0.9,
+        "dir": [
+         0.2,
+         -1,
+         0.12
+        ],
+        "in": "cut"
+       },
+       {
+        "word": "car",
+        "target": "car",
+        "size": 0.98,
+        "dir": [
+         -1,
+         -1.0,
+         0.06
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "car"
+     ],
+     "sfx": [
+      {
+       "sfx": "clunk",
+       "word": "car",
+       "gain_db": -8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "tug",
+   "narration": "So don't let a friend yank you out. Worst tug of war ever.",
+   "humour": "worst tug of war",
+   "shots": [
+    {
+     "text": "So don't let a friend yank you out. Worst tug of war ever.",
+     "visual_prompt": "She grabs a rope and heaves, heels digging in; he stretches his arms, does not move one centimetre, and she sits down hard on the sand.",
+     "world_cam": {
+      "target": "rope",
+      "size": 0.86,
+      "end_size": 0.95,
+      "dir": [
+       0.1,
+       -1,
+       0.16
+      ],
+      "in": "whip",
+      "lens": 32,
+      "reframe": [
+       {
+        "word": "yank",
+        "target": "woman",
+        "size": 0.7,
+        "dir": [
+         0.25,
+         -1,
+         0.08
+        ],
+        "in_frames": 8
+       },
+       {
+        "word": "Worst",
+        "target": "man_face",
+        "size": 0.65,
+        "dir": [
+         -0.5,
+         -1,
+         0.05
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "yank"
+     ],
+     "sfx": [
+      {
+       "sfx": "rustle",
+       "word": "yank",
+       "gain_db": -10
+      },
+      {
+       "sfx": "thump",
+       "word": "ever",
+       "gain_db": -8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "escape",
+   "narration": "Instead, sit back and spread your weight. Wiggle your legs slowly, so water slips in and loosens the sand. It's the world's slowest dance.",
+   "humour": "the world's slowest dance",
+   "shots": [
+    {
+     "text": "Instead, sit back and spread your weight.",
+     "visual_prompt": "He leans back with arms wide on the sand, as if on a lounger; a glowing yellow patch under his back shows the load spreading.",
+     "world_cam": {
+      "target": "man",
+      "size": 0.85,
+      "end_size": 0.95,
+      "dir": [
+       0.6,
+       -1,
+       0.35
+      ],
+      "in": "whip",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "back"
+     ],
+     "sfx": [
+      {
+       "sfx": "rustle",
+       "word": "back",
+       "gain_db": -12
+      }
+     ]
+    },
+    {
+     "text": "Wiggle your legs slowly, so water slips in and loosens the sand. It's the world's slowest dance.",
+     "visual_prompt": "Cutaway: legs make small circles, blue water streams down beside the shins and the magenta layer loosens; a tiny disco ball drops into frame and turns very slowly.",
+     "world_cam": {
+      "target": "legs_cut",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       -0.3,
+       -1,
+       0.1
+      ],
+      "in": "cut",
+      "lens": 40,
+      "reframe": [
+       {
+        "word": "loosens",
+        "target": "legs_cut",
+        "size": 0.95,
+        "dir": [
+         0.3,
+         -1,
+         0.15
+        ],
+        "in_frames": 9
+       },
+       {
+        "word": "slowest",
+        "target": "disco",
+        "size": 0.75,
+        "dir": [
+         0.1,
+         -1,
+         0
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "slowly"
+     ],
+     "sfx": [
+      {
+       "sfx": "pour",
+       "word": "water",
+       "gain_db": -14
+      },
+      {
+       "sfx": "shimmer",
+       "word": "slowest",
+       "gain_db": -12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "tide",
+   "narration": "The real danger is the tide. It can come in while you're stuck, so call for rescue right away. That part isn't a joke.",
+   "humour": "serious",
+   "shots": [
+    {
+     "text": "The real danger is the tide. It can come in while you're stuck,",
+     "visual_prompt": "Low over the beach: a thin sheet of water slides across the sand toward him; he turns his head to it.",
+     "world_cam": {
+      "target": "tide",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       0.05,
+       -1,
+       0.3
+      ],
+      "in": "cut",
+      "lens": 32,
+      "reframe": [
+       {
+        "word": "stuck",
+        "target": "man",
+        "size": 0.75,
+        "dir": [
+         -0.4,
+         -1,
+         0.15
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "tide"
+     ],
+     "sfx": [
+      {
+       "sfx": "splash",
+       "word": "tide",
+       "gain_db": -12
+      }
+     ]
+    },
+    {
+     "text": "so call for rescue right away. That part isn't a joke.",
+     "visual_prompt": "She stands on firm sand, phone held in a proper closed grip at her ear, other arm waving to rescuers.",
+     "world_cam": {
+      "target": "woman",
+      "size": 0.75,
+      "end_size": 0.9,
+      "dir": [
+       0.3,
+       -1,
+       0.1
+      ],
+      "in": "glide",
+      "lens": 40,
+      "reframe": [
+       {
+        "word": "That",
+        "target": "woman_face",
+        "size": 0.65,
+        "dir": [
+         -0.25,
+         -1,
+         0.05
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "rescue"
+     ],
+     "sfx": [
+      {
+       "sfx": "tick",
+       "word": "call",
+       "gain_db": -12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "label": "ending",
+   "narration": "With help, you get out. Your shoes don't. The beach is now a size ten.",
+   "humour": "callback: the beach keeps the shoes",
+   "shots": [
+    {
+     "text": "With help, you get out. Your shoes don't. The beach is now a size ten.",
+     "visual_prompt": "He sits free on firm sand beside her, wiggling muddy socks; push in on the pool, where one sneaker surfaces, burps a bubble and sinks. The camera keeps pushing to the last frame.",
+     "world_cam": {
+      "target": "pair",
+      "size": 0.85,
+      "end_size": 0.9,
+      "dir": [
+       0.2,
+       -1,
+       0.15
+      ],
+      "in": "whip",
+      "lens": 35,
+      "reframe": [
+       {
+        "word": "shoes",
+        "target": "socks",
+        "size": 1.1,
+        "dir": [
+         0.25,
+         -1,
+         0.5
+        ],
+        "in_frames": 8
+       },
+       {
+        "word": "beach",
+        "target": "lost_shoe",
+        "size": 1.15,
+        "dir": [
+         -0.2,
+         -1,
+         0.5
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "shoes"
+     ],
+     "sfx": [
+      {
+       "sfx": "bloop",
+       "word": "beach",
+       "gain_db": -8
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "A person sinks to about the waist and floats; quicksand is about twice as dense as a person",
+  "Movement liquefies the sand, so struggling makes you sink",
+  "Pulling a foot out at 1 cm per second takes about the force to lift a medium-size car",
+  "Friends should not pull you out",
+  "Sit back, spread your weight; slow leg wiggles let water in",
+  "The tide is the real danger; call for rescue"
+ ],
+ "story": {
+  "situation": "you step in quicksand",
+  "object": "quicksand",
+  "secret": "won't swallow you whole",
+  "instinct": "kick your way out",
+  "payoff_beat": 1,
+  "hook_anchor": "foot"
+ },
+ "world": {
+  "set": "outdoor.build('beach') with a wet quicksand pool, a sliced-open cutaway of the pool on signature light blue, a macro grain stage and an incoming sheet of tide; hide_sets per shot"
+ },
+ "roster": {
+  "male": "manuel",
+  "female": "carla"
+ }
+}

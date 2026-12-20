@@ -1,0 +1,1125 @@
+{
+  "fps": 24,
+  "total_seconds": 44.144,
+  "total_frames": 1059,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "If you step in quicksand,",
+      "start": 0.0,
+      "end": 1.34,
+      "frame_start": 0,
+      "frame_end": 32,
+      "frames": 32
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "it won't swallow you whole. It grabs your legs, and waits.",
+      "start": 1.34,
+      "end": 4.448,
+      "frame_start": 32,
+      "frame_end": 107,
+      "frames": 75
+    },
+    {
+      "shot": 3,
+      "beat": 1,
+      "text": "You'd sink to about your waist, then stop.",
+      "start": 4.448,
+      "end": 6.828,
+      "frame_start": 107,
+      "frame_end": 164,
+      "frames": 57
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "Quicksand is twice as dense as you are. So you float, like a very worried cork.",
+      "start": 6.828,
+      "end": 11.271,
+      "frame_start": 164,
+      "frame_end": 271,
+      "frames": 107
+    },
+    {
+      "shot": 5,
+      "beat": 2,
+      "text": "It's just sand and water, barely holding together.",
+      "start": 11.271,
+      "end": 13.991,
+      "frame_start": 271,
+      "frame_end": 336,
+      "frames": 65
+    },
+    {
+      "shot": 6,
+      "beat": 2,
+      "text": "Kick, and it turns to soup. So the harder you fight, the deeper you go.",
+      "start": 13.991,
+      "end": 17.982,
+      "frame_start": 336,
+      "frame_end": 432,
+      "frames": 96
+    },
+    {
+      "shot": 7,
+      "beat": 3,
+      "text": "Then the sand packs down around your legs.",
+      "start": 17.982,
+      "end": 20.262,
+      "frame_start": 432,
+      "frame_end": 486,
+      "frames": 54
+    },
+    {
+      "shot": 8,
+      "beat": 3,
+      "text": "Pulling a foot out, even slowly, can take the force of lifting a car.",
+      "start": 20.262,
+      "end": 23.693,
+      "frame_start": 486,
+      "frame_end": 569,
+      "frames": 83
+    },
+    {
+      "shot": 9,
+      "beat": 4,
+      "text": "So don't let a friend yank you out. Worst tug of war ever.",
+      "start": 23.693,
+      "end": 26.665,
+      "frame_start": 569,
+      "frame_end": 640,
+      "frames": 71
+    },
+    {
+      "shot": 10,
+      "beat": 5,
+      "text": "Instead, sit back and spread your weight.",
+      "start": 26.665,
+      "end": 28.985,
+      "frame_start": 640,
+      "frame_end": 696,
+      "frames": 56
+    },
+    {
+      "shot": 11,
+      "beat": 5,
+      "text": "Wiggle your legs slowly, so water slips in and loosens the sand. It's the world's slowest dance.",
+      "start": 28.985,
+      "end": 34.255,
+      "frame_start": 696,
+      "frame_end": 822,
+      "frames": 126
+    },
+    {
+      "shot": 12,
+      "beat": 6,
+      "text": "The real danger is the tide. It can come in while you're stuck,",
+      "start": 34.255,
+      "end": 37.555,
+      "frame_start": 822,
+      "frame_end": 901,
+      "frames": 79
+    },
+    {
+      "shot": 13,
+      "beat": 6,
+      "text": "so call for rescue right away. That part isn't a joke.",
+      "start": 37.555,
+      "end": 40.345,
+      "frame_start": 901,
+      "frame_end": 968,
+      "frames": 67
+    },
+    {
+      "shot": 14,
+      "beat": 7,
+      "text": "With help, you get out. Your shoes don't. The beach is now a size ten.",
+      "start": 40.345,
+      "end": 44.144,
+      "frame_start": 968,
+      "frame_end": 1059,
+      "frames": 91
+    }
+  ],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.18,
+      "beat": 0
+    },
+    {
+      "word": "you",
+      "start": 0.18,
+      "end": 0.26,
+      "beat": 0
+    },
+    {
+      "word": "step",
+      "start": 0.26,
+      "end": 0.5,
+      "beat": 0
+    },
+    {
+      "word": "in",
+      "start": 0.5,
+      "end": 0.66,
+      "beat": 0
+    },
+    {
+      "word": "quicksand,",
+      "start": 0.66,
+      "end": 1.2,
+      "beat": 0
+    },
+    {
+      "word": "it",
+      "start": 1.34,
+      "end": 1.4,
+      "beat": 0
+    },
+    {
+      "word": "won't",
+      "start": 1.4,
+      "end": 1.64,
+      "beat": 0
+    },
+    {
+      "word": "swallow",
+      "start": 1.64,
+      "end": 1.88,
+      "beat": 0
+    },
+    {
+      "word": "you",
+      "start": 1.88,
+      "end": 2.14,
+      "beat": 0
+    },
+    {
+      "word": "whole.",
+      "start": 2.14,
+      "end": 2.38,
+      "beat": 0
+    },
+    {
+      "word": "It",
+      "start": 2.62,
+      "end": 2.7,
+      "beat": 0
+    },
+    {
+      "word": "grabs",
+      "start": 2.7,
+      "end": 2.96,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 2.96,
+      "end": 3.18,
+      "beat": 0
+    },
+    {
+      "word": "legs,",
+      "start": 3.18,
+      "end": 3.5,
+      "beat": 0
+    },
+    {
+      "word": "and",
+      "start": 3.78,
+      "end": 3.86,
+      "beat": 0
+    },
+    {
+      "word": "waits.",
+      "start": 3.86,
+      "end": 4.06,
+      "beat": 0
+    },
+    {
+      "word": "You'd",
+      "start": 4.448,
+      "end": 4.688,
+      "beat": 1
+    },
+    {
+      "word": "sink",
+      "start": 4.688,
+      "end": 4.928,
+      "beat": 1
+    },
+    {
+      "word": "to",
+      "start": 4.928,
+      "end": 5.148,
+      "beat": 1
+    },
+    {
+      "word": "about",
+      "start": 5.148,
+      "end": 5.348,
+      "beat": 1
+    },
+    {
+      "word": "your",
+      "start": 5.348,
+      "end": 5.528,
+      "beat": 1
+    },
+    {
+      "word": "waist,",
+      "start": 5.528,
+      "end": 5.768,
+      "beat": 1
+    },
+    {
+      "word": "then",
+      "start": 5.768,
+      "end": 6.248,
+      "beat": 1
+    },
+    {
+      "word": "stop.",
+      "start": 6.248,
+      "end": 6.528,
+      "beat": 1
+    },
+    {
+      "word": "Quicksand",
+      "start": 6.828,
+      "end": 7.248,
+      "beat": 1
+    },
+    {
+      "word": "is",
+      "start": 7.248,
+      "end": 7.388,
+      "beat": 1
+    },
+    {
+      "word": "twice",
+      "start": 7.388,
+      "end": 7.808,
+      "beat": 1
+    },
+    {
+      "word": "as",
+      "start": 7.808,
+      "end": 7.908,
+      "beat": 1
+    },
+    {
+      "word": "dense",
+      "start": 7.908,
+      "end": 8.088,
+      "beat": 1
+    },
+    {
+      "word": "as",
+      "start": 8.088,
+      "end": 8.288,
+      "beat": 1
+    },
+    {
+      "word": "you",
+      "start": 8.288,
+      "end": 8.468,
+      "beat": 1
+    },
+    {
+      "word": "are.",
+      "start": 8.468,
+      "end": 8.648,
+      "beat": 1
+    },
+    {
+      "word": "So",
+      "start": 8.848,
+      "end": 9.008,
+      "beat": 1
+    },
+    {
+      "word": "you",
+      "start": 9.008,
+      "end": 9.148,
+      "beat": 1
+    },
+    {
+      "word": "float,",
+      "start": 9.148,
+      "end": 9.448,
+      "beat": 1
+    },
+    {
+      "word": "like",
+      "start": 9.708,
+      "end": 9.828,
+      "beat": 1
+    },
+    {
+      "word": "a",
+      "start": 9.828,
+      "end": 9.968,
+      "beat": 1
+    },
+    {
+      "word": "very",
+      "start": 9.968,
+      "end": 10.248,
+      "beat": 1
+    },
+    {
+      "word": "worried",
+      "start": 10.248,
+      "end": 10.588,
+      "beat": 1
+    },
+    {
+      "word": "cork.",
+      "start": 10.588,
+      "end": 11.068,
+      "beat": 1
+    },
+    {
+      "word": "It's",
+      "start": 11.271,
+      "end": 11.491,
+      "beat": 2
+    },
+    {
+      "word": "just",
+      "start": 11.491,
+      "end": 11.651,
+      "beat": 2
+    },
+    {
+      "word": "sand",
+      "start": 11.651,
+      "end": 11.991,
+      "beat": 2
+    },
+    {
+      "word": "and",
+      "start": 11.991,
+      "end": 12.131,
+      "beat": 2
+    },
+    {
+      "word": "water,",
+      "start": 12.131,
+      "end": 12.431,
+      "beat": 2
+    },
+    {
+      "word": "barely",
+      "start": 12.671,
+      "end": 12.931,
+      "beat": 2
+    },
+    {
+      "word": "holding",
+      "start": 12.931,
+      "end": 13.211,
+      "beat": 2
+    },
+    {
+      "word": "together.",
+      "start": 13.211,
+      "end": 13.731,
+      "beat": 2
+    },
+    {
+      "word": "Kick,",
+      "start": 13.991,
+      "end": 14.191,
+      "beat": 2
+    },
+    {
+      "word": "and",
+      "start": 14.451,
+      "end": 14.531,
+      "beat": 2
+    },
+    {
+      "word": "it",
+      "start": 14.531,
+      "end": 14.631,
+      "beat": 2
+    },
+    {
+      "word": "turns",
+      "start": 14.631,
+      "end": 14.991,
+      "beat": 2
+    },
+    {
+      "word": "to",
+      "start": 14.991,
+      "end": 15.091,
+      "beat": 2
+    },
+    {
+      "word": "soup.",
+      "start": 15.091,
+      "end": 15.391,
+      "beat": 2
+    },
+    {
+      "word": "So",
+      "start": 15.631,
+      "end": 15.771,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 15.771,
+      "end": 15.911,
+      "beat": 2
+    },
+    {
+      "word": "harder",
+      "start": 15.911,
+      "end": 16.111,
+      "beat": 2
+    },
+    {
+      "word": "you",
+      "start": 16.111,
+      "end": 16.331,
+      "beat": 2
+    },
+    {
+      "word": "fight,",
+      "start": 16.331,
+      "end": 16.591,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 16.871,
+      "end": 16.971,
+      "beat": 2
+    },
+    {
+      "word": "deeper",
+      "start": 16.971,
+      "end": 17.271,
+      "beat": 2
+    },
+    {
+      "word": "you",
+      "start": 17.271,
+      "end": 17.471,
+      "beat": 2
+    },
+    {
+      "word": "go.",
+      "start": 17.471,
+      "end": 17.711,
+      "beat": 2
+    },
+    {
+      "word": "Then",
+      "start": 17.982,
+      "end": 18.142,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 18.142,
+      "end": 18.282,
+      "beat": 3
+    },
+    {
+      "word": "sand",
+      "start": 18.282,
+      "end": 18.582,
+      "beat": 3
+    },
+    {
+      "word": "packs",
+      "start": 18.582,
+      "end": 18.882,
+      "beat": 3
+    },
+    {
+      "word": "down",
+      "start": 18.882,
+      "end": 19.202,
+      "beat": 3
+    },
+    {
+      "word": "around",
+      "start": 19.202,
+      "end": 19.442,
+      "beat": 3
+    },
+    {
+      "word": "your",
+      "start": 19.442,
+      "end": 19.682,
+      "beat": 3
+    },
+    {
+      "word": "legs.",
+      "start": 19.682,
+      "end": 20.002,
+      "beat": 3
+    },
+    {
+      "word": "Pulling",
+      "start": 20.262,
+      "end": 20.542,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 20.542,
+      "end": 20.622,
+      "beat": 3
+    },
+    {
+      "word": "foot",
+      "start": 20.622,
+      "end": 20.802,
+      "beat": 3
+    },
+    {
+      "word": "out,",
+      "start": 20.802,
+      "end": 20.982,
+      "beat": 3
+    },
+    {
+      "word": "even",
+      "start": 21.082,
+      "end": 21.242,
+      "beat": 3
+    },
+    {
+      "word": "slowly,",
+      "start": 21.242,
+      "end": 21.682,
+      "beat": 3
+    },
+    {
+      "word": "can",
+      "start": 21.942,
+      "end": 22.042,
+      "beat": 3
+    },
+    {
+      "word": "take",
+      "start": 22.042,
+      "end": 22.242,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 22.242,
+      "end": 22.362,
+      "beat": 3
+    },
+    {
+      "word": "force",
+      "start": 22.362,
+      "end": 22.622,
+      "beat": 3
+    },
+    {
+      "word": "of",
+      "start": 22.622,
+      "end": 22.782,
+      "beat": 3
+    },
+    {
+      "word": "lifting",
+      "start": 22.782,
+      "end": 23.022,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 23.022,
+      "end": 23.182,
+      "beat": 3
+    },
+    {
+      "word": "car.",
+      "start": 23.182,
+      "end": 23.402,
+      "beat": 3
+    },
+    {
+      "word": "So",
+      "start": 23.693,
+      "end": 23.853,
+      "beat": 4
+    },
+    {
+      "word": "don't",
+      "start": 23.853,
+      "end": 24.113,
+      "beat": 4
+    },
+    {
+      "word": "let",
+      "start": 24.113,
+      "end": 24.173,
+      "beat": 4
+    },
+    {
+      "word": "a",
+      "start": 24.173,
+      "end": 24.273,
+      "beat": 4
+    },
+    {
+      "word": "friend",
+      "start": 24.273,
+      "end": 24.513,
+      "beat": 4
+    },
+    {
+      "word": "yank",
+      "start": 24.513,
+      "end": 24.833,
+      "beat": 4
+    },
+    {
+      "word": "you",
+      "start": 24.833,
+      "end": 24.973,
+      "beat": 4
+    },
+    {
+      "word": "out.",
+      "start": 24.973,
+      "end": 25.153,
+      "beat": 4
+    },
+    {
+      "word": "Worst",
+      "start": 25.313,
+      "end": 25.593,
+      "beat": 4
+    },
+    {
+      "word": "tug",
+      "start": 25.593,
+      "end": 25.793,
+      "beat": 4
+    },
+    {
+      "word": "of",
+      "start": 25.793,
+      "end": 25.873,
+      "beat": 4
+    },
+    {
+      "word": "war",
+      "start": 25.873,
+      "end": 26.093,
+      "beat": 4
+    },
+    {
+      "word": "ever.",
+      "start": 26.093,
+      "end": 26.353,
+      "beat": 4
+    },
+    {
+      "word": "Instead,",
+      "start": 26.665,
+      "end": 27.065,
+      "beat": 5
+    },
+    {
+      "word": "sit",
+      "start": 27.365,
+      "end": 27.585,
+      "beat": 5
+    },
+    {
+      "word": "back",
+      "start": 27.585,
+      "end": 27.865,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 27.865,
+      "end": 28.045,
+      "beat": 5
+    },
+    {
+      "word": "spread",
+      "start": 28.045,
+      "end": 28.285,
+      "beat": 5
+    },
+    {
+      "word": "your",
+      "start": 28.285,
+      "end": 28.485,
+      "beat": 5
+    },
+    {
+      "word": "weight.",
+      "start": 28.485,
+      "end": 28.765,
+      "beat": 5
+    },
+    {
+      "word": "Wiggle",
+      "start": 28.985,
+      "end": 29.285,
+      "beat": 5
+    },
+    {
+      "word": "your",
+      "start": 29.285,
+      "end": 29.425,
+      "beat": 5
+    },
+    {
+      "word": "legs",
+      "start": 29.425,
+      "end": 29.685,
+      "beat": 5
+    },
+    {
+      "word": "slowly,",
+      "start": 29.685,
+      "end": 30.105,
+      "beat": 5
+    },
+    {
+      "word": "so",
+      "start": 30.345,
+      "end": 30.445,
+      "beat": 5
+    },
+    {
+      "word": "water",
+      "start": 30.445,
+      "end": 30.685,
+      "beat": 5
+    },
+    {
+      "word": "slips",
+      "start": 30.685,
+      "end": 30.965,
+      "beat": 5
+    },
+    {
+      "word": "in",
+      "start": 30.965,
+      "end": 31.305,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 31.305,
+      "end": 31.485,
+      "beat": 5
+    },
+    {
+      "word": "loosens",
+      "start": 31.485,
+      "end": 31.905,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 31.905,
+      "end": 32.045,
+      "beat": 5
+    },
+    {
+      "word": "sand.",
+      "start": 32.045,
+      "end": 32.345,
+      "beat": 5
+    },
+    {
+      "word": "It's",
+      "start": 32.585,
+      "end": 32.705,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 32.705,
+      "end": 32.805,
+      "beat": 5
+    },
+    {
+      "word": "world's",
+      "start": 32.805,
+      "end": 33.225,
+      "beat": 5
+    },
+    {
+      "word": "slowest",
+      "start": 33.225,
+      "end": 33.645,
+      "beat": 5
+    },
+    {
+      "word": "dance.",
+      "start": 33.645,
+      "end": 33.885,
+      "beat": 5
+    },
+    {
+      "word": "The",
+      "start": 34.255,
+      "end": 34.395,
+      "beat": 6
+    },
+    {
+      "word": "real",
+      "start": 34.395,
+      "end": 34.615,
+      "beat": 6
+    },
+    {
+      "word": "danger",
+      "start": 34.615,
+      "end": 34.955,
+      "beat": 6
+    },
+    {
+      "word": "is",
+      "start": 34.955,
+      "end": 35.215,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 35.215,
+      "end": 35.375,
+      "beat": 6
+    },
+    {
+      "word": "tide.",
+      "start": 35.375,
+      "end": 35.735,
+      "beat": 6
+    },
+    {
+      "word": "It",
+      "start": 36.015,
+      "end": 36.115,
+      "beat": 6
+    },
+    {
+      "word": "can",
+      "start": 36.115,
+      "end": 36.235,
+      "beat": 6
+    },
+    {
+      "word": "come",
+      "start": 36.235,
+      "end": 36.495,
+      "beat": 6
+    },
+    {
+      "word": "in",
+      "start": 36.495,
+      "end": 36.695,
+      "beat": 6
+    },
+    {
+      "word": "while",
+      "start": 36.695,
+      "end": 36.875,
+      "beat": 6
+    },
+    {
+      "word": "you're",
+      "start": 36.875,
+      "end": 37.055,
+      "beat": 6
+    },
+    {
+      "word": "stuck,",
+      "start": 37.055,
+      "end": 37.295,
+      "beat": 6
+    },
+    {
+      "word": "so",
+      "start": 37.555,
+      "end": 37.675,
+      "beat": 6
+    },
+    {
+      "word": "call",
+      "start": 37.675,
+      "end": 37.915,
+      "beat": 6
+    },
+    {
+      "word": "for",
+      "start": 37.915,
+      "end": 38.075,
+      "beat": 6
+    },
+    {
+      "word": "rescue",
+      "start": 38.075,
+      "end": 38.435,
+      "beat": 6
+    },
+    {
+      "word": "right",
+      "start": 38.435,
+      "end": 38.675,
+      "beat": 6
+    },
+    {
+      "word": "away.",
+      "start": 38.675,
+      "end": 38.895,
+      "beat": 6
+    },
+    {
+      "word": "That",
+      "start": 39.175,
+      "end": 39.295,
+      "beat": 6
+    },
+    {
+      "word": "part",
+      "start": 39.295,
+      "end": 39.515,
+      "beat": 6
+    },
+    {
+      "word": "isn't",
+      "start": 39.515,
+      "end": 39.855,
+      "beat": 6
+    },
+    {
+      "word": "a",
+      "start": 39.855,
+      "end": 39.865,
+      "beat": 6
+    },
+    {
+      "word": "joke.",
+      "start": 39.855,
+      "end": 40.055,
+      "beat": 6
+    },
+    {
+      "word": "With",
+      "start": 40.345,
+      "end": 40.545,
+      "beat": 7
+    },
+    {
+      "word": "help,",
+      "start": 40.545,
+      "end": 40.765,
+      "beat": 7
+    },
+    {
+      "word": "you",
+      "start": 40.925,
+      "end": 40.945,
+      "beat": 7
+    },
+    {
+      "word": "get",
+      "start": 40.945,
+      "end": 41.125,
+      "beat": 7
+    },
+    {
+      "word": "out.",
+      "start": 41.125,
+      "end": 41.285,
+      "beat": 7
+    },
+    {
+      "word": "Your",
+      "start": 41.585,
+      "end": 41.665,
+      "beat": 7
+    },
+    {
+      "word": "shoes",
+      "start": 41.665,
+      "end": 41.925,
+      "beat": 7
+    },
+    {
+      "word": "don't.",
+      "start": 41.925,
+      "end": 42.285,
+      "beat": 7
+    },
+    {
+      "word": "The",
+      "start": 42.485,
+      "end": 42.585,
+      "beat": 7
+    },
+    {
+      "word": "beach",
+      "start": 42.585,
+      "end": 42.825,
+      "beat": 7
+    },
+    {
+      "word": "is",
+      "start": 42.825,
+      "end": 42.985,
+      "beat": 7
+    },
+    {
+      "word": "now",
+      "start": 42.985,
+      "end": 43.165,
+      "beat": 7
+    },
+    {
+      "word": "a",
+      "start": 43.165,
+      "end": 43.325,
+      "beat": 7
+    },
+    {
+      "word": "size",
+      "start": 43.325,
+      "end": 43.525,
+      "beat": 7
+    },
+    {
+      "word": "ten.",
+      "start": 43.525,
+      "end": 43.845,
+      "beat": 7
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "aligned",
+    "7": "aligned"
+  }
+}
