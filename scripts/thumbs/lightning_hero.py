@@ -29,7 +29,7 @@ def bone(rig, pat):
     return rig.matrix_world @ next(b for b in rig.pose.bones if re.search(pat, b.name)).head
 
 
-rigs = [o for o in s.objects if o.type == "ARMATURE" and "nathan" in o.pose.bones[0].name.lower() and not o.hide_render]
+rigs = [o for o in s.objects if o.type == "ARMATURE" and any("nathan" in b.name.lower() for b in o.pose.bones) and not o.hide_render]
 rig = min(rigs, key=lambda o: bone(o, r"_head(_\d+)?$|_Head(_\d+)?$").x)
 face = bone(rig, r"(?i)_head(_\d+)?$") + Vector((0, 0, 0.08))
 sh = bone(rig, r"(?i)_upperarm_r(_\d+)?$")

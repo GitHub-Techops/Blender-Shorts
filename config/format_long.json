@@ -8,6 +8,7 @@
               "_doc": "First draft: calmer than Shorts (1.3 s). Tune after the first long video's retention curve."}
   },
   "captions": {"enabled": false, "y": 960, "_doc": "No burned-in captions: subtitles.srt is uploaded instead."},
+  "finish": {"vignette": "angle=PI/9", "_doc": "PI/5 (Shorts) dims a 16:9 frame by about 20 % and greys bright things near the sides."},
   "lead_in": {"seconds": 2.0},
   "thumbnail_tail": {"seconds": 0, "_doc": "Long videos take a custom 1280x720 thumbnail in Studio: no tail."}
  },
