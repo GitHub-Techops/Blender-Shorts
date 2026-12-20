@@ -176,7 +176,7 @@ Style: Credit,{CAP['font']},30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     groups, cur = [], []
-    for i, w in enumerate(words):
+    for i, w in enumerate(words if CAP.get("enabled", True) else []):       # long videos: subtitles.srt instead
         if cur and (len(cur) >= CAP["max_words"] or len(" ".join(x["word"] for x in cur + [w])) > CAP["max_chars"] or w["beat"] != cur[-1]["beat"]):
             groups.append(cur)
             cur = []

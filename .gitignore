@@ -48,3 +48,18 @@ reference/**/scores.txt
 # voice takes made from other reference samples (test folders)
 renders/tests/*/audio/
 voice/treble_eq_*.npy
+
+# long videos (longs/<episode>/): same rule as videos/
+longs/**/*
+!longs/*/
+!longs/*/episode.json
+!longs/*/script.md
+!longs/*/research.md
+!longs/*/upload.txt
+!longs/*/*/
+longs/*/joined/
+!longs/*/*/script.json
+!longs/*/*/sfx.json
+!longs/*/*/timeline.json
+!longs/*/*/assets_used.json
+!longs/*/*/render_log.jsonl

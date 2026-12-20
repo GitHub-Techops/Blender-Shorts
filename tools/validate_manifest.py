@@ -89,6 +89,21 @@ def check_style(topic: str, script: dict) -> list[str]:
     return out
 
 
+def check_style_long(script: dict) -> list[str]:
+    """A chapter of a long video (config/narration_style_long.json); episode-wide checks: tools/make_long.py check."""
+    c = json.loads((ROOT / "config" / "narration_style_long.json").read_text(encoding="utf-8"))["check"]
+    out = []
+    for b in script["beats"]:
+        if not b.get("humour", "").strip():
+            out.append(f"style: beat {b['index']} has no 'humour' (its joke, or 'serious')")
+        if len(b["narration"].split()) > c["max_beat_words"]:
+            out.append(f"style: beat {b['index']} over {c['max_beat_words']} words (one voice take): split it")
+        for sentence in re.split(r"(?<=[.?!])\s+", b["narration"]):
+            if len(sentence.split()) > c["max_sentence_words"]:
+                out.append(f"style: sentence over {c['max_sentence_words']} words: {sentence[:60]}...")
+    return out
+
+
 def validate(vdir: Path) -> tuple[list[str], list[str]]:
     errors, warns = [], []
     script = json.loads((vdir / "script.json").read_text(encoding="utf-8"))
@@ -97,7 +112,7 @@ def validate(vdir: Path) -> tuple[list[str], list[str]]:
         errors.append(f"schema: {'/'.join(map(str, e.path)) or '(root)'}: {e.message}")
     if errors:
         return errors, warns
-    errors += check_style(vdir.name, script)
+    errors += check_style_long(script) if config.is_long() else check_style(vdir.name, script)
 
     cat = json.loads((ROOT / "assets" / "catalog.json").read_text(encoding="utf-8"))
     ids = {**cat["characters"], **cat["props"]}

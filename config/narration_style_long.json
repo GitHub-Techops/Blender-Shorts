@@ -1,0 +1,20 @@
+{
+ "_doc": "Narration rules for long videos (2026-12-20). Voice and dry humour as in narration_style.json; the shape is different: one story with open loops instead of one fact per joke. Checked by tools/make_long.py check and validate_manifest.py.",
+ "shape": [
+  "One story, one place, two named people, one clock. Every chapter moves the clock or the danger.",
+  "Cold open (first chapter): the worst moment, frozen, in the first sentence. Then the question the video answers.",
+  "Every chapter but the last ends on an unanswered question or a turn, not on a summary.",
+  "Explain only what the viewer needs at that moment of the story. Safety advice belongs to the story (what she does next).",
+  "Jokes go around the danger, never at the victim. Chapters about dying and rescue stay mostly straight.",
+  "The ending pays off something planted in the first two chapters."
+ ],
+ "check": {
+  "opening_words_max": 130,
+  "max_sentence_words": 26,
+  "max_beat_words": 75,
+  "chapters": [5, 14],
+  "min_chapter_seconds": 15,
+  "words_per_second": 3.6,
+  "max_serious_share": 0.6
+ }
+}

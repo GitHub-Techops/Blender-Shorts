@@ -29,9 +29,11 @@ def seconds() -> float:
     return float(cfg.get("lead_in", {}).get("seconds", 2.0))
 
 
-def make(vdir: Path) -> Path:
+def make(vdir: Path, src: Path | None = None) -> Path:
+    """src: the finished video when the folder has no script.json (a long video: tools/make_long.py)."""
     from assemble import video_file
-    src, dst = video_file(vdir), lead_in_file(vdir)
+    src = src or video_file(vdir)
+    dst = src.with_name(f"{src.stem} ({seconds():g}s lead-in for Veyra){src.suffix}")
     if not src.exists():
         raise SystemExit(f"lead_in: {src.name} missing; assemble the video first")
     if dst.exists() and dst.stat().st_mtime >= src.stat().st_mtime:

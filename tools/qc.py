@@ -22,7 +22,7 @@ for _s in (sys.stdout, sys.stderr):
 NOWIN = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 STYLE = config.style()
 OUT = config.output()
-SAFE = (60, 260, 1020, 1500)          # x0, y0, x1, y1 of the caption/overlay safe area (style_profile captions)
+SAFE = (60, 260, 1020, 1500) if OUT["height"] > OUT["width"] else (96, 54, 1824, 1026)          # x0, y0, x1, y1 of the caption/overlay safe area (style_profile captions)
 LONG_SILENCE = 1.2                    # seconds of near-silence inside narration worth a look
 
 
@@ -63,7 +63,7 @@ def checks(vdir: Path) -> tuple[list[dict], dict]:
     tail = STYLE.get("thumbnail_tail", {}).get("seconds", 0) if (vdir / "thumbnail.jpg").exists() else 0
     add("duration", abs(dur - tl["total_seconds"] - tail) < 0.15,
         f"{dur:.2f} s (voice {tl['total_seconds']:.2f} s" + (f" + {tail:g} s thumbnail tail)" if tail else ")"))
-    lo, hi = OUT["target_seconds"]
+    lo, hi = script.get("target_seconds", OUT["target_seconds"]) if config.is_long() else OUT["target_seconds"]
     add("target length", lo - 0.5 <= dur <= hi + 0.5, f"{dur:.1f} s (target {lo}-{hi} s; videos before 2026-12-10 were shorter)")
 
     p = _run(["ffmpeg", "-hide_banner", "-nostats", "-i", video, "-af", "ebur128=peak=true,silencedetect=n=-45dB:d="
@@ -125,7 +125,7 @@ def contact_sheet(vdir: Path, video: Path, tl: dict) -> Path:
     from PIL import Image, ImageDraw, ImageFont
     tmp = vdir / "work" / "sheet"
     tmp.mkdir(parents=True, exist_ok=True)
-    tw, th = 270, 480
+    tw, th = (270, 480) if OUT["height"] > OUT["width"] else (480, 270)
     tiles = []
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                 str(video)], capture_output=True, text=True).stdout.strip() or 1e9)

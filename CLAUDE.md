@@ -148,3 +148,9 @@ Free ComfyUI (`POST http://127.0.0.1:8188/free`) or stop it before voice or Blen
   first; never push a ready video to tomorrow.
 - Title Case title + one emoji at the end; no tags; category Travel & Events; description = CC BY credit lines
   only, otherwise empty; altered content = No (don't ask again).
+
+## Long videos (since 2026-12-20)
+
+16:9 story episodes of 8-9.5 min live in `longs/<episode>/`, built chapter by chapter with `tools/make_long.py`.
+Read `docs/LONG_VIDEOS.md` first. The story (`script.md`) needs the user's approval before voicing, and the first
+finished chapter is shown before the others are built. Shorts settings and rules above are unchanged.

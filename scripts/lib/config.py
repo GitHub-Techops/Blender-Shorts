@@ -9,16 +9,37 @@ Tools outside Blender: sys.path.insert(0, ROOT / "scripts"); from lib import con
 """
 import json
 import os
+import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 CONFIG = os.path.join(ROOT, "config")
 _cache = {}
 
 
+def is_long():
+    """Long-form video (1920x1080, config/format_long.json): BS_FORMAT=long, or a longs/... folder on the command line."""
+    fmt = os.environ.get("BS_FORMAT")
+    if fmt:
+        return fmt == "long"
+    return any("longs/" in a.replace("\\", "/") for a in sys.argv[1:])
+
+
+def _merge(base, over):
+    out = dict(base)
+    for k, v in over.items():
+        out[k] = _merge(out[k], v) if isinstance(v, dict) and isinstance(out.get(k), dict) else v
+    return out
+
+
 def _load(name):
     if name not in _cache:
         with open(os.path.join(CONFIG, name), encoding="utf-8") as fh:
-            _cache[name] = json.load(fh)
+            data = json.load(fh)
+        part = {"style_profile.json": "style", "render_profiles.json": "render"}.get(name)
+        if part and is_long():
+            with open(os.path.join(CONFIG, "format_long.json"), encoding="utf-8") as fh:
+                data = _merge(data, json.load(fh)[part])
+        _cache[name] = data
     return _cache[name]
 
 

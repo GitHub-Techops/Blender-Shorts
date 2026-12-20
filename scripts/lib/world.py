@@ -103,8 +103,7 @@ class World:
 
 # ================================================================ camera path
 def _dist(radius, size, lens):
-    hw, _ = camera.half_fov(lens)
-    return radius / (size * math.tan(hw))
+    return radius / (size * math.tan(min(camera.half_fov(lens))))     # short side: width in 9:16, height in 16:9
 
 
 def _rot_z(v, deg):
