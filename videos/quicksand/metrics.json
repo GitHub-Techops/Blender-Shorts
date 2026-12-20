@@ -1,0 +1,45 @@
+{
+ "stages": [
+  {
+   "stage": "voice (batch of 1)",
+   "minutes": 3.14,
+   "at": "2026-12-20 13:19"
+  },
+  {
+   "stage": "render",
+   "minutes": 13.55,
+   "at": "2026-12-20 13:53"
+  }
+ ],
+ "render": {
+  "final_minutes": 0.0,
+  "build_minutes": 0.0,
+  "frames": 0,
+  "s_per_frame": 0.0,
+  "rerendered_shots": []
+ },
+ "assets": {
+  "used": [
+   "characters/carla",
+   "characters/manuel",
+   "hdri/spiaggia_di_mondello",
+   "models/ace_11_car",
+   "models/polyhaven",
+   "textures/coast_sand_01",
+   "textures/sand_01",
+   "textures/weathered_planks"
+  ],
+  "reused": [
+   "models/ace_11_car",
+   "models/polyhaven"
+  ],
+  "new": [
+   "characters/carla",
+   "characters/manuel",
+   "hdri/spiaggia_di_mondello",
+   "textures/coast_sand_01",
+   "textures/sand_01",
+   "textures/weathered_planks"
+  ]
+ }
+}

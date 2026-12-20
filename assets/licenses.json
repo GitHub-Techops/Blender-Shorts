@@ -229,6 +229,12 @@
   "author": "Poly Haven",
   "url": "https://polyhaven.com/a/dirt_floor"
  },
+ "textures/weathered_planks": {
+  "license": "CC0",
+  "title": "weathered_planks",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/weathered_planks"
+ },
  "textures/sand_01": {
   "license": "CC0",
   "title": "sand_01",
@@ -259,4 +265,4 @@
   "author": "Poly Haven",
   "url": "https://polyhaven.com/a/rocky_trail"
  }
-}
+}

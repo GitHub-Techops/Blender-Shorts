@@ -488,3 +488,24 @@ Notes for next video:
 2. Shots 6 and 8 hold one framing for 2.5 s or more: add a reframe.
 3. Claudia's face goes dark red over the glowing rings: add a fill light on faces near glowing ground.
 4. The wide finale shows a lot of flat lawn: use outdoor.lawn() grass or a lower camera.
+
+## quicksand (2026-12-20): "Quicksand Won't Swallow You Whole 😨"
+- Beach kit set (wet pool with a Wave modifier, lumpy sand collars, sliding tide sheet) + a light-blue cutaway stage.
+  Sets swap on hard cuts (`world_cam` / `reframe` `"in": "cut"`), so no whip crosses empty space.
+- Cast: tools/cast.py picked Rosalynx, but she is a static sculpt (no skeleton): swapped for Carla. The picker should
+  skip her for any acting role.
+- `quicksand.Actor`: centred on the hips (Manuel stands 8 cm off his import root, which also garbled the chest print),
+  `put_hip` (sit / lean), `grip` (real closed fist), `yelp` (jaw). `dye_shoes` recolours the scan's shoes and
+  `make_sneaker` cuts one out as a prop. `recentre` a curve before `pop_in`, or it scales about the world origin.
+- stb.hide_sets un-hides objects that were only hide_render=True: filter them out or delete them.
+- Nobody may change place inside a whip: a teleport under motion blur ghosts (found only in the finished file).
+- weathered_planks was in ASSETS.md but not in licenses.json, which stopped assembly after the render: check licences
+  (`tools/credits.py`) before the final.
+
+Notes for next video:
+1. The woman's fall at the end of the tug of war is off camera (we are on his face): give the gag its own framing.
+2. Blue water streams read as ribbons: try a droplet or sheet flow.
+3. The cutaway's wide shots leave the upper half plain blue: frame tighter or put something there.
+- Status: uploaded to YouTube by the user (told 2026-12-20). The local .mp4 files are the first full render (13:58), which still has the ~3-frame ghost of
+  the woman just before shot 14. The fix (cut into shot 14) is in the code but was never rendered to a finished file: the user
+  stopped the re-render and does not need it.

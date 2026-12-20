@@ -758,7 +758,7 @@ def build_world(w, quality="final"):
                upperleg_r=(0, 0, 0), lowerleg_r=(0, 0, 0), **ear_r, **wom.grip("r", 42, 18), **wom.grip("l", 12, 4))
     yaw_c = rad(16)
     wom.put(f13 - 8, K_CALL, yaw_c)
-    for i, f in enumerate(range(f13 - 6, s[13][1] + 8, 8)):
+    for i, f in enumerate([*range(f13 - 6, s[13][1] - 4, 8), s[13][1]]):
         wom.P.pose(f, **wom.off("l", 0.34 + (0.16 if i % 2 else -0.1), 0.12, 0.86, pole=(1, 0, 0.1)), **ear_r,
                    head=(0, 0, 8 if i % 4 < 2 else -4), spine_02=(0, 0, 3 if i % 2 else -2))
     ph = pl.phone("RescueCall")
@@ -769,7 +769,7 @@ def build_world(w, quality="final"):
     ph.location = wom.head_w() + Matrix.Rotation(yh, 3, "Z") @ Vector((-0.105, -0.055, 0.05))
     bpy.context.view_layer.update()
     mm.pin(ph, wom.rig, wom.p.bone("hand_r"), f13 + 4)
-    hide_keys([ph] + list(ph.children_recursive), [(1, True), (f13 - 8, False), (s[14][0] - 1, True)])
+    hide_keys([ph] + list(ph.children_recursive), [(1, True), (f13 - 8, False), (s[14][0], True)])
     hide_keys(wom.p.meshes, [(1, False), (s[9][1] + 6, True), (f13 - 3, False)])      # out of the tide shot's way
 
     # ---- shot 14: free, beside her, in socks
@@ -787,13 +787,13 @@ def build_world(w, quality="final"):
     for i, f in enumerate(range(f14, f_be + 10, 5)):
         k = 1 if i % 2 else -1
         end.P.pose(f, foot_l=(12 * k, 0, 8), foot_r=(-12 * k, 0, -8), ball_l=(14 * k, 0, 0), ball_r=(-14 * k, 0, 0))
-    hide_keys(end.p.meshes + end.prints, [(1, True), (f14 - 5, False)])
-    hide_keys(man.p.meshes + man.prints, [(1, False), (f14 - 2, True)])
+    hide_keys(end.p.meshes + end.prints, [(1, True), (f14, False)])
+    hide_keys(man.p.meshes + man.prints, [(1, False), (f14, True)])
     k_end = END + Vector((0.62, 0.2, 0))
     wom.put(s[13][1], K_CALL, yaw_c)
-    wom.put(f14 - 3, k_end, rad(-12))
+    wom.put(f14, k_end, rad(-12))                    # shot 14 opens on a cut: everyone changes place on it
     hips = {**wom.arm("l", Vector((0.2, -0.04, 1.0)), pole=(1, 0.3, 0)), **wom.arm("r", Vector((-0.2, -0.04, 1.0)), pole=(-1, 0.3, 0))}
-    wom.P.pose(f14 - 3, **hips, **wom.soft(), head=(14, 0, -12), spine_02=(0, 0, 0))
+    wom.P.pose(f14, **hips, **wom.soft(), head=(14, 0, -12), spine_02=(0, 0, 0))
     wom.P.pose(f_sh, **hips, head=(24, 0, -16))
     wom.P.pose(f_sh + 14, **hips, head=(18, 0, -4))
     # the sneaker surfaces, burps, sinks, comes back up for a last look
