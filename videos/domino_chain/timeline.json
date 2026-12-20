@@ -1,0 +1,1171 @@
+{
+  "fps": 24,
+  "total_seconds": 53.74,
+  "total_frames": 1290,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "If you flick this tiny domino, the twenty-ninth in line could be as tall as the Empire State Building. No pressure.",
+      "start": 0.0,
+      "end": 5.748,
+      "frame_start": 0,
+      "frame_end": 138,
+      "frames": 138
+    },
+    {
+      "shot": 2,
+      "beat": 1,
+      "text": "One domino can knock over another about one and a half times its size. And that one does the same. It's bullying, with math.",
+      "start": 5.748,
+      "end": 12.736,
+      "frame_start": 138,
+      "frame_end": 306,
+      "frames": 168
+    },
+    {
+      "shot": 3,
+      "beat": 2,
+      "text": "In 1983, a physicist started a chain with a piece of cotton.",
+      "start": 12.736,
+      "end": 16.536,
+      "frame_start": 306,
+      "frame_end": 397,
+      "frames": 91
+    },
+    {
+      "shot": 4,
+      "beat": 2,
+      "text": "Thirteen dominoes later, that nudge had grown two billion times. Cotton has never been so dangerous.",
+      "start": 16.536,
+      "end": 22.347,
+      "frame_start": 397,
+      "frame_end": 536,
+      "frames": 139
+    },
+    {
+      "shot": 5,
+      "beat": 3,
+      "text": "The energy comes from whoever stood them up. Lifting each one stores energy, and falling lets it go. They're basically very heavy batteries.",
+      "start": 22.347,
+      "end": 29.393,
+      "frame_start": 536,
+      "frame_end": 705,
+      "frames": 169
+    },
+    {
+      "shot": 6,
+      "beat": 4,
+      "text": "Make the jump too big, and the next one just stands there, looking disappointed. In a perfect world, the limit is about double.",
+      "start": 29.393,
+      "end": 36.118,
+      "frame_start": 705,
+      "frame_end": 867,
+      "frames": 162
+    },
+    {
+      "shot": 7,
+      "beat": 5,
+      "text": "Number twenty is as tall as a three-storey house. Number twenty-nine would need a building permit.",
+      "start": 36.118,
+      "end": 41.314,
+      "frame_start": 867,
+      "frame_end": 992,
+      "frames": 125
+    },
+    {
+      "shot": 8,
+      "beat": 6,
+      "text": "So stand well clear of the big ones. In one real chain, number thirteen weighed forty-five kilos. That part isn't a joke.",
+      "start": 41.314,
+      "end": 48.025,
+      "frame_start": 992,
+      "frame_end": 1153,
+      "frames": 161
+    },
+    {
+      "shot": 9,
+      "beat": 7,
+      "text": "And remember, whoever flicks the first one has to stand them all back up. Suddenly, nobody wants to flick it.",
+      "start": 48.025,
+      "end": 53.74,
+      "frame_start": 1153,
+      "frame_end": 1290,
+      "frames": 137
+    }
+  ],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.18,
+      "beat": 0
+    },
+    {
+      "word": "you",
+      "start": 0.18,
+      "end": 0.26,
+      "beat": 0
+    },
+    {
+      "word": "flick",
+      "start": 0.26,
+      "end": 0.48,
+      "beat": 0
+    },
+    {
+      "word": "this",
+      "start": 0.48,
+      "end": 0.7,
+      "beat": 0
+    },
+    {
+      "word": "tiny",
+      "start": 0.7,
+      "end": 1.02,
+      "beat": 0
+    },
+    {
+      "word": "domino,",
+      "start": 1.02,
+      "end": 1.44,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 1.64,
+      "end": 1.76,
+      "beat": 0
+    },
+    {
+      "word": "twenty-ninth",
+      "start": 1.76,
+      "end": 2.38,
+      "beat": 0
+    },
+    {
+      "word": "in",
+      "start": 2.38,
+      "end": 2.48,
+      "beat": 0
+    },
+    {
+      "word": "line",
+      "start": 2.48,
+      "end": 2.7,
+      "beat": 0
+    },
+    {
+      "word": "could",
+      "start": 2.7,
+      "end": 2.9,
+      "beat": 0
+    },
+    {
+      "word": "be",
+      "start": 2.9,
+      "end": 3.04,
+      "beat": 0
+    },
+    {
+      "word": "as",
+      "start": 3.04,
+      "end": 3.14,
+      "beat": 0
+    },
+    {
+      "word": "tall",
+      "start": 3.14,
+      "end": 3.48,
+      "beat": 0
+    },
+    {
+      "word": "as",
+      "start": 3.48,
+      "end": 3.62,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 3.62,
+      "end": 3.78,
+      "beat": 0
+    },
+    {
+      "word": "Empire",
+      "start": 3.78,
+      "end": 4.08,
+      "beat": 0
+    },
+    {
+      "word": "State",
+      "start": 4.08,
+      "end": 4.36,
+      "beat": 0
+    },
+    {
+      "word": "Building.",
+      "start": 4.36,
+      "end": 4.68,
+      "beat": 0
+    },
+    {
+      "word": "No",
+      "start": 4.98,
+      "end": 5.1,
+      "beat": 0
+    },
+    {
+      "word": "pressure.",
+      "start": 5.1,
+      "end": 5.36,
+      "beat": 0
+    },
+    {
+      "word": "One",
+      "start": 5.748,
+      "end": 6.028,
+      "beat": 1
+    },
+    {
+      "word": "domino",
+      "start": 6.028,
+      "end": 6.528,
+      "beat": 1
+    },
+    {
+      "word": "can",
+      "start": 6.528,
+      "end": 6.728,
+      "beat": 1
+    },
+    {
+      "word": "knock",
+      "start": 6.728,
+      "end": 6.988,
+      "beat": 1
+    },
+    {
+      "word": "over",
+      "start": 6.988,
+      "end": 7.248,
+      "beat": 1
+    },
+    {
+      "word": "another",
+      "start": 7.248,
+      "end": 7.628,
+      "beat": 1
+    },
+    {
+      "word": "about",
+      "start": 7.628,
+      "end": 7.928,
+      "beat": 1
+    },
+    {
+      "word": "one",
+      "start": 7.928,
+      "end": 8.268,
+      "beat": 1
+    },
+    {
+      "word": "and",
+      "start": 8.268,
+      "end": 8.368,
+      "beat": 1
+    },
+    {
+      "word": "a",
+      "start": 8.368,
+      "end": 8.448,
+      "beat": 1
+    },
+    {
+      "word": "half",
+      "start": 8.448,
+      "end": 8.668,
+      "beat": 1
+    },
+    {
+      "word": "times",
+      "start": 8.668,
+      "end": 8.988,
+      "beat": 1
+    },
+    {
+      "word": "its",
+      "start": 8.988,
+      "end": 9.148,
+      "beat": 1
+    },
+    {
+      "word": "size.",
+      "start": 9.148,
+      "end": 9.468,
+      "beat": 1
+    },
+    {
+      "word": "And",
+      "start": 9.788,
+      "end": 9.948,
+      "beat": 1
+    },
+    {
+      "word": "that",
+      "start": 9.948,
+      "end": 10.128,
+      "beat": 1
+    },
+    {
+      "word": "one",
+      "start": 10.128,
+      "end": 10.248,
+      "beat": 1
+    },
+    {
+      "word": "does",
+      "start": 10.248,
+      "end": 10.448,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 10.448,
+      "end": 10.628,
+      "beat": 1
+    },
+    {
+      "word": "same.",
+      "start": 10.628,
+      "end": 10.908,
+      "beat": 1
+    },
+    {
+      "word": "It's",
+      "start": 11.168,
+      "end": 11.288,
+      "beat": 1
+    },
+    {
+      "word": "bullying,",
+      "start": 11.288,
+      "end": 11.688,
+      "beat": 1
+    },
+    {
+      "word": "with",
+      "start": 12.008,
+      "end": 12.128,
+      "beat": 1
+    },
+    {
+      "word": "math.",
+      "start": 12.128,
+      "end": 12.368,
+      "beat": 1
+    },
+    {
+      "word": "In",
+      "start": 12.736,
+      "end": 12.896,
+      "beat": 2
+    },
+    {
+      "word": "1983,",
+      "start": 12.896,
+      "end": 13.616,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 14.016,
+      "end": 14.076,
+      "beat": 2
+    },
+    {
+      "word": "physicist",
+      "start": 14.076,
+      "end": 14.396,
+      "beat": 2
+    },
+    {
+      "word": "started",
+      "start": 14.396,
+      "end": 14.876,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 14.876,
+      "end": 15.056,
+      "beat": 2
+    },
+    {
+      "word": "chain",
+      "start": 15.056,
+      "end": 15.356,
+      "beat": 2
+    },
+    {
+      "word": "with",
+      "start": 15.356,
+      "end": 15.576,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 15.576,
+      "end": 15.676,
+      "beat": 2
+    },
+    {
+      "word": "piece",
+      "start": 15.676,
+      "end": 15.856,
+      "beat": 2
+    },
+    {
+      "word": "of",
+      "start": 15.856,
+      "end": 15.976,
+      "beat": 2
+    },
+    {
+      "word": "cotton.",
+      "start": 15.976,
+      "end": 16.296,
+      "beat": 2
+    },
+    {
+      "word": "Thirteen",
+      "start": 16.536,
+      "end": 16.996,
+      "beat": 2
+    },
+    {
+      "word": "dominoes",
+      "start": 16.996,
+      "end": 17.536,
+      "beat": 2
+    },
+    {
+      "word": "later,",
+      "start": 17.536,
+      "end": 17.756,
+      "beat": 2
+    },
+    {
+      "word": "that",
+      "start": 18.056,
+      "end": 18.156,
+      "beat": 2
+    },
+    {
+      "word": "nudge",
+      "start": 18.156,
+      "end": 18.576,
+      "beat": 2
+    },
+    {
+      "word": "had",
+      "start": 18.576,
+      "end": 18.716,
+      "beat": 2
+    },
+    {
+      "word": "grown",
+      "start": 18.716,
+      "end": 18.916,
+      "beat": 2
+    },
+    {
+      "word": "two",
+      "start": 18.916,
+      "end": 19.236,
+      "beat": 2
+    },
+    {
+      "word": "billion",
+      "start": 19.236,
+      "end": 19.536,
+      "beat": 2
+    },
+    {
+      "word": "times.",
+      "start": 19.536,
+      "end": 19.976,
+      "beat": 2
+    },
+    {
+      "word": "Cotton",
+      "start": 20.316,
+      "end": 20.596,
+      "beat": 2
+    },
+    {
+      "word": "has",
+      "start": 20.596,
+      "end": 20.856,
+      "beat": 2
+    },
+    {
+      "word": "never",
+      "start": 20.856,
+      "end": 21.196,
+      "beat": 2
+    },
+    {
+      "word": "been",
+      "start": 21.196,
+      "end": 21.436,
+      "beat": 2
+    },
+    {
+      "word": "so",
+      "start": 21.436,
+      "end": 21.636,
+      "beat": 2
+    },
+    {
+      "word": "dangerous.",
+      "start": 21.636,
+      "end": 21.916,
+      "beat": 2
+    },
+    {
+      "word": "The",
+      "start": 22.347,
+      "end": 22.527,
+      "beat": 3
+    },
+    {
+      "word": "energy",
+      "start": 22.527,
+      "end": 22.847,
+      "beat": 3
+    },
+    {
+      "word": "comes",
+      "start": 22.847,
+      "end": 23.167,
+      "beat": 3
+    },
+    {
+      "word": "from",
+      "start": 23.167,
+      "end": 23.407,
+      "beat": 3
+    },
+    {
+      "word": "whoever",
+      "start": 23.407,
+      "end": 23.667,
+      "beat": 3
+    },
+    {
+      "word": "stood",
+      "start": 23.667,
+      "end": 23.987,
+      "beat": 3
+    },
+    {
+      "word": "them",
+      "start": 23.987,
+      "end": 24.207,
+      "beat": 3
+    },
+    {
+      "word": "up.",
+      "start": 24.207,
+      "end": 24.367,
+      "beat": 3
+    },
+    {
+      "word": "Lifting",
+      "start": 24.547,
+      "end": 24.827,
+      "beat": 3
+    },
+    {
+      "word": "each",
+      "start": 24.827,
+      "end": 25.087,
+      "beat": 3
+    },
+    {
+      "word": "one",
+      "start": 25.087,
+      "end": 25.307,
+      "beat": 3
+    },
+    {
+      "word": "stores",
+      "start": 25.307,
+      "end": 25.527,
+      "beat": 3
+    },
+    {
+      "word": "energy,",
+      "start": 25.527,
+      "end": 25.967,
+      "beat": 3
+    },
+    {
+      "word": "and",
+      "start": 26.227,
+      "end": 26.307,
+      "beat": 3
+    },
+    {
+      "word": "falling",
+      "start": 26.307,
+      "end": 26.647,
+      "beat": 3
+    },
+    {
+      "word": "lets",
+      "start": 26.647,
+      "end": 26.947,
+      "beat": 3
+    },
+    {
+      "word": "it",
+      "start": 26.947,
+      "end": 27.067,
+      "beat": 3
+    },
+    {
+      "word": "go.",
+      "start": 27.067,
+      "end": 27.287,
+      "beat": 3
+    },
+    {
+      "word": "They're",
+      "start": 27.527,
+      "end": 27.647,
+      "beat": 3
+    },
+    {
+      "word": "basically",
+      "start": 27.647,
+      "end": 27.987,
+      "beat": 3
+    },
+    {
+      "word": "very",
+      "start": 27.987,
+      "end": 28.347,
+      "beat": 3
+    },
+    {
+      "word": "heavy",
+      "start": 28.347,
+      "end": 28.627,
+      "beat": 3
+    },
+    {
+      "word": "batteries.",
+      "start": 28.627,
+      "end": 28.967,
+      "beat": 3
+    },
+    {
+      "word": "Make",
+      "start": 29.393,
+      "end": 29.613,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 29.613,
+      "end": 29.773,
+      "beat": 4
+    },
+    {
+      "word": "jump",
+      "start": 29.773,
+      "end": 29.993,
+      "beat": 4
+    },
+    {
+      "word": "too",
+      "start": 29.993,
+      "end": 30.273,
+      "beat": 4
+    },
+    {
+      "word": "big,",
+      "start": 30.273,
+      "end": 30.533,
+      "beat": 4
+    },
+    {
+      "word": "and",
+      "start": 30.793,
+      "end": 30.873,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 30.873,
+      "end": 30.993,
+      "beat": 4
+    },
+    {
+      "word": "next",
+      "start": 30.993,
+      "end": 31.173,
+      "beat": 4
+    },
+    {
+      "word": "one",
+      "start": 31.173,
+      "end": 31.393,
+      "beat": 4
+    },
+    {
+      "word": "just",
+      "start": 31.393,
+      "end": 31.593,
+      "beat": 4
+    },
+    {
+      "word": "stands",
+      "start": 31.593,
+      "end": 31.953,
+      "beat": 4
+    },
+    {
+      "word": "there,",
+      "start": 31.953,
+      "end": 32.233,
+      "beat": 4
+    },
+    {
+      "word": "looking",
+      "start": 32.373,
+      "end": 32.573,
+      "beat": 4
+    },
+    {
+      "word": "disappointed.",
+      "start": 32.573,
+      "end": 33.113,
+      "beat": 4
+    },
+    {
+      "word": "In",
+      "start": 33.513,
+      "end": 33.593,
+      "beat": 4
+    },
+    {
+      "word": "a",
+      "start": 33.593,
+      "end": 33.693,
+      "beat": 4
+    },
+    {
+      "word": "perfect",
+      "start": 33.693,
+      "end": 33.993,
+      "beat": 4
+    },
+    {
+      "word": "world,",
+      "start": 33.993,
+      "end": 34.393,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 34.653,
+      "end": 34.713,
+      "beat": 4
+    },
+    {
+      "word": "limit",
+      "start": 34.713,
+      "end": 34.973,
+      "beat": 4
+    },
+    {
+      "word": "is",
+      "start": 34.973,
+      "end": 35.233,
+      "beat": 4
+    },
+    {
+      "word": "about",
+      "start": 35.233,
+      "end": 35.473,
+      "beat": 4
+    },
+    {
+      "word": "double.",
+      "start": 35.473,
+      "end": 35.833,
+      "beat": 4
+    },
+    {
+      "word": "Number",
+      "start": 36.118,
+      "end": 36.378,
+      "beat": 5
+    },
+    {
+      "word": "twenty",
+      "start": 36.378,
+      "end": 36.778,
+      "beat": 5
+    },
+    {
+      "word": "is",
+      "start": 36.778,
+      "end": 36.978,
+      "beat": 5
+    },
+    {
+      "word": "as",
+      "start": 36.978,
+      "end": 37.078,
+      "beat": 5
+    },
+    {
+      "word": "tall",
+      "start": 37.078,
+      "end": 37.458,
+      "beat": 5
+    },
+    {
+      "word": "as",
+      "start": 37.458,
+      "end": 37.618,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 37.618,
+      "end": 37.758,
+      "beat": 5
+    },
+    {
+      "word": "three-storey",
+      "start": 37.758,
+      "end": 38.438,
+      "beat": 5
+    },
+    {
+      "word": "house.",
+      "start": 38.438,
+      "end": 38.638,
+      "beat": 5
+    },
+    {
+      "word": "Number",
+      "start": 38.978,
+      "end": 39.198,
+      "beat": 5
+    },
+    {
+      "word": "twenty-nine",
+      "start": 39.198,
+      "end": 39.858,
+      "beat": 5
+    },
+    {
+      "word": "would",
+      "start": 39.858,
+      "end": 40.038,
+      "beat": 5
+    },
+    {
+      "word": "need",
+      "start": 40.038,
+      "end": 40.218,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 40.218,
+      "end": 40.318,
+      "beat": 5
+    },
+    {
+      "word": "building",
+      "start": 40.318,
+      "end": 40.618,
+      "beat": 5
+    },
+    {
+      "word": "permit.",
+      "start": 40.618,
+      "end": 40.958,
+      "beat": 5
+    },
+    {
+      "word": "So",
+      "start": 41.314,
+      "end": 41.494,
+      "beat": 6
+    },
+    {
+      "word": "stand",
+      "start": 41.494,
+      "end": 41.834,
+      "beat": 6
+    },
+    {
+      "word": "well",
+      "start": 41.834,
+      "end": 42.074,
+      "beat": 6
+    },
+    {
+      "word": "clear",
+      "start": 42.074,
+      "end": 42.354,
+      "beat": 6
+    },
+    {
+      "word": "of",
+      "start": 42.354,
+      "end": 42.514,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 42.514,
+      "end": 42.594,
+      "beat": 6
+    },
+    {
+      "word": "big",
+      "start": 42.594,
+      "end": 42.774,
+      "beat": 6
+    },
+    {
+      "word": "ones.",
+      "start": 42.774,
+      "end": 42.974,
+      "beat": 6
+    },
+    {
+      "word": "In",
+      "start": 43.314,
+      "end": 43.434,
+      "beat": 6
+    },
+    {
+      "word": "one",
+      "start": 43.434,
+      "end": 43.614,
+      "beat": 6
+    },
+    {
+      "word": "real",
+      "start": 43.614,
+      "end": 43.854,
+      "beat": 6
+    },
+    {
+      "word": "chain,",
+      "start": 43.854,
+      "end": 44.194,
+      "beat": 6
+    },
+    {
+      "word": "number",
+      "start": 44.394,
+      "end": 44.594,
+      "beat": 6
+    },
+    {
+      "word": "thirteen",
+      "start": 44.594,
+      "end": 45.174,
+      "beat": 6
+    },
+    {
+      "word": "weighed",
+      "start": 45.174,
+      "end": 45.374,
+      "beat": 6
+    },
+    {
+      "word": "forty-five",
+      "start": 45.374,
+      "end": 45.994,
+      "beat": 6
+    },
+    {
+      "word": "kilos.",
+      "start": 45.994,
+      "end": 46.294,
+      "beat": 6
+    },
+    {
+      "word": "That",
+      "start": 46.714,
+      "end": 46.874,
+      "beat": 6
+    },
+    {
+      "word": "part",
+      "start": 46.874,
+      "end": 47.094,
+      "beat": 6
+    },
+    {
+      "word": "isn't",
+      "start": 47.094,
+      "end": 47.454,
+      "beat": 6
+    },
+    {
+      "word": "a",
+      "start": 47.454,
+      "end": 47.494,
+      "beat": 6
+    },
+    {
+      "word": "joke.",
+      "start": 47.494,
+      "end": 47.694,
+      "beat": 6
+    },
+    {
+      "word": "And",
+      "start": 48.025,
+      "end": 48.185,
+      "beat": 7
+    },
+    {
+      "word": "remember,",
+      "start": 48.185,
+      "end": 48.465,
+      "beat": 7
+    },
+    {
+      "word": "whoever",
+      "start": 48.745,
+      "end": 48.965,
+      "beat": 7
+    },
+    {
+      "word": "flicks",
+      "start": 48.965,
+      "end": 49.445,
+      "beat": 7
+    },
+    {
+      "word": "the",
+      "start": 49.445,
+      "end": 49.585,
+      "beat": 7
+    },
+    {
+      "word": "first",
+      "start": 49.585,
+      "end": 49.865,
+      "beat": 7
+    },
+    {
+      "word": "one",
+      "start": 49.865,
+      "end": 50.085,
+      "beat": 7
+    },
+    {
+      "word": "has",
+      "start": 50.085,
+      "end": 50.245,
+      "beat": 7
+    },
+    {
+      "word": "to",
+      "start": 50.245,
+      "end": 50.385,
+      "beat": 7
+    },
+    {
+      "word": "stand",
+      "start": 50.385,
+      "end": 50.645,
+      "beat": 7
+    },
+    {
+      "word": "them",
+      "start": 50.645,
+      "end": 50.825,
+      "beat": 7
+    },
+    {
+      "word": "all",
+      "start": 50.825,
+      "end": 50.965,
+      "beat": 7
+    },
+    {
+      "word": "back",
+      "start": 50.965,
+      "end": 51.165,
+      "beat": 7
+    },
+    {
+      "word": "up.",
+      "start": 51.165,
+      "end": 51.385,
+      "beat": 7
+    },
+    {
+      "word": "Suddenly,",
+      "start": 51.685,
+      "end": 52.105,
+      "beat": 7
+    },
+    {
+      "word": "nobody",
+      "start": 52.365,
+      "end": 52.665,
+      "beat": 7
+    },
+    {
+      "word": "wants",
+      "start": 52.665,
+      "end": 53.005,
+      "beat": 7
+    },
+    {
+      "word": "to",
+      "start": 53.005,
+      "end": 53.205,
+      "beat": 7
+    },
+    {
+      "word": "flick",
+      "start": 53.205,
+      "end": 53.425,
+      "beat": 7
+    },
+    {
+      "word": "it.",
+      "start": 53.425,
+      "end": 53.585,
+      "beat": 7
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "aligned",
+    "7": "aligned"
+  }
+}

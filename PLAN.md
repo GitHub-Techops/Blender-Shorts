@@ -509,3 +509,17 @@ Notes for next video:
 - Status: uploaded to YouTube by the user (told 2026-12-20). The local .mp4 files are the first full render (13:58), which still has the ~3-frame ghost of
   the woman just before shot 14. The fix (cut into shot 14) is in the code but was never rendered to a finished file: the user
   stopped the re-render and does not need it.
+
+### domino_chain: work in progress (2026-12-20, paused at the usage limit)
+
+Script approved, voice recorded (1290 frames, 53.75 s), set builds, stills of shots 1-4 seen. Shots 5-9 not looked at yet; no final render,
+no thumbnail scripts. New helpers: lib/rigid.py (falls baked from a scratch scene), lib/domino.py, lib/limb.py (world-space hands/feet).
+Works: all 13 dominoes fall for real (3.2 s), number 13 lands on "billion", true-scale giants beside the house, dust.
+To fix, seen in the first stills:
+- limb.touch/reach miss their targets (finger 0.84 m, cotton 1.25 m, shot 5 palms 0.24-0.48 m): cause not found. The fingertip is missing from the hook.
+- Pips are carved but not black (ink material not showing on the pip faces).
+- Table, wooden demo dominoes and tree backdrop too dark; brighter backdrop, lighter wood, fewer black trunks.
+- Cotton looks like wire: finer, denser, softer fibres. Table grain is blurry in the macro.
+- Cloud does not swallow number 29's top. Chest print is cut by Mike's hoodie.
+- Framing: number 13 cropped at the right in shots 1 and 4; trio partly out of frame in shot 2.
+Then: stills of shots 5-9, motion-blurred frames, thumbnail (copy quicksand_*), tools/credits.py, make.py final domino_chain, QC.

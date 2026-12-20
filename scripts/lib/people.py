@@ -51,6 +51,10 @@ MIXAMO = {"hip": "Hips", "spine_01": "Spine", "spine_02": "Spine1", "spine_03": 
           "upperarm_r": "RightArm", "lowerarm_r": "RightForeArm", "hand_r": "RightHand",
           "upperleg_l": "LeftUpLeg", "lowerleg_l": "LeftLeg", "foot_l": "LeftFoot",
           "upperleg_r": "RightUpLeg", "lowerleg_r": "RightLeg", "foot_r": "RightFoot"}
+for _s, _side in (("l", "Left"), ("r", "Right")):                       # fingers (Mike, 2026-12-20)
+    for _f in ("index", "middle", "ring", "pinky", "thumb"):
+        for _k, _n in (("01", 1), ("02", 2), ("03", 3), ("end", 4)):
+            MIXAMO[f"{_f}_{_k}_{_s}"] = f"{_side}Hand{_f.capitalize()}{_n}"
 
 
 def load(key, location=(0, 0, 0), rot_z=0.0, keep_action=False):
