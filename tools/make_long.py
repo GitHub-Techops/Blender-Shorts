@@ -11,6 +11,7 @@ scripts/shots/<episode>_chNN.py  build_world() of a chapter (share the set: scri
   python tools/make_long.py init   <episode>            script.md -> chapter script.json files (shots you already
                                                         planned are kept for every beat whose narration is unchanged)
   python tools/make_long.py voice  <episode>            all chapters in one model load, then timelines
+  python tools/make_long.py plan   <episode>            longs/<episode>/plan.py (cameras + sounds) -> script.json shots
   python tools/make_long.py final  <episode> [NN ...]   render + assemble + QC the chapters (all, or only these)
   python tools/make_long.py join   <episode>            chapters -> one video, subtitles.srt, upload.txt, Veyra copy
   python tools/make_long.py status <episode>            what is done per chapter
@@ -139,6 +140,25 @@ def init(ep: str) -> None:
         if not (d / "research.md").exists():
             (d / "research.md").write_text("See ../research.md (one file for the whole episode).\n", encoding="utf-8")
     print("chapters written; next: plan each chapter's shots (world_cam, sfx) in its script.json")
+
+
+def plan(ep: str) -> None:
+    """plan.py: PLAN = {chapter: [shot per beat, ...]}, each shot a dict of world_cam / sfx / ... fields."""
+    import runpy
+    edir, _ = load(ep)
+    pl = runpy.run_path(str(edir / "plan.py"))["PLAN"]
+    for d in chapters(ep, set(pl)):
+        p = d / "script.json"
+        s = json.loads(p.read_text(encoding="utf-8"))
+        shots = pl[int(d.name[-2:])]
+        if len(shots) != len(s["beats"]):
+            raise SystemExit(f"{d.name}: {len(s['beats'])} beats but {len(shots)} planned shots")
+        for b, q in zip(s["beats"], shots):
+            b["shots"] = [{"text": b["narration"], "visual_prompt": b["shots"][0].get("visual_prompt", ""), **q}]
+        new = json.dumps(s, indent=1, ensure_ascii=False)
+        if new != p.read_text(encoding="utf-8"):        # an unchanged file keeps its time stamp
+            p.write_text(new, encoding="utf-8")
+    print(f"planned chapters: {sorted(pl)}")
 
 
 def chapters(ep: str, only=()) -> list[Path]:
@@ -283,14 +303,14 @@ def main() -> None:
     stage, ep = sys.argv[1], sys.argv[2]
     (ROOT / "tmp").mkdir(exist_ok=True)
     if stage == "voice":
-        ds = chapters(ep)
-        validate(ds)
+        ds = chapters(ep)                              # shots are planned after the voice: final validates them
+        check(ep)
         run([sys.executable, "tools/voice.py", *[rel(d) for d in ds]], ROOT / "tmp" / "make_voice.log")
         status(ep)
     elif stage == "final":
         final(ep, {int(a) for a in sys.argv[3:] if a.isdigit()})
-    elif stage in ("check", "init", "join", "status"):
-        {"check": check, "init": init, "join": join, "status": status}[stage](ep)
+    elif stage in ("check", "init", "plan", "join", "status"):
+        {"check": check, "plan": plan, "init": init, "join": join, "status": status}[stage](ep)
     else:
         raise SystemExit(f"unknown stage {stage}")
 

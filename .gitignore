@@ -54,6 +54,7 @@ longs/**/*
 !longs/*/
 !longs/*/episode.json
 !longs/*/script.md
+!longs/*/plan.py
 !longs/*/research.md
 !longs/*/upload.txt
 !longs/*/*/

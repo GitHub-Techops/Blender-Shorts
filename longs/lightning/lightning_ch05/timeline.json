@@ -1,0 +1,1222 @@
+{
+  "fps": 24,
+  "total_seconds": 51.556,
+  "total_frames": 1237,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "Now let it run. The main stroke is over in less than a ten-thousandth of a second. You couldn't blink at it. Your eyelid wouldn't have received the memo.",
+      "start": 0.0,
+      "end": 6.991,
+      "frame_start": 0,
+      "frame_end": 168,
+      "frames": 168
+    },
+    {
+      "shot": 2,
+      "beat": 1,
+      "text": "Part of what saves Leo happens right here. Some of the current never goes inside him at all. It skims over the outside of his wet skin, straight to the ground.",
+      "start": 6.991,
+      "end": 15.203,
+      "frame_start": 168,
+      "frame_end": 365,
+      "frames": 197
+    },
+    {
+      "shot": 3,
+      "beat": 2,
+      "text": "But some of it does go in. And your body already runs on electricity, very small, very polite electricity. This is neither.",
+      "start": 15.203,
+      "end": 22.046,
+      "frame_start": 365,
+      "frame_end": 529,
+      "frames": 164
+    },
+    {
+      "shot": 4,
+      "beat": 3,
+      "text": "Every nerve fires at once. Every muscle pulls at once. The jolt can throw a person, and what throws them is their own muscles.",
+      "start": 22.046,
+      "end": 28.725,
+      "frame_start": 529,
+      "frame_end": 689,
+      "frames": 160
+    },
+    {
+      "shot": 5,
+      "beat": 4,
+      "text": "In his chest, the heart takes the same hit. Every cell in it fires at the same moment. And then there's nothing. A flat line.",
+      "start": 28.725,
+      "end": 35.573,
+      "frame_start": 689,
+      "frame_end": 854,
+      "frames": 165
+    },
+    {
+      "shot": 6,
+      "beat": 5,
+      "text": "Around him, the air has heated so fast that it explodes outward. We call that thunder. From ten miles away, it's a rumble. From one foot away, it can tear an eardrum.",
+      "start": 35.573,
+      "end": 44.859,
+      "frame_start": 854,
+      "frame_end": 1077,
+      "frames": 223
+    },
+    {
+      "shot": 7,
+      "beat": 6,
+      "text": "And the lightning still isn't finished. It's in the ground now. It spreads out through the wet grass in every direction, and it's heading for Maya.",
+      "start": 44.859,
+      "end": 51.556,
+      "frame_start": 1077,
+      "frame_end": 1237,
+      "frames": 160
+    }
+  ],
+  "words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.22,
+      "beat": 0
+    },
+    {
+      "word": "let",
+      "start": 0.22,
+      "end": 0.4,
+      "beat": 0
+    },
+    {
+      "word": "it",
+      "start": 0.4,
+      "end": 0.5,
+      "beat": 0
+    },
+    {
+      "word": "run.",
+      "start": 0.5,
+      "end": 0.72,
+      "beat": 0
+    },
+    {
+      "word": "The",
+      "start": 0.96,
+      "end": 1.04,
+      "beat": 0
+    },
+    {
+      "word": "main",
+      "start": 1.04,
+      "end": 1.28,
+      "beat": 0
+    },
+    {
+      "word": "stroke",
+      "start": 1.28,
+      "end": 1.58,
+      "beat": 0
+    },
+    {
+      "word": "is",
+      "start": 1.58,
+      "end": 1.8,
+      "beat": 0
+    },
+    {
+      "word": "over",
+      "start": 1.8,
+      "end": 2.02,
+      "beat": 0
+    },
+    {
+      "word": "in",
+      "start": 2.02,
+      "end": 2.22,
+      "beat": 0
+    },
+    {
+      "word": "less",
+      "start": 2.22,
+      "end": 2.38,
+      "beat": 0
+    },
+    {
+      "word": "than",
+      "start": 2.38,
+      "end": 2.62,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 2.62,
+      "end": 2.72,
+      "beat": 0
+    },
+    {
+      "word": "ten-thousandth",
+      "start": 2.72,
+      "end": 3.48,
+      "beat": 0
+    },
+    {
+      "word": "of",
+      "start": 3.48,
+      "end": 3.52,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 3.52,
+      "end": 3.64,
+      "beat": 0
+    },
+    {
+      "word": "second.",
+      "start": 3.64,
+      "end": 3.9,
+      "beat": 0
+    },
+    {
+      "word": "You",
+      "start": 4.1,
+      "end": 4.2,
+      "beat": 0
+    },
+    {
+      "word": "couldn't",
+      "start": 4.2,
+      "end": 4.5,
+      "beat": 0
+    },
+    {
+      "word": "blink",
+      "start": 4.5,
+      "end": 4.66,
+      "beat": 0
+    },
+    {
+      "word": "at",
+      "start": 4.66,
+      "end": 4.9,
+      "beat": 0
+    },
+    {
+      "word": "it.",
+      "start": 4.9,
+      "end": 5.0,
+      "beat": 0
+    },
+    {
+      "word": "Your",
+      "start": 5.08,
+      "end": 5.2,
+      "beat": 0
+    },
+    {
+      "word": "eyelid",
+      "start": 5.2,
+      "end": 5.52,
+      "beat": 0
+    },
+    {
+      "word": "wouldn't",
+      "start": 5.52,
+      "end": 5.88,
+      "beat": 0
+    },
+    {
+      "word": "have",
+      "start": 5.88,
+      "end": 5.96,
+      "beat": 0
+    },
+    {
+      "word": "received",
+      "start": 5.96,
+      "end": 6.28,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 6.28,
+      "end": 6.5,
+      "beat": 0
+    },
+    {
+      "word": "memo.",
+      "start": 6.5,
+      "end": 6.7,
+      "beat": 0
+    },
+    {
+      "word": "Part",
+      "start": 6.991,
+      "end": 7.211,
+      "beat": 1
+    },
+    {
+      "word": "of",
+      "start": 7.211,
+      "end": 7.371,
+      "beat": 1
+    },
+    {
+      "word": "what",
+      "start": 7.371,
+      "end": 7.511,
+      "beat": 1
+    },
+    {
+      "word": "saves",
+      "start": 7.511,
+      "end": 7.851,
+      "beat": 1
+    },
+    {
+      "word": "Leo",
+      "start": 7.851,
+      "end": 8.191,
+      "beat": 1
+    },
+    {
+      "word": "happens",
+      "start": 8.191,
+      "end": 8.591,
+      "beat": 1
+    },
+    {
+      "word": "right",
+      "start": 8.591,
+      "end": 8.891,
+      "beat": 1
+    },
+    {
+      "word": "here.",
+      "start": 8.891,
+      "end": 9.191,
+      "beat": 1
+    },
+    {
+      "word": "Some",
+      "start": 9.511,
+      "end": 9.691,
+      "beat": 1
+    },
+    {
+      "word": "of",
+      "start": 9.691,
+      "end": 9.811,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 9.811,
+      "end": 9.891,
+      "beat": 1
+    },
+    {
+      "word": "current",
+      "start": 9.891,
+      "end": 10.171,
+      "beat": 1
+    },
+    {
+      "word": "never",
+      "start": 10.171,
+      "end": 10.491,
+      "beat": 1
+    },
+    {
+      "word": "goes",
+      "start": 10.491,
+      "end": 10.771,
+      "beat": 1
+    },
+    {
+      "word": "inside",
+      "start": 10.771,
+      "end": 11.171,
+      "beat": 1
+    },
+    {
+      "word": "him",
+      "start": 11.171,
+      "end": 11.331,
+      "beat": 1
+    },
+    {
+      "word": "at",
+      "start": 11.331,
+      "end": 11.451,
+      "beat": 1
+    },
+    {
+      "word": "all.",
+      "start": 11.451,
+      "end": 11.671,
+      "beat": 1
+    },
+    {
+      "word": "It",
+      "start": 11.871,
+      "end": 11.931,
+      "beat": 1
+    },
+    {
+      "word": "skims",
+      "start": 11.931,
+      "end": 12.351,
+      "beat": 1
+    },
+    {
+      "word": "over",
+      "start": 12.351,
+      "end": 12.551,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 12.551,
+      "end": 12.711,
+      "beat": 1
+    },
+    {
+      "word": "outside",
+      "start": 12.711,
+      "end": 13.051,
+      "beat": 1
+    },
+    {
+      "word": "of",
+      "start": 13.051,
+      "end": 13.271,
+      "beat": 1
+    },
+    {
+      "word": "his",
+      "start": 13.271,
+      "end": 13.391,
+      "beat": 1
+    },
+    {
+      "word": "wet",
+      "start": 13.391,
+      "end": 13.591,
+      "beat": 1
+    },
+    {
+      "word": "skin,",
+      "start": 13.591,
+      "end": 13.931,
+      "beat": 1
+    },
+    {
+      "word": "straight",
+      "start": 14.111,
+      "end": 14.351,
+      "beat": 1
+    },
+    {
+      "word": "to",
+      "start": 14.351,
+      "end": 14.551,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 14.551,
+      "end": 14.651,
+      "beat": 1
+    },
+    {
+      "word": "ground.",
+      "start": 14.651,
+      "end": 14.871,
+      "beat": 1
+    },
+    {
+      "word": "But",
+      "start": 15.203,
+      "end": 15.363,
+      "beat": 2
+    },
+    {
+      "word": "some",
+      "start": 15.363,
+      "end": 15.663,
+      "beat": 2
+    },
+    {
+      "word": "of",
+      "start": 15.663,
+      "end": 15.783,
+      "beat": 2
+    },
+    {
+      "word": "it",
+      "start": 15.783,
+      "end": 15.863,
+      "beat": 2
+    },
+    {
+      "word": "does",
+      "start": 15.863,
+      "end": 16.083,
+      "beat": 2
+    },
+    {
+      "word": "go",
+      "start": 16.083,
+      "end": 16.283,
+      "beat": 2
+    },
+    {
+      "word": "in.",
+      "start": 16.283,
+      "end": 16.523,
+      "beat": 2
+    },
+    {
+      "word": "And",
+      "start": 16.783,
+      "end": 16.883,
+      "beat": 2
+    },
+    {
+      "word": "your",
+      "start": 16.883,
+      "end": 17.003,
+      "beat": 2
+    },
+    {
+      "word": "body",
+      "start": 17.003,
+      "end": 17.303,
+      "beat": 2
+    },
+    {
+      "word": "already",
+      "start": 17.303,
+      "end": 17.663,
+      "beat": 2
+    },
+    {
+      "word": "runs",
+      "start": 17.663,
+      "end": 18.003,
+      "beat": 2
+    },
+    {
+      "word": "on",
+      "start": 18.003,
+      "end": 18.203,
+      "beat": 2
+    },
+    {
+      "word": "electricity,",
+      "start": 18.203,
+      "end": 18.603,
+      "beat": 2
+    },
+    {
+      "word": "very",
+      "start": 19.023,
+      "end": 19.223,
+      "beat": 2
+    },
+    {
+      "word": "small,",
+      "start": 19.223,
+      "end": 19.563,
+      "beat": 2
+    },
+    {
+      "word": "very",
+      "start": 19.863,
+      "end": 20.003,
+      "beat": 2
+    },
+    {
+      "word": "polite",
+      "start": 20.003,
+      "end": 20.383,
+      "beat": 2
+    },
+    {
+      "word": "electricity.",
+      "start": 20.383,
+      "end": 20.943,
+      "beat": 2
+    },
+    {
+      "word": "This",
+      "start": 21.203,
+      "end": 21.323,
+      "beat": 2
+    },
+    {
+      "word": "is",
+      "start": 21.323,
+      "end": 21.463,
+      "beat": 2
+    },
+    {
+      "word": "neither.",
+      "start": 21.463,
+      "end": 21.723,
+      "beat": 2
+    },
+    {
+      "word": "Every",
+      "start": 22.046,
+      "end": 22.326,
+      "beat": 3
+    },
+    {
+      "word": "nerve",
+      "start": 22.326,
+      "end": 22.606,
+      "beat": 3
+    },
+    {
+      "word": "fires",
+      "start": 22.606,
+      "end": 22.966,
+      "beat": 3
+    },
+    {
+      "word": "at",
+      "start": 22.966,
+      "end": 23.206,
+      "beat": 3
+    },
+    {
+      "word": "once.",
+      "start": 23.206,
+      "end": 23.466,
+      "beat": 3
+    },
+    {
+      "word": "Every",
+      "start": 23.726,
+      "end": 23.906,
+      "beat": 3
+    },
+    {
+      "word": "muscle",
+      "start": 23.906,
+      "end": 24.266,
+      "beat": 3
+    },
+    {
+      "word": "pulls",
+      "start": 24.266,
+      "end": 24.586,
+      "beat": 3
+    },
+    {
+      "word": "at",
+      "start": 24.586,
+      "end": 24.786,
+      "beat": 3
+    },
+    {
+      "word": "once.",
+      "start": 24.786,
+      "end": 25.066,
+      "beat": 3
+    },
+    {
+      "word": "The",
+      "start": 25.326,
+      "end": 25.426,
+      "beat": 3
+    },
+    {
+      "word": "jolt",
+      "start": 25.426,
+      "end": 25.706,
+      "beat": 3
+    },
+    {
+      "word": "can",
+      "start": 25.706,
+      "end": 25.866,
+      "beat": 3
+    },
+    {
+      "word": "throw",
+      "start": 25.866,
+      "end": 26.106,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 26.106,
+      "end": 26.206,
+      "beat": 3
+    },
+    {
+      "word": "person,",
+      "start": 26.206,
+      "end": 26.526,
+      "beat": 3
+    },
+    {
+      "word": "and",
+      "start": 26.746,
+      "end": 26.846,
+      "beat": 3
+    },
+    {
+      "word": "what",
+      "start": 26.846,
+      "end": 26.986,
+      "beat": 3
+    },
+    {
+      "word": "throws",
+      "start": 26.986,
+      "end": 27.286,
+      "beat": 3
+    },
+    {
+      "word": "them",
+      "start": 27.286,
+      "end": 27.506,
+      "beat": 3
+    },
+    {
+      "word": "is",
+      "start": 27.506,
+      "end": 27.706,
+      "beat": 3
+    },
+    {
+      "word": "their",
+      "start": 27.706,
+      "end": 27.926,
+      "beat": 3
+    },
+    {
+      "word": "own",
+      "start": 27.926,
+      "end": 28.046,
+      "beat": 3
+    },
+    {
+      "word": "muscles.",
+      "start": 28.046,
+      "end": 28.366,
+      "beat": 3
+    },
+    {
+      "word": "In",
+      "start": 28.725,
+      "end": 28.885,
+      "beat": 4
+    },
+    {
+      "word": "his",
+      "start": 28.885,
+      "end": 28.985,
+      "beat": 4
+    },
+    {
+      "word": "chest,",
+      "start": 28.985,
+      "end": 29.305,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 29.605,
+      "end": 29.685,
+      "beat": 4
+    },
+    {
+      "word": "heart",
+      "start": 29.685,
+      "end": 29.885,
+      "beat": 4
+    },
+    {
+      "word": "takes",
+      "start": 29.885,
+      "end": 30.185,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 30.185,
+      "end": 30.365,
+      "beat": 4
+    },
+    {
+      "word": "same",
+      "start": 30.365,
+      "end": 30.605,
+      "beat": 4
+    },
+    {
+      "word": "hit.",
+      "start": 30.605,
+      "end": 30.845,
+      "beat": 4
+    },
+    {
+      "word": "Every",
+      "start": 31.085,
+      "end": 31.325,
+      "beat": 4
+    },
+    {
+      "word": "cell",
+      "start": 31.325,
+      "end": 31.665,
+      "beat": 4
+    },
+    {
+      "word": "in",
+      "start": 31.665,
+      "end": 31.825,
+      "beat": 4
+    },
+    {
+      "word": "it",
+      "start": 31.825,
+      "end": 31.945,
+      "beat": 4
+    },
+    {
+      "word": "fires",
+      "start": 31.945,
+      "end": 32.205,
+      "beat": 4
+    },
+    {
+      "word": "at",
+      "start": 32.205,
+      "end": 32.445,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 32.445,
+      "end": 32.545,
+      "beat": 4
+    },
+    {
+      "word": "same",
+      "start": 32.545,
+      "end": 32.805,
+      "beat": 4
+    },
+    {
+      "word": "moment.",
+      "start": 32.805,
+      "end": 33.085,
+      "beat": 4
+    },
+    {
+      "word": "And",
+      "start": 33.365,
+      "end": 33.545,
+      "beat": 4
+    },
+    {
+      "word": "then",
+      "start": 33.545,
+      "end": 33.745,
+      "beat": 4
+    },
+    {
+      "word": "there's",
+      "start": 33.745,
+      "end": 34.025,
+      "beat": 4
+    },
+    {
+      "word": "nothing.",
+      "start": 34.025,
+      "end": 34.325,
+      "beat": 4
+    },
+    {
+      "word": "A",
+      "start": 34.565,
+      "end": 34.685,
+      "beat": 4
+    },
+    {
+      "word": "flat",
+      "start": 34.685,
+      "end": 34.965,
+      "beat": 4
+    },
+    {
+      "word": "line.",
+      "start": 34.965,
+      "end": 35.265,
+      "beat": 4
+    },
+    {
+      "word": "Around",
+      "start": 35.573,
+      "end": 35.853,
+      "beat": 5
+    },
+    {
+      "word": "him,",
+      "start": 35.853,
+      "end": 36.153,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 36.293,
+      "end": 36.373,
+      "beat": 5
+    },
+    {
+      "word": "air",
+      "start": 36.373,
+      "end": 36.613,
+      "beat": 5
+    },
+    {
+      "word": "has",
+      "start": 36.613,
+      "end": 36.793,
+      "beat": 5
+    },
+    {
+      "word": "heated",
+      "start": 36.793,
+      "end": 37.033,
+      "beat": 5
+    },
+    {
+      "word": "so",
+      "start": 37.033,
+      "end": 37.373,
+      "beat": 5
+    },
+    {
+      "word": "fast",
+      "start": 37.373,
+      "end": 37.793,
+      "beat": 5
+    },
+    {
+      "word": "that",
+      "start": 37.793,
+      "end": 38.033,
+      "beat": 5
+    },
+    {
+      "word": "it",
+      "start": 38.033,
+      "end": 38.153,
+      "beat": 5
+    },
+    {
+      "word": "explodes",
+      "start": 38.153,
+      "end": 38.593,
+      "beat": 5
+    },
+    {
+      "word": "outward.",
+      "start": 38.593,
+      "end": 39.153,
+      "beat": 5
+    },
+    {
+      "word": "We",
+      "start": 39.493,
+      "end": 39.613,
+      "beat": 5
+    },
+    {
+      "word": "call",
+      "start": 39.613,
+      "end": 39.833,
+      "beat": 5
+    },
+    {
+      "word": "that",
+      "start": 39.833,
+      "end": 40.033,
+      "beat": 5
+    },
+    {
+      "word": "thunder.",
+      "start": 40.033,
+      "end": 40.453,
+      "beat": 5
+    },
+    {
+      "word": "From",
+      "start": 40.513,
+      "end": 40.673,
+      "beat": 5
+    },
+    {
+      "word": "ten",
+      "start": 40.673,
+      "end": 40.933,
+      "beat": 5
+    },
+    {
+      "word": "miles",
+      "start": 40.933,
+      "end": 41.193,
+      "beat": 5
+    },
+    {
+      "word": "away,",
+      "start": 41.193,
+      "end": 41.513,
+      "beat": 5
+    },
+    {
+      "word": "it's",
+      "start": 41.813,
+      "end": 41.993,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 41.993,
+      "end": 42.053,
+      "beat": 5
+    },
+    {
+      "word": "rumble.",
+      "start": 42.053,
+      "end": 42.453,
+      "beat": 5
+    },
+    {
+      "word": "From",
+      "start": 42.673,
+      "end": 42.753,
+      "beat": 5
+    },
+    {
+      "word": "one",
+      "start": 42.753,
+      "end": 42.973,
+      "beat": 5
+    },
+    {
+      "word": "foot",
+      "start": 42.973,
+      "end": 43.193,
+      "beat": 5
+    },
+    {
+      "word": "away,",
+      "start": 43.193,
+      "end": 43.433,
+      "beat": 5
+    },
+    {
+      "word": "it",
+      "start": 43.693,
+      "end": 43.713,
+      "beat": 5
+    },
+    {
+      "word": "can",
+      "start": 43.713,
+      "end": 43.873,
+      "beat": 5
+    },
+    {
+      "word": "tear",
+      "start": 43.873,
+      "end": 44.173,
+      "beat": 5
+    },
+    {
+      "word": "an",
+      "start": 44.173,
+      "end": 44.253,
+      "beat": 5
+    },
+    {
+      "word": "eardrum.",
+      "start": 44.253,
+      "end": 44.673,
+      "beat": 5
+    },
+    {
+      "word": "And",
+      "start": 44.859,
+      "end": 45.019,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 45.019,
+      "end": 45.139,
+      "beat": 6
+    },
+    {
+      "word": "lightning",
+      "start": 45.139,
+      "end": 45.439,
+      "beat": 6
+    },
+    {
+      "word": "still",
+      "start": 45.439,
+      "end": 45.759,
+      "beat": 6
+    },
+    {
+      "word": "isn't",
+      "start": 45.759,
+      "end": 46.079,
+      "beat": 6
+    },
+    {
+      "word": "finished.",
+      "start": 46.079,
+      "end": 46.339,
+      "beat": 6
+    },
+    {
+      "word": "It's",
+      "start": 46.659,
+      "end": 46.819,
+      "beat": 6
+    },
+    {
+      "word": "in",
+      "start": 46.819,
+      "end": 46.919,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 46.919,
+      "end": 47.019,
+      "beat": 6
+    },
+    {
+      "word": "ground",
+      "start": 47.019,
+      "end": 47.239,
+      "beat": 6
+    },
+    {
+      "word": "now.",
+      "start": 47.239,
+      "end": 47.499,
+      "beat": 6
+    },
+    {
+      "word": "It",
+      "start": 47.719,
+      "end": 47.799,
+      "beat": 6
+    },
+    {
+      "word": "spreads",
+      "start": 47.799,
+      "end": 48.079,
+      "beat": 6
+    },
+    {
+      "word": "out",
+      "start": 48.079,
+      "end": 48.339,
+      "beat": 6
+    },
+    {
+      "word": "through",
+      "start": 48.339,
+      "end": 48.539,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 48.539,
+      "end": 48.639,
+      "beat": 6
+    },
+    {
+      "word": "wet",
+      "start": 48.639,
+      "end": 48.819,
+      "beat": 6
+    },
+    {
+      "word": "grass",
+      "start": 48.819,
+      "end": 49.179,
+      "beat": 6
+    },
+    {
+      "word": "in",
+      "start": 49.179,
+      "end": 49.359,
+      "beat": 6
+    },
+    {
+      "word": "every",
+      "start": 49.359,
+      "end": 49.639,
+      "beat": 6
+    },
+    {
+      "word": "direction,",
+      "start": 49.639,
+      "end": 50.039,
+      "beat": 6
+    },
+    {
+      "word": "and",
+      "start": 50.279,
+      "end": 50.399,
+      "beat": 6
+    },
+    {
+      "word": "it's",
+      "start": 50.399,
+      "end": 50.579,
+      "beat": 6
+    },
+    {
+      "word": "heading",
+      "start": 50.579,
+      "end": 50.739,
+      "beat": 6
+    },
+    {
+      "word": "for",
+      "start": 50.739,
+      "end": 50.959,
+      "beat": 6
+    },
+    {
+      "word": "Maya.",
+      "start": 50.959,
+      "end": 51.259,
+      "beat": 6
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "aligned"
+  }
+}

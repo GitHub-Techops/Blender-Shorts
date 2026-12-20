@@ -1,0 +1,551 @@
+{
+ "youtube_title": "ch07 The Trap Inside His Chest",
+ "target_seconds": [
+  49,
+  66
+ ],
+ "roster": {
+  "male": "nathan",
+  "female": "sophia"
+ },
+ "world": {
+  "set": "park (one big tree, lamp post, picnic), storm and sunny light; light-blue cutaway stage for the x-ray parts"
+ },
+ "beats": [
+  {
+   "index": 0,
+   "humour": "serious",
+   "narration": "Here's the strange part. Leo's heart may not need her. A heart has its own spark, and after lightning, it sometimes just starts itself again.",
+   "shots": [
+    {
+     "text": "Here's the strange part. Leo's heart may not need her. A heart has its own spark, and after lightning, it sometimes just starts itself again.",
+     "visual_prompt": "X-ray chest: a tiny yellow spark at the top of the heart, once, twice, then a beat.",
+     "world_cam": {
+      "target": "chest_x",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.25,
+       -1,
+       0.04
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "spark",
+        "target": "heart",
+        "size": 0.6,
+        "end_size": 0.684,
+        "dir": [
+         0.15,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "starts",
+        "target": "heart",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         -0.15,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "pad_dark",
+       "gain_db": -24,
+       "at": 0.0
+      },
+      {
+       "sfx": "tick",
+       "gain_db": -4,
+       "word": "spark"
+      },
+      {
+       "sfx": "heartbeat",
+       "gain_db": -2,
+       "word": "starts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "humour": "ask about the potato salad",
+   "narration": "There it goes. One beat. Then another. If this were a movie, he'd cough, sit up, and ask about the potato salad.",
+   "shots": [
+    {
+     "text": "There it goes. One beat. Then another. If this were a movie, he'd cough, sit up, and ask about the potato salad.",
+     "visual_prompt": "The heart finds a rhythm. A daydream Leo sits up with the bowl; the picture pops like a soap bubble.",
+     "world_cam": {
+      "target": "heart",
+      "size": 0.62,
+      "end_size": 0.732,
+      "dir": [
+       0.1,
+       -1,
+       0.05
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "movie",
+        "target": "dream",
+        "size": 0.85,
+        "end_size": 0.969,
+        "dir": [
+         0.1,
+         -1,
+         0.1
+        ],
+        "in": "cut",
+        "in_frames": 0
+       },
+       {
+        "word": "ask",
+        "target": "dream_bowl",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         0.3,
+         -1,
+         0.25
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "heartbeat",
+       "gain_db": -2,
+       "word": "beat"
+      },
+      {
+       "sfx": "heartbeat",
+       "gain_db": -2,
+       "word": "another"
+      },
+      {
+       "sfx": "pop",
+       "gain_db": -4,
+       "at": 0.94
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "humour": "serious",
+   "narration": "But breathing doesn't come from the chest. The order comes from the base of the brain, and that part has been knocked out cold. It can stay out much longer than the heart does.",
+   "shots": [
+    {
+     "text": "But breathing doesn't come from the chest. The order comes from the base of the brain, and that part has been knocked out cold. It can stay out much longer than the heart does.",
+     "visual_prompt": "Dive up the neck to the brainstem, dark. Below it, the lungs hang still next to the beating heart.",
+     "world_cam": {
+      "target": "fig_top",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       -0.2,
+       -1,
+       0.02
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "base",
+        "target": "stem",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         0.1,
+         -1,
+         0.02
+        ],
+        "in": "glide",
+        "in_frames": 26
+       },
+       {
+        "word": "longer",
+        "target": "lungs_x",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         0.25,
+         -1,
+         0.03
+        ],
+        "in": "glide",
+        "in_frames": 24
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "heartbeat",
+       "gain_db": -6,
+       "at": 0.06
+      },
+      {
+       "sfx": "thump",
+       "gain_db": -6,
+       "word": "knocked"
+      },
+      {
+       "sfx": "heartbeat",
+       "gain_db": -6,
+       "word": "heart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "humour": "serious",
+   "narration": "So his heart is beating, and it's pumping blood with less oxygen in it every time. If nobody breathes for him, it can stop again. And this time, there may be no spark left to save it.",
+   "shots": [
+    {
+     "text": "So his heart is beating, and it's pumping blood with less oxygen in it every time. If nobody breathes for him, it can stop again. And this time, there may be no spark left to save it.",
+     "visual_prompt": "Blood in the vessels fading from red to dull blue with every beat, the heartbeat slowing.",
+     "world_cam": {
+      "target": "vessel",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.12,
+       -1,
+       0.1
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "breathes",
+        "target": "vessel",
+        "size": 0.85,
+        "end_size": 0.969,
+        "dir": [
+         -0.2,
+         -1,
+         -0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "time",
+        "target": "vessel",
+        "size": 1.0,
+        "end_size": 1.14,
+        "dir": [
+         0.0,
+         -1,
+         0.15
+        ],
+        "in": "glide",
+        "in_frames": 16,
+        "occurrence": 2
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "heartbeat",
+       "gain_db": -4,
+       "at": 0.05
+      },
+      {
+       "sfx": "heartbeat",
+       "gain_db": -6,
+       "at": 0.25
+      },
+      {
+       "sfx": "heartbeat",
+       "gain_db": -8,
+       "at": 0.5
+      },
+      {
+       "sfx": "heartbeat",
+       "gain_db": -12,
+       "at": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "humour": "serious",
+   "narration": "That's the trap. The lightning didn't finish him. The quiet after it could.",
+   "shots": [
+    {
+     "text": "That's the trap. The lightning didn't finish him. The quiet after it could.",
+     "visual_prompt": "Pull out of the chest to Leo's face in the rain, and Maya above him.",
+     "world_cam": {
+      "target": "leo_face",
+      "size": 0.6,
+      "end_size": 0.708,
+      "dir": [
+       0.3,
+       -1,
+       0.35
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "quiet",
+        "target": "cpr",
+        "size": 0.72,
+        "end_size": 0.821,
+        "dir": [
+         0.15,
+         -1,
+         0.1
+        ],
+        "in": "glide",
+        "in_frames": 22
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "rain",
+       "gain_db": -26,
+       "at": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "humour": "serious",
+   "narration": "Maya can't see any of this. She doesn't know what his heart is doing. She only knows what the calm voice on the phone keeps telling her. He isn't breathing, so don't stop.",
+   "shots": [
+    {
+     "text": "Maya can't see any of this. She doesn't know what his heart is doing. She only knows what the calm voice on the phone keeps telling her. He isn't breathing, so don't stop.",
+     "visual_prompt": "The x-ray fades off. Just a wet man on the grass, and a phone screen with the call timer running.",
+     "world_cam": {
+      "target": "cpr",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       -0.25,
+       -1,
+       0.12
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "only",
+        "target": "phone",
+        "size": 0.6,
+        "end_size": 0.684,
+        "dir": [
+         0.15,
+         -1,
+         0.7
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "breathing",
+        "target": "maya_face",
+        "size": 0.62,
+        "end_size": 0.707,
+        "dir": [
+         0.15,
+         -1,
+         0.0
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "thump",
+       "gain_db": -14,
+       "at": 0.15
+      },
+      {
+       "sfx": "thump",
+       "gain_db": -14,
+       "at": 0.3
+      },
+      {
+       "sfx": "rumble",
+       "gain_db": -14,
+       "at": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "humour": "serious",
+   "narration": "So Maya tilts his head back, and breathes for him. It's two breaths, then back to pushing. She does it again and again, until she loses count.",
+   "shots": [
+    {
+     "text": "So Maya tilts his head back, and breathes for him. It's two breaths, then back to pushing. She does it again and again, until she loses count.",
+     "visual_prompt": "Head tilt, then x-ray: air fills the lungs bright blue, the blood leaving them turns red again.",
+     "world_cam": {
+      "target": "breath",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.2,
+       -1,
+       0.1
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "breathes",
+        "target": "big_lungs",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         0.1,
+         -1,
+         0.02
+        ],
+        "in": "cut",
+        "in_frames": 0
+       },
+       {
+        "word": "pushing",
+        "target": "cpr",
+        "size": 0.72,
+        "end_size": 0.821,
+        "dir": [
+         -0.2,
+         -1,
+         0.15
+        ],
+        "in": "cut",
+        "in_frames": 0
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "rain",
+       "gain_db": -28,
+       "at": 0.0
+      },
+      {
+       "sfx": "wind",
+       "gain_db": -8,
+       "word": "breathes"
+      },
+      {
+       "sfx": "wind",
+       "gain_db": -8,
+       "word": "two"
+      },
+      {
+       "sfx": "thump",
+       "gain_db": -10,
+       "word": "pushing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "humour": "serious",
+   "narration": "And then, four minutes in, his chest moves, and she isn't the one moving it.",
+   "shots": [
+    {
+     "text": "And then, four minutes in, his chest moves, and she isn't the one moving it.",
+     "visual_prompt": "Maya's hands held in the air, trembling. Under them, his ribs rise on their own.",
+     "world_cam": {
+      "target": "cpr",
+      "size": 0.72,
+      "end_size": 0.85,
+      "dir": [
+       0.2,
+       -1,
+       0.1
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "moves",
+        "target": "ribs",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         0.25,
+         -1,
+         0.15
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "rain",
+       "gain_db": -28,
+       "at": 0.0
+      },
+      {
+       "sfx": "shimmer",
+       "gain_db": -10,
+       "word": "moves"
+      },
+      {
+       "sfx": "pad_warm",
+       "gain_db": -18,
+       "word": "moves"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

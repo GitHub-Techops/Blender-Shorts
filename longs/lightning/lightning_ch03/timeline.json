@@ -1,0 +1,1139 @@
+{
+  "fps": 24,
+  "total_seconds": 48.731,
+  "total_frames": 1170,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "Now it's raining, and high above them, the cloud is pulling itself apart. Ice crystals and soft hail keep colliding, and every collision moves a little charge.",
+      "start": 0.0,
+      "end": 8.117,
+      "frame_start": 0,
+      "frame_end": 195,
+      "frames": 195
+    },
+    {
+      "shot": 2,
+      "beat": 1,
+      "text": "The bottom of the cloud ends up strongly negative. The ground below it turns positive. And everything standing on the ground joins in, including the tree. Including Leo.",
+      "start": 8.117,
+      "end": 16.857,
+      "frame_start": 195,
+      "frame_end": 405,
+      "frames": 210
+    },
+    {
+      "shot": 3,
+      "beat": 2,
+      "text": "Maya feels her hair lift off her neck. It looks funny. It's one of the few warnings lightning ever gives, and it can mean you have almost no time left.",
+      "start": 16.857,
+      "end": 24.578,
+      "frame_start": 405,
+      "frame_end": 590,
+      "frames": 185
+    },
+    {
+      "shot": 4,
+      "beat": 3,
+      "text": "Above them, something has already started down. It's called a stepped leader, a thin channel of charge, coming down in jumps at around two hundred thousand miles an hour.",
+      "start": 24.578,
+      "end": 32.758,
+      "frame_start": 590,
+      "frame_end": 786,
+      "frames": 196
+    },
+    {
+      "shot": 5,
+      "beat": 4,
+      "text": "It isn't aiming. It has no idea the park is there. It only feels what's close, and what's close is whatever sticks up the most.",
+      "start": 32.758,
+      "end": 39.357,
+      "frame_start": 786,
+      "frame_end": 945,
+      "frames": 159
+    },
+    {
+      "shot": 6,
+      "beat": 5,
+      "text": "From the top of the tree, a spark reaches up to meet it. So does one from the lamp post. There's even a tiny one from Leo. They're all raising their hands, and nobody wants to be picked.",
+      "start": 39.357,
+      "end": 48.731,
+      "frame_start": 945,
+      "frame_end": 1170,
+      "frames": 225
+    }
+  ],
+  "words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.22,
+      "beat": 0
+    },
+    {
+      "word": "it's",
+      "start": 0.22,
+      "end": 0.42,
+      "beat": 0
+    },
+    {
+      "word": "raining,",
+      "start": 0.42,
+      "end": 0.66,
+      "beat": 0
+    },
+    {
+      "word": "and",
+      "start": 0.88,
+      "end": 0.98,
+      "beat": 0
+    },
+    {
+      "word": "high",
+      "start": 0.98,
+      "end": 1.24,
+      "beat": 0
+    },
+    {
+      "word": "above",
+      "start": 1.24,
+      "end": 1.46,
+      "beat": 0
+    },
+    {
+      "word": "them,",
+      "start": 1.46,
+      "end": 1.7,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 1.78,
+      "end": 1.86,
+      "beat": 0
+    },
+    {
+      "word": "cloud",
+      "start": 1.86,
+      "end": 2.16,
+      "beat": 0
+    },
+    {
+      "word": "is",
+      "start": 2.16,
+      "end": 2.3,
+      "beat": 0
+    },
+    {
+      "word": "pulling",
+      "start": 2.3,
+      "end": 2.6,
+      "beat": 0
+    },
+    {
+      "word": "itself",
+      "start": 2.6,
+      "end": 2.92,
+      "beat": 0
+    },
+    {
+      "word": "apart.",
+      "start": 2.92,
+      "end": 3.34,
+      "beat": 0
+    },
+    {
+      "word": "Ice",
+      "start": 3.68,
+      "end": 3.88,
+      "beat": 0
+    },
+    {
+      "word": "crystals",
+      "start": 3.88,
+      "end": 4.24,
+      "beat": 0
+    },
+    {
+      "word": "and",
+      "start": 4.24,
+      "end": 4.5,
+      "beat": 0
+    },
+    {
+      "word": "soft",
+      "start": 4.5,
+      "end": 4.82,
+      "beat": 0
+    },
+    {
+      "word": "hail",
+      "start": 4.82,
+      "end": 5.04,
+      "beat": 0
+    },
+    {
+      "word": "keep",
+      "start": 5.04,
+      "end": 5.3,
+      "beat": 0
+    },
+    {
+      "word": "colliding,",
+      "start": 5.3,
+      "end": 5.76,
+      "beat": 0
+    },
+    {
+      "word": "and",
+      "start": 6.0,
+      "end": 6.1,
+      "beat": 0
+    },
+    {
+      "word": "every",
+      "start": 6.1,
+      "end": 6.38,
+      "beat": 0
+    },
+    {
+      "word": "collision",
+      "start": 6.38,
+      "end": 6.76,
+      "beat": 0
+    },
+    {
+      "word": "moves",
+      "start": 6.76,
+      "end": 7.06,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 7.06,
+      "end": 7.22,
+      "beat": 0
+    },
+    {
+      "word": "little",
+      "start": 7.22,
+      "end": 7.42,
+      "beat": 0
+    },
+    {
+      "word": "charge.",
+      "start": 7.42,
+      "end": 7.76,
+      "beat": 0
+    },
+    {
+      "word": "The",
+      "start": 8.117,
+      "end": 8.257,
+      "beat": 1
+    },
+    {
+      "word": "bottom",
+      "start": 8.257,
+      "end": 8.537,
+      "beat": 1
+    },
+    {
+      "word": "of",
+      "start": 8.537,
+      "end": 8.717,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 8.717,
+      "end": 8.797,
+      "beat": 1
+    },
+    {
+      "word": "cloud",
+      "start": 8.797,
+      "end": 9.137,
+      "beat": 1
+    },
+    {
+      "word": "ends",
+      "start": 9.137,
+      "end": 9.417,
+      "beat": 1
+    },
+    {
+      "word": "up",
+      "start": 9.417,
+      "end": 9.617,
+      "beat": 1
+    },
+    {
+      "word": "strongly",
+      "start": 9.617,
+      "end": 9.997,
+      "beat": 1
+    },
+    {
+      "word": "negative.",
+      "start": 9.997,
+      "end": 10.457,
+      "beat": 1
+    },
+    {
+      "word": "The",
+      "start": 10.777,
+      "end": 10.787,
+      "beat": 1
+    },
+    {
+      "word": "ground",
+      "start": 10.777,
+      "end": 11.057,
+      "beat": 1
+    },
+    {
+      "word": "below",
+      "start": 11.057,
+      "end": 11.337,
+      "beat": 1
+    },
+    {
+      "word": "it",
+      "start": 11.337,
+      "end": 11.557,
+      "beat": 1
+    },
+    {
+      "word": "turns",
+      "start": 11.557,
+      "end": 11.877,
+      "beat": 1
+    },
+    {
+      "word": "positive.",
+      "start": 11.877,
+      "end": 12.257,
+      "beat": 1
+    },
+    {
+      "word": "And",
+      "start": 12.497,
+      "end": 12.577,
+      "beat": 1
+    },
+    {
+      "word": "everything",
+      "start": 12.577,
+      "end": 12.957,
+      "beat": 1
+    },
+    {
+      "word": "standing",
+      "start": 12.957,
+      "end": 13.437,
+      "beat": 1
+    },
+    {
+      "word": "on",
+      "start": 13.437,
+      "end": 13.657,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 13.657,
+      "end": 13.757,
+      "beat": 1
+    },
+    {
+      "word": "ground",
+      "start": 13.757,
+      "end": 13.997,
+      "beat": 1
+    },
+    {
+      "word": "joins",
+      "start": 13.997,
+      "end": 14.317,
+      "beat": 1
+    },
+    {
+      "word": "in,",
+      "start": 14.317,
+      "end": 14.637,
+      "beat": 1
+    },
+    {
+      "word": "including",
+      "start": 14.817,
+      "end": 15.077,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 15.077,
+      "end": 15.337,
+      "beat": 1
+    },
+    {
+      "word": "tree.",
+      "start": 15.337,
+      "end": 15.617,
+      "beat": 1
+    },
+    {
+      "word": "Including",
+      "start": 15.817,
+      "end": 16.177,
+      "beat": 1
+    },
+    {
+      "word": "Leo.",
+      "start": 16.177,
+      "end": 16.557,
+      "beat": 1
+    },
+    {
+      "word": "Maya",
+      "start": 16.857,
+      "end": 17.117,
+      "beat": 2
+    },
+    {
+      "word": "feels",
+      "start": 17.117,
+      "end": 17.417,
+      "beat": 2
+    },
+    {
+      "word": "her",
+      "start": 17.417,
+      "end": 17.617,
+      "beat": 2
+    },
+    {
+      "word": "hair",
+      "start": 17.617,
+      "end": 17.857,
+      "beat": 2
+    },
+    {
+      "word": "lift",
+      "start": 17.857,
+      "end": 18.117,
+      "beat": 2
+    },
+    {
+      "word": "off",
+      "start": 18.117,
+      "end": 18.337,
+      "beat": 2
+    },
+    {
+      "word": "her",
+      "start": 18.337,
+      "end": 18.497,
+      "beat": 2
+    },
+    {
+      "word": "neck.",
+      "start": 18.497,
+      "end": 18.697,
+      "beat": 2
+    },
+    {
+      "word": "It",
+      "start": 18.977,
+      "end": 19.077,
+      "beat": 2
+    },
+    {
+      "word": "looks",
+      "start": 19.077,
+      "end": 19.257,
+      "beat": 2
+    },
+    {
+      "word": "funny.",
+      "start": 19.257,
+      "end": 19.597,
+      "beat": 2
+    },
+    {
+      "word": "It's",
+      "start": 19.857,
+      "end": 19.977,
+      "beat": 2
+    },
+    {
+      "word": "one",
+      "start": 19.977,
+      "end": 20.097,
+      "beat": 2
+    },
+    {
+      "word": "of",
+      "start": 20.097,
+      "end": 20.197,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 20.197,
+      "end": 20.277,
+      "beat": 2
+    },
+    {
+      "word": "few",
+      "start": 20.277,
+      "end": 20.497,
+      "beat": 2
+    },
+    {
+      "word": "warnings",
+      "start": 20.497,
+      "end": 20.817,
+      "beat": 2
+    },
+    {
+      "word": "lightning",
+      "start": 20.817,
+      "end": 21.277,
+      "beat": 2
+    },
+    {
+      "word": "ever",
+      "start": 21.277,
+      "end": 21.597,
+      "beat": 2
+    },
+    {
+      "word": "gives,",
+      "start": 21.597,
+      "end": 21.977,
+      "beat": 2
+    },
+    {
+      "word": "and",
+      "start": 22.237,
+      "end": 22.317,
+      "beat": 2
+    },
+    {
+      "word": "it",
+      "start": 22.317,
+      "end": 22.417,
+      "beat": 2
+    },
+    {
+      "word": "can",
+      "start": 22.417,
+      "end": 22.537,
+      "beat": 2
+    },
+    {
+      "word": "mean",
+      "start": 22.537,
+      "end": 22.777,
+      "beat": 2
+    },
+    {
+      "word": "you",
+      "start": 22.777,
+      "end": 22.957,
+      "beat": 2
+    },
+    {
+      "word": "have",
+      "start": 22.957,
+      "end": 23.097,
+      "beat": 2
+    },
+    {
+      "word": "almost",
+      "start": 23.097,
+      "end": 23.417,
+      "beat": 2
+    },
+    {
+      "word": "no",
+      "start": 23.417,
+      "end": 23.717,
+      "beat": 2
+    },
+    {
+      "word": "time",
+      "start": 23.717,
+      "end": 24.017,
+      "beat": 2
+    },
+    {
+      "word": "left.",
+      "start": 24.017,
+      "end": 24.257,
+      "beat": 2
+    },
+    {
+      "word": "Above",
+      "start": 24.578,
+      "end": 24.858,
+      "beat": 3
+    },
+    {
+      "word": "them,",
+      "start": 24.858,
+      "end": 25.178,
+      "beat": 3
+    },
+    {
+      "word": "something",
+      "start": 25.378,
+      "end": 25.558,
+      "beat": 3
+    },
+    {
+      "word": "has",
+      "start": 25.558,
+      "end": 25.798,
+      "beat": 3
+    },
+    {
+      "word": "already",
+      "start": 25.798,
+      "end": 26.118,
+      "beat": 3
+    },
+    {
+      "word": "started",
+      "start": 26.118,
+      "end": 26.398,
+      "beat": 3
+    },
+    {
+      "word": "down.",
+      "start": 26.398,
+      "end": 26.738,
+      "beat": 3
+    },
+    {
+      "word": "It's",
+      "start": 26.978,
+      "end": 27.138,
+      "beat": 3
+    },
+    {
+      "word": "called",
+      "start": 27.138,
+      "end": 27.318,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 27.318,
+      "end": 27.478,
+      "beat": 3
+    },
+    {
+      "word": "stepped",
+      "start": 27.478,
+      "end": 27.698,
+      "beat": 3
+    },
+    {
+      "word": "leader,",
+      "start": 27.698,
+      "end": 28.058,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 28.318,
+      "end": 28.378,
+      "beat": 3
+    },
+    {
+      "word": "thin",
+      "start": 28.378,
+      "end": 28.658,
+      "beat": 3
+    },
+    {
+      "word": "channel",
+      "start": 28.658,
+      "end": 28.958,
+      "beat": 3
+    },
+    {
+      "word": "of",
+      "start": 28.958,
+      "end": 29.118,
+      "beat": 3
+    },
+    {
+      "word": "charge,",
+      "start": 29.118,
+      "end": 29.418,
+      "beat": 3
+    },
+    {
+      "word": "coming",
+      "start": 29.638,
+      "end": 29.798,
+      "beat": 3
+    },
+    {
+      "word": "down",
+      "start": 29.798,
+      "end": 30.058,
+      "beat": 3
+    },
+    {
+      "word": "in",
+      "start": 30.058,
+      "end": 30.218,
+      "beat": 3
+    },
+    {
+      "word": "jumps",
+      "start": 30.218,
+      "end": 30.478,
+      "beat": 3
+    },
+    {
+      "word": "at",
+      "start": 30.478,
+      "end": 30.758,
+      "beat": 3
+    },
+    {
+      "word": "around",
+      "start": 30.758,
+      "end": 30.958,
+      "beat": 3
+    },
+    {
+      "word": "two",
+      "start": 30.958,
+      "end": 31.258,
+      "beat": 3
+    },
+    {
+      "word": "hundred",
+      "start": 31.258,
+      "end": 31.498,
+      "beat": 3
+    },
+    {
+      "word": "thousand",
+      "start": 31.498,
+      "end": 31.918,
+      "beat": 3
+    },
+    {
+      "word": "miles",
+      "start": 31.918,
+      "end": 32.098,
+      "beat": 3
+    },
+    {
+      "word": "an",
+      "start": 32.098,
+      "end": 32.338,
+      "beat": 3
+    },
+    {
+      "word": "hour.",
+      "start": 32.338,
+      "end": 32.518,
+      "beat": 3
+    },
+    {
+      "word": "It",
+      "start": 32.758,
+      "end": 32.918,
+      "beat": 4
+    },
+    {
+      "word": "isn't",
+      "start": 32.918,
+      "end": 33.178,
+      "beat": 4
+    },
+    {
+      "word": "aiming.",
+      "start": 33.178,
+      "end": 33.378,
+      "beat": 4
+    },
+    {
+      "word": "It",
+      "start": 33.658,
+      "end": 33.718,
+      "beat": 4
+    },
+    {
+      "word": "has",
+      "start": 33.718,
+      "end": 33.898,
+      "beat": 4
+    },
+    {
+      "word": "no",
+      "start": 33.898,
+      "end": 34.138,
+      "beat": 4
+    },
+    {
+      "word": "idea",
+      "start": 34.138,
+      "end": 34.418,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 34.418,
+      "end": 34.618,
+      "beat": 4
+    },
+    {
+      "word": "park",
+      "start": 34.618,
+      "end": 34.878,
+      "beat": 4
+    },
+    {
+      "word": "is",
+      "start": 34.878,
+      "end": 35.018,
+      "beat": 4
+    },
+    {
+      "word": "there.",
+      "start": 35.018,
+      "end": 35.238,
+      "beat": 4
+    },
+    {
+      "word": "It",
+      "start": 35.438,
+      "end": 35.578,
+      "beat": 4
+    },
+    {
+      "word": "only",
+      "start": 35.578,
+      "end": 35.758,
+      "beat": 4
+    },
+    {
+      "word": "feels",
+      "start": 35.758,
+      "end": 36.038,
+      "beat": 4
+    },
+    {
+      "word": "what's",
+      "start": 36.038,
+      "end": 36.358,
+      "beat": 4
+    },
+    {
+      "word": "close,",
+      "start": 36.358,
+      "end": 36.598,
+      "beat": 4
+    },
+    {
+      "word": "and",
+      "start": 36.938,
+      "end": 37.038,
+      "beat": 4
+    },
+    {
+      "word": "what's",
+      "start": 37.038,
+      "end": 37.278,
+      "beat": 4
+    },
+    {
+      "word": "close",
+      "start": 37.278,
+      "end": 37.518,
+      "beat": 4
+    },
+    {
+      "word": "is",
+      "start": 37.518,
+      "end": 37.738,
+      "beat": 4
+    },
+    {
+      "word": "whatever",
+      "start": 37.738,
+      "end": 37.998,
+      "beat": 4
+    },
+    {
+      "word": "sticks",
+      "start": 37.998,
+      "end": 38.398,
+      "beat": 4
+    },
+    {
+      "word": "up",
+      "start": 38.398,
+      "end": 38.638,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 38.638,
+      "end": 38.798,
+      "beat": 4
+    },
+    {
+      "word": "most.",
+      "start": 38.798,
+      "end": 39.038,
+      "beat": 4
+    },
+    {
+      "word": "From",
+      "start": 39.357,
+      "end": 39.517,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 39.517,
+      "end": 39.657,
+      "beat": 5
+    },
+    {
+      "word": "top",
+      "start": 39.657,
+      "end": 39.877,
+      "beat": 5
+    },
+    {
+      "word": "of",
+      "start": 39.877,
+      "end": 40.017,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 40.017,
+      "end": 40.117,
+      "beat": 5
+    },
+    {
+      "word": "tree,",
+      "start": 40.117,
+      "end": 40.417,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 40.557,
+      "end": 40.637,
+      "beat": 5
+    },
+    {
+      "word": "spark",
+      "start": 40.637,
+      "end": 40.917,
+      "beat": 5
+    },
+    {
+      "word": "reaches",
+      "start": 40.917,
+      "end": 41.257,
+      "beat": 5
+    },
+    {
+      "word": "up",
+      "start": 41.257,
+      "end": 41.537,
+      "beat": 5
+    },
+    {
+      "word": "to",
+      "start": 41.537,
+      "end": 41.677,
+      "beat": 5
+    },
+    {
+      "word": "meet",
+      "start": 41.677,
+      "end": 41.857,
+      "beat": 5
+    },
+    {
+      "word": "it.",
+      "start": 41.857,
+      "end": 41.997,
+      "beat": 5
+    },
+    {
+      "word": "So",
+      "start": 42.197,
+      "end": 42.337,
+      "beat": 5
+    },
+    {
+      "word": "does",
+      "start": 42.337,
+      "end": 42.477,
+      "beat": 5
+    },
+    {
+      "word": "one",
+      "start": 42.477,
+      "end": 42.717,
+      "beat": 5
+    },
+    {
+      "word": "from",
+      "start": 42.717,
+      "end": 42.877,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 42.877,
+      "end": 43.017,
+      "beat": 5
+    },
+    {
+      "word": "lamp",
+      "start": 43.017,
+      "end": 43.217,
+      "beat": 5
+    },
+    {
+      "word": "post.",
+      "start": 43.217,
+      "end": 43.437,
+      "beat": 5
+    },
+    {
+      "word": "There's",
+      "start": 43.757,
+      "end": 44.017,
+      "beat": 5
+    },
+    {
+      "word": "even",
+      "start": 44.017,
+      "end": 44.237,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 44.237,
+      "end": 44.397,
+      "beat": 5
+    },
+    {
+      "word": "tiny",
+      "start": 44.397,
+      "end": 44.697,
+      "beat": 5
+    },
+    {
+      "word": "one",
+      "start": 44.697,
+      "end": 44.877,
+      "beat": 5
+    },
+    {
+      "word": "from",
+      "start": 44.877,
+      "end": 45.077,
+      "beat": 5
+    },
+    {
+      "word": "Leo.",
+      "start": 45.077,
+      "end": 45.337,
+      "beat": 5
+    },
+    {
+      "word": "They're",
+      "start": 45.597,
+      "end": 45.737,
+      "beat": 5
+    },
+    {
+      "word": "all",
+      "start": 45.737,
+      "end": 45.917,
+      "beat": 5
+    },
+    {
+      "word": "raising",
+      "start": 45.917,
+      "end": 46.237,
+      "beat": 5
+    },
+    {
+      "word": "their",
+      "start": 46.237,
+      "end": 46.517,
+      "beat": 5
+    },
+    {
+      "word": "hands,",
+      "start": 46.517,
+      "end": 46.757,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 47.057,
+      "end": 47.197,
+      "beat": 5
+    },
+    {
+      "word": "nobody",
+      "start": 47.197,
+      "end": 47.537,
+      "beat": 5
+    },
+    {
+      "word": "wants",
+      "start": 47.537,
+      "end": 47.857,
+      "beat": 5
+    },
+    {
+      "word": "to",
+      "start": 47.857,
+      "end": 48.057,
+      "beat": 5
+    },
+    {
+      "word": "be",
+      "start": 48.057,
+      "end": 48.157,
+      "beat": 5
+    },
+    {
+      "word": "picked.",
+      "start": 48.157,
+      "end": 48.377,
+      "beat": 5
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned"
+  }
+}

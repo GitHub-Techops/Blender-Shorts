@@ -1,0 +1,418 @@
+{
+ "youtube_title": "ch09 The Part Nobody Films",
+ "target_seconds": [
+  34,
+  47
+ ],
+ "roster": {
+  "male": "nathan",
+  "female": "sophia"
+ },
+ "world": {
+  "set": "park (one big tree, lamp post, picnic), storm and sunny light; light-blue cutaway stage for the x-ray parts"
+ },
+ "beats": [
+  {
+   "index": 0,
+   "humour": "serious",
+   "narration": "About nine in ten people who are hit by lightning survive it. That's usually where the story ends. It's not where it ended for Leo.",
+   "shots": [
+    {
+     "text": "About nine in ten people who are hit by lightning survive it. That's usually where the story ends. It's not where it ended for Leo.",
+     "visual_prompt": "Ten small figures on the light-blue stage, nine standing. The camera moves in on one of them: Leo.",
+     "world_cam": {
+      "target": "ten",
+      "size": 0.8,
+      "end_size": 0.944,
+      "dir": [
+       0.05,
+       -1,
+       0.35
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "ended",
+        "target": "ten_leo",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         0.15,
+         -1,
+         0.03
+        ],
+        "in": "glide",
+        "in_frames": 28
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "pad_warm",
+       "gain_db": -26,
+       "at": 0.0
+      },
+      {
+       "sfx": "pop",
+       "gain_db": -12,
+       "word": "nine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "humour": "serious",
+   "narration": "Three months later, he walks into his own kitchen garden and can't remember why. He can't sleep. Loud sounds go right through him. His hands burn when nothing is touching them.",
+   "shots": [
+    {
+     "text": "Three months later, he walks into his own kitchen garden and can't remember why. He can't sleep. Loud sounds go right through him. His hands burn when nothing is touching them.",
+     "visual_prompt": "Leo standing still among the planters, holding a watering can, lost. A car door slams and he flinches.",
+     "world_cam": {
+      "target": "walk",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.1,
+       -1,
+       0.06
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "remember",
+        "target": "leo_mid",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         0.2,
+         -1,
+         0.03
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "sleep",
+        "target": "leo_face",
+        "size": 0.6,
+        "end_size": 0.684,
+        "dir": [
+         -0.15,
+         -1,
+         0.0
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "loud",
+        "target": "leo_mid",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         0.1,
+         -1,
+         0.02
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "burn",
+        "target": "hands",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         0.15,
+         -1,
+         0.55
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "birds",
+       "gain_db": -22,
+       "at": 0.0
+      },
+      {
+       "sfx": "crack",
+       "gain_db": -4,
+       "word": "sounds"
+      },
+      {
+       "sfx": "stamp",
+       "gain_db": -4,
+       "word": "sounds"
+      },
+      {
+       "sfx": "sizzle",
+       "gain_db": -8,
+       "word": "burn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "humour": "serious",
+   "narration": "His scans look normal. That happens a lot. The trouble is in how the signals travel, and that's very hard to take a picture of.",
+   "shots": [
+    {
+     "text": "His scans look normal. That happens a lot. The trouble is in how the signals travel, and that's very hard to take a picture of.",
+     "visual_prompt": "X-ray brain: whole and healthy. Closer: signals along a nerve stutter, arrive late, or go missing.",
+     "world_cam": {
+      "target": "brain",
+      "size": 0.7,
+      "end_size": 0.826,
+      "dir": [
+       0.15,
+       -1,
+       0.05
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "trouble",
+        "target": "arm",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         -0.15,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 24
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "ding",
+       "gain_db": -12,
+       "word": "normal"
+      },
+      {
+       "sfx": "buzz",
+       "gain_db": -14,
+       "word": "signals"
+      },
+      {
+       "sfx": "bloop",
+       "gain_db": -12,
+       "word": "travel"
+      },
+      {
+       "sfx": "bloop",
+       "gain_db": -12,
+       "word": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "humour": "did he get any powers",
+   "narration": "So people tell him he's lucky. They tell him that a lot. One of them asks if he got any powers.",
+   "shots": [
+    {
+     "text": "So people tell him he's lucky. They tell him that a lot. One of them asks if he got any powers.",
+     "visual_prompt": "A garden party. A neighbour leans in, hopeful. Leo slowly points a finger at the barbecue. Nothing happens.",
+     "world_cam": {
+      "target": "party",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.05,
+       -1,
+       0.03
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "powers",
+        "target": "pointing",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         0.1,
+         -1,
+         0.04
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "birds",
+       "gain_db": -22,
+       "at": 0.0
+      },
+      {
+       "sfx": "boing",
+       "gain_db": -16,
+       "at": 0.93
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "humour": "serious",
+   "narration": "Many survivors live with some of this for years. From the outside, they look fine. That might be the hardest part.",
+   "shots": [
+    {
+     "text": "Many survivors live with some of this for years. From the outside, they look fine. That might be the hardest part.",
+     "visual_prompt": "Maya finds him, says nothing, and sits down next to him.",
+     "world_cam": {
+      "target": "pair",
+      "size": 0.72,
+      "end_size": 0.85,
+      "dir": [
+       0.12,
+       -1,
+       0.06
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "fine",
+        "target": "pair",
+        "size": 0.85,
+        "end_size": 0.969,
+        "dir": [
+         0.0,
+         -1,
+         0.03
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "hardest",
+        "target": "sit_face",
+        "size": 0.6,
+        "end_size": 0.684,
+        "dir": [
+         0.12,
+         -1,
+         0.0
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "birds",
+       "gain_db": -24,
+       "at": 0.0
+      },
+      {
+       "sfx": "pad_warm",
+       "gain_db": -24,
+       "at": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "humour": "remember the list",
+   "narration": "For most, it gets easier to manage. Leo writes everything down now. Maya has seen the list. Item one is, remember the list.",
+   "shots": [
+    {
+     "text": "For most, it gets easier to manage. Leo writes everything down now. Maya has seen the list. Item one is, remember the list.",
+     "visual_prompt": "A notebook page in the sun: \"1. Remember the list.\" He half smiles.",
+     "world_cam": {
+      "target": "table",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.25,
+       -1,
+       0.15
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "item",
+        "target": "page",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         0.0,
+         0.35,
+         1
+        ],
+        "in": "cut",
+        "in_frames": 0
+       },
+       {
+        "word": "remember",
+        "target": "page_top",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         0.0,
+         0.35,
+         1
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "birds",
+       "gain_db": -24,
+       "at": 0.0
+      },
+      {
+       "sfx": "rustle",
+       "gain_db": -12,
+       "word": "writes"
+      },
+      {
+       "sfx": "ding",
+       "gain_db": -14,
+       "word": "remember"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

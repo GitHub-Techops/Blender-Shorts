@@ -145,3 +145,10 @@ floating blocks); assemble them before use.
 |---|---|---|---|---|---|
 | [downloaded] Utility Pole (PBR) (SLASH-RENDAR) (GLB, 5.6K faces, crossarm, insulators, transformer) | https://sketchfab.com/3d-models/92f4d3b0ef38472d8c1c62a28fe15135 | CC BY, CREDIT "Utility Pole (PBR) by SLASH-RENDAR (Sketchfab), CC BY 4.0" | 14 MB | assets/models/utility_pole/ | power_line hero pole |
 | [downloaded] Rubber duck (ikki_3d) (GLB, 3.5K faces) | https://sketchfab.com/3d-models/f1de4fc390db4266a509b9739350512a | CC BY, CREDIT "Rubber duck by ikki_3d (Sketchfab), CC BY 4.0" | 5 MB | assets/models/rubber_duck/ | power_line ripple gag |
+
+## lightning (long video, 2026-12-20; Poly Haven API via tools/polyhaven_get.py)
+
+| Asset | Link | License | Size | Folder | Purpose |
+|---|---|---|---|---|---|
+| [downloaded] wooden_bowl_01, sweet_potato, wicker_basket_01, fishermans_hat, watering_can_metal_01, digital_wrist_watch, metal_toolbox, binder_notebook (glTF 2k) | https://polyhaven.com/models | CC0 | 61 MB | assets/models/polyhaven/<name>/ | salad bowl, picnic, ranger's hat, garden, metal gag (sweet_potato and binder_notebook: not used in the film) |
+| [downloaded] weathered_planks (texture 2k) | https://polyhaven.com/a/weathered_planks | CC0 | 10 MB | assets/textures/weathered_planks/ | picnic shelter |

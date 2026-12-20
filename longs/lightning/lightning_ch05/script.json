@@ -1,0 +1,523 @@
+{
+ "youtube_title": "ch05 The First Second",
+ "target_seconds": [
+  45,
+  60
+ ],
+ "roster": {
+  "male": "nathan",
+  "female": "sophia"
+ },
+ "world": {
+  "set": "park (one big tree, lamp post, picnic), storm and sunny light; light-blue cutaway stage for the x-ray parts"
+ },
+ "beats": [
+  {
+   "index": 0,
+   "humour": "the eyelid memo",
+   "narration": "Now let it run. The main stroke is over in less than a ten-thousandth of a second. You couldn't blink at it. Your eyelid wouldn't have received the memo.",
+   "shots": [
+    {
+     "text": "Now let it run. The main stroke is over in less than a ten-thousandth of a second. You couldn't blink at it. Your eyelid wouldn't have received the memo.",
+     "visual_prompt": "The bolt connects. White flash, then extreme slow motion with a yellow counter in millionths of a second.",
+     "world_cam": {
+      "target": "leo_tag",
+      "size": 0.72,
+      "end_size": 0.85,
+      "dir": [
+       0.35,
+       -1,
+       0.04
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "blink",
+        "target": "leo_tag",
+        "size": 0.95,
+        "end_size": 1.083,
+        "dir": [
+         0.45,
+         -1,
+         0.0
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "pad_dark",
+       "gain_db": -26,
+       "at": 0.0
+      },
+      {
+       "sfx": "crack",
+       "gain_db": 0,
+       "word": "run"
+      },
+      {
+       "sfx": "thunder",
+       "gain_db": -6,
+       "word": "run"
+      },
+      {
+       "sfx": "zap",
+       "gain_db": -8,
+       "word": "over"
+      },
+      {
+       "sfx": "tick",
+       "gain_db": -8,
+       "word": "blink"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "humour": "serious",
+   "narration": "Part of what saves Leo happens right here. Some of the current never goes inside him at all. It skims over the outside of his wet skin, straight to the ground.",
+   "shots": [
+    {
+     "text": "Part of what saves Leo happens right here. Some of the current never goes inside him at all. It skims over the outside of his wet skin, straight to the ground.",
+     "visual_prompt": "Leo as an x-ray figure: a sheet of white light racing down over his skin and off his shoes.",
+     "world_cam": {
+      "target": "fig",
+      "size": 0.8,
+      "end_size": 0.944,
+      "dir": [
+       0.25,
+       -1,
+       0.05
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "skims",
+        "target": "fig_top",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         -0.35,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "straight",
+        "target": "fig_legs",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         0.3,
+         -1,
+         0.0
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "sizzle",
+       "gain_db": -4,
+       "word": "skims"
+      },
+      {
+       "sfx": "zap",
+       "gain_db": -6,
+       "word": "ground"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "humour": "very polite electricity",
+   "narration": "But some of it does go in. And your body already runs on electricity, very small, very polite electricity. This is neither.",
+   "shots": [
+    {
+     "text": "But some of it does go in. And your body already runs on electricity, very small, very polite electricity. This is neither.",
+     "visual_prompt": "Inside: tiny yellow nerve signals walking in an orderly line, then a violet wall arrives behind them.",
+     "world_cam": {
+      "target": "fig_top",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.2,
+       -1,
+       0.03
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "electricity",
+        "target": "arm",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         -0.3,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "neither",
+        "target": "fig_top",
+        "size": 0.6,
+        "end_size": 0.684,
+        "dir": [
+         0.1,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "bloop",
+       "gain_db": -14,
+       "word": "small"
+      },
+      {
+       "sfx": "bloop",
+       "gain_db": -14,
+       "word": "polite"
+      },
+      {
+       "sfx": "zap",
+       "gain_db": -4,
+       "word": "neither"
+      },
+      {
+       "sfx": "sizzle",
+       "gain_db": -6,
+       "word": "neither"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "humour": "serious",
+   "narration": "Every nerve fires at once. Every muscle pulls at once. The jolt can throw a person, and what throws them is their own muscles.",
+   "shots": [
+    {
+     "text": "Every nerve fires at once. Every muscle pulls at once. The jolt can throw a person, and what throws them is their own muscles.",
+     "visual_prompt": "X-ray body: the nerve network lights up from shoulder to foot, muscles clench, the bowl leaves his hands.",
+     "world_cam": {
+      "target": "fig",
+      "size": 0.85,
+      "end_size": 1.003,
+      "dir": [
+       0.15,
+       -1,
+       0.02
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "jolt",
+        "target": "throw",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         0.5,
+         -1,
+         0.08
+        ],
+        "in": "cut",
+        "in_frames": 0
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "zap",
+       "gain_db": -4,
+       "word": "fires"
+      },
+      {
+       "sfx": "crack",
+       "gain_db": -2,
+       "word": "pulls"
+      },
+      {
+       "sfx": "whoosh",
+       "gain_db": -6,
+       "word": "throw"
+      },
+      {
+       "sfx": "stamp",
+       "gain_db": -2,
+       "word": "them"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "humour": "serious",
+   "narration": "In his chest, the heart takes the same hit. Every cell in it fires at the same moment. And then there's nothing. A flat line.",
+   "shots": [
+    {
+     "text": "In his chest, the heart takes the same hit. Every cell in it fires at the same moment. And then there's nothing. A flat line.",
+     "visual_prompt": "The glowing heart clenches and holds still. The sound drops away.",
+     "world_cam": {
+      "target": "heart",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.2,
+       -1,
+       0.05
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "same",
+        "target": "heart",
+        "size": 0.92,
+        "end_size": 1.049,
+        "dir": [
+         -0.15,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "flat",
+        "target": "heart_line",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         0.0,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "heartbeat",
+       "gain_db": -2,
+       "at": 0.4
+      },
+      {
+       "sfx": "heartbeat",
+       "gain_db": -2,
+       "word": "chest"
+      },
+      {
+       "sfx": "heartbeat",
+       "gain_db": -2,
+       "word": "same"
+      },
+      {
+       "sfx": "zap",
+       "gain_db": -4,
+       "word": "moment"
+      },
+      {
+       "sfx": "flatline",
+       "gain_db": -2,
+       "word": "nothing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "humour": "serious",
+   "narration": "Around him, the air has heated so fast that it explodes outward. We call that thunder. From ten miles away, it's a rumble. From one foot away, it can tear an eardrum.",
+   "shots": [
+    {
+     "text": "Around him, the air has heated so fast that it explodes outward. We call that thunder. From ten miles away, it's a rumble. From one foot away, it can tear an eardrum.",
+     "visual_prompt": "A pressure shell bursts off the bolt, bending the rain. Cutaway ear: the eardrum ripples and splits.",
+     "world_cam": {
+      "target": "shell",
+      "size": 0.7,
+      "end_size": 0.826,
+      "dir": [
+       0.3,
+       -1,
+       0.02
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "thunder",
+        "target": "tree_far",
+        "size": 0.85,
+        "end_size": 0.969,
+        "dir": [
+         0.2,
+         -1,
+         0.02
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "foot",
+        "target": "canal",
+        "size": 0.78,
+        "end_size": 0.889,
+        "dir": [
+         -0.3,
+         -1,
+         0.1
+        ],
+        "in": "cut",
+        "in_frames": 0
+       },
+       {
+        "word": "tear",
+        "target": "drum",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         -0.6,
+         -1,
+         0.08
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "crack",
+       "gain_db": 0,
+       "word": "explodes"
+      },
+      {
+       "sfx": "thunder",
+       "gain_db": -2,
+       "word": "explodes"
+      },
+      {
+       "sfx": "rumble",
+       "gain_db": -8,
+       "word": "miles"
+      },
+      {
+       "sfx": "rip",
+       "gain_db": -6,
+       "word": "tear"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "humour": "serious",
+   "narration": "And the lightning still isn't finished. It's in the ground now. It spreads out through the wet grass in every direction, and it's heading for Maya.",
+   "shots": [
+    {
+     "text": "And the lightning still isn't finished. It's in the ground now. It spreads out through the wet grass in every direction, and it's heading for Maya.",
+     "visual_prompt": "Magenta rings race outward from the roots across the lawn toward Maya's shoes.",
+     "world_cam": {
+      "target": "rings",
+      "size": 0.8,
+      "end_size": 0.944,
+      "dir": [
+       0.15,
+       -1,
+       0.3
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "every",
+        "target": "maya_mid",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         -0.5,
+         -1,
+         0.08
+        ],
+        "in": "glide",
+        "in_frames": 26
+       },
+       {
+        "word": "maya",
+        "target": "maya_shoes",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         -0.5,
+         -1,
+         0.15
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "rain",
+       "gain_db": -30,
+       "at": 0.0
+      },
+      {
+       "sfx": "buzz",
+       "gain_db": -14,
+       "word": "ground"
+      },
+      {
+       "sfx": "shimmer",
+       "gain_db": -10,
+       "word": "spreads"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -195,7 +195,25 @@ def emitters_not_lights(scene, max_tris=20000):
 
 def blur_for(scene, frame):
     """Motion blur setting for one frame under scene["blur_ranges"] (None = leave the scene setting)."""
+    if frame in list(scene.get("cut_frames", [])):
+        return False
     for a, b, v in scene.get("blur_ranges", []):
         if a <= frame <= b:
             return bool(v)
     return None
+
+
+def segments(scene, total):
+    """[(first, last, blur), ...] over the whole video: blur_ranges, with blur off on the two frames around a hard cut."""
+    base = scene.render.use_motion_blur
+    vals = []
+    for f in range(1, total + 1):
+        b = blur_for(scene, f)
+        vals.append(base if b is None else b)
+    out = []
+    for f, v in enumerate(vals, 1):
+        if out and out[-1][2] == v:
+            out[-1][1] = f
+        else:
+            out.append([f, f, v])
+    return [tuple(x) for x in out]

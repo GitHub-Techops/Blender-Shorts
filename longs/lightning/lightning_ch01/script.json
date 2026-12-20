@@ -1,0 +1,295 @@
+{
+ "youtube_title": "ch01 Frozen",
+ "target_seconds": [
+  23,
+  32
+ ],
+ "roster": {
+  "male": "nathan",
+  "female": "sophia"
+ },
+ "world": {
+  "set": "park (one big tree, lamp post, picnic), storm and sunny light; light-blue cutaway stage for the x-ray parts"
+ },
+ "beats": [
+  {
+   "index": 0,
+   "humour": "serious",
+   "narration": "If lightning is about to hit you, this is what the last moment looks like. That's Leo. The bright line beside his shoulder is hotter than the surface of the sun.",
+   "shots": [
+    {
+     "text": "If lightning is about to hit you, this is what the last moment looks like. That's Leo. The bright line beside his shoulder is hotter than the surface of the sun.",
+     "visual_prompt": "Frame 1: time frozen. Leo's shoulder close, a white-hot bolt leaping from the tree trunk toward him, raindrops hanging still in the air. The camera drifts slowly around him.",
+     "world_cam": {
+      "target": "shoulder",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.45,
+       -1,
+       0.12
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "That's",
+        "target": "leo_face",
+        "size": 0.5,
+        "end_size": 0.57,
+        "dir": [
+         0.42,
+         -1,
+         -0.02
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "bright",
+        "target": "arc",
+        "size": 0.6,
+        "end_size": 0.684,
+        "dir": [
+         0.1,
+         -1,
+         0.1
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "hotter",
+        "target": "leo_mid",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         -0.15,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "rain",
+       "gain_db": -34,
+       "at": 0.0
+      },
+      {
+       "sfx": "pad_dark",
+       "gain_db": -26,
+       "at": 0.0
+      },
+      {
+       "sfx": "shimmer",
+       "gain_db": -14,
+       "at": 0.0
+      },
+      {
+       "sfx": "zap",
+       "gain_db": -14,
+       "word": "bright"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "humour": "he went back for the potato salad",
+   "narration": "He's holding a bowl of potato salad. He went back for it.",
+   "shots": [
+    {
+     "text": "He's holding a bowl of potato salad. He went back for it.",
+     "visual_prompt": "The camera slides down his arm to the bowl, one potato hanging in the air above it.",
+     "world_cam": {
+      "target": "bowl",
+      "size": 0.55,
+      "end_size": 0.649,
+      "dir": [
+       0.55,
+       -1,
+       0.6
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "went",
+        "target": "flying",
+        "size": 0.4,
+        "end_size": 0.456,
+        "dir": [
+         0.5,
+         -1,
+         0.25
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "boing",
+       "gain_db": -18,
+       "word": "back"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "humour": "serious",
+   "narration": "In the next second, his heart is going to stop. In the next minute, someone has to make a decision. And what happens after that takes years.",
+   "shots": [
+    {
+     "text": "In the next second, his heart is going to stop. In the next minute, someone has to make a decision. And what happens after that takes years.",
+     "visual_prompt": "X-ray glow: the heart in his chest, mid-beat, frozen. Then past him to Maya, some steps away, mid-turn.",
+     "world_cam": {
+      "target": "leo_mid",
+      "size": 0.8,
+      "end_size": 0.944,
+      "dir": [
+       0.5,
+       -1,
+       0.05
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "heart",
+        "target": "heart",
+        "size": 0.42,
+        "end_size": 0.479,
+        "dir": [
+         0.35,
+         -1,
+         0.02
+        ],
+        "in": "cut",
+        "in_frames": 0
+       },
+       {
+        "word": "minute",
+        "target": "maya_face",
+        "size": 0.42,
+        "end_size": 0.479,
+        "dir": [
+         -0.8,
+         -0.8,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 8
+       },
+       {
+        "word": "years",
+        "target": "pair",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         0.35,
+         -1,
+         0.1
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "thump",
+       "gain_db": -6,
+       "word": "heart"
+      },
+      {
+       "sfx": "thump",
+       "gain_db": -4,
+       "word": "stop"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "humour": "serious",
+   "narration": "Leo isn't a real person. But everything that's about to happen to him has happened to real people. To understand it, we have to go back half an hour.",
+   "shots": [
+    {
+     "text": "Leo isn't a real person. But everything that's about to happen to him has happened to real people. To understand it, we have to go back half an hour.",
+     "visual_prompt": "The bolt retreats into the tree, raindrops fly back up, clouds roll backward, sunshine returns.",
+     "world_cam": {
+      "target": "leo_mid",
+      "size": 0.7,
+      "end_size": 0.826,
+      "dir": [
+       0.35,
+       -1,
+       0.04
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "real",
+        "target": "maya_mid",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         -0.5,
+         -1,
+         0.06
+        ],
+        "in": "glide",
+        "in_frames": 16,
+        "occurrence": 2
+       },
+       {
+        "word": "back",
+        "target": "wide",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         0.32,
+         -1,
+         0.04
+        ],
+        "in": "glide",
+        "in_frames": 26
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "suck",
+       "gain_db": -8,
+       "word": "back"
+      },
+      {
+       "sfx": "whoosh",
+       "gain_db": -14,
+       "word": "hour"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

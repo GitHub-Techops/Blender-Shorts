@@ -104,6 +104,21 @@ SFX = {
               "asetrate=48000*1.3,aresample=48000,volume=0.7", 0.28),
     "wind": ("anoisesrc=d=3.2:c=brown:a=1", "highpass=f=90,lowpass=f=1100,tremolo=f=1.7:d=0.6,"
              "afade=t=in:d=0.6,afade=t=out:st=2.2:d=1.0,volume=2.6", 3.2),
+    # lightning (2026-12-20, first long video): thunder, rain, heart, monitor tone, birds, and two quiet musical beds
+    "thunder": ("anoisesrc=d=4.5:c=brown:a=1", "lowpass=f=420,tremolo=f=5.3:d=0.6,afade=t=in:d=0.01,"
+                "afade=t=out:st=0.5:d=4.0,volume=4", 4.5),
+    "rumble": ("anoisesrc=d=3.4:c=brown:a=1", "lowpass=f=130,tremolo=f=3.1:d=0.7,afade=t=in:d=0.9,"
+               "afade=t=out:st=1.6:d=1.8,volume=4", 3.4),
+    "heartbeat": ("aevalsrc=sin(2*PI*58*t)*exp(-t*16)+0.8*gt(t\\,0.24)*sin(2*PI*50*(t-0.24))*exp(-(t-0.24)*18):d=0.6:s=48000",
+                  "volume=1.8", 0.6),
+    "flatline": ("sine=f=960:d=2.2", "afade=t=in:d=0.02,afade=t=out:st=1.4:d=0.8,volume=0.16", 2.2),
+    "rain": ("anoisesrc=d=75:c=pink:a=0.7", "highpass=f=500,lowpass=f=7500,afade=t=in:d=0.6", 75),
+    "birds": ("aevalsrc=0.16*sin(2*PI*(3300+700*sin(2*PI*9*t))*t)*gt(sin(2*PI*0.9*t)\\,0.72)*gt(sin(2*PI*0.21*t)\\,0.1)"
+              ":d=75:s=48000", "highpass=f=1500,aecho=0.8:0.5:60:0.3,volume=0.5", 75),
+    "pad_dark": ("aevalsrc=(0.3*sin(2*PI*73.4*t)+0.2*sin(2*PI*110*t)+0.14*sin(2*PI*174.6*t)+0.1*sin(2*PI*220.6*t))"
+                 "*(0.75+0.25*sin(2*PI*0.09*t)):d=75:s=48000", "lowpass=f=700,afade=t=in:d=2.5,volume=0.8", 75),
+    "pad_warm": ("aevalsrc=(0.26*sin(2*PI*98*t)+0.2*sin(2*PI*146.8*t)+0.15*sin(2*PI*246.9*t)+0.1*sin(2*PI*293.7*t))"
+                 "*(0.75+0.25*sin(2*PI*0.11*t)):d=75:s=48000", "lowpass=f=900,afade=t=in:d=2.5,volume=0.8", 75),
 }
 
 

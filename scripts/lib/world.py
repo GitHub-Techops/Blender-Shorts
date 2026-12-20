@@ -241,12 +241,15 @@ def camera_path(w, script):
         cam.data.dof.use_dof = True
         cam.data.dof.aperture_fstop = fstop["fstop"]
         cam.data.dof.focus_object = None
+    cuts = []
     for k, p in enumerate(paths):
         kind = p.spec.get("in", "whip" if k else "cut") if k else "cut"
         n_in = p.spec.get("in_frames", IN_FRAMES[kind])
         # the swing starts a little before the shot so it lands about on the shot's first word
         lead = n_in // 2 if kind in ("whip", "glide") else 0
         prev_end = paths[k - 1].pose(paths[k - 1].f1) if k else None
+        if k and not lead:
+            cuts += [p.f0 - 1, p.f0]                         # the shutter must not mix the two sides of a cut
         start = p.f0 if k == 0 else p.f0 - lead
         for f in range(start, p.f1 + 1):
             pose = p.pose(f)
@@ -263,6 +266,7 @@ def camera_path(w, script):
     for idb in (rig.cam, rig.target, rig.cam.data):
         anim.set_interpolation(idb, "LINEAR")
     bpy.context.scene.camera = cam
+    bpy.context.scene["cut_frames"] = cuts or [0]
     return rig
 
 

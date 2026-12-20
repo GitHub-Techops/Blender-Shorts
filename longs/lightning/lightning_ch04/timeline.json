@@ -1,0 +1,1001 @@
+{
+  "fps": 24,
+  "total_seconds": 40.071,
+  "total_frames": 962,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "It picks the tree. Which sounds like good news for Leo, until you look at where he's standing.",
+      "start": 0.0,
+      "end": 4.498,
+      "frame_start": 0,
+      "frame_end": 108,
+      "frames": 108
+    },
+    {
+      "shot": 2,
+      "beat": 1,
+      "text": "He went under it to keep dry. It's what almost anyone would do. Sheltering under a tree is the second most common way people end up hit by lightning.",
+      "start": 4.498,
+      "end": 12.616,
+      "frame_start": 108,
+      "frame_end": 303,
+      "frames": 195
+    },
+    {
+      "shot": 3,
+      "beat": 2,
+      "text": "A big tree feels like a roof. It feels like the safest thing in the whole park. To the lightning, it's the tallest thing in the whole park, which is a very different review.",
+      "start": 12.616,
+      "end": 20.832,
+      "frame_start": 303,
+      "frame_end": 500,
+      "frames": 197
+    },
+    {
+      "shot": 4,
+      "beat": 3,
+      "text": "Because it isn't just tall. A tree is a terrible wire. The current races down the trunk, boiling the sap into steam, and the bark explodes off.",
+      "start": 20.832,
+      "end": 28.735,
+      "frame_start": 500,
+      "frame_end": 690,
+      "frames": 190
+    },
+    {
+      "shot": 5,
+      "beat": 4,
+      "text": "And a foot away from that terrible wire, there's a much better one. It's mostly salt water, and it's holding a bowl.",
+      "start": 28.735,
+      "end": 34.009,
+      "frame_start": 690,
+      "frame_end": 816,
+      "frames": 126
+    },
+    {
+      "shot": 6,
+      "beat": 5,
+      "text": "So part of the lightning leaves the tree, and jumps. This is called a side flash. And this is the moment we started with.",
+      "start": 34.009,
+      "end": 40.071,
+      "frame_start": 816,
+      "frame_end": 962,
+      "frames": 146
+    }
+  ],
+  "words": [
+    {
+      "word": "It",
+      "start": 0.0,
+      "end": 0.16,
+      "beat": 0
+    },
+    {
+      "word": "picks",
+      "start": 0.16,
+      "end": 0.4,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 0.4,
+      "end": 0.64,
+      "beat": 0
+    },
+    {
+      "word": "tree.",
+      "start": 0.64,
+      "end": 0.92,
+      "beat": 0
+    },
+    {
+      "word": "Which",
+      "start": 0.92,
+      "end": 1.12,
+      "beat": 0
+    },
+    {
+      "word": "sounds",
+      "start": 1.12,
+      "end": 1.38,
+      "beat": 0
+    },
+    {
+      "word": "like",
+      "start": 1.38,
+      "end": 1.6,
+      "beat": 0
+    },
+    {
+      "word": "good",
+      "start": 1.6,
+      "end": 1.82,
+      "beat": 0
+    },
+    {
+      "word": "news",
+      "start": 1.82,
+      "end": 2.1,
+      "beat": 0
+    },
+    {
+      "word": "for",
+      "start": 2.1,
+      "end": 2.3,
+      "beat": 0
+    },
+    {
+      "word": "Leo,",
+      "start": 2.3,
+      "end": 2.58,
+      "beat": 0
+    },
+    {
+      "word": "until",
+      "start": 2.8,
+      "end": 2.96,
+      "beat": 0
+    },
+    {
+      "word": "you",
+      "start": 2.96,
+      "end": 3.18,
+      "beat": 0
+    },
+    {
+      "word": "look",
+      "start": 3.18,
+      "end": 3.36,
+      "beat": 0
+    },
+    {
+      "word": "at",
+      "start": 3.36,
+      "end": 3.48,
+      "beat": 0
+    },
+    {
+      "word": "where",
+      "start": 3.48,
+      "end": 3.64,
+      "beat": 0
+    },
+    {
+      "word": "he's",
+      "start": 3.64,
+      "end": 3.9,
+      "beat": 0
+    },
+    {
+      "word": "standing.",
+      "start": 3.9,
+      "end": 4.18,
+      "beat": 0
+    },
+    {
+      "word": "He",
+      "start": 4.498,
+      "end": 4.658,
+      "beat": 1
+    },
+    {
+      "word": "went",
+      "start": 4.658,
+      "end": 4.838,
+      "beat": 1
+    },
+    {
+      "word": "under",
+      "start": 4.838,
+      "end": 5.138,
+      "beat": 1
+    },
+    {
+      "word": "it",
+      "start": 5.138,
+      "end": 5.298,
+      "beat": 1
+    },
+    {
+      "word": "to",
+      "start": 5.298,
+      "end": 5.418,
+      "beat": 1
+    },
+    {
+      "word": "keep",
+      "start": 5.418,
+      "end": 5.598,
+      "beat": 1
+    },
+    {
+      "word": "dry.",
+      "start": 5.598,
+      "end": 5.918,
+      "beat": 1
+    },
+    {
+      "word": "It's",
+      "start": 6.298,
+      "end": 6.378,
+      "beat": 1
+    },
+    {
+      "word": "what",
+      "start": 6.378,
+      "end": 6.478,
+      "beat": 1
+    },
+    {
+      "word": "almost",
+      "start": 6.478,
+      "end": 6.858,
+      "beat": 1
+    },
+    {
+      "word": "anyone",
+      "start": 6.858,
+      "end": 7.178,
+      "beat": 1
+    },
+    {
+      "word": "would",
+      "start": 7.178,
+      "end": 7.518,
+      "beat": 1
+    },
+    {
+      "word": "do.",
+      "start": 7.518,
+      "end": 7.718,
+      "beat": 1
+    },
+    {
+      "word": "Sheltering",
+      "start": 8.038,
+      "end": 8.538,
+      "beat": 1
+    },
+    {
+      "word": "under",
+      "start": 8.538,
+      "end": 8.838,
+      "beat": 1
+    },
+    {
+      "word": "a",
+      "start": 8.838,
+      "end": 9.018,
+      "beat": 1
+    },
+    {
+      "word": "tree",
+      "start": 9.018,
+      "end": 9.338,
+      "beat": 1
+    },
+    {
+      "word": "is",
+      "start": 9.338,
+      "end": 9.518,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 9.518,
+      "end": 9.698,
+      "beat": 1
+    },
+    {
+      "word": "second",
+      "start": 9.698,
+      "end": 9.978,
+      "beat": 1
+    },
+    {
+      "word": "most",
+      "start": 9.978,
+      "end": 10.218,
+      "beat": 1
+    },
+    {
+      "word": "common",
+      "start": 10.218,
+      "end": 10.578,
+      "beat": 1
+    },
+    {
+      "word": "way",
+      "start": 10.578,
+      "end": 10.838,
+      "beat": 1
+    },
+    {
+      "word": "people",
+      "start": 10.838,
+      "end": 11.158,
+      "beat": 1
+    },
+    {
+      "word": "end",
+      "start": 11.158,
+      "end": 11.458,
+      "beat": 1
+    },
+    {
+      "word": "up",
+      "start": 11.458,
+      "end": 11.638,
+      "beat": 1
+    },
+    {
+      "word": "hit",
+      "start": 11.638,
+      "end": 11.798,
+      "beat": 1
+    },
+    {
+      "word": "by",
+      "start": 11.798,
+      "end": 12.018,
+      "beat": 1
+    },
+    {
+      "word": "lightning.",
+      "start": 12.018,
+      "end": 12.318,
+      "beat": 1
+    },
+    {
+      "word": "A",
+      "start": 12.616,
+      "end": 12.756,
+      "beat": 2
+    },
+    {
+      "word": "big",
+      "start": 12.756,
+      "end": 12.956,
+      "beat": 2
+    },
+    {
+      "word": "tree",
+      "start": 12.956,
+      "end": 13.356,
+      "beat": 2
+    },
+    {
+      "word": "feels",
+      "start": 13.356,
+      "end": 13.616,
+      "beat": 2
+    },
+    {
+      "word": "like",
+      "start": 13.616,
+      "end": 13.876,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 13.876,
+      "end": 13.976,
+      "beat": 2
+    },
+    {
+      "word": "roof.",
+      "start": 13.976,
+      "end": 14.196,
+      "beat": 2
+    },
+    {
+      "word": "It",
+      "start": 14.496,
+      "end": 14.596,
+      "beat": 2
+    },
+    {
+      "word": "feels",
+      "start": 14.596,
+      "end": 14.816,
+      "beat": 2
+    },
+    {
+      "word": "like",
+      "start": 14.816,
+      "end": 15.016,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 15.016,
+      "end": 15.156,
+      "beat": 2
+    },
+    {
+      "word": "safest",
+      "start": 15.156,
+      "end": 15.396,
+      "beat": 2
+    },
+    {
+      "word": "thing",
+      "start": 15.396,
+      "end": 15.776,
+      "beat": 2
+    },
+    {
+      "word": "in",
+      "start": 15.776,
+      "end": 15.916,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 15.916,
+      "end": 16.016,
+      "beat": 2
+    },
+    {
+      "word": "whole",
+      "start": 16.016,
+      "end": 16.176,
+      "beat": 2
+    },
+    {
+      "word": "park.",
+      "start": 16.176,
+      "end": 16.456,
+      "beat": 2
+    },
+    {
+      "word": "To",
+      "start": 16.776,
+      "end": 16.896,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 16.896,
+      "end": 17.036,
+      "beat": 2
+    },
+    {
+      "word": "lightning,",
+      "start": 17.036,
+      "end": 17.316,
+      "beat": 2
+    },
+    {
+      "word": "it's",
+      "start": 17.556,
+      "end": 17.716,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 17.716,
+      "end": 17.836,
+      "beat": 2
+    },
+    {
+      "word": "tallest",
+      "start": 17.836,
+      "end": 18.256,
+      "beat": 2
+    },
+    {
+      "word": "thing",
+      "start": 18.256,
+      "end": 18.436,
+      "beat": 2
+    },
+    {
+      "word": "in",
+      "start": 18.436,
+      "end": 18.556,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 18.556,
+      "end": 18.676,
+      "beat": 2
+    },
+    {
+      "word": "whole",
+      "start": 18.676,
+      "end": 18.816,
+      "beat": 2
+    },
+    {
+      "word": "park,",
+      "start": 18.816,
+      "end": 19.156,
+      "beat": 2
+    },
+    {
+      "word": "which",
+      "start": 19.296,
+      "end": 19.416,
+      "beat": 2
+    },
+    {
+      "word": "is",
+      "start": 19.416,
+      "end": 19.556,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 19.556,
+      "end": 19.656,
+      "beat": 2
+    },
+    {
+      "word": "very",
+      "start": 19.656,
+      "end": 19.896,
+      "beat": 2
+    },
+    {
+      "word": "different",
+      "start": 19.896,
+      "end": 20.216,
+      "beat": 2
+    },
+    {
+      "word": "review.",
+      "start": 20.216,
+      "end": 20.516,
+      "beat": 2
+    },
+    {
+      "word": "Because",
+      "start": 20.882,
+      "end": 21.265,
+      "beat": 3
+    },
+    {
+      "word": "it",
+      "start": 21.265,
+      "end": 21.436,
+      "beat": 3
+    },
+    {
+      "word": "isn't",
+      "start": 21.436,
+      "end": 21.691,
+      "beat": 3
+    },
+    {
+      "word": "just",
+      "start": 21.691,
+      "end": 21.947,
+      "beat": 3
+    },
+    {
+      "word": "tall.",
+      "start": 21.947,
+      "end": 22.373,
+      "beat": 3
+    },
+    {
+      "word": "A",
+      "start": 22.373,
+      "end": 22.501,
+      "beat": 3
+    },
+    {
+      "word": "tree",
+      "start": 22.501,
+      "end": 22.756,
+      "beat": 3
+    },
+    {
+      "word": "is",
+      "start": 22.756,
+      "end": 22.927,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 22.927,
+      "end": 23.055,
+      "beat": 3
+    },
+    {
+      "word": "terrible",
+      "start": 23.055,
+      "end": 23.481,
+      "beat": 3
+    },
+    {
+      "word": "wire.",
+      "start": 23.481,
+      "end": 23.907,
+      "beat": 3
+    },
+    {
+      "word": "The",
+      "start": 23.907,
+      "end": 24.12,
+      "beat": 3
+    },
+    {
+      "word": "current",
+      "start": 24.12,
+      "end": 24.503,
+      "beat": 3
+    },
+    {
+      "word": "races",
+      "start": 24.503,
+      "end": 24.801,
+      "beat": 3
+    },
+    {
+      "word": "down",
+      "start": 24.801,
+      "end": 25.057,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 25.057,
+      "end": 25.27,
+      "beat": 3
+    },
+    {
+      "word": "trunk,",
+      "start": 25.27,
+      "end": 25.674,
+      "beat": 3
+    },
+    {
+      "word": "boiling",
+      "start": 25.674,
+      "end": 26.058,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 26.058,
+      "end": 26.271,
+      "beat": 3
+    },
+    {
+      "word": "sap",
+      "start": 26.271,
+      "end": 26.484,
+      "beat": 3
+    },
+    {
+      "word": "into",
+      "start": 26.484,
+      "end": 26.739,
+      "beat": 3
+    },
+    {
+      "word": "steam,",
+      "start": 26.739,
+      "end": 27.144,
+      "beat": 3
+    },
+    {
+      "word": "and",
+      "start": 27.144,
+      "end": 27.357,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 27.357,
+      "end": 27.57,
+      "beat": 3
+    },
+    {
+      "word": "bark",
+      "start": 27.57,
+      "end": 27.826,
+      "beat": 3
+    },
+    {
+      "word": "explodes",
+      "start": 27.826,
+      "end": 28.252,
+      "beat": 3
+    },
+    {
+      "word": "off.",
+      "start": 28.252,
+      "end": 28.635,
+      "beat": 3
+    },
+    {
+      "word": "And",
+      "start": 28.735,
+      "end": 28.895,
+      "beat": 4
+    },
+    {
+      "word": "a",
+      "start": 28.895,
+      "end": 28.955,
+      "beat": 4
+    },
+    {
+      "word": "foot",
+      "start": 28.955,
+      "end": 29.175,
+      "beat": 4
+    },
+    {
+      "word": "away",
+      "start": 29.175,
+      "end": 29.415,
+      "beat": 4
+    },
+    {
+      "word": "from",
+      "start": 29.415,
+      "end": 29.615,
+      "beat": 4
+    },
+    {
+      "word": "that",
+      "start": 29.615,
+      "end": 29.755,
+      "beat": 4
+    },
+    {
+      "word": "terrible",
+      "start": 29.755,
+      "end": 30.155,
+      "beat": 4
+    },
+    {
+      "word": "wire,",
+      "start": 30.155,
+      "end": 30.495,
+      "beat": 4
+    },
+    {
+      "word": "there's",
+      "start": 30.655,
+      "end": 30.835,
+      "beat": 4
+    },
+    {
+      "word": "a",
+      "start": 30.835,
+      "end": 30.875,
+      "beat": 4
+    },
+    {
+      "word": "much",
+      "start": 30.875,
+      "end": 31.095,
+      "beat": 4
+    },
+    {
+      "word": "better",
+      "start": 31.095,
+      "end": 31.415,
+      "beat": 4
+    },
+    {
+      "word": "one.",
+      "start": 31.415,
+      "end": 31.635,
+      "beat": 4
+    },
+    {
+      "word": "It's",
+      "start": 31.795,
+      "end": 31.935,
+      "beat": 4
+    },
+    {
+      "word": "mostly",
+      "start": 31.935,
+      "end": 32.235,
+      "beat": 4
+    },
+    {
+      "word": "salt",
+      "start": 32.235,
+      "end": 32.535,
+      "beat": 4
+    },
+    {
+      "word": "water,",
+      "start": 32.535,
+      "end": 32.815,
+      "beat": 4
+    },
+    {
+      "word": "and",
+      "start": 32.955,
+      "end": 33.035,
+      "beat": 4
+    },
+    {
+      "word": "it's",
+      "start": 33.035,
+      "end": 33.195,
+      "beat": 4
+    },
+    {
+      "word": "holding",
+      "start": 33.195,
+      "end": 33.355,
+      "beat": 4
+    },
+    {
+      "word": "a",
+      "start": 33.355,
+      "end": 33.515,
+      "beat": 4
+    },
+    {
+      "word": "bowl.",
+      "start": 33.515,
+      "end": 33.735,
+      "beat": 4
+    },
+    {
+      "word": "So",
+      "start": 34.009,
+      "end": 34.169,
+      "beat": 5
+    },
+    {
+      "word": "part",
+      "start": 34.169,
+      "end": 34.409,
+      "beat": 5
+    },
+    {
+      "word": "of",
+      "start": 34.409,
+      "end": 34.509,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 34.509,
+      "end": 34.589,
+      "beat": 5
+    },
+    {
+      "word": "lightning",
+      "start": 34.589,
+      "end": 34.869,
+      "beat": 5
+    },
+    {
+      "word": "leaves",
+      "start": 34.869,
+      "end": 35.169,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 35.169,
+      "end": 35.389,
+      "beat": 5
+    },
+    {
+      "word": "tree,",
+      "start": 35.389,
+      "end": 35.689,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 35.889,
+      "end": 35.969,
+      "beat": 5
+    },
+    {
+      "word": "jumps.",
+      "start": 35.969,
+      "end": 36.249,
+      "beat": 5
+    },
+    {
+      "word": "This",
+      "start": 36.649,
+      "end": 36.829,
+      "beat": 5
+    },
+    {
+      "word": "is",
+      "start": 36.829,
+      "end": 36.949,
+      "beat": 5
+    },
+    {
+      "word": "called",
+      "start": 36.949,
+      "end": 37.169,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 37.169,
+      "end": 37.309,
+      "beat": 5
+    },
+    {
+      "word": "side",
+      "start": 37.309,
+      "end": 37.609,
+      "beat": 5
+    },
+    {
+      "word": "flash.",
+      "start": 37.609,
+      "end": 37.909,
+      "beat": 5
+    },
+    {
+      "word": "And",
+      "start": 38.289,
+      "end": 38.429,
+      "beat": 5
+    },
+    {
+      "word": "this",
+      "start": 38.429,
+      "end": 38.589,
+      "beat": 5
+    },
+    {
+      "word": "is",
+      "start": 38.589,
+      "end": 38.669,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 38.669,
+      "end": 38.809,
+      "beat": 5
+    },
+    {
+      "word": "moment",
+      "start": 38.809,
+      "end": 39.029,
+      "beat": 5
+    },
+    {
+      "word": "we",
+      "start": 39.029,
+      "end": 39.229,
+      "beat": 5
+    },
+    {
+      "word": "started",
+      "start": 39.229,
+      "end": 39.489,
+      "beat": 5
+    },
+    {
+      "word": "with.",
+      "start": 39.489,
+      "end": 39.789,
+      "beat": 5
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "estimate (alignment failed)",
+    "4": "aligned",
+    "5": "aligned"
+  }
+}

@@ -1,0 +1,394 @@
+{
+ "youtube_title": "ch04 Under The Tree",
+ "target_seconds": [
+  36,
+  49
+ ],
+ "roster": {
+  "male": "nathan",
+  "female": "sophia"
+ },
+ "world": {
+  "set": "park (one big tree, lamp post, picnic), storm and sunny light; light-blue cutaway stage for the x-ray parts"
+ },
+ "beats": [
+  {
+   "index": 0,
+   "humour": "serious",
+   "narration": "It picks the tree. Which sounds like good news for Leo, until you look at where he's standing.",
+   "shots": [
+    {
+     "text": "It picks the tree. Which sounds like good news for Leo, until you look at where he's standing.",
+     "visual_prompt": "The leader touches the treetop streamer. Tilt down the whole trunk to Leo, pressed against it, bowl in hand.",
+     "world_cam": {
+      "target": "treetop",
+      "size": 0.7,
+      "end_size": 0.826,
+      "dir": [
+       0.3,
+       -1,
+       -0.2
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "sounds",
+        "target": "trunk_mid",
+        "size": 0.5,
+        "end_size": 0.57,
+        "dir": [
+         0.45,
+         -1,
+         -0.05
+        ],
+        "in": "glide",
+        "in_frames": 24
+       },
+       {
+        "word": "standing",
+        "target": "leo_mid",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         0.4,
+         -1,
+         0.03
+        ],
+        "in": "glide",
+        "in_frames": 20
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "zap",
+       "gain_db": -8,
+       "word": "tree"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "humour": "serious",
+   "narration": "He went under it to keep dry. It's what almost anyone would do. Sheltering under a tree is the second most common way people end up hit by lightning.",
+   "shots": [
+    {
+     "text": "He went under it to keep dry. It's what almost anyone would do. Sheltering under a tree is the second most common way people end up hit by lightning.",
+     "visual_prompt": "Quick rewind: Leo jogging back for the bowl, then under the branches, looking proud of his dry shirt.",
+     "world_cam": {
+      "target": "run",
+      "size": 0.72,
+      "end_size": 0.85,
+      "dir": [
+       0.2,
+       -1,
+       0.12
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "move": "follow",
+      "reframe": [
+       {
+        "word": "Sheltering",
+        "target": "leo_proud",
+        "size": 0.62,
+        "end_size": 0.707,
+        "dir": [
+         0.4,
+         -1,
+         0.02
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "rustle",
+       "gain_db": -14,
+       "at": 0.12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "humour": "a very different review",
+   "narration": "A big tree feels like a roof. It feels like the safest thing in the whole park. To the lightning, it's the tallest thing in the whole park, which is a very different review.",
+   "shots": [
+    {
+     "text": "A big tree feels like a roof. It feels like the safest thing in the whole park. To the lightning, it's the tallest thing in the whole park, which is a very different review.",
+     "visual_prompt": "Leo pats the trunk like an old friend. Cut up along it to the bare top, far above everything else.",
+     "world_cam": {
+      "target": "leo_mid",
+      "size": 0.62,
+      "end_size": 0.732,
+      "dir": [
+       0.75,
+       -1,
+       0.0
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "safest",
+        "target": "leo_face",
+        "size": 0.6,
+        "end_size": 0.684,
+        "dir": [
+         0.5,
+         -1,
+         0.0
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "tallest",
+        "target": "tree_all",
+        "size": 0.85,
+        "end_size": 0.969,
+        "dir": [
+         0.3,
+         -1,
+         0.02
+        ],
+        "in": "glide",
+        "in_frames": 24
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "thump",
+       "gain_db": -16,
+       "word": "roof"
+      },
+      {
+       "sfx": "ding",
+       "gain_db": -14,
+       "word": "review"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "humour": "serious",
+   "narration": "Because it isn't just tall. A tree is a terrible wire. The current races down the trunk, boiling the sap into steam, and the bark explodes off.",
+   "shots": [
+    {
+     "text": "Because it isn't just tall. A tree is a terrible wire. The current races down the trunk, boiling the sap into steam, and the bark explodes off.",
+     "visual_prompt": "X-ray trunk: a white line dives down through it, sap flashes to steam, strips of bark burst away in slow motion.",
+     "world_cam": {
+      "target": "trunk_mid",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.5,
+       -1,
+       0.05
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "current",
+        "target": "trunk_low",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         0.55,
+         -1,
+         0.1
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "bark",
+        "target": "trunk_low",
+        "size": 0.5,
+        "end_size": 0.57,
+        "dir": [
+         0.75,
+         -1,
+         0.15
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "zap",
+       "gain_db": -6,
+       "word": "current"
+      },
+      {
+       "sfx": "hiss",
+       "gain_db": -8,
+       "word": "boiling"
+      },
+      {
+       "sfx": "crack",
+       "gain_db": -2,
+       "word": "bark"
+      },
+      {
+       "sfx": "rip",
+       "gain_db": -6,
+       "word": "explodes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "humour": "it's holding a bowl",
+   "narration": "And a foot away from that terrible wire, there's a much better one. It's mostly salt water, and it's holding a bowl.",
+   "shots": [
+    {
+     "text": "And a foot away from that terrible wire, there's a much better one. It's mostly salt water, and it's holding a bowl.",
+     "visual_prompt": "Side view: the gap between bark and shoulder. Leo turns translucent blue, filled with salt water to the hairline.",
+     "world_cam": {
+      "target": "gap",
+      "size": 0.7,
+      "end_size": 0.826,
+      "dir": [
+       0.25,
+       -1,
+       0.08
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "better",
+        "target": "leo_water",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         0.35,
+         -1,
+         0.04
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "bowl",
+        "target": "bowl",
+        "size": 0.5,
+        "end_size": 0.57,
+        "dir": [
+         0.5,
+         -1,
+         0.5
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "bloop",
+       "gain_db": -10,
+       "word": "better"
+      },
+      {
+       "sfx": "splash",
+       "gain_db": -14,
+       "word": "salt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "humour": "serious",
+   "narration": "So part of the lightning leaves the tree, and jumps. This is called a side flash. And this is the moment we started with.",
+   "shots": [
+    {
+     "text": "So part of the lightning leaves the tree, and jumps. This is called a side flash. And this is the moment we started with.",
+     "visual_prompt": "The frozen frame from the opening, exactly the same angle, this time with the trunk in view.",
+     "world_cam": {
+      "target": "gap",
+      "size": 0.8,
+      "end_size": 0.944,
+      "dir": [
+       0.2,
+       -1,
+       0.1
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "side",
+        "target": "arc",
+        "size": 0.65,
+        "end_size": 0.741,
+        "dir": [
+         0.1,
+         -1,
+         0.1
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "started",
+        "target": "shoulder",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         0.45,
+         -1,
+         0.12
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "zap",
+       "gain_db": -4,
+       "word": "jumps"
+      },
+      {
+       "sfx": "shimmer",
+       "gain_db": -12,
+       "word": "moment"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

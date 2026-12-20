@@ -1,0 +1,768 @@
+{
+  "fps": 24,
+  "total_seconds": 31.99,
+  "total_frames": 768,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "In any one year, your odds of being struck are about one in a million. Which is comforting, unless you're a park ranger named Roy Sullivan.",
+      "start": 0.0,
+      "end": 6.735,
+      "frame_start": 0,
+      "frame_end": 162,
+      "frames": 162
+    },
+    {
+      "shot": 2,
+      "beat": 1,
+      "text": "According to his park, he was hit seven times between nineteen forty-two and nineteen seventy-seven. And he survived all seven. After a while, people were a little nervous about walking next to him.",
+      "start": 6.735,
+      "end": 16.314,
+      "frame_start": 162,
+      "frame_end": 392,
+      "frames": 230
+    },
+    {
+      "shot": 3,
+      "beat": 2,
+      "text": "For the rest of us, it's one sound and one choice. A soft rumble, on a nice afternoon, when leaving feels a bit silly.",
+      "start": 16.314,
+      "end": 22.853,
+      "frame_start": 392,
+      "frame_end": 548,
+      "frames": 156
+    },
+    {
+      "shot": 4,
+      "beat": 3,
+      "text": "It's a year later. There's a rumble. Leo is already in the car. He has the seatbelt on.",
+      "start": 22.853,
+      "end": 27.652,
+      "frame_start": 548,
+      "frame_end": 664,
+      "frames": 116
+    },
+    {
+      "shot": 5,
+      "beat": 4,
+      "text": "So Maya packs up alone, in no rush at all. And she leaves the potato salad.",
+      "start": 27.652,
+      "end": 31.99,
+      "frame_start": 664,
+      "frame_end": 768,
+      "frames": 104
+    }
+  ],
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.16,
+      "beat": 0
+    },
+    {
+      "word": "any",
+      "start": 0.16,
+      "end": 0.42,
+      "beat": 0
+    },
+    {
+      "word": "one",
+      "start": 0.42,
+      "end": 0.66,
+      "beat": 0
+    },
+    {
+      "word": "year,",
+      "start": 0.66,
+      "end": 0.94,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 1.14,
+      "end": 1.22,
+      "beat": 0
+    },
+    {
+      "word": "odds",
+      "start": 1.22,
+      "end": 1.5,
+      "beat": 0
+    },
+    {
+      "word": "of",
+      "start": 1.5,
+      "end": 1.6,
+      "beat": 0
+    },
+    {
+      "word": "being",
+      "start": 1.6,
+      "end": 1.8,
+      "beat": 0
+    },
+    {
+      "word": "struck",
+      "start": 1.8,
+      "end": 2.16,
+      "beat": 0
+    },
+    {
+      "word": "are",
+      "start": 2.16,
+      "end": 2.44,
+      "beat": 0
+    },
+    {
+      "word": "about",
+      "start": 2.44,
+      "end": 2.62,
+      "beat": 0
+    },
+    {
+      "word": "one",
+      "start": 2.62,
+      "end": 2.94,
+      "beat": 0
+    },
+    {
+      "word": "in",
+      "start": 2.94,
+      "end": 3.06,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 3.06,
+      "end": 3.12,
+      "beat": 0
+    },
+    {
+      "word": "million.",
+      "start": 3.12,
+      "end": 3.44,
+      "beat": 0
+    },
+    {
+      "word": "Which",
+      "start": 3.66,
+      "end": 3.82,
+      "beat": 0
+    },
+    {
+      "word": "is",
+      "start": 3.82,
+      "end": 3.98,
+      "beat": 0
+    },
+    {
+      "word": "comforting,",
+      "start": 3.98,
+      "end": 4.34,
+      "beat": 0
+    },
+    {
+      "word": "unless",
+      "start": 4.6,
+      "end": 4.76,
+      "beat": 0
+    },
+    {
+      "word": "you're",
+      "start": 4.76,
+      "end": 5.06,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 5.06,
+      "end": 5.07,
+      "beat": 0
+    },
+    {
+      "word": "park",
+      "start": 5.06,
+      "end": 5.28,
+      "beat": 0
+    },
+    {
+      "word": "ranger",
+      "start": 5.28,
+      "end": 5.64,
+      "beat": 0
+    },
+    {
+      "word": "named",
+      "start": 5.64,
+      "end": 5.84,
+      "beat": 0
+    },
+    {
+      "word": "Roy",
+      "start": 5.84,
+      "end": 6.12,
+      "beat": 0
+    },
+    {
+      "word": "Sullivan.",
+      "start": 6.12,
+      "end": 6.42,
+      "beat": 0
+    },
+    {
+      "word": "According",
+      "start": 6.735,
+      "end": 7.075,
+      "beat": 1
+    },
+    {
+      "word": "to",
+      "start": 7.075,
+      "end": 7.315,
+      "beat": 1
+    },
+    {
+      "word": "his",
+      "start": 7.315,
+      "end": 7.455,
+      "beat": 1
+    },
+    {
+      "word": "park,",
+      "start": 7.455,
+      "end": 7.715,
+      "beat": 1
+    },
+    {
+      "word": "he",
+      "start": 8.075,
+      "end": 8.135,
+      "beat": 1
+    },
+    {
+      "word": "was",
+      "start": 8.135,
+      "end": 8.255,
+      "beat": 1
+    },
+    {
+      "word": "hit",
+      "start": 8.255,
+      "end": 8.435,
+      "beat": 1
+    },
+    {
+      "word": "seven",
+      "start": 8.435,
+      "end": 8.775,
+      "beat": 1
+    },
+    {
+      "word": "times",
+      "start": 8.775,
+      "end": 9.175,
+      "beat": 1
+    },
+    {
+      "word": "between",
+      "start": 9.175,
+      "end": 9.455,
+      "beat": 1
+    },
+    {
+      "word": "nineteen",
+      "start": 9.455,
+      "end": 9.775,
+      "beat": 1
+    },
+    {
+      "word": "forty-two",
+      "start": 9.775,
+      "end": 10.475,
+      "beat": 1
+    },
+    {
+      "word": "and",
+      "start": 10.475,
+      "end": 10.635,
+      "beat": 1
+    },
+    {
+      "word": "nineteen",
+      "start": 10.635,
+      "end": 10.855,
+      "beat": 1
+    },
+    {
+      "word": "seventy-seven.",
+      "start": 10.855,
+      "end": 11.775,
+      "beat": 1
+    },
+    {
+      "word": "And",
+      "start": 11.775,
+      "end": 11.875,
+      "beat": 1
+    },
+    {
+      "word": "he",
+      "start": 11.875,
+      "end": 11.955,
+      "beat": 1
+    },
+    {
+      "word": "survived",
+      "start": 11.955,
+      "end": 12.335,
+      "beat": 1
+    },
+    {
+      "word": "all",
+      "start": 12.335,
+      "end": 12.755,
+      "beat": 1
+    },
+    {
+      "word": "seven.",
+      "start": 12.755,
+      "end": 13.055,
+      "beat": 1
+    },
+    {
+      "word": "After",
+      "start": 13.275,
+      "end": 13.515,
+      "beat": 1
+    },
+    {
+      "word": "a",
+      "start": 13.515,
+      "end": 13.675,
+      "beat": 1
+    },
+    {
+      "word": "while,",
+      "start": 13.675,
+      "end": 13.895,
+      "beat": 1
+    },
+    {
+      "word": "people",
+      "start": 14.055,
+      "end": 14.235,
+      "beat": 1
+    },
+    {
+      "word": "were",
+      "start": 14.235,
+      "end": 14.455,
+      "beat": 1
+    },
+    {
+      "word": "a",
+      "start": 14.455,
+      "end": 14.555,
+      "beat": 1
+    },
+    {
+      "word": "little",
+      "start": 14.555,
+      "end": 14.715,
+      "beat": 1
+    },
+    {
+      "word": "nervous",
+      "start": 14.715,
+      "end": 15.035,
+      "beat": 1
+    },
+    {
+      "word": "about",
+      "start": 15.035,
+      "end": 15.275,
+      "beat": 1
+    },
+    {
+      "word": "walking",
+      "start": 15.275,
+      "end": 15.635,
+      "beat": 1
+    },
+    {
+      "word": "next",
+      "start": 15.635,
+      "end": 15.875,
+      "beat": 1
+    },
+    {
+      "word": "to",
+      "start": 15.875,
+      "end": 16.055,
+      "beat": 1
+    },
+    {
+      "word": "him.",
+      "start": 16.055,
+      "end": 16.155,
+      "beat": 1
+    },
+    {
+      "word": "For",
+      "start": 16.314,
+      "end": 16.454,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 16.454,
+      "end": 16.534,
+      "beat": 2
+    },
+    {
+      "word": "rest",
+      "start": 16.534,
+      "end": 16.814,
+      "beat": 2
+    },
+    {
+      "word": "of",
+      "start": 16.814,
+      "end": 16.934,
+      "beat": 2
+    },
+    {
+      "word": "us,",
+      "start": 16.934,
+      "end": 17.074,
+      "beat": 2
+    },
+    {
+      "word": "it's",
+      "start": 17.194,
+      "end": 17.354,
+      "beat": 2
+    },
+    {
+      "word": "one",
+      "start": 17.354,
+      "end": 17.574,
+      "beat": 2
+    },
+    {
+      "word": "sound",
+      "start": 17.574,
+      "end": 17.954,
+      "beat": 2
+    },
+    {
+      "word": "and",
+      "start": 17.954,
+      "end": 18.194,
+      "beat": 2
+    },
+    {
+      "word": "one",
+      "start": 18.194,
+      "end": 18.434,
+      "beat": 2
+    },
+    {
+      "word": "choice.",
+      "start": 18.434,
+      "end": 18.754,
+      "beat": 2
+    },
+    {
+      "word": "A",
+      "start": 19.094,
+      "end": 19.174,
+      "beat": 2
+    },
+    {
+      "word": "soft",
+      "start": 19.174,
+      "end": 19.514,
+      "beat": 2
+    },
+    {
+      "word": "rumble,",
+      "start": 19.514,
+      "end": 19.974,
+      "beat": 2
+    },
+    {
+      "word": "on",
+      "start": 20.134,
+      "end": 20.234,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 20.234,
+      "end": 20.334,
+      "beat": 2
+    },
+    {
+      "word": "nice",
+      "start": 20.334,
+      "end": 20.614,
+      "beat": 2
+    },
+    {
+      "word": "afternoon,",
+      "start": 20.614,
+      "end": 21.074,
+      "beat": 2
+    },
+    {
+      "word": "when",
+      "start": 21.214,
+      "end": 21.294,
+      "beat": 2
+    },
+    {
+      "word": "leaving",
+      "start": 21.294,
+      "end": 21.554,
+      "beat": 2
+    },
+    {
+      "word": "feels",
+      "start": 21.554,
+      "end": 21.934,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 21.934,
+      "end": 22.014,
+      "beat": 2
+    },
+    {
+      "word": "bit",
+      "start": 22.014,
+      "end": 22.234,
+      "beat": 2
+    },
+    {
+      "word": "silly.",
+      "start": 22.234,
+      "end": 22.514,
+      "beat": 2
+    },
+    {
+      "word": "It's",
+      "start": 22.853,
+      "end": 23.053,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 23.053,
+      "end": 23.133,
+      "beat": 3
+    },
+    {
+      "word": "year",
+      "start": 23.133,
+      "end": 23.313,
+      "beat": 3
+    },
+    {
+      "word": "later.",
+      "start": 23.313,
+      "end": 23.633,
+      "beat": 3
+    },
+    {
+      "word": "There's",
+      "start": 23.893,
+      "end": 24.053,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 24.053,
+      "end": 24.113,
+      "beat": 3
+    },
+    {
+      "word": "rumble.",
+      "start": 24.113,
+      "end": 24.513,
+      "beat": 3
+    },
+    {
+      "word": "Leo",
+      "start": 24.653,
+      "end": 24.893,
+      "beat": 3
+    },
+    {
+      "word": "is",
+      "start": 24.893,
+      "end": 25.153,
+      "beat": 3
+    },
+    {
+      "word": "already",
+      "start": 25.153,
+      "end": 25.493,
+      "beat": 3
+    },
+    {
+      "word": "in",
+      "start": 25.493,
+      "end": 25.693,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 25.693,
+      "end": 25.773,
+      "beat": 3
+    },
+    {
+      "word": "car.",
+      "start": 25.773,
+      "end": 26.033,
+      "beat": 3
+    },
+    {
+      "word": "He",
+      "start": 26.333,
+      "end": 26.433,
+      "beat": 3
+    },
+    {
+      "word": "has",
+      "start": 26.433,
+      "end": 26.613,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 26.613,
+      "end": 26.773,
+      "beat": 3
+    },
+    {
+      "word": "seatbelt",
+      "start": 26.773,
+      "end": 27.213,
+      "beat": 3
+    },
+    {
+      "word": "on.",
+      "start": 27.213,
+      "end": 27.433,
+      "beat": 3
+    },
+    {
+      "word": "So",
+      "start": 27.652,
+      "end": 27.832,
+      "beat": 4
+    },
+    {
+      "word": "Maya",
+      "start": 27.832,
+      "end": 28.112,
+      "beat": 4
+    },
+    {
+      "word": "packs",
+      "start": 28.112,
+      "end": 28.432,
+      "beat": 4
+    },
+    {
+      "word": "up",
+      "start": 28.432,
+      "end": 28.652,
+      "beat": 4
+    },
+    {
+      "word": "alone,",
+      "start": 28.652,
+      "end": 28.972,
+      "beat": 4
+    },
+    {
+      "word": "in",
+      "start": 29.212,
+      "end": 29.312,
+      "beat": 4
+    },
+    {
+      "word": "no",
+      "start": 29.312,
+      "end": 29.512,
+      "beat": 4
+    },
+    {
+      "word": "rush",
+      "start": 29.512,
+      "end": 29.792,
+      "beat": 4
+    },
+    {
+      "word": "at",
+      "start": 29.792,
+      "end": 29.932,
+      "beat": 4
+    },
+    {
+      "word": "all.",
+      "start": 29.932,
+      "end": 30.132,
+      "beat": 4
+    },
+    {
+      "word": "And",
+      "start": 30.332,
+      "end": 30.412,
+      "beat": 4
+    },
+    {
+      "word": "she",
+      "start": 30.412,
+      "end": 30.572,
+      "beat": 4
+    },
+    {
+      "word": "leaves",
+      "start": 30.572,
+      "end": 30.812,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 30.812,
+      "end": 30.992,
+      "beat": 4
+    },
+    {
+      "word": "potato",
+      "start": 30.992,
+      "end": 31.352,
+      "beat": 4
+    },
+    {
+      "word": "salad.",
+      "start": 31.352,
+      "end": 31.692,
+      "beat": 4
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned"
+  }
+}

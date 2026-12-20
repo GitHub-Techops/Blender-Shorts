@@ -115,12 +115,16 @@ def build_key(quality):
     import glob
     import hashlib
     h = hashlib.sha1(quality.encode())
+    imported = {m.rsplit(".", 1)[-1] for m in sys.modules if m.startswith("shots.")}
     files = sorted(glob.glob(os.path.join(ROOT, "scripts", "**", "*.py"), recursive=True)
                    + glob.glob(os.path.join(ROOT, "config", "*.json"))
                    + [os.path.join(vdir, "script.json"), os.path.join(vdir, "timeline.json")])
     for f in files:
         if ("__pycache__" in f or os.path.basename(f) == "render_shots.py"
                 or os.sep + "thumbs" + os.sep in f):               # thumbnail scripts do not touch the world
+            continue
+        base = os.path.splitext(os.path.basename(f))[0]             # long videos: other chapters do not touch this one
+        if "_ch" in topic and "_ch" in base and base != topic and base not in imported:
             continue
         h.update(os.path.relpath(f, ROOT).encode())
         with open(f, "rb") as fh:
@@ -171,6 +175,7 @@ def render_world():
         print(f"[render] size override {size[0]}x{size[1]}", flush=True)
     scene.render.use_persistent_data = True
     build_s = time.time() - t0
+    segs = speed.segments(scene, tl["total_frames"])           # (first, last, motion blur) runs
     for s in tl["shots"]:
         n, frames, fs = s["shot"], s["frames"], s["frame_start"]
         if wanted and n not in wanted:
@@ -209,7 +214,6 @@ def render_world():
             print(f"[render] shot {n}: complete, skipped", flush=True)
             continue
         g0, g1 = fs + missing[0], fs + frames
-        segs = [(a, b, bool(v)) for a, b, v in scene.get("blur_ranges", [])] or [(1, tl["total_frames"], scene.render.use_motion_blur)]
         t1 = time.time()
         scene.render.filepath = os.path.join(out_dir, "g_####")
         scene.render.use_file_extension = True

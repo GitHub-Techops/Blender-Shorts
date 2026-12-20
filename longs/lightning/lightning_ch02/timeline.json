@@ -1,0 +1,1102 @@
+{
+  "fps": 24,
+  "total_seconds": 48.196,
+  "total_frames": 1157,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "Here's the park, half an hour ago. Blue sky overhead. Leo and Maya have a blanket, a cooler, and far too much potato salad.",
+      "start": 0.0,
+      "end": 7.32,
+      "frame_start": 0,
+      "frame_end": 176,
+      "frames": 176
+    },
+    {
+      "shot": 2,
+      "beat": 1,
+      "text": "Then there's a rumble, so soft that Leo blames his stomach.",
+      "start": 7.32,
+      "end": 10.555,
+      "frame_start": 176,
+      "frame_end": 253,
+      "frames": 77
+    },
+    {
+      "shot": 3,
+      "beat": 2,
+      "text": "That rumble is the most useful thing anyone will tell him all day. You can only hear thunder from about ten miles away. And lightning can land ten miles from its storm, sometimes more.",
+      "start": 10.555,
+      "end": 20.44,
+      "frame_start": 253,
+      "frame_end": 491,
+      "frames": 238
+    },
+    {
+      "shot": 4,
+      "beat": 3,
+      "text": "So the rule is simple, and slightly annoying. If you can hear it, it can already reach you.",
+      "start": 20.44,
+      "end": 25.192,
+      "frame_start": 491,
+      "frame_end": 605,
+      "frames": 114
+    },
+    {
+      "shot": 5,
+      "beat": 4,
+      "text": "Maya starts packing. Leo starts negotiating. His position is that clouds always look worse than they are, which is also what he said about the potato salad.",
+      "start": 25.192,
+      "end": 33.242,
+      "frame_start": 605,
+      "frame_end": 798,
+      "frames": 193
+    },
+    {
+      "shot": 6,
+      "beat": 5,
+      "text": "Then comes a flash, and Leo does the thing where you count the seconds after it. Five seconds is one mile. He gets to fifteen. Three miles. Plenty of time, he says.",
+      "start": 33.242,
+      "end": 42.503,
+      "frame_start": 798,
+      "frame_end": 1020,
+      "frames": 222
+    },
+    {
+      "shot": 7,
+      "beat": 6,
+      "text": "He's right about the distance. He's wrong about what it means. The next one doesn't have to land where the last one did.",
+      "start": 42.503,
+      "end": 48.196,
+      "frame_start": 1020,
+      "frame_end": 1157,
+      "frames": 137
+    }
+  ],
+  "words": [
+    {
+      "word": "Here's",
+      "start": 0.0,
+      "end": 0.3,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 0.3,
+      "end": 0.4,
+      "beat": 0
+    },
+    {
+      "word": "park,",
+      "start": 0.4,
+      "end": 0.66,
+      "beat": 0
+    },
+    {
+      "word": "half",
+      "start": 0.92,
+      "end": 1.1,
+      "beat": 0
+    },
+    {
+      "word": "an",
+      "start": 1.1,
+      "end": 1.24,
+      "beat": 0
+    },
+    {
+      "word": "hour",
+      "start": 1.24,
+      "end": 1.4,
+      "beat": 0
+    },
+    {
+      "word": "ago.",
+      "start": 1.4,
+      "end": 1.66,
+      "beat": 0
+    },
+    {
+      "word": "Blue",
+      "start": 1.88,
+      "end": 2.04,
+      "beat": 0
+    },
+    {
+      "word": "sky",
+      "start": 2.04,
+      "end": 2.32,
+      "beat": 0
+    },
+    {
+      "word": "overhead.",
+      "start": 2.32,
+      "end": 2.8,
+      "beat": 0
+    },
+    {
+      "word": "Leo",
+      "start": 3.14,
+      "end": 3.4,
+      "beat": 0
+    },
+    {
+      "word": "and",
+      "start": 3.4,
+      "end": 3.6,
+      "beat": 0
+    },
+    {
+      "word": "Maya",
+      "start": 3.6,
+      "end": 3.9,
+      "beat": 0
+    },
+    {
+      "word": "have",
+      "start": 3.9,
+      "end": 4.16,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 4.16,
+      "end": 4.22,
+      "beat": 0
+    },
+    {
+      "word": "blanket,",
+      "start": 4.22,
+      "end": 4.58,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 4.9,
+      "end": 4.94,
+      "beat": 0
+    },
+    {
+      "word": "cooler,",
+      "start": 4.94,
+      "end": 5.26,
+      "beat": 0
+    },
+    {
+      "word": "and",
+      "start": 5.5,
+      "end": 5.54,
+      "beat": 0
+    },
+    {
+      "word": "far",
+      "start": 5.54,
+      "end": 5.84,
+      "beat": 0
+    },
+    {
+      "word": "too",
+      "start": 5.84,
+      "end": 6.08,
+      "beat": 0
+    },
+    {
+      "word": "much",
+      "start": 6.08,
+      "end": 6.28,
+      "beat": 0
+    },
+    {
+      "word": "potato",
+      "start": 6.28,
+      "end": 6.64,
+      "beat": 0
+    },
+    {
+      "word": "salad.",
+      "start": 6.64,
+      "end": 7.02,
+      "beat": 0
+    },
+    {
+      "word": "Then",
+      "start": 7.32,
+      "end": 7.48,
+      "beat": 1
+    },
+    {
+      "word": "there's",
+      "start": 7.48,
+      "end": 7.7,
+      "beat": 1
+    },
+    {
+      "word": "a",
+      "start": 7.7,
+      "end": 7.76,
+      "beat": 1
+    },
+    {
+      "word": "rumble,",
+      "start": 7.76,
+      "end": 8.12,
+      "beat": 1
+    },
+    {
+      "word": "so",
+      "start": 8.2,
+      "end": 8.42,
+      "beat": 1
+    },
+    {
+      "word": "soft",
+      "start": 8.42,
+      "end": 8.74,
+      "beat": 1
+    },
+    {
+      "word": "that",
+      "start": 8.74,
+      "end": 9.08,
+      "beat": 1
+    },
+    {
+      "word": "Leo",
+      "start": 9.08,
+      "end": 9.34,
+      "beat": 1
+    },
+    {
+      "word": "blames",
+      "start": 9.34,
+      "end": 9.78,
+      "beat": 1
+    },
+    {
+      "word": "his",
+      "start": 9.78,
+      "end": 9.94,
+      "beat": 1
+    },
+    {
+      "word": "stomach.",
+      "start": 9.94,
+      "end": 10.2,
+      "beat": 1
+    },
+    {
+      "word": "That",
+      "start": 10.555,
+      "end": 10.735,
+      "beat": 2
+    },
+    {
+      "word": "rumble",
+      "start": 10.735,
+      "end": 11.135,
+      "beat": 2
+    },
+    {
+      "word": "is",
+      "start": 11.135,
+      "end": 11.255,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 11.255,
+      "end": 11.355,
+      "beat": 2
+    },
+    {
+      "word": "most",
+      "start": 11.355,
+      "end": 11.575,
+      "beat": 2
+    },
+    {
+      "word": "useful",
+      "start": 11.575,
+      "end": 11.835,
+      "beat": 2
+    },
+    {
+      "word": "thing",
+      "start": 11.835,
+      "end": 12.275,
+      "beat": 2
+    },
+    {
+      "word": "anyone",
+      "start": 12.275,
+      "end": 12.615,
+      "beat": 2
+    },
+    {
+      "word": "will",
+      "start": 12.615,
+      "end": 12.875,
+      "beat": 2
+    },
+    {
+      "word": "tell",
+      "start": 12.875,
+      "end": 13.175,
+      "beat": 2
+    },
+    {
+      "word": "him",
+      "start": 13.175,
+      "end": 13.275,
+      "beat": 2
+    },
+    {
+      "word": "all",
+      "start": 13.275,
+      "end": 13.495,
+      "beat": 2
+    },
+    {
+      "word": "day.",
+      "start": 13.495,
+      "end": 13.775,
+      "beat": 2
+    },
+    {
+      "word": "You",
+      "start": 14.095,
+      "end": 14.235,
+      "beat": 2
+    },
+    {
+      "word": "can",
+      "start": 14.235,
+      "end": 14.395,
+      "beat": 2
+    },
+    {
+      "word": "only",
+      "start": 14.395,
+      "end": 14.715,
+      "beat": 2
+    },
+    {
+      "word": "hear",
+      "start": 14.715,
+      "end": 14.915,
+      "beat": 2
+    },
+    {
+      "word": "thunder",
+      "start": 14.915,
+      "end": 15.275,
+      "beat": 2
+    },
+    {
+      "word": "from",
+      "start": 15.275,
+      "end": 15.515,
+      "beat": 2
+    },
+    {
+      "word": "about",
+      "start": 15.515,
+      "end": 15.715,
+      "beat": 2
+    },
+    {
+      "word": "ten",
+      "start": 15.715,
+      "end": 16.035,
+      "beat": 2
+    },
+    {
+      "word": "miles",
+      "start": 16.035,
+      "end": 16.335,
+      "beat": 2
+    },
+    {
+      "word": "away.",
+      "start": 16.335,
+      "end": 16.695,
+      "beat": 2
+    },
+    {
+      "word": "And",
+      "start": 17.135,
+      "end": 17.195,
+      "beat": 2
+    },
+    {
+      "word": "lightning",
+      "start": 17.195,
+      "end": 17.475,
+      "beat": 2
+    },
+    {
+      "word": "can",
+      "start": 17.475,
+      "end": 17.715,
+      "beat": 2
+    },
+    {
+      "word": "land",
+      "start": 17.715,
+      "end": 17.915,
+      "beat": 2
+    },
+    {
+      "word": "ten",
+      "start": 17.915,
+      "end": 18.275,
+      "beat": 2
+    },
+    {
+      "word": "miles",
+      "start": 18.275,
+      "end": 18.635,
+      "beat": 2
+    },
+    {
+      "word": "from",
+      "start": 18.635,
+      "end": 18.855,
+      "beat": 2
+    },
+    {
+      "word": "its",
+      "start": 18.855,
+      "end": 18.995,
+      "beat": 2
+    },
+    {
+      "word": "storm,",
+      "start": 18.995,
+      "end": 19.315,
+      "beat": 2
+    },
+    {
+      "word": "sometimes",
+      "start": 19.475,
+      "end": 19.735,
+      "beat": 2
+    },
+    {
+      "word": "more.",
+      "start": 19.735,
+      "end": 20.155,
+      "beat": 2
+    },
+    {
+      "word": "So",
+      "start": 20.44,
+      "end": 20.62,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 20.62,
+      "end": 20.74,
+      "beat": 3
+    },
+    {
+      "word": "rule",
+      "start": 20.74,
+      "end": 20.98,
+      "beat": 3
+    },
+    {
+      "word": "is",
+      "start": 20.98,
+      "end": 21.18,
+      "beat": 3
+    },
+    {
+      "word": "simple,",
+      "start": 21.18,
+      "end": 21.5,
+      "beat": 3
+    },
+    {
+      "word": "and",
+      "start": 21.76,
+      "end": 21.8,
+      "beat": 3
+    },
+    {
+      "word": "slightly",
+      "start": 21.8,
+      "end": 22.12,
+      "beat": 3
+    },
+    {
+      "word": "annoying.",
+      "start": 22.12,
+      "end": 22.52,
+      "beat": 3
+    },
+    {
+      "word": "If",
+      "start": 22.92,
+      "end": 23.04,
+      "beat": 3
+    },
+    {
+      "word": "you",
+      "start": 23.04,
+      "end": 23.16,
+      "beat": 3
+    },
+    {
+      "word": "can",
+      "start": 23.16,
+      "end": 23.3,
+      "beat": 3
+    },
+    {
+      "word": "hear",
+      "start": 23.3,
+      "end": 23.54,
+      "beat": 3
+    },
+    {
+      "word": "it,",
+      "start": 23.54,
+      "end": 23.7,
+      "beat": 3
+    },
+    {
+      "word": "it",
+      "start": 23.92,
+      "end": 24.0,
+      "beat": 3
+    },
+    {
+      "word": "can",
+      "start": 24.0,
+      "end": 24.12,
+      "beat": 3
+    },
+    {
+      "word": "already",
+      "start": 24.12,
+      "end": 24.48,
+      "beat": 3
+    },
+    {
+      "word": "reach",
+      "start": 24.48,
+      "end": 24.78,
+      "beat": 3
+    },
+    {
+      "word": "you.",
+      "start": 24.78,
+      "end": 25.0,
+      "beat": 3
+    },
+    {
+      "word": "Maya",
+      "start": 25.192,
+      "end": 25.452,
+      "beat": 4
+    },
+    {
+      "word": "starts",
+      "start": 25.452,
+      "end": 25.752,
+      "beat": 4
+    },
+    {
+      "word": "packing.",
+      "start": 25.752,
+      "end": 26.172,
+      "beat": 4
+    },
+    {
+      "word": "Leo",
+      "start": 26.452,
+      "end": 26.632,
+      "beat": 4
+    },
+    {
+      "word": "starts",
+      "start": 26.632,
+      "end": 26.952,
+      "beat": 4
+    },
+    {
+      "word": "negotiating.",
+      "start": 26.952,
+      "end": 27.592,
+      "beat": 4
+    },
+    {
+      "word": "His",
+      "start": 27.912,
+      "end": 28.032,
+      "beat": 4
+    },
+    {
+      "word": "position",
+      "start": 28.032,
+      "end": 28.432,
+      "beat": 4
+    },
+    {
+      "word": "is",
+      "start": 28.432,
+      "end": 28.612,
+      "beat": 4
+    },
+    {
+      "word": "that",
+      "start": 28.612,
+      "end": 28.772,
+      "beat": 4
+    },
+    {
+      "word": "clouds",
+      "start": 28.772,
+      "end": 29.132,
+      "beat": 4
+    },
+    {
+      "word": "always",
+      "start": 29.132,
+      "end": 29.552,
+      "beat": 4
+    },
+    {
+      "word": "look",
+      "start": 29.552,
+      "end": 29.812,
+      "beat": 4
+    },
+    {
+      "word": "worse",
+      "start": 29.812,
+      "end": 30.052,
+      "beat": 4
+    },
+    {
+      "word": "than",
+      "start": 30.052,
+      "end": 30.252,
+      "beat": 4
+    },
+    {
+      "word": "they",
+      "start": 30.252,
+      "end": 30.412,
+      "beat": 4
+    },
+    {
+      "word": "are,",
+      "start": 30.412,
+      "end": 30.632,
+      "beat": 4
+    },
+    {
+      "word": "which",
+      "start": 30.892,
+      "end": 31.032,
+      "beat": 4
+    },
+    {
+      "word": "is",
+      "start": 31.032,
+      "end": 31.152,
+      "beat": 4
+    },
+    {
+      "word": "also",
+      "start": 31.152,
+      "end": 31.412,
+      "beat": 4
+    },
+    {
+      "word": "what",
+      "start": 31.412,
+      "end": 31.632,
+      "beat": 4
+    },
+    {
+      "word": "he",
+      "start": 31.632,
+      "end": 31.712,
+      "beat": 4
+    },
+    {
+      "word": "said",
+      "start": 31.712,
+      "end": 31.892,
+      "beat": 4
+    },
+    {
+      "word": "about",
+      "start": 31.892,
+      "end": 32.072,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 32.072,
+      "end": 32.232,
+      "beat": 4
+    },
+    {
+      "word": "potato",
+      "start": 32.232,
+      "end": 32.552,
+      "beat": 4
+    },
+    {
+      "word": "salad.",
+      "start": 32.552,
+      "end": 32.952,
+      "beat": 4
+    },
+    {
+      "word": "Then",
+      "start": 33.242,
+      "end": 33.402,
+      "beat": 5
+    },
+    {
+      "word": "comes",
+      "start": 33.402,
+      "end": 33.662,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 33.662,
+      "end": 33.782,
+      "beat": 5
+    },
+    {
+      "word": "flash,",
+      "start": 33.782,
+      "end": 34.162,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 34.422,
+      "end": 34.542,
+      "beat": 5
+    },
+    {
+      "word": "Leo",
+      "start": 34.542,
+      "end": 34.762,
+      "beat": 5
+    },
+    {
+      "word": "does",
+      "start": 34.762,
+      "end": 35.022,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 35.022,
+      "end": 35.182,
+      "beat": 5
+    },
+    {
+      "word": "thing",
+      "start": 35.182,
+      "end": 35.382,
+      "beat": 5
+    },
+    {
+      "word": "where",
+      "start": 35.382,
+      "end": 35.562,
+      "beat": 5
+    },
+    {
+      "word": "you",
+      "start": 35.562,
+      "end": 35.682,
+      "beat": 5
+    },
+    {
+      "word": "count",
+      "start": 35.682,
+      "end": 35.942,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 35.942,
+      "end": 36.122,
+      "beat": 5
+    },
+    {
+      "word": "seconds",
+      "start": 36.122,
+      "end": 36.422,
+      "beat": 5
+    },
+    {
+      "word": "after",
+      "start": 36.422,
+      "end": 36.762,
+      "beat": 5
+    },
+    {
+      "word": "it.",
+      "start": 36.762,
+      "end": 36.922,
+      "beat": 5
+    },
+    {
+      "word": "Five",
+      "start": 37.162,
+      "end": 37.442,
+      "beat": 5
+    },
+    {
+      "word": "seconds",
+      "start": 37.442,
+      "end": 37.782,
+      "beat": 5
+    },
+    {
+      "word": "is",
+      "start": 37.782,
+      "end": 38.002,
+      "beat": 5
+    },
+    {
+      "word": "one",
+      "start": 38.002,
+      "end": 38.262,
+      "beat": 5
+    },
+    {
+      "word": "mile.",
+      "start": 38.262,
+      "end": 38.562,
+      "beat": 5
+    },
+    {
+      "word": "He",
+      "start": 38.902,
+      "end": 39.002,
+      "beat": 5
+    },
+    {
+      "word": "gets",
+      "start": 39.002,
+      "end": 39.162,
+      "beat": 5
+    },
+    {
+      "word": "to",
+      "start": 39.162,
+      "end": 39.362,
+      "beat": 5
+    },
+    {
+      "word": "fifteen.",
+      "start": 39.362,
+      "end": 39.702,
+      "beat": 5
+    },
+    {
+      "word": "Three",
+      "start": 40.142,
+      "end": 40.342,
+      "beat": 5
+    },
+    {
+      "word": "miles.",
+      "start": 40.342,
+      "end": 40.682,
+      "beat": 5
+    },
+    {
+      "word": "Plenty",
+      "start": 41.042,
+      "end": 41.302,
+      "beat": 5
+    },
+    {
+      "word": "of",
+      "start": 41.302,
+      "end": 41.422,
+      "beat": 5
+    },
+    {
+      "word": "time,",
+      "start": 41.422,
+      "end": 41.722,
+      "beat": 5
+    },
+    {
+      "word": "he",
+      "start": 41.882,
+      "end": 41.962,
+      "beat": 5
+    },
+    {
+      "word": "says.",
+      "start": 41.962,
+      "end": 42.162,
+      "beat": 5
+    },
+    {
+      "word": "He's",
+      "start": 42.503,
+      "end": 42.683,
+      "beat": 6
+    },
+    {
+      "word": "right",
+      "start": 42.683,
+      "end": 42.863,
+      "beat": 6
+    },
+    {
+      "word": "about",
+      "start": 42.863,
+      "end": 43.063,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 43.063,
+      "end": 43.203,
+      "beat": 6
+    },
+    {
+      "word": "distance.",
+      "start": 43.203,
+      "end": 43.503,
+      "beat": 6
+    },
+    {
+      "word": "He's",
+      "start": 43.923,
+      "end": 44.123,
+      "beat": 6
+    },
+    {
+      "word": "wrong",
+      "start": 44.123,
+      "end": 44.303,
+      "beat": 6
+    },
+    {
+      "word": "about",
+      "start": 44.303,
+      "end": 44.523,
+      "beat": 6
+    },
+    {
+      "word": "what",
+      "start": 44.523,
+      "end": 44.743,
+      "beat": 6
+    },
+    {
+      "word": "it",
+      "start": 44.743,
+      "end": 44.843,
+      "beat": 6
+    },
+    {
+      "word": "means.",
+      "start": 44.843,
+      "end": 45.123,
+      "beat": 6
+    },
+    {
+      "word": "The",
+      "start": 45.483,
+      "end": 45.603,
+      "beat": 6
+    },
+    {
+      "word": "next",
+      "start": 45.603,
+      "end": 45.823,
+      "beat": 6
+    },
+    {
+      "word": "one",
+      "start": 45.823,
+      "end": 46.023,
+      "beat": 6
+    },
+    {
+      "word": "doesn't",
+      "start": 46.023,
+      "end": 46.403,
+      "beat": 6
+    },
+    {
+      "word": "have",
+      "start": 46.403,
+      "end": 46.523,
+      "beat": 6
+    },
+    {
+      "word": "to",
+      "start": 46.523,
+      "end": 46.683,
+      "beat": 6
+    },
+    {
+      "word": "land",
+      "start": 46.683,
+      "end": 46.923,
+      "beat": 6
+    },
+    {
+      "word": "where",
+      "start": 46.923,
+      "end": 47.123,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 47.123,
+      "end": 47.243,
+      "beat": 6
+    },
+    {
+      "word": "last",
+      "start": 47.243,
+      "end": 47.523,
+      "beat": 6
+    },
+    {
+      "word": "one",
+      "start": 47.523,
+      "end": 47.683,
+      "beat": 6
+    },
+    {
+      "word": "did.",
+      "start": 47.683,
+      "end": 47.883,
+      "beat": 6
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "aligned"
+  }
+}

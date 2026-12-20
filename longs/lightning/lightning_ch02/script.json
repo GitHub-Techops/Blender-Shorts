@@ -1,0 +1,484 @@
+{
+ "youtube_title": "ch02 Half An Hour Earlier",
+ "target_seconds": [
+  40,
+  54
+ ],
+ "roster": {
+  "male": "nathan",
+  "female": "sophia"
+ },
+ "world": {
+  "set": "park (one big tree, lamp post, picnic), storm and sunny light; light-blue cutaway stage for the x-ray parts"
+ },
+ "beats": [
+  {
+   "index": 0,
+   "humour": "far too much potato salad",
+   "narration": "Here's the park, half an hour ago. Blue sky overhead. Leo and Maya have a blanket, a cooler, and far too much potato salad.",
+   "shots": [
+    {
+     "text": "Here's the park, half an hour ago. Blue sky overhead. Leo and Maya have a blanket, a cooler, and far too much potato salad.",
+     "visual_prompt": "Bright park, wide. The two on a picnic blanket beside one big tree, an enormous bowl between them.",
+     "world_cam": {
+      "target": "wide",
+      "size": 0.8,
+      "end_size": 0.944,
+      "dir": [
+       0.15,
+       -1,
+       0.06
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "leo",
+        "target": "both",
+        "size": 0.62,
+        "end_size": 0.707,
+        "dir": [
+         0.2,
+         -1,
+         0.14
+        ],
+        "in": "glide",
+        "in_frames": 30
+       },
+       {
+        "word": "far",
+        "target": "bowl",
+        "size": 0.6,
+        "end_size": 0.684,
+        "dir": [
+         0.3,
+         -1,
+         0.75
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "birds",
+       "gain_db": -22,
+       "at": 0.0
+      },
+      {
+       "sfx": "pad_warm",
+       "gain_db": -28,
+       "at": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "humour": "he blames his stomach",
+   "narration": "Then there's a rumble, so soft that Leo blames his stomach.",
+   "shots": [
+    {
+     "text": "Then there's a rumble, so soft that Leo blames his stomach.",
+     "visual_prompt": "Leo pats his stomach. Behind him, on the horizon, a dark line of cloud.",
+     "world_cam": {
+      "target": "leo",
+      "size": 0.7,
+      "end_size": 0.826,
+      "dir": [
+       0.5,
+       -1,
+       0.05
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "blames",
+        "target": "belly",
+        "size": 0.55,
+        "end_size": 0.627,
+        "dir": [
+         0.35,
+         -1,
+         0.1
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "rumble",
+       "gain_db": -8,
+       "word": "rumble"
+      },
+      {
+       "sfx": "bloop",
+       "gain_db": -14,
+       "word": "stomach"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "humour": "serious",
+   "narration": "That rumble is the most useful thing anyone will tell him all day. You can only hear thunder from about ten miles away. And lightning can land ten miles from its storm, sometimes more.",
+   "shots": [
+    {
+     "text": "That rumble is the most useful thing anyone will tell him all day. You can only hear thunder from about ten miles away. And lightning can land ten miles from its storm, sometimes more.",
+     "visual_prompt": "Aerial map view: the storm, a yellow ring ten miles wide, the picnic just inside its edge. A bolt reaches out sideways to the ring.",
+     "world_cam": {
+      "target": "map_storm",
+      "size": 0.6,
+      "end_size": 0.708,
+      "dir": [
+       0.1,
+       -1,
+       0.5
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "ten",
+        "target": "map",
+        "size": 1.2,
+        "end_size": 1.368,
+        "dir": [
+         0.1,
+         -1,
+         0.75
+        ],
+        "in": "glide",
+        "in_frames": 22
+       },
+       {
+        "word": "lightning",
+        "target": "map_picnic",
+        "size": 0.6,
+        "end_size": 0.684,
+        "dir": [
+         0.35,
+         -1,
+         0.45
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "rumble",
+       "gain_db": -10,
+       "word": "hear"
+      },
+      {
+       "sfx": "pop",
+       "gain_db": -12,
+       "word": "ten"
+      },
+      {
+       "sfx": "zap",
+       "gain_db": -8,
+       "word": "lightning"
+      },
+      {
+       "sfx": "thunder",
+       "gain_db": -14,
+       "word": "storm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "humour": "slightly annoying",
+   "narration": "So the rule is simple, and slightly annoying. If you can hear it, it can already reach you.",
+   "shots": [
+    {
+     "text": "So the rule is simple, and slightly annoying. If you can hear it, it can already reach you.",
+     "visual_prompt": "Back on the blanket: Maya looks at the sky, Leo looks at the sandwiches.",
+     "world_cam": {
+      "target": "maya",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       -0.35,
+       -1,
+       -0.02
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "hear",
+        "target": "leo",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         0.35,
+         -1,
+         0.08
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "reach",
+        "target": "both",
+        "size": 0.72,
+        "end_size": 0.821,
+        "dir": [
+         0.1,
+         -1,
+         0.12
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "humour": "what he said about the potato salad",
+   "narration": "Maya starts packing. Leo starts negotiating. His position is that clouds always look worse than they are, which is also what he said about the potato salad.",
+   "shots": [
+    {
+     "text": "Maya starts packing. Leo starts negotiating. His position is that clouds always look worse than they are, which is also what he said about the potato salad.",
+     "visual_prompt": "Maya folds the blanket while Leo is still sitting on it.",
+     "world_cam": {
+      "target": "both",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.05,
+       -1,
+       0.1
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "negotiating",
+        "target": "leo",
+        "size": 0.68,
+        "end_size": 0.775,
+        "dir": [
+         0.3,
+         -1,
+         0.03
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "clouds",
+        "target": "horizon",
+        "size": 0.85,
+        "end_size": 0.969,
+        "dir": [
+         0.1,
+         -1,
+         0.02
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "potato",
+        "target": "bowl",
+        "size": 0.65,
+        "end_size": 0.741,
+        "dir": [
+         0.2,
+         -1,
+         0.65
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "rustle",
+       "gain_db": -14,
+       "word": "packing"
+      },
+      {
+       "sfx": "boing",
+       "gain_db": -20,
+       "word": "potato"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "humour": "Leo's confidence",
+   "narration": "Then comes a flash, and Leo does the thing where you count the seconds after it. Five seconds is one mile. He gets to fifteen. Three miles. Plenty of time, he says.",
+   "shots": [
+    {
+     "text": "Then comes a flash, and Leo does the thing where you count the seconds after it. Five seconds is one mile. He gets to fifteen. Three miles. Plenty of time, he says.",
+     "visual_prompt": "A far flash, Leo counting on his fingers, very pleased with himself. A yellow 3 MILES label over the hill.",
+     "world_cam": {
+      "target": "horizon",
+      "size": 0.8,
+      "end_size": 0.944,
+      "dir": [
+       0.2,
+       -1,
+       0.0
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "count",
+        "target": "count",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         0.3,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "plenty",
+        "target": "count",
+        "size": 0.95,
+        "end_size": 1.083,
+        "dir": [
+         0.35,
+         -1,
+         0.0
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "crack",
+       "gain_db": -8,
+       "word": "flash"
+      },
+      {
+       "sfx": "tick",
+       "gain_db": -8,
+       "word": "five"
+      },
+      {
+       "sfx": "tick",
+       "gain_db": -8,
+       "word": "mile"
+      },
+      {
+       "sfx": "ding",
+       "gain_db": -12,
+       "word": "fifteen"
+      },
+      {
+       "sfx": "thunder",
+       "gain_db": -12,
+       "word": "three"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "humour": "serious",
+   "narration": "He's right about the distance. He's wrong about what it means. The next one doesn't have to land where the last one did.",
+   "shots": [
+    {
+     "text": "He's right about the distance. He's wrong about what it means. The next one doesn't have to land where the last one did.",
+     "visual_prompt": "The label stays over the hill while the cloud slides over the park behind him.",
+     "world_cam": {
+      "target": "count",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.3,
+       -1,
+       0.03
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "wrong",
+        "target": "leo_face",
+        "size": 0.66,
+        "end_size": 0.752,
+        "dir": [
+         -0.25,
+         -1,
+         -0.1
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "next",
+        "target": "wide",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         0.15,
+         -1,
+         -0.02
+        ],
+        "in": "glide",
+        "in_frames": 24
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "wind",
+       "gain_db": -16,
+       "word": "wrong"
+      },
+      {
+       "sfx": "rumble",
+       "gain_db": -10,
+       "word": "next"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

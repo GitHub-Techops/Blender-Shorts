@@ -1,0 +1,392 @@
+{
+ "youtube_title": "ch08 The Morning After",
+ "target_seconds": [
+  36,
+  49
+ ],
+ "roster": {
+  "male": "nathan",
+  "female": "sophia"
+ },
+ "world": {
+  "set": "park (one big tree, lamp post, picnic), storm and sunny light; light-blue cutaway stage for the x-ray parts"
+ },
+ "beats": [
+  {
+   "index": 0,
+   "humour": "nine times",
+   "narration": "Leo wakes up with no idea what happened. The whole afternoon is missing. He asks the same question nine times, and Maya answers it nine times.",
+   "shots": [
+    {
+     "text": "Leo wakes up with no idea what happened. The whole afternoon is missing. He asks the same question nine times, and Maya answers it nine times.",
+     "visual_prompt": "Next morning, a sunny garden. Leo in a chair under a blanket, asking; Maya's face, holding on, the ninth time.",
+     "world_cam": {
+      "target": "garden",
+      "size": 0.8,
+      "end_size": 0.944,
+      "dir": [
+       0.15,
+       -1,
+       0.06
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "afternoon",
+        "target": "leo_face",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         -0.1,
+         -1,
+         0.0
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "question",
+        "target": "pair_tag",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         0.05,
+         -1,
+         0.02
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "birds",
+       "gain_db": -20,
+       "at": 0.0
+      },
+      {
+       "sfx": "pad_warm",
+       "gain_db": -26,
+       "at": 0.0
+      },
+      {
+       "sfx": "tick",
+       "gain_db": -10,
+       "word": "nine"
+      },
+      {
+       "sfx": "ding",
+       "gain_db": -14,
+       "word": "answers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "humour": "serious",
+   "narration": "His legs had scared the doctors the most. After the strike they were cold, blue, and completely limp. Lightning can do that. It makes blood vessels clamp shut and nerves go silent.",
+   "shots": [
+    {
+     "text": "His legs had scared the doctors the most. After the strike they were cold, blue, and completely limp. Lightning can do that. It makes blood vessels clamp shut and nerves go silent.",
+     "visual_prompt": "X-ray legs: vessels squeezed to threads, skin pale blue, nerve lines dark.",
+     "world_cam": {
+      "target": "legs",
+      "size": 0.8,
+      "end_size": 0.944,
+      "dir": [
+       0.2,
+       -1,
+       0.05
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "blue",
+        "target": "thigh",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         -0.2,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "blood",
+        "target": "thigh",
+        "size": 0.65,
+        "end_size": 0.741,
+        "dir": [
+         0.15,
+         -1,
+         0.0
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "nerves",
+        "target": "legs",
+        "size": 0.85,
+        "end_size": 0.969,
+        "dir": [
+         0.1,
+         -1,
+         0.02
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "suck",
+       "gain_db": -12,
+       "word": "blue"
+      },
+      {
+       "sfx": "zap",
+       "gain_db": -10,
+       "word": "lightning"
+      },
+      {
+       "sfx": "crack",
+       "gain_db": -14,
+       "word": "clamp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "humour": "hard to say",
+   "narration": "Then, over a few hours, they came back. In most people they do. It has a name, keraunoparalysis, which is hard to say even if you haven't been hit by lightning.",
+   "shots": [
+    {
+     "text": "Then, over a few hours, they came back. In most people they do. It has a name, keraunoparalysis, which is hard to say even if you haven't been hit by lightning.",
+     "visual_prompt": "The vessels open, colour floods down to the toes, one toe wiggles. The word floats past in yellow.",
+     "world_cam": {
+      "target": "legs",
+      "size": 0.78,
+      "end_size": 0.92,
+      "dir": [
+       -0.2,
+       -1,
+       0.05
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "most",
+        "target": "feet",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         0.3,
+         -1,
+         0.15
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "name",
+        "target": "word",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         0.0,
+         -1,
+         0.02
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "gain_db": -14,
+       "word": "back"
+      },
+      {
+       "sfx": "bloop",
+       "gain_db": -12,
+       "word": "most"
+      },
+      {
+       "sfx": "pop",
+       "gain_db": -8,
+       "word": "keraunoparalysis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "humour": "serious",
+   "narration": "And across his shoulder, there's a fern. A red, branching, strangely beautiful fern, printed on his skin.",
+   "shots": [
+    {
+     "text": "And across his shoulder, there's a fern. A red, branching, strangely beautiful fern, printed on his skin.",
+     "visual_prompt": "Collar pulled aside: a red branching pattern spread over the shoulder blade, close.",
+     "world_cam": {
+      "target": "shoulder",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.15,
+       -1,
+       0.05
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "branching",
+        "target": "fern",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         -0.12,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "shimmer",
+       "gain_db": -8,
+       "word": "fern"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "humour": "the only part he'll miss",
+   "narration": "It's called a Lichtenberg figure, and nobody is completely sure what makes it. The best guess is tiny blood vessels, leaking where the current went by. It shows up within hours, and it's gone within days. It's the only part of this that Leo will miss.",
+   "shots": [
+    {
+     "text": "It's called a Lichtenberg figure, and nobody is completely sure what makes it. The best guess is tiny blood vessels, leaking where the current went by. It shows up within hours, and it's gone within days. It's the only part of this that Leo will miss.",
+     "visual_prompt": "Macro skin cutaway: tiny vessels leaking in a branching pattern. Back out: Leo trying to see his own back in a mirror.",
+     "world_cam": {
+      "target": "shoulder",
+      "size": 0.65,
+      "end_size": 0.767,
+      "dir": [
+       -0.15,
+       -1,
+       0.05
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "guess",
+        "target": "fern",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         0.1,
+         -1,
+         0.08
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "leaking",
+        "target": "fern_macro",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         0.15,
+         -1,
+         0.1
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "hours",
+        "target": "shoulder",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         0.0,
+         -1,
+         0.03
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "only",
+        "target": "pair",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         -0.1,
+         -1,
+         0.06
+        ],
+        "in": "cut",
+        "in_frames": 0
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "bloop",
+       "gain_db": -12,
+       "word": "leaking"
+      },
+      {
+       "sfx": "tick",
+       "gain_db": -8,
+       "word": "hours"
+      },
+      {
+       "sfx": "tick",
+       "gain_db": -8,
+       "word": "days"
+      },
+      {
+       "sfx": "birds",
+       "gain_db": -20,
+       "word": "only"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

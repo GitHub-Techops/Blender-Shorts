@@ -1,0 +1,319 @@
+{
+ "youtube_title": "ch11 One In A Million",
+ "target_seconds": [
+  28,
+  37
+ ],
+ "roster": {
+  "male": "nathan",
+  "female": "sophia"
+ },
+ "world": {
+  "set": "park (one big tree, lamp post, picnic), storm and sunny light; light-blue cutaway stage for the x-ray parts"
+ },
+ "beats": [
+  {
+   "index": 0,
+   "humour": "unless you're Roy Sullivan",
+   "narration": "In any one year, your odds of being struck are about one in a million. Which is comforting, unless you're a park ranger named Roy Sullivan.",
+   "shots": [
+    {
+     "text": "In any one year, your odds of being struck are about one in a million. Which is comforting, unless you're a park ranger named Roy Sullivan.",
+     "visual_prompt": "A crowd seen from above on the light-blue stage. One small figure in a ranger hat, with a small private cloud.",
+     "world_cam": {
+      "target": "crowd",
+      "size": 0.85,
+      "end_size": 1.003,
+      "dir": [
+       0.0,
+       -1,
+       0.75
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "comforting",
+        "target": "tiny_roy",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         0.1,
+         -1,
+         0.4
+        ],
+        "in": "glide",
+        "in_frames": 34
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "pad_warm",
+       "gain_db": -26,
+       "at": 0.0
+      },
+      {
+       "sfx": "rumble",
+       "gain_db": -12,
+       "word": "unless"
+      },
+      {
+       "sfx": "zap",
+       "gain_db": -6,
+       "word": "sullivan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "humour": "walking next to Roy",
+   "narration": "According to his park, he was hit seven times between nineteen forty-two and nineteen seventy-seven. And he survived all seven. After a while, people were a little nervous about walking next to him.",
+   "shots": [
+    {
+     "text": "According to his park, he was hit seven times between nineteen forty-two and nineteen seventy-seven. And he survived all seven. After a while, people were a little nervous about walking next to him.",
+     "visual_prompt": "Seven quick flashes, the ranger a little smokier each time. His fellow walkers drift a few steps away.",
+     "world_cam": {
+      "target": "roy",
+      "size": 0.78,
+      "end_size": 0.92,
+      "dir": [
+       0.1,
+       -1,
+       0.02
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "survived",
+        "target": "roy_face",
+        "size": 0.6,
+        "end_size": 0.684,
+        "dir": [
+         -0.1,
+         -1,
+         0.0
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "people",
+        "target": "walkers",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         0.05,
+         -1,
+         0.04
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "birds",
+       "gain_db": -24,
+       "at": 0.0
+      },
+      {
+       "sfx": "zap",
+       "gain_db": -4,
+       "word": "seven"
+      },
+      {
+       "sfx": "zap",
+       "gain_db": -4,
+       "word": "between"
+      },
+      {
+       "sfx": "zap",
+       "gain_db": -4,
+       "word": "nineteen"
+      },
+      {
+       "sfx": "zap",
+       "gain_db": -4,
+       "word": "survived"
+      },
+      {
+       "sfx": "boing",
+       "gain_db": -18,
+       "word": "nervous"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "humour": "serious",
+   "narration": "For the rest of us, it's one sound and one choice. A soft rumble, on a nice afternoon, when leaving feels a bit silly.",
+   "shots": [
+    {
+     "text": "For the rest of us, it's one sound and one choice. A soft rumble, on a nice afternoon, when leaving feels a bit silly.",
+     "visual_prompt": "One year later: the same park, blue sky, the same blanket, under nothing at all.",
+     "world_cam": {
+      "target": "wide",
+      "size": 0.8,
+      "end_size": 0.944,
+      "dir": [
+       0.12,
+       -1,
+       0.05
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "soft",
+        "target": "leo",
+        "size": 0.65,
+        "end_size": 0.741,
+        "dir": [
+         0.25,
+         -1,
+         0.04
+        ],
+        "in": "glide",
+        "in_frames": 24
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "birds",
+       "gain_db": -20,
+       "at": 0.0
+      },
+      {
+       "sfx": "rumble",
+       "gain_db": -8,
+       "word": "rumble"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "humour": "he has the seatbelt on",
+   "narration": "It's a year later. There's a rumble. Leo is already in the car. He has the seatbelt on.",
+   "shots": [
+    {
+     "text": "It's a year later. There's a rumble. Leo is already in the car. He has the seatbelt on.",
+     "visual_prompt": "A soft rumble. Maya turns: the blanket beside her is empty. Leo in the car, belted, waving at her to hurry.",
+     "world_cam": {
+      "target": "maya",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.05,
+       -1,
+       0.08
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "already",
+        "target": "cabin",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         0.08,
+         -1,
+         0.04
+        ],
+        "in": "cut",
+        "in_frames": 0
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "rumble",
+       "gain_db": -8,
+       "word": "rumble"
+      },
+      {
+       "sfx": "clunk",
+       "gain_db": -6,
+       "word": "seatbelt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "humour": "she leaves the potato salad",
+   "narration": "So Maya packs up alone, in no rush at all. And she leaves the potato salad.",
+   "shots": [
+    {
+     "text": "So Maya packs up alone, in no rush at all. And she leaves the potato salad.",
+     "visual_prompt": "The car drives off. The bowl stands alone on the grass. One bolt, right into the bowl.",
+     "world_cam": {
+      "target": "pack",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.1,
+       -1,
+       0.05
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "leaves",
+        "target": "salad",
+        "size": 0.6,
+        "end_size": 0.45,
+        "dir": [
+         0.15,
+         -1,
+         0.3
+        ],
+        "in": "cut",
+        "in_frames": 0
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "birds",
+       "gain_db": -24,
+       "at": 0.0
+      },
+      {
+       "sfx": "crack",
+       "gain_db": 0,
+       "at": 0.79
+      },
+      {
+       "sfx": "thunder",
+       "gain_db": -2,
+       "at": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

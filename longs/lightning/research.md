@@ -33,8 +33,10 @@ summary, so open the page and confirm it before voicing.
 | 10 | Tents and picnic shelters don't protect; a hard-topped metal car with windows closed does | https://www.cdc.gov/lightning/safety/ (search) | Show the car windows closed and nobody touching metal |
 | 10 | Wait 30 minutes after the last thunder | MSD Manual (read); NWS (search) | |
 | 11 | About one in a million per year | https://www.weather.gov/safety/lightning-odds (read): 1/1,222,000 ; CDC (read) | |
-| 11 | Roy Sullivan, 7 strikes 1942-1977 | https://en.wikipedia.org/wiki/Roy_Sullivan (read) | Documented by his superintendent, who saw none of them: hence "according to his park". Real person: generic ranger figure, no likeness. "People were nervous walking next to him": CONFIRM |
+| 11 | Roy Sullivan, 7 strikes 1942-1977 | https://en.wikipedia.org/wiki/Roy_Sullivan (read) | Documented by his superintendent, who saw none of them: hence "according to his park". Real person: generic ranger figure, no likeness. Wikipedia: "said to have been avoided by people during the later years of his life" |
 
 Left out because no page we could read supports them: sweat steam blowing clothes off, rubber shoes, channel width.
 
-To settle before voicing: open the pages marked (search), and the CONFIRM note in chapter 11.
+Second check the same day: the NWS electrification, stepped-leader and medical pages, LITFL and the CDC safety page were read
+and support their rows (LITFL gives < 24 h for Lichtenberg figures, Wikipedia "a few days"). CMAJ refused access; the
+StatPearls, Medscape and PMC rows and the stroke duration rest on search summaries.

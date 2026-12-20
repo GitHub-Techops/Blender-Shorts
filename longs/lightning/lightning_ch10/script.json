@@ -1,0 +1,600 @@
+{
+ "youtube_title": "ch10 What He Did Wrong",
+ "target_seconds": [
+  45,
+  60
+ ],
+ "roster": {
+  "male": "nathan",
+  "female": "sophia"
+ },
+ "world": {
+  "set": "park (one big tree, lamp post, picnic), storm and sunny light; light-blue cutaway stage for the x-ray parts"
+ },
+ "beats": [
+  {
+   "index": 0,
+   "humour": "serious",
+   "narration": "So what did Leo do wrong? Let's put him back, and let him try again.",
+   "shots": [
+    {
+     "text": "So what did Leo do wrong? Let's put him back, and let him try again.",
+     "visual_prompt": "The clouds roll backward once more. Leo back on the blanket, dry, bowl in hand, looking straight at us.",
+     "world_cam": {
+      "target": "leo_lying",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.2,
+       -1,
+       0.2
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "back",
+        "target": "leo_mid",
+        "size": 0.72,
+        "end_size": 0.821,
+        "dir": [
+         0.1,
+         -1,
+         0.03
+        ],
+        "in": "glide",
+        "in_frames": 20
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "rain",
+       "gain_db": -28,
+       "at": 0.0
+      },
+      {
+       "sfx": "pad_dark",
+       "gain_db": -26,
+       "at": 0.0
+      },
+      {
+       "sfx": "suck",
+       "gain_db": -6,
+       "word": "back"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "humour": "it only makes you shorter",
+   "narration": "He could crouch down low. People were taught that for years. The weather service now says it doesn't make you any safer. It only makes you shorter.",
+   "shots": [
+    {
+     "text": "He could crouch down low. People were taught that for years. The weather service now says it doesn't make you any safer. It only makes you shorter.",
+     "visual_prompt": "Leo crouches. The rings pass under him and light him up anyway. Rewind.",
+     "world_cam": {
+      "target": "leo_all",
+      "size": 0.78,
+      "end_size": 0.92,
+      "dir": [
+       0.15,
+       -1,
+       0.05
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "people",
+        "target": "crouch",
+        "size": 0.72,
+        "end_size": 0.821,
+        "dir": [
+         0.25,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "says",
+        "target": "wide",
+        "size": 0.85,
+        "end_size": 0.969,
+        "dir": [
+         0.1,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 22
+       },
+       {
+        "word": "only",
+        "target": "leo_all",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         0.05,
+         -1,
+         0.02
+        ],
+        "in": "glide",
+        "in_frames": 20
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "thunder",
+       "gain_db": -4,
+       "word": "doesn't"
+      },
+      {
+       "sfx": "crack",
+       "gain_db": -2,
+       "word": "doesn't"
+      },
+      {
+       "sfx": "boing",
+       "gain_db": -14,
+       "word": "shorter"
+      },
+      {
+       "sfx": "suck",
+       "gain_db": -8,
+       "at": 0.93
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "humour": "now he's a rug",
+   "narration": "He could lie flat. That's worse. Now he's touching far more of the ground, and the ground is exactly where most of the danger is.",
+   "shots": [
+    {
+     "text": "He could lie flat. That's worse. Now he's touching far more of the ground, and the ground is exactly where most of the danger is.",
+     "visual_prompt": "Leo flat on the grass like a rug; the rings light all of him. Rewind, slightly annoyed.",
+     "world_cam": {
+      "target": "rug",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.1,
+       -1,
+       0.35
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "ground",
+        "target": "wide",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         0.1,
+         -1,
+         0.2
+        ],
+        "in": "glide",
+        "in_frames": 22
+       },
+       {
+        "word": "exactly",
+        "target": "rug_face",
+        "size": 0.62,
+        "end_size": 0.707,
+        "dir": [
+         0.2,
+         -1,
+         0.35
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "stamp",
+       "gain_db": -8,
+       "word": "flat"
+      },
+      {
+       "sfx": "crack",
+       "gain_db": -2,
+       "word": "worse"
+      },
+      {
+       "sfx": "thunder",
+       "gain_db": -6,
+       "word": "worse"
+      },
+      {
+       "sfx": "buzz",
+       "gain_db": -14,
+       "word": "ground"
+      },
+      {
+       "sfx": "suck",
+       "gain_db": -8,
+       "at": 0.93
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "humour": "rain was never the problem",
+   "narration": "He could pick a smaller tree. Or the picnic shelter, or a tent. They all keep the rain off, and that's all they do. Rain was never the problem.",
+   "shots": [
+    {
+     "text": "He could pick a smaller tree. Or the picnic shelter, or a tent. They all keep the rain off, and that's all they do. Rain was never the problem.",
+     "visual_prompt": "Leo under a comically small tree, then in a tent, then under an umbrella held high. Each one gets a bolt and a rewind.",
+     "world_cam": {
+      "target": "cover",
+      "size": 0.78,
+      "end_size": 0.92,
+      "dir": [
+       0.12,
+       -1,
+       0.02
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "tent",
+        "target": "tent",
+        "size": 0.78,
+        "end_size": 0.889,
+        "dir": [
+         0.1,
+         -1,
+         0.06
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "never",
+        "target": "tent",
+        "size": 0.6,
+        "end_size": 0.684,
+        "dir": [
+         0.05,
+         -1,
+         0.04
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "crack",
+       "gain_db": -3,
+       "word": "tree"
+      },
+      {
+       "sfx": "pop",
+       "gain_db": -10,
+       "word": "shelter"
+      },
+      {
+       "sfx": "crack",
+       "gain_db": -3,
+       "word": "shelter"
+      },
+      {
+       "sfx": "pop",
+       "gain_db": -10,
+       "word": "tent"
+      },
+      {
+       "sfx": "crack",
+       "gain_db": -3,
+       "word": "tent"
+      },
+      {
+       "sfx": "suck",
+       "gain_db": -8,
+       "at": 0.94
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "humour": "lightning doesn't care about his belt",
+   "narration": "He could throw away everything metal. It makes no difference. Lightning doesn't care about his belt. It cares about how tall and how alone he is.",
+   "shots": [
+    {
+     "text": "He could throw away everything metal. It makes no difference. Lightning doesn't care about his belt. It cares about how tall and how alone he is.",
+     "visual_prompt": "Belt, keys and watch fly off. A bolt hits the tree anyway. Leo holds his trousers up.",
+     "world_cam": {
+      "target": "leo_all",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       -0.12,
+       -1,
+       0.04
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "lightning",
+        "target": "wide",
+        "size": 0.85,
+        "end_size": 0.969,
+        "dir": [
+         0.1,
+         -1,
+         0.04
+        ],
+        "in": "glide",
+        "in_frames": 20
+       },
+       {
+        "word": "belt",
+        "target": "leo_mid",
+        "size": 0.72,
+        "end_size": 0.821,
+        "dir": [
+         0.12,
+         -1,
+         0.02
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "tall",
+        "target": "wide",
+        "size": 0.9,
+        "end_size": 1.026,
+        "dir": [
+         0.2,
+         -1,
+         0.0
+        ],
+        "in": "glide",
+        "in_frames": 24
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "gain_db": -10,
+       "word": "throw"
+      },
+      {
+       "sfx": "whoosh",
+       "gain_db": -10,
+       "word": "metal"
+      },
+      {
+       "sfx": "stamp",
+       "gain_db": -10,
+       "word": "metal"
+      },
+      {
+       "sfx": "crack",
+       "gain_db": -3,
+       "word": "care"
+      },
+      {
+       "sfx": "boing",
+       "gain_db": -14,
+       "word": "belt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "humour": "he sits in the middle, eating",
+   "narration": "What works is boring. He goes inside a real building, or he gets in a car with a metal roof. The current runs around the outside of the car, and he sits in the middle, eating.",
+   "shots": [
+    {
+     "text": "What works is boring. He goes inside a real building, or he gets in a car with a metal roof. The current runs around the outside of the car, and he sits in the middle, eating.",
+     "visual_prompt": "Leo and Maya in a parked car. X-ray view: a strike flows over the metal body into the ground. He is eating.",
+     "world_cam": {
+      "target": "car",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.15,
+       -1,
+       0.1
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "current",
+        "target": "car_high",
+        "size": 0.82,
+        "end_size": 0.935,
+        "dir": [
+         -0.12,
+         -1,
+         0.1
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "sits",
+        "target": "cabin",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         0.05,
+         -1,
+         0.06
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "rain",
+       "gain_db": -28,
+       "at": 0.0
+      },
+      {
+       "sfx": "crack",
+       "gain_db": 0,
+       "word": "current"
+      },
+      {
+       "sfx": "thunder",
+       "gain_db": -5,
+       "word": "current"
+      },
+      {
+       "sfx": "sizzle",
+       "gain_db": -8,
+       "word": "outside"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "humour": "serious",
+   "narration": "And then he waits. Thirty minutes after the last thunder, not the last rain. That's the whole trick. Leo's real mistake wasn't the tree. It was the half hour before it.",
+   "shots": [
+    {
+     "text": "And then he waits. Thirty minutes after the last thunder, not the last rain. That's the whole trick. Leo's real mistake wasn't the tree. It was the half hour before it.",
+     "visual_prompt": "Rain stops, sun comes out, Leo reaches for the door handle. Maya locks it.",
+     "world_cam": {
+      "target": "car_high",
+      "size": 0.8,
+      "end_size": 0.944,
+      "dir": [
+       0.1,
+       -1,
+       0.06
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "thunder",
+        "target": "cabin",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         -0.1,
+         -1,
+         0.06
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "whole",
+        "target": "car_high",
+        "size": 0.85,
+        "end_size": 0.969,
+        "dir": [
+         0.1,
+         -1,
+         0.06
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "real",
+        "target": "picnic",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         0.1,
+         -1,
+         0.1
+        ],
+        "in": "cut",
+        "in_frames": 0
+       },
+       {
+        "word": "half",
+        "target": "horizon",
+        "size": 0.85,
+        "end_size": 0.969,
+        "dir": [
+         0.1,
+         -1,
+         0.02
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "tick",
+       "gain_db": -8,
+       "word": "thirty"
+      },
+      {
+       "sfx": "clunk",
+       "gain_db": -6,
+       "word": "rain"
+      },
+      {
+       "sfx": "ding",
+       "gain_db": -12,
+       "word": "whole"
+      },
+      {
+       "sfx": "birds",
+       "gain_db": -22,
+       "word": "real"
+      },
+      {
+       "sfx": "rumble",
+       "gain_db": -10,
+       "word": "half"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1335 @@
+{
+  "fps": 24,
+  "total_seconds": 55.425,
+  "total_frames": 1330,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "Here's the strange part. Leo's heart may not need her. A heart has its own spark, and after lightning, it sometimes just starts itself again.",
+      "start": 0.0,
+      "end": 7.737,
+      "frame_start": 0,
+      "frame_end": 186,
+      "frames": 186
+    },
+    {
+      "shot": 2,
+      "beat": 1,
+      "text": "There it goes. One beat. Then another. If this were a movie, he'd cough, sit up, and ask about the potato salad.",
+      "start": 7.737,
+      "end": 14.312,
+      "frame_start": 186,
+      "frame_end": 343,
+      "frames": 157
+    },
+    {
+      "shot": 3,
+      "beat": 2,
+      "text": "But breathing doesn't come from the chest. The order comes from the base of the brain, and that part has been knocked out cold. It can stay out much longer than the heart does.",
+      "start": 14.312,
+      "end": 22.42,
+      "frame_start": 343,
+      "frame_end": 538,
+      "frames": 195
+    },
+    {
+      "shot": 4,
+      "beat": 3,
+      "text": "So his heart is beating, and it's pumping blood with less oxygen in it every time. If nobody breathes for him, it can stop again. And this time, there may be no spark left to save it.",
+      "start": 22.42,
+      "end": 31.664,
+      "frame_start": 538,
+      "frame_end": 760,
+      "frames": 222
+    },
+    {
+      "shot": 5,
+      "beat": 4,
+      "text": "That's the trap. The lightning didn't finish him. The quiet after it could.",
+      "start": 31.664,
+      "end": 35.47,
+      "frame_start": 760,
+      "frame_end": 851,
+      "frames": 91
+    },
+    {
+      "shot": 6,
+      "beat": 5,
+      "text": "Maya can't see any of this. She doesn't know what his heart is doing. She only knows what the calm voice on the phone keeps telling her. He isn't breathing, so don't stop.",
+      "start": 35.47,
+      "end": 43.532,
+      "frame_start": 851,
+      "frame_end": 1045,
+      "frames": 194
+    },
+    {
+      "shot": 7,
+      "beat": 6,
+      "text": "So Maya tilts his head back, and breathes for him. It's two breaths, then back to pushing. She does it again and again, until she loses count.",
+      "start": 43.532,
+      "end": 51.137,
+      "frame_start": 1045,
+      "frame_end": 1227,
+      "frames": 182
+    },
+    {
+      "shot": 8,
+      "beat": 7,
+      "text": "And then, four minutes in, his chest moves, and she isn't the one moving it.",
+      "start": 51.137,
+      "end": 55.425,
+      "frame_start": 1227,
+      "frame_end": 1330,
+      "frames": 103
+    }
+  ],
+  "words": [
+    {
+      "word": "Here's",
+      "start": 0.0,
+      "end": 0.34,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 0.34,
+      "end": 0.46,
+      "beat": 0
+    },
+    {
+      "word": "strange",
+      "start": 0.46,
+      "end": 0.82,
+      "beat": 0
+    },
+    {
+      "word": "part.",
+      "start": 0.82,
+      "end": 1.1,
+      "beat": 0
+    },
+    {
+      "word": "Leo's",
+      "start": 1.42,
+      "end": 1.82,
+      "beat": 0
+    },
+    {
+      "word": "heart",
+      "start": 1.82,
+      "end": 2.02,
+      "beat": 0
+    },
+    {
+      "word": "may",
+      "start": 2.02,
+      "end": 2.24,
+      "beat": 0
+    },
+    {
+      "word": "not",
+      "start": 2.24,
+      "end": 2.46,
+      "beat": 0
+    },
+    {
+      "word": "need",
+      "start": 2.46,
+      "end": 2.7,
+      "beat": 0
+    },
+    {
+      "word": "her.",
+      "start": 2.7,
+      "end": 2.9,
+      "beat": 0
+    },
+    {
+      "word": "A",
+      "start": 3.14,
+      "end": 3.24,
+      "beat": 0
+    },
+    {
+      "word": "heart",
+      "start": 3.24,
+      "end": 3.44,
+      "beat": 0
+    },
+    {
+      "word": "has",
+      "start": 3.44,
+      "end": 3.66,
+      "beat": 0
+    },
+    {
+      "word": "its",
+      "start": 3.66,
+      "end": 3.82,
+      "beat": 0
+    },
+    {
+      "word": "own",
+      "start": 3.82,
+      "end": 4.02,
+      "beat": 0
+    },
+    {
+      "word": "spark,",
+      "start": 4.02,
+      "end": 4.36,
+      "beat": 0
+    },
+    {
+      "word": "and",
+      "start": 4.64,
+      "end": 4.82,
+      "beat": 0
+    },
+    {
+      "word": "after",
+      "start": 4.82,
+      "end": 5.14,
+      "beat": 0
+    },
+    {
+      "word": "lightning,",
+      "start": 5.14,
+      "end": 5.52,
+      "beat": 0
+    },
+    {
+      "word": "it",
+      "start": 5.72,
+      "end": 5.8,
+      "beat": 0
+    },
+    {
+      "word": "sometimes",
+      "start": 5.8,
+      "end": 6.16,
+      "beat": 0
+    },
+    {
+      "word": "just",
+      "start": 6.16,
+      "end": 6.48,
+      "beat": 0
+    },
+    {
+      "word": "starts",
+      "start": 6.48,
+      "end": 6.78,
+      "beat": 0
+    },
+    {
+      "word": "itself",
+      "start": 6.78,
+      "end": 7.16,
+      "beat": 0
+    },
+    {
+      "word": "again.",
+      "start": 7.16,
+      "end": 7.44,
+      "beat": 0
+    },
+    {
+      "word": "There",
+      "start": 7.737,
+      "end": 7.937,
+      "beat": 1
+    },
+    {
+      "word": "it",
+      "start": 7.937,
+      "end": 8.057,
+      "beat": 1
+    },
+    {
+      "word": "goes.",
+      "start": 8.057,
+      "end": 8.297,
+      "beat": 1
+    },
+    {
+      "word": "One",
+      "start": 8.677,
+      "end": 8.877,
+      "beat": 1
+    },
+    {
+      "word": "beat.",
+      "start": 8.877,
+      "end": 9.137,
+      "beat": 1
+    },
+    {
+      "word": "Then",
+      "start": 9.377,
+      "end": 9.577,
+      "beat": 1
+    },
+    {
+      "word": "another.",
+      "start": 9.577,
+      "end": 9.897,
+      "beat": 1
+    },
+    {
+      "word": "If",
+      "start": 10.137,
+      "end": 10.237,
+      "beat": 1
+    },
+    {
+      "word": "this",
+      "start": 10.237,
+      "end": 10.437,
+      "beat": 1
+    },
+    {
+      "word": "were",
+      "start": 10.437,
+      "end": 10.597,
+      "beat": 1
+    },
+    {
+      "word": "a",
+      "start": 10.597,
+      "end": 10.697,
+      "beat": 1
+    },
+    {
+      "word": "movie,",
+      "start": 10.697,
+      "end": 10.977,
+      "beat": 1
+    },
+    {
+      "word": "he'd",
+      "start": 11.297,
+      "end": 11.477,
+      "beat": 1
+    },
+    {
+      "word": "cough,",
+      "start": 11.477,
+      "end": 11.777,
+      "beat": 1
+    },
+    {
+      "word": "sit",
+      "start": 12.017,
+      "end": 12.257,
+      "beat": 1
+    },
+    {
+      "word": "up,",
+      "start": 12.257,
+      "end": 12.477,
+      "beat": 1
+    },
+    {
+      "word": "and",
+      "start": 12.697,
+      "end": 12.737,
+      "beat": 1
+    },
+    {
+      "word": "ask",
+      "start": 12.737,
+      "end": 12.997,
+      "beat": 1
+    },
+    {
+      "word": "about",
+      "start": 12.997,
+      "end": 13.217,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 13.217,
+      "end": 13.377,
+      "beat": 1
+    },
+    {
+      "word": "potato",
+      "start": 13.377,
+      "end": 13.697,
+      "beat": 1
+    },
+    {
+      "word": "salad.",
+      "start": 13.697,
+      "end": 14.057,
+      "beat": 1
+    },
+    {
+      "word": "But",
+      "start": 14.312,
+      "end": 14.472,
+      "beat": 2
+    },
+    {
+      "word": "breathing",
+      "start": 14.472,
+      "end": 14.772,
+      "beat": 2
+    },
+    {
+      "word": "doesn't",
+      "start": 14.772,
+      "end": 15.172,
+      "beat": 2
+    },
+    {
+      "word": "come",
+      "start": 15.172,
+      "end": 15.372,
+      "beat": 2
+    },
+    {
+      "word": "from",
+      "start": 15.372,
+      "end": 15.572,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 15.572,
+      "end": 15.692,
+      "beat": 2
+    },
+    {
+      "word": "chest.",
+      "start": 15.692,
+      "end": 15.992,
+      "beat": 2
+    },
+    {
+      "word": "The",
+      "start": 16.332,
+      "end": 16.432,
+      "beat": 2
+    },
+    {
+      "word": "order",
+      "start": 16.432,
+      "end": 16.672,
+      "beat": 2
+    },
+    {
+      "word": "comes",
+      "start": 16.672,
+      "end": 16.972,
+      "beat": 2
+    },
+    {
+      "word": "from",
+      "start": 16.972,
+      "end": 17.212,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 17.212,
+      "end": 17.312,
+      "beat": 2
+    },
+    {
+      "word": "base",
+      "start": 17.312,
+      "end": 17.552,
+      "beat": 2
+    },
+    {
+      "word": "of",
+      "start": 17.552,
+      "end": 17.692,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 17.692,
+      "end": 17.772,
+      "beat": 2
+    },
+    {
+      "word": "brain,",
+      "start": 17.772,
+      "end": 18.032,
+      "beat": 2
+    },
+    {
+      "word": "and",
+      "start": 18.212,
+      "end": 18.332,
+      "beat": 2
+    },
+    {
+      "word": "that",
+      "start": 18.332,
+      "end": 18.512,
+      "beat": 2
+    },
+    {
+      "word": "part",
+      "start": 18.512,
+      "end": 18.732,
+      "beat": 2
+    },
+    {
+      "word": "has",
+      "start": 18.732,
+      "end": 18.932,
+      "beat": 2
+    },
+    {
+      "word": "been",
+      "start": 18.932,
+      "end": 19.072,
+      "beat": 2
+    },
+    {
+      "word": "knocked",
+      "start": 19.072,
+      "end": 19.352,
+      "beat": 2
+    },
+    {
+      "word": "out",
+      "start": 19.352,
+      "end": 19.552,
+      "beat": 2
+    },
+    {
+      "word": "cold.",
+      "start": 19.552,
+      "end": 19.832,
+      "beat": 2
+    },
+    {
+      "word": "It",
+      "start": 20.132,
+      "end": 20.252,
+      "beat": 2
+    },
+    {
+      "word": "can",
+      "start": 20.252,
+      "end": 20.372,
+      "beat": 2
+    },
+    {
+      "word": "stay",
+      "start": 20.372,
+      "end": 20.592,
+      "beat": 2
+    },
+    {
+      "word": "out",
+      "start": 20.592,
+      "end": 20.772,
+      "beat": 2
+    },
+    {
+      "word": "much",
+      "start": 20.772,
+      "end": 20.992,
+      "beat": 2
+    },
+    {
+      "word": "longer",
+      "start": 20.992,
+      "end": 21.292,
+      "beat": 2
+    },
+    {
+      "word": "than",
+      "start": 21.292,
+      "end": 21.572,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 21.572,
+      "end": 21.692,
+      "beat": 2
+    },
+    {
+      "word": "heart",
+      "start": 21.692,
+      "end": 21.872,
+      "beat": 2
+    },
+    {
+      "word": "does.",
+      "start": 21.872,
+      "end": 22.112,
+      "beat": 2
+    },
+    {
+      "word": "So",
+      "start": 22.42,
+      "end": 22.6,
+      "beat": 3
+    },
+    {
+      "word": "his",
+      "start": 22.6,
+      "end": 22.74,
+      "beat": 3
+    },
+    {
+      "word": "heart",
+      "start": 22.74,
+      "end": 23.0,
+      "beat": 3
+    },
+    {
+      "word": "is",
+      "start": 23.0,
+      "end": 23.16,
+      "beat": 3
+    },
+    {
+      "word": "beating,",
+      "start": 23.16,
+      "end": 23.48,
+      "beat": 3
+    },
+    {
+      "word": "and",
+      "start": 23.78,
+      "end": 23.84,
+      "beat": 3
+    },
+    {
+      "word": "it's",
+      "start": 23.84,
+      "end": 24.0,
+      "beat": 3
+    },
+    {
+      "word": "pumping",
+      "start": 24.0,
+      "end": 24.26,
+      "beat": 3
+    },
+    {
+      "word": "blood",
+      "start": 24.26,
+      "end": 24.64,
+      "beat": 3
+    },
+    {
+      "word": "with",
+      "start": 24.64,
+      "end": 24.84,
+      "beat": 3
+    },
+    {
+      "word": "less",
+      "start": 24.84,
+      "end": 25.02,
+      "beat": 3
+    },
+    {
+      "word": "oxygen",
+      "start": 25.02,
+      "end": 25.58,
+      "beat": 3
+    },
+    {
+      "word": "in",
+      "start": 25.58,
+      "end": 25.74,
+      "beat": 3
+    },
+    {
+      "word": "it",
+      "start": 25.74,
+      "end": 25.86,
+      "beat": 3
+    },
+    {
+      "word": "every",
+      "start": 25.86,
+      "end": 26.08,
+      "beat": 3
+    },
+    {
+      "word": "time.",
+      "start": 26.08,
+      "end": 26.4,
+      "beat": 3
+    },
+    {
+      "word": "If",
+      "start": 26.62,
+      "end": 26.74,
+      "beat": 3
+    },
+    {
+      "word": "nobody",
+      "start": 26.74,
+      "end": 27.08,
+      "beat": 3
+    },
+    {
+      "word": "breathes",
+      "start": 27.08,
+      "end": 27.56,
+      "beat": 3
+    },
+    {
+      "word": "for",
+      "start": 27.56,
+      "end": 27.68,
+      "beat": 3
+    },
+    {
+      "word": "him,",
+      "start": 27.68,
+      "end": 27.86,
+      "beat": 3
+    },
+    {
+      "word": "it",
+      "start": 28.02,
+      "end": 28.08,
+      "beat": 3
+    },
+    {
+      "word": "can",
+      "start": 28.08,
+      "end": 28.24,
+      "beat": 3
+    },
+    {
+      "word": "stop",
+      "start": 28.24,
+      "end": 28.48,
+      "beat": 3
+    },
+    {
+      "word": "again.",
+      "start": 28.48,
+      "end": 28.78,
+      "beat": 3
+    },
+    {
+      "word": "And",
+      "start": 29.0,
+      "end": 29.12,
+      "beat": 3
+    },
+    {
+      "word": "this",
+      "start": 29.12,
+      "end": 29.34,
+      "beat": 3
+    },
+    {
+      "word": "time,",
+      "start": 29.34,
+      "end": 29.56,
+      "beat": 3
+    },
+    {
+      "word": "there",
+      "start": 29.78,
+      "end": 29.88,
+      "beat": 3
+    },
+    {
+      "word": "may",
+      "start": 29.88,
+      "end": 30.04,
+      "beat": 3
+    },
+    {
+      "word": "be",
+      "start": 30.04,
+      "end": 30.16,
+      "beat": 3
+    },
+    {
+      "word": "no",
+      "start": 30.16,
+      "end": 30.38,
+      "beat": 3
+    },
+    {
+      "word": "spark",
+      "start": 30.38,
+      "end": 30.68,
+      "beat": 3
+    },
+    {
+      "word": "left",
+      "start": 30.68,
+      "end": 30.98,
+      "beat": 3
+    },
+    {
+      "word": "to",
+      "start": 30.98,
+      "end": 31.18,
+      "beat": 3
+    },
+    {
+      "word": "save",
+      "start": 31.18,
+      "end": 31.38,
+      "beat": 3
+    },
+    {
+      "word": "it.",
+      "start": 31.38,
+      "end": 31.5,
+      "beat": 3
+    },
+    {
+      "word": "That's",
+      "start": 31.664,
+      "end": 31.964,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 31.964,
+      "end": 32.084,
+      "beat": 4
+    },
+    {
+      "word": "trap.",
+      "start": 32.084,
+      "end": 32.364,
+      "beat": 4
+    },
+    {
+      "word": "The",
+      "start": 32.584,
+      "end": 32.704,
+      "beat": 4
+    },
+    {
+      "word": "lightning",
+      "start": 32.704,
+      "end": 32.984,
+      "beat": 4
+    },
+    {
+      "word": "didn't",
+      "start": 32.984,
+      "end": 33.384,
+      "beat": 4
+    },
+    {
+      "word": "finish",
+      "start": 33.384,
+      "end": 33.604,
+      "beat": 4
+    },
+    {
+      "word": "him.",
+      "start": 33.604,
+      "end": 33.824,
+      "beat": 4
+    },
+    {
+      "word": "The",
+      "start": 34.044,
+      "end": 34.124,
+      "beat": 4
+    },
+    {
+      "word": "quiet",
+      "start": 34.124,
+      "end": 34.464,
+      "beat": 4
+    },
+    {
+      "word": "after",
+      "start": 34.464,
+      "end": 34.804,
+      "beat": 4
+    },
+    {
+      "word": "it",
+      "start": 34.804,
+      "end": 34.984,
+      "beat": 4
+    },
+    {
+      "word": "could.",
+      "start": 34.984,
+      "end": 35.184,
+      "beat": 4
+    },
+    {
+      "word": "Maya",
+      "start": 35.47,
+      "end": 35.71,
+      "beat": 5
+    },
+    {
+      "word": "can't",
+      "start": 35.71,
+      "end": 36.09,
+      "beat": 5
+    },
+    {
+      "word": "see",
+      "start": 36.09,
+      "end": 36.33,
+      "beat": 5
+    },
+    {
+      "word": "any",
+      "start": 36.33,
+      "end": 36.51,
+      "beat": 5
+    },
+    {
+      "word": "of",
+      "start": 36.51,
+      "end": 36.65,
+      "beat": 5
+    },
+    {
+      "word": "this.",
+      "start": 36.65,
+      "end": 36.87,
+      "beat": 5
+    },
+    {
+      "word": "She",
+      "start": 37.19,
+      "end": 37.35,
+      "beat": 5
+    },
+    {
+      "word": "doesn't",
+      "start": 37.35,
+      "end": 37.61,
+      "beat": 5
+    },
+    {
+      "word": "know",
+      "start": 37.61,
+      "end": 37.73,
+      "beat": 5
+    },
+    {
+      "word": "what",
+      "start": 37.73,
+      "end": 37.85,
+      "beat": 5
+    },
+    {
+      "word": "his",
+      "start": 37.85,
+      "end": 37.97,
+      "beat": 5
+    },
+    {
+      "word": "heart",
+      "start": 37.97,
+      "end": 38.15,
+      "beat": 5
+    },
+    {
+      "word": "is",
+      "start": 38.15,
+      "end": 38.31,
+      "beat": 5
+    },
+    {
+      "word": "doing.",
+      "start": 38.31,
+      "end": 38.55,
+      "beat": 5
+    },
+    {
+      "word": "She",
+      "start": 38.85,
+      "end": 38.99,
+      "beat": 5
+    },
+    {
+      "word": "only",
+      "start": 38.99,
+      "end": 39.15,
+      "beat": 5
+    },
+    {
+      "word": "knows",
+      "start": 39.15,
+      "end": 39.39,
+      "beat": 5
+    },
+    {
+      "word": "what",
+      "start": 39.39,
+      "end": 39.57,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 39.57,
+      "end": 39.65,
+      "beat": 5
+    },
+    {
+      "word": "calm",
+      "start": 39.65,
+      "end": 39.97,
+      "beat": 5
+    },
+    {
+      "word": "voice",
+      "start": 39.97,
+      "end": 40.23,
+      "beat": 5
+    },
+    {
+      "word": "on",
+      "start": 40.23,
+      "end": 40.39,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 40.39,
+      "end": 40.51,
+      "beat": 5
+    },
+    {
+      "word": "phone",
+      "start": 40.51,
+      "end": 40.73,
+      "beat": 5
+    },
+    {
+      "word": "keeps",
+      "start": 40.73,
+      "end": 40.99,
+      "beat": 5
+    },
+    {
+      "word": "telling",
+      "start": 40.99,
+      "end": 41.31,
+      "beat": 5
+    },
+    {
+      "word": "her.",
+      "start": 41.31,
+      "end": 41.53,
+      "beat": 5
+    },
+    {
+      "word": "He",
+      "start": 41.73,
+      "end": 41.87,
+      "beat": 5
+    },
+    {
+      "word": "isn't",
+      "start": 41.87,
+      "end": 42.13,
+      "beat": 5
+    },
+    {
+      "word": "breathing,",
+      "start": 42.13,
+      "end": 42.39,
+      "beat": 5
+    },
+    {
+      "word": "so",
+      "start": 42.59,
+      "end": 42.67,
+      "beat": 5
+    },
+    {
+      "word": "don't",
+      "start": 42.67,
+      "end": 42.95,
+      "beat": 5
+    },
+    {
+      "word": "stop.",
+      "start": 42.95,
+      "end": 43.17,
+      "beat": 5
+    },
+    {
+      "word": "So",
+      "start": 43.532,
+      "end": 43.712,
+      "beat": 6
+    },
+    {
+      "word": "Maya",
+      "start": 43.712,
+      "end": 43.932,
+      "beat": 6
+    },
+    {
+      "word": "tilts",
+      "start": 43.932,
+      "end": 44.412,
+      "beat": 6
+    },
+    {
+      "word": "his",
+      "start": 44.412,
+      "end": 44.512,
+      "beat": 6
+    },
+    {
+      "word": "head",
+      "start": 44.512,
+      "end": 44.712,
+      "beat": 6
+    },
+    {
+      "word": "back,",
+      "start": 44.712,
+      "end": 44.912,
+      "beat": 6
+    },
+    {
+      "word": "and",
+      "start": 45.212,
+      "end": 45.252,
+      "beat": 6
+    },
+    {
+      "word": "breathes",
+      "start": 45.252,
+      "end": 45.732,
+      "beat": 6
+    },
+    {
+      "word": "for",
+      "start": 45.732,
+      "end": 45.852,
+      "beat": 6
+    },
+    {
+      "word": "him.",
+      "start": 45.852,
+      "end": 46.012,
+      "beat": 6
+    },
+    {
+      "word": "It's",
+      "start": 46.212,
+      "end": 46.392,
+      "beat": 6
+    },
+    {
+      "word": "two",
+      "start": 46.392,
+      "end": 46.632,
+      "beat": 6
+    },
+    {
+      "word": "breaths,",
+      "start": 46.632,
+      "end": 46.892,
+      "beat": 6
+    },
+    {
+      "word": "then",
+      "start": 47.292,
+      "end": 47.452,
+      "beat": 6
+    },
+    {
+      "word": "back",
+      "start": 47.452,
+      "end": 47.692,
+      "beat": 6
+    },
+    {
+      "word": "to",
+      "start": 47.692,
+      "end": 47.832,
+      "beat": 6
+    },
+    {
+      "word": "pushing.",
+      "start": 47.832,
+      "end": 48.132,
+      "beat": 6
+    },
+    {
+      "word": "She",
+      "start": 48.372,
+      "end": 48.472,
+      "beat": 6
+    },
+    {
+      "word": "does",
+      "start": 48.472,
+      "end": 48.632,
+      "beat": 6
+    },
+    {
+      "word": "it",
+      "start": 48.632,
+      "end": 48.792,
+      "beat": 6
+    },
+    {
+      "word": "again",
+      "start": 48.792,
+      "end": 49.092,
+      "beat": 6
+    },
+    {
+      "word": "and",
+      "start": 49.092,
+      "end": 49.352,
+      "beat": 6
+    },
+    {
+      "word": "again,",
+      "start": 49.352,
+      "end": 49.652,
+      "beat": 6
+    },
+    {
+      "word": "until",
+      "start": 49.812,
+      "end": 50.052,
+      "beat": 6
+    },
+    {
+      "word": "she",
+      "start": 50.052,
+      "end": 50.252,
+      "beat": 6
+    },
+    {
+      "word": "loses",
+      "start": 50.252,
+      "end": 50.512,
+      "beat": 6
+    },
+    {
+      "word": "count.",
+      "start": 50.512,
+      "end": 50.812,
+      "beat": 6
+    },
+    {
+      "word": "And",
+      "start": 51.137,
+      "end": 51.317,
+      "beat": 7
+    },
+    {
+      "word": "then,",
+      "start": 51.317,
+      "end": 51.617,
+      "beat": 7
+    },
+    {
+      "word": "four",
+      "start": 51.817,
+      "end": 52.017,
+      "beat": 7
+    },
+    {
+      "word": "minutes",
+      "start": 52.017,
+      "end": 52.257,
+      "beat": 7
+    },
+    {
+      "word": "in,",
+      "start": 52.257,
+      "end": 52.597,
+      "beat": 7
+    },
+    {
+      "word": "his",
+      "start": 52.857,
+      "end": 52.917,
+      "beat": 7
+    },
+    {
+      "word": "chest",
+      "start": 52.917,
+      "end": 53.217,
+      "beat": 7
+    },
+    {
+      "word": "moves,",
+      "start": 53.217,
+      "end": 53.637,
+      "beat": 7
+    },
+    {
+      "word": "and",
+      "start": 53.917,
+      "end": 53.997,
+      "beat": 7
+    },
+    {
+      "word": "she",
+      "start": 53.997,
+      "end": 54.177,
+      "beat": 7
+    },
+    {
+      "word": "isn't",
+      "start": 54.177,
+      "end": 54.457,
+      "beat": 7
+    },
+    {
+      "word": "the",
+      "start": 54.457,
+      "end": 54.537,
+      "beat": 7
+    },
+    {
+      "word": "one",
+      "start": 54.537,
+      "end": 54.717,
+      "beat": 7
+    },
+    {
+      "word": "moving",
+      "start": 54.717,
+      "end": 54.997,
+      "beat": 7
+    },
+    {
+      "word": "it.",
+      "start": 54.997,
+      "end": 55.197,
+      "beat": 7
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "aligned",
+    "7": "aligned"
+  }
+}

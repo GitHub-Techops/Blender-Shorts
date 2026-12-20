@@ -1,0 +1,474 @@
+{
+ "youtube_title": "ch03 The Sky Picks A Spot",
+ "target_seconds": [
+  42,
+  57
+ ],
+ "roster": {
+  "male": "nathan",
+  "female": "sophia"
+ },
+ "world": {
+  "set": "park (one big tree, lamp post, picnic), storm and sunny light; light-blue cutaway stage for the x-ray parts"
+ },
+ "beats": [
+  {
+   "index": 0,
+   "humour": "serious",
+   "narration": "Now it's raining, and high above them, the cloud is pulling itself apart. Ice crystals and soft hail keep colliding, and every collision moves a little charge.",
+   "shots": [
+    {
+     "text": "Now it's raining, and high above them, the cloud is pulling itself apart. Ice crystals and soft hail keep colliding, and every collision moves a little charge.",
+     "visual_prompt": "Inside the cloud: pale ice crystals bouncing off tumbling grains of hail, blue and red sparks of charge parting.",
+     "world_cam": {
+      "target": "cloud_in",
+      "size": 0.8,
+      "end_size": 0.944,
+      "dir": [
+       0.1,
+       -1,
+       0.0
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "ice",
+        "target": "hit",
+        "size": 0.7,
+        "end_size": 0.95,
+        "dir": [
+         -0.2,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "every",
+        "target": "cloud_in",
+        "size": 0.95,
+        "end_size": 1.083,
+        "dir": [
+         0.25,
+         -1,
+         -0.1
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "rain",
+       "gain_db": -30,
+       "at": 0.0
+      },
+      {
+       "sfx": "pad_dark",
+       "gain_db": -26,
+       "at": 0.0
+      },
+      {
+       "sfx": "tick",
+       "gain_db": -8,
+       "word": "ice"
+      },
+      {
+       "sfx": "tick",
+       "gain_db": -8,
+       "word": "soft"
+      },
+      {
+       "sfx": "zap",
+       "gain_db": -14,
+       "word": "colliding"
+      },
+      {
+       "sfx": "zap",
+       "gain_db": -14,
+       "word": "charge"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "humour": "Leo joins in",
+   "narration": "The bottom of the cloud ends up strongly negative. The ground below it turns positive. And everything standing on the ground joins in, including the tree. Including Leo.",
+   "shots": [
+    {
+     "text": "The bottom of the cloud ends up strongly negative. The ground below it turns positive. And everything standing on the ground joins in, including the tree. Including Leo.",
+     "visual_prompt": "Cutaway: blue glow along the cloud base, red glow rising through the grass, the tree, then Leo's shoes.",
+     "world_cam": {
+      "target": "base",
+      "size": 0.8,
+      "end_size": 0.944,
+      "dir": [
+       0.15,
+       -1,
+       -0.35
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "ground",
+        "target": "all",
+        "size": 0.95,
+        "end_size": 1.083,
+        "dir": [
+         0.1,
+         -1,
+         0.02
+        ],
+        "in": "glide",
+        "in_frames": 26
+       },
+       {
+        "word": "tree",
+        "target": "tree_mid",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         0.2,
+         -1,
+         0.0
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "leo",
+        "target": "leo_mid",
+        "size": 0.85,
+        "end_size": 0.969,
+        "dir": [
+         0.2,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "shimmer",
+       "gain_db": -10,
+       "word": "negative"
+      },
+      {
+       "sfx": "shimmer",
+       "gain_db": -10,
+       "word": "positive"
+      },
+      {
+       "sfx": "pop",
+       "gain_db": -12,
+       "word": "leo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "humour": "serious",
+   "narration": "Maya feels her hair lift off her neck. It looks funny. It's one of the few warnings lightning ever gives, and it can mean you have almost no time left.",
+   "shots": [
+    {
+     "text": "Maya feels her hair lift off her neck. It looks funny. It's one of the few warnings lightning ever gives, and it can mean you have almost no time left.",
+     "visual_prompt": "Close: strands of Maya's hair floating upward. Leo points and laughs, then notices his own arm hair.",
+     "world_cam": {
+      "target": "maya_tree",
+      "size": 0.8,
+      "end_size": 0.944,
+      "dir": [
+       -0.3,
+       -1,
+       0.05
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "hair",
+        "target": "maya_head",
+        "size": 0.62,
+        "end_size": 0.707,
+        "dir": [
+         -0.25,
+         -1,
+         0.0
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "funny",
+        "target": "leo_laugh",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         0.5,
+         -1,
+         0.02
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "warnings",
+        "target": "maya_head",
+        "size": 0.55,
+        "end_size": 0.75,
+        "dir": [
+         -0.1,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "shimmer",
+       "gain_db": -8,
+       "word": "hair"
+      },
+      {
+       "sfx": "sting",
+       "gain_db": -14,
+       "word": "warnings"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "humour": "serious",
+   "narration": "Above them, something has already started down. It's called a stepped leader, a thin channel of charge, coming down in jumps at around two hundred thousand miles an hour.",
+   "shots": [
+    {
+     "text": "Above them, something has already started down. It's called a stepped leader, a thin channel of charge, coming down in jumps at around two hundred thousand miles an hour.",
+     "visual_prompt": "A faint violet thread steps down out of the cloud, pausing and forking at every jump.",
+     "world_cam": {
+      "target": "lead_top",
+      "size": 0.8,
+      "end_size": 0.944,
+      "dir": [
+       0.1,
+       -1,
+       -0.3
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "thin",
+        "target": "lead_mid",
+        "size": 0.85,
+        "end_size": 0.969,
+        "dir": [
+         0.05,
+         -1,
+         -0.22
+        ],
+        "in": "glide",
+        "in_frames": 24
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "zap",
+       "gain_db": -8,
+       "word": "started"
+      },
+      {
+       "sfx": "crack",
+       "gain_db": -10,
+       "word": "stepped"
+      },
+      {
+       "sfx": "crack",
+       "gain_db": -10,
+       "word": "leader"
+      },
+      {
+       "sfx": "crack",
+       "gain_db": -10,
+       "word": "charge"
+      },
+      {
+       "sfx": "crack",
+       "gain_db": -8,
+       "word": "jumps"
+      },
+      {
+       "sfx": "wind",
+       "gain_db": -18,
+       "word": "thousand"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "humour": "it has no idea the park is there",
+   "narration": "It isn't aiming. It has no idea the park is there. It only feels what's close, and what's close is whatever sticks up the most.",
+   "shots": [
+    {
+     "text": "It isn't aiming. It has no idea the park is there. It only feels what's close, and what's close is whatever sticks up the most.",
+     "visual_prompt": "The thread's tips fan out over the park, forks searching left and right.",
+     "world_cam": {
+      "target": "lead_low",
+      "size": 0.8,
+      "end_size": 0.944,
+      "dir": [
+       -0.15,
+       -1,
+       -0.12
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "feels",
+        "target": "pair",
+        "size": 0.9,
+        "end_size": 1.026,
+        "dir": [
+         0.1,
+         -1,
+         -0.03
+        ],
+        "in": "glide",
+        "in_frames": 24
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "crack",
+       "gain_db": -12,
+       "word": "aiming"
+      },
+      {
+       "sfx": "crack",
+       "gain_db": -12,
+       "word": "idea"
+      },
+      {
+       "sfx": "crack",
+       "gain_db": -10,
+       "word": "close"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "humour": "raising their hands",
+   "narration": "From the top of the tree, a spark reaches up to meet it. So does one from the lamp post. There's even a tiny one from Leo. They're all raising their hands, and nobody wants to be picked.",
+   "shots": [
+    {
+     "text": "From the top of the tree, a spark reaches up to meet it. So does one from the lamp post. There's even a tiny one from Leo. They're all raising their hands, and nobody wants to be picked.",
+     "visual_prompt": "Three small violet streamers rise: tree, lamp post, and a tiny one from Leo's head.",
+     "world_cam": {
+      "target": "treetop",
+      "size": 0.7,
+      "end_size": 0.826,
+      "dir": [
+       0.2,
+       -1,
+       -0.12
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "lamp",
+        "target": "lamptop",
+        "size": 0.65,
+        "end_size": 0.741,
+        "dir": [
+         0.0,
+         -1,
+         -0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "tiny",
+        "target": "leo_top",
+        "size": 0.6,
+        "end_size": 0.684,
+        "dir": [
+         0.35,
+         -1,
+         0.0
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "hands",
+        "target": "pair",
+        "size": 0.95,
+        "end_size": 1.083,
+        "dir": [
+         0.12,
+         -1,
+         -0.02
+        ],
+        "in": "glide",
+        "in_frames": 24
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "zap",
+       "gain_db": -8,
+       "word": "spark"
+      },
+      {
+       "sfx": "zap",
+       "gain_db": -10,
+       "word": "lamp"
+      },
+      {
+       "sfx": "bloop",
+       "gain_db": -10,
+       "word": "tiny"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

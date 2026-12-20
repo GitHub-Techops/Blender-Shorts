@@ -1,0 +1,978 @@
+{
+  "fps": 24,
+  "total_seconds": 44.415,
+  "total_frames": 1066,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "Leo wakes up with no idea what happened. The whole afternoon is missing. He asks the same question nine times, and Maya answers it nine times.",
+      "start": 0.0,
+      "end": 7.673,
+      "frame_start": 0,
+      "frame_end": 184,
+      "frames": 184
+    },
+    {
+      "shot": 2,
+      "beat": 1,
+      "text": "His legs had scared the doctors the most. After the strike they were cold, blue, and completely limp. Lightning can do that. It makes blood vessels clamp shut and nerves go silent.",
+      "start": 7.673,
+      "end": 17.486,
+      "frame_start": 184,
+      "frame_end": 420,
+      "frames": 236
+    },
+    {
+      "shot": 3,
+      "beat": 2,
+      "text": "Then, over a few hours, they came back. In most people they do. It has a name, keraunoparalysis, which is hard to say even if you haven't been hit by lightning.",
+      "start": 17.486,
+      "end": 26.077,
+      "frame_start": 420,
+      "frame_end": 626,
+      "frames": 206
+    },
+    {
+      "shot": 4,
+      "beat": 3,
+      "text": "And across his shoulder, there's a fern. A red, branching, strangely beautiful fern, printed on his skin.",
+      "start": 26.077,
+      "end": 31.69,
+      "frame_start": 626,
+      "frame_end": 761,
+      "frames": 135
+    },
+    {
+      "shot": 5,
+      "beat": 4,
+      "text": "It's called a Lichtenberg figure, and nobody is completely sure what makes it. The best guess is tiny blood vessels, leaking where the current went by. It shows up within hours, and it's gone within days. It's the only part of this that Leo will miss.",
+      "start": 31.69,
+      "end": 44.415,
+      "frame_start": 761,
+      "frame_end": 1066,
+      "frames": 305
+    }
+  ],
+  "words": [
+    {
+      "word": "Leo",
+      "start": 0.0,
+      "end": 0.24,
+      "beat": 0
+    },
+    {
+      "word": "wakes",
+      "start": 0.24,
+      "end": 0.52,
+      "beat": 0
+    },
+    {
+      "word": "up",
+      "start": 0.52,
+      "end": 0.72,
+      "beat": 0
+    },
+    {
+      "word": "with",
+      "start": 0.72,
+      "end": 0.86,
+      "beat": 0
+    },
+    {
+      "word": "no",
+      "start": 0.86,
+      "end": 1.06,
+      "beat": 0
+    },
+    {
+      "word": "idea",
+      "start": 1.06,
+      "end": 1.38,
+      "beat": 0
+    },
+    {
+      "word": "what",
+      "start": 1.38,
+      "end": 1.56,
+      "beat": 0
+    },
+    {
+      "word": "happened.",
+      "start": 1.56,
+      "end": 1.92,
+      "beat": 0
+    },
+    {
+      "word": "The",
+      "start": 2.18,
+      "end": 2.28,
+      "beat": 0
+    },
+    {
+      "word": "whole",
+      "start": 2.28,
+      "end": 2.46,
+      "beat": 0
+    },
+    {
+      "word": "afternoon",
+      "start": 2.46,
+      "end": 2.86,
+      "beat": 0
+    },
+    {
+      "word": "is",
+      "start": 2.86,
+      "end": 3.12,
+      "beat": 0
+    },
+    {
+      "word": "missing.",
+      "start": 3.12,
+      "end": 3.4,
+      "beat": 0
+    },
+    {
+      "word": "He",
+      "start": 3.8,
+      "end": 3.92,
+      "beat": 0
+    },
+    {
+      "word": "asks",
+      "start": 3.92,
+      "end": 4.14,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 4.14,
+      "end": 4.34,
+      "beat": 0
+    },
+    {
+      "word": "same",
+      "start": 4.34,
+      "end": 4.54,
+      "beat": 0
+    },
+    {
+      "word": "question",
+      "start": 4.54,
+      "end": 4.88,
+      "beat": 0
+    },
+    {
+      "word": "nine",
+      "start": 4.88,
+      "end": 5.24,
+      "beat": 0
+    },
+    {
+      "word": "times,",
+      "start": 5.24,
+      "end": 5.72,
+      "beat": 0
+    },
+    {
+      "word": "and",
+      "start": 5.88,
+      "end": 5.94,
+      "beat": 0
+    },
+    {
+      "word": "Maya",
+      "start": 5.94,
+      "end": 6.18,
+      "beat": 0
+    },
+    {
+      "word": "answers",
+      "start": 6.18,
+      "end": 6.58,
+      "beat": 0
+    },
+    {
+      "word": "it",
+      "start": 6.58,
+      "end": 6.76,
+      "beat": 0
+    },
+    {
+      "word": "nine",
+      "start": 6.76,
+      "end": 6.96,
+      "beat": 0
+    },
+    {
+      "word": "times.",
+      "start": 6.96,
+      "end": 7.42,
+      "beat": 0
+    },
+    {
+      "word": "His",
+      "start": 7.673,
+      "end": 7.833,
+      "beat": 1
+    },
+    {
+      "word": "legs",
+      "start": 7.833,
+      "end": 8.153,
+      "beat": 1
+    },
+    {
+      "word": "had",
+      "start": 8.153,
+      "end": 8.373,
+      "beat": 1
+    },
+    {
+      "word": "scared",
+      "start": 8.373,
+      "end": 8.653,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 8.653,
+      "end": 8.893,
+      "beat": 1
+    },
+    {
+      "word": "doctors",
+      "start": 8.893,
+      "end": 9.193,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 9.193,
+      "end": 9.433,
+      "beat": 1
+    },
+    {
+      "word": "most.",
+      "start": 9.433,
+      "end": 9.693,
+      "beat": 1
+    },
+    {
+      "word": "After",
+      "start": 9.953,
+      "end": 10.173,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 10.173,
+      "end": 10.333,
+      "beat": 1
+    },
+    {
+      "word": "strike",
+      "start": 10.333,
+      "end": 10.633,
+      "beat": 1
+    },
+    {
+      "word": "they",
+      "start": 10.633,
+      "end": 10.853,
+      "beat": 1
+    },
+    {
+      "word": "were",
+      "start": 10.853,
+      "end": 10.973,
+      "beat": 1
+    },
+    {
+      "word": "cold,",
+      "start": 10.973,
+      "end": 11.353,
+      "beat": 1
+    },
+    {
+      "word": "blue,",
+      "start": 11.533,
+      "end": 11.773,
+      "beat": 1
+    },
+    {
+      "word": "and",
+      "start": 11.993,
+      "end": 12.053,
+      "beat": 1
+    },
+    {
+      "word": "completely",
+      "start": 12.053,
+      "end": 12.493,
+      "beat": 1
+    },
+    {
+      "word": "limp.",
+      "start": 12.493,
+      "end": 12.893,
+      "beat": 1
+    },
+    {
+      "word": "Lightning",
+      "start": 13.253,
+      "end": 13.553,
+      "beat": 1
+    },
+    {
+      "word": "can",
+      "start": 13.553,
+      "end": 13.793,
+      "beat": 1
+    },
+    {
+      "word": "do",
+      "start": 13.793,
+      "end": 13.953,
+      "beat": 1
+    },
+    {
+      "word": "that.",
+      "start": 13.953,
+      "end": 14.173,
+      "beat": 1
+    },
+    {
+      "word": "It",
+      "start": 14.473,
+      "end": 14.553,
+      "beat": 1
+    },
+    {
+      "word": "makes",
+      "start": 14.553,
+      "end": 14.753,
+      "beat": 1
+    },
+    {
+      "word": "blood",
+      "start": 14.753,
+      "end": 15.013,
+      "beat": 1
+    },
+    {
+      "word": "vessels",
+      "start": 15.013,
+      "end": 15.333,
+      "beat": 1
+    },
+    {
+      "word": "clamp",
+      "start": 15.333,
+      "end": 15.673,
+      "beat": 1
+    },
+    {
+      "word": "shut",
+      "start": 15.673,
+      "end": 16.013,
+      "beat": 1
+    },
+    {
+      "word": "and",
+      "start": 16.013,
+      "end": 16.313,
+      "beat": 1
+    },
+    {
+      "word": "nerves",
+      "start": 16.313,
+      "end": 16.573,
+      "beat": 1
+    },
+    {
+      "word": "go",
+      "start": 16.573,
+      "end": 16.793,
+      "beat": 1
+    },
+    {
+      "word": "silent.",
+      "start": 16.793,
+      "end": 17.153,
+      "beat": 1
+    },
+    {
+      "word": "Then,",
+      "start": 17.486,
+      "end": 17.706,
+      "beat": 2
+    },
+    {
+      "word": "over",
+      "start": 17.946,
+      "end": 18.126,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 18.126,
+      "end": 18.286,
+      "beat": 2
+    },
+    {
+      "word": "few",
+      "start": 18.286,
+      "end": 18.446,
+      "beat": 2
+    },
+    {
+      "word": "hours,",
+      "start": 18.446,
+      "end": 18.686,
+      "beat": 2
+    },
+    {
+      "word": "they",
+      "start": 18.686,
+      "end": 18.946,
+      "beat": 2
+    },
+    {
+      "word": "came",
+      "start": 18.946,
+      "end": 19.186,
+      "beat": 2
+    },
+    {
+      "word": "back.",
+      "start": 19.186,
+      "end": 19.426,
+      "beat": 2
+    },
+    {
+      "word": "In",
+      "start": 19.746,
+      "end": 19.866,
+      "beat": 2
+    },
+    {
+      "word": "most",
+      "start": 19.866,
+      "end": 20.106,
+      "beat": 2
+    },
+    {
+      "word": "people",
+      "start": 20.106,
+      "end": 20.386,
+      "beat": 2
+    },
+    {
+      "word": "they",
+      "start": 20.386,
+      "end": 20.626,
+      "beat": 2
+    },
+    {
+      "word": "do.",
+      "start": 20.626,
+      "end": 20.826,
+      "beat": 2
+    },
+    {
+      "word": "It",
+      "start": 21.106,
+      "end": 21.246,
+      "beat": 2
+    },
+    {
+      "word": "has",
+      "start": 21.246,
+      "end": 21.406,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 21.406,
+      "end": 21.546,
+      "beat": 2
+    },
+    {
+      "word": "name,",
+      "start": 21.546,
+      "end": 21.786,
+      "beat": 2
+    },
+    {
+      "word": "keraunoparalysis,",
+      "start": 21.986,
+      "end": 22.986,
+      "beat": 2
+    },
+    {
+      "word": "which",
+      "start": 23.226,
+      "end": 23.326,
+      "beat": 2
+    },
+    {
+      "word": "is",
+      "start": 23.326,
+      "end": 23.486,
+      "beat": 2
+    },
+    {
+      "word": "hard",
+      "start": 23.486,
+      "end": 23.686,
+      "beat": 2
+    },
+    {
+      "word": "to",
+      "start": 23.686,
+      "end": 23.846,
+      "beat": 2
+    },
+    {
+      "word": "say",
+      "start": 23.846,
+      "end": 24.106,
+      "beat": 2
+    },
+    {
+      "word": "even",
+      "start": 24.106,
+      "end": 24.426,
+      "beat": 2
+    },
+    {
+      "word": "if",
+      "start": 24.426,
+      "end": 24.586,
+      "beat": 2
+    },
+    {
+      "word": "you",
+      "start": 24.586,
+      "end": 24.686,
+      "beat": 2
+    },
+    {
+      "word": "haven't",
+      "start": 24.686,
+      "end": 25.046,
+      "beat": 2
+    },
+    {
+      "word": "been",
+      "start": 25.046,
+      "end": 25.146,
+      "beat": 2
+    },
+    {
+      "word": "hit",
+      "start": 25.146,
+      "end": 25.326,
+      "beat": 2
+    },
+    {
+      "word": "by",
+      "start": 25.326,
+      "end": 25.506,
+      "beat": 2
+    },
+    {
+      "word": "lightning.",
+      "start": 25.506,
+      "end": 25.806,
+      "beat": 2
+    },
+    {
+      "word": "And",
+      "start": 26.077,
+      "end": 26.217,
+      "beat": 3
+    },
+    {
+      "word": "across",
+      "start": 26.217,
+      "end": 26.477,
+      "beat": 3
+    },
+    {
+      "word": "his",
+      "start": 26.477,
+      "end": 26.737,
+      "beat": 3
+    },
+    {
+      "word": "shoulder,",
+      "start": 26.737,
+      "end": 27.077,
+      "beat": 3
+    },
+    {
+      "word": "there's",
+      "start": 27.317,
+      "end": 27.457,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 27.457,
+      "end": 27.537,
+      "beat": 3
+    },
+    {
+      "word": "fern.",
+      "start": 27.537,
+      "end": 27.917,
+      "beat": 3
+    },
+    {
+      "word": "A",
+      "start": 28.057,
+      "end": 28.157,
+      "beat": 3
+    },
+    {
+      "word": "red,",
+      "start": 28.157,
+      "end": 28.437,
+      "beat": 3
+    },
+    {
+      "word": "branching,",
+      "start": 28.537,
+      "end": 28.997,
+      "beat": 3
+    },
+    {
+      "word": "strangely",
+      "start": 29.037,
+      "end": 29.417,
+      "beat": 3
+    },
+    {
+      "word": "beautiful",
+      "start": 29.417,
+      "end": 29.937,
+      "beat": 3
+    },
+    {
+      "word": "fern,",
+      "start": 29.937,
+      "end": 30.457,
+      "beat": 3
+    },
+    {
+      "word": "printed",
+      "start": 30.557,
+      "end": 30.797,
+      "beat": 3
+    },
+    {
+      "word": "on",
+      "start": 30.797,
+      "end": 31.017,
+      "beat": 3
+    },
+    {
+      "word": "his",
+      "start": 31.017,
+      "end": 31.157,
+      "beat": 3
+    },
+    {
+      "word": "skin.",
+      "start": 31.157,
+      "end": 31.437,
+      "beat": 3
+    },
+    {
+      "word": "It's",
+      "start": 31.69,
+      "end": 31.89,
+      "beat": 4
+    },
+    {
+      "word": "called",
+      "start": 31.89,
+      "end": 32.11,
+      "beat": 4
+    },
+    {
+      "word": "a",
+      "start": 32.11,
+      "end": 32.27,
+      "beat": 4
+    },
+    {
+      "word": "Lichtenberg",
+      "start": 32.27,
+      "end": 32.79,
+      "beat": 4
+    },
+    {
+      "word": "figure,",
+      "start": 32.79,
+      "end": 33.15,
+      "beat": 4
+    },
+    {
+      "word": "and",
+      "start": 33.37,
+      "end": 33.45,
+      "beat": 4
+    },
+    {
+      "word": "nobody",
+      "start": 33.45,
+      "end": 33.77,
+      "beat": 4
+    },
+    {
+      "word": "is",
+      "start": 33.77,
+      "end": 33.99,
+      "beat": 4
+    },
+    {
+      "word": "completely",
+      "start": 33.99,
+      "end": 34.41,
+      "beat": 4
+    },
+    {
+      "word": "sure",
+      "start": 34.41,
+      "end": 34.81,
+      "beat": 4
+    },
+    {
+      "word": "what",
+      "start": 34.81,
+      "end": 35.01,
+      "beat": 4
+    },
+    {
+      "word": "makes",
+      "start": 35.01,
+      "end": 35.29,
+      "beat": 4
+    },
+    {
+      "word": "it.",
+      "start": 35.29,
+      "end": 35.47,
+      "beat": 4
+    },
+    {
+      "word": "The",
+      "start": 35.67,
+      "end": 35.79,
+      "beat": 4
+    },
+    {
+      "word": "best",
+      "start": 35.79,
+      "end": 35.99,
+      "beat": 4
+    },
+    {
+      "word": "guess",
+      "start": 35.99,
+      "end": 36.21,
+      "beat": 4
+    },
+    {
+      "word": "is",
+      "start": 36.21,
+      "end": 36.41,
+      "beat": 4
+    },
+    {
+      "word": "tiny",
+      "start": 36.41,
+      "end": 36.71,
+      "beat": 4
+    },
+    {
+      "word": "blood",
+      "start": 36.71,
+      "end": 36.95,
+      "beat": 4
+    },
+    {
+      "word": "vessels,",
+      "start": 36.95,
+      "end": 37.31,
+      "beat": 4
+    },
+    {
+      "word": "leaking",
+      "start": 37.59,
+      "end": 37.83,
+      "beat": 4
+    },
+    {
+      "word": "where",
+      "start": 37.83,
+      "end": 38.09,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 38.09,
+      "end": 38.19,
+      "beat": 4
+    },
+    {
+      "word": "current",
+      "start": 38.19,
+      "end": 38.51,
+      "beat": 4
+    },
+    {
+      "word": "went",
+      "start": 38.51,
+      "end": 38.73,
+      "beat": 4
+    },
+    {
+      "word": "by.",
+      "start": 38.73,
+      "end": 38.99,
+      "beat": 4
+    },
+    {
+      "word": "It",
+      "start": 39.23,
+      "end": 39.33,
+      "beat": 4
+    },
+    {
+      "word": "shows",
+      "start": 39.33,
+      "end": 39.57,
+      "beat": 4
+    },
+    {
+      "word": "up",
+      "start": 39.57,
+      "end": 39.77,
+      "beat": 4
+    },
+    {
+      "word": "within",
+      "start": 39.77,
+      "end": 39.97,
+      "beat": 4
+    },
+    {
+      "word": "hours,",
+      "start": 39.97,
+      "end": 40.31,
+      "beat": 4
+    },
+    {
+      "word": "and",
+      "start": 40.57,
+      "end": 40.63,
+      "beat": 4
+    },
+    {
+      "word": "it's",
+      "start": 40.63,
+      "end": 40.79,
+      "beat": 4
+    },
+    {
+      "word": "gone",
+      "start": 40.79,
+      "end": 41.01,
+      "beat": 4
+    },
+    {
+      "word": "within",
+      "start": 41.01,
+      "end": 41.27,
+      "beat": 4
+    },
+    {
+      "word": "days.",
+      "start": 41.27,
+      "end": 41.63,
+      "beat": 4
+    },
+    {
+      "word": "It's",
+      "start": 41.97,
+      "end": 42.19,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 42.19,
+      "end": 42.29,
+      "beat": 4
+    },
+    {
+      "word": "only",
+      "start": 42.29,
+      "end": 42.57,
+      "beat": 4
+    },
+    {
+      "word": "part",
+      "start": 42.57,
+      "end": 42.85,
+      "beat": 4
+    },
+    {
+      "word": "of",
+      "start": 42.85,
+      "end": 42.99,
+      "beat": 4
+    },
+    {
+      "word": "this",
+      "start": 42.99,
+      "end": 43.17,
+      "beat": 4
+    },
+    {
+      "word": "that",
+      "start": 43.17,
+      "end": 43.37,
+      "beat": 4
+    },
+    {
+      "word": "Leo",
+      "start": 43.37,
+      "end": 43.61,
+      "beat": 4
+    },
+    {
+      "word": "will",
+      "start": 43.61,
+      "end": 43.85,
+      "beat": 4
+    },
+    {
+      "word": "miss.",
+      "start": 43.85,
+      "end": 44.09,
+      "beat": 4
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned"
+  }
+}

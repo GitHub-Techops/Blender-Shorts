@@ -1,0 +1,442 @@
+{
+ "youtube_title": "ch06 Maya",
+ "target_seconds": [
+  40,
+  54
+ ],
+ "roster": {
+  "male": "nathan",
+  "female": "sophia"
+ },
+ "world": {
+  "set": "park (one big tree, lamp post, picnic), storm and sunny light; light-blue cutaway stage for the x-ray parts"
+ },
+ "beats": [
+  {
+   "index": 0,
+   "humour": "serious",
+   "narration": "People picture lightning as a line from the sky to one unlucky person. But the part that hurts and kills the most people is this one. It comes through the ground.",
+   "shots": [
+    {
+     "text": "People picture lightning as a line from the sky to one unlucky person. But the part that hurts and kills the most people is this one. It comes through the ground.",
+     "visual_prompt": "High view: the thin bolt on the tree, and the huge glowing circle on the grass around it.",
+     "world_cam": {
+      "target": "strike",
+      "size": 0.85,
+      "end_size": 1.003,
+      "dir": [
+       0.15,
+       -1,
+       0.04
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "hurts",
+        "target": "circle",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         0.2,
+         -1,
+         0.42
+        ],
+        "in": "glide",
+        "in_frames": 30
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "rain",
+       "gain_db": -28,
+       "at": 0.0
+      },
+      {
+       "sfx": "pad_dark",
+       "gain_db": -25,
+       "at": 0.0
+      },
+      {
+       "sfx": "thunder",
+       "gain_db": -6,
+       "at": 0.1
+      },
+      {
+       "sfx": "buzz",
+       "gain_db": -14,
+       "word": "hurts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "humour": "serious",
+   "narration": "It goes up one leg and down the other. Maya is far enough out that her legs buckle, and that's all. She's on her knees, ears ringing, alive.",
+   "shots": [
+    {
+     "text": "It goes up one leg and down the other. Maya is far enough out that her legs buckle, and that's all. She's on her knees, ears ringing, alive.",
+     "visual_prompt": "The weakening ring passes under her feet, a glow runs up one leg and down the other, she drops to her knees.",
+     "world_cam": {
+      "target": "maya_legs",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       -0.15,
+       -1,
+       0.1
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "far",
+        "target": "maya_mid",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         -0.3,
+         -1,
+         0.05
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "knees",
+        "target": "maya_low",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         -0.45,
+         -1,
+         0.0
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "zap",
+       "gain_db": -6,
+       "word": "leg"
+      },
+      {
+       "sfx": "stamp",
+       "gain_db": -4,
+       "word": "buckle"
+      },
+      {
+       "sfx": "flatline",
+       "gain_db": -8,
+       "word": "ringing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "humour": "serious",
+   "narration": "Leo isn't moving. He isn't breathing. And Maya has the thought that almost everyone has. If I touch him, will it get me too?",
+   "shots": [
+    {
+     "text": "Leo isn't moving. He isn't breathing. And Maya has the thought that almost everyone has. If I touch him, will it get me too?",
+     "visual_prompt": "Maya's hand stops a few inches above his shoulder. Rain. His still face.",
+     "world_cam": {
+      "target": "leo_body",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.35,
+       -1,
+       0.25
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "breathing",
+        "target": "leo_face",
+        "size": 0.6,
+        "end_size": 0.684,
+        "dir": [
+         0.3,
+         -1,
+         0.35
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "thought",
+        "target": "pair",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         0.1,
+         -1,
+         0.1
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "touch",
+        "target": "hand",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         0.3,
+         -1,
+         0.12
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "humour": "serious",
+   "narration": "It won't. A body can't store lightning. There's no charge left in him, not even a little. He's safe to touch, right now. And the minute people spend wondering about that is a minute he doesn't have.",
+   "shots": [
+    {
+     "text": "It won't. A body can't store lightning. There's no charge left in him, not even a little. He's safe to touch, right now. And the minute people spend wondering about that is a minute he doesn't have.",
+     "visual_prompt": "X-ray Leo: completely dark and quiet, no glow anywhere. Maya's hand lands on his shoulder.",
+     "world_cam": {
+      "target": "pair",
+      "size": 0.75,
+      "end_size": 0.885,
+      "dir": [
+       0.1,
+       -1,
+       0.12
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "body",
+        "target": "leo_lying",
+        "size": 0.72,
+        "end_size": 0.821,
+        "dir": [
+         0.1,
+         -1,
+         0.5
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "safe",
+        "target": "hand",
+        "size": 0.62,
+        "end_size": 0.707,
+        "dir": [
+         0.2,
+         -1,
+         0.15
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "wondering",
+        "target": "maya_face",
+        "size": 0.6,
+        "end_size": 0.684,
+        "dir": [
+         0.15,
+         -1,
+         -0.02
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "suck",
+       "gain_db": -12,
+       "word": "store"
+      },
+      {
+       "sfx": "ding",
+       "gain_db": -18,
+       "word": "safe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "humour": "serious",
+   "narration": "She does one more thing first. She looks up. The storm is still there, and it doesn't take turns. Whatever she does next, she does it knowing that.",
+   "shots": [
+    {
+     "text": "She does one more thing first. She looks up. The storm is still there, and it doesn't take turns. Whatever she does next, she does it knowing that.",
+     "visual_prompt": "Maya looks up from Leo into the moving black cloud, rain on her face. Then back down, decided.",
+     "world_cam": {
+      "target": "maya_face",
+      "size": 0.65,
+      "end_size": 0.767,
+      "dir": [
+       0.25,
+       -1,
+       -0.15
+      ],
+      "lens": 42,
+      "in": "glide",
+      "in_frames": 18,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "storm",
+        "target": "sky",
+        "size": 0.8,
+        "end_size": 0.912,
+        "dir": [
+         0.0,
+         -1,
+         -0.25
+        ],
+        "in": "glide",
+        "in_frames": 20
+       },
+       {
+        "word": "next",
+        "target": "maya_face",
+        "size": 0.6,
+        "end_size": 0.684,
+        "dir": [
+         0.1,
+         -1,
+         -0.1
+        ],
+        "in": "glide",
+        "in_frames": 20
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "crack",
+       "gain_db": -10,
+       "word": "storm"
+      },
+      {
+       "sfx": "thunder",
+       "gain_db": -8,
+       "word": "storm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "humour": "serious",
+   "narration": "So she calls for help, puts the phone on speaker, and starts pushing on the middle of his chest. Hard, and fast.",
+   "shots": [
+    {
+     "text": "So she calls for help, puts the phone on speaker, and starts pushing on the middle of his chest. Hard, and fast.",
+     "visual_prompt": "The phone on the grass, lit up. Maya kneeling, arms straight, compressions.",
+     "world_cam": {
+      "target": "phone",
+      "size": 0.55,
+      "end_size": 0.649,
+      "dir": [
+       0.15,
+       -1,
+       0.7
+      ],
+      "lens": 42,
+      "in": "cut",
+      "in_frames": 0,
+      "rhythm": false,
+      "reframe": [
+       {
+        "word": "pushing",
+        "target": "cpr",
+        "size": 0.75,
+        "end_size": 0.855,
+        "dir": [
+         0.25,
+         -1,
+         0.1
+        ],
+        "in": "glide",
+        "in_frames": 16
+       },
+       {
+        "word": "hard",
+        "target": "cpr_hands",
+        "size": 0.7,
+        "end_size": 0.798,
+        "dir": [
+         0.5,
+         -1,
+         0.15
+        ],
+        "in": "glide",
+        "in_frames": 16
+       }
+      ]
+     },
+     "sfx": [
+      {
+       "sfx": "bloop",
+       "gain_db": -12,
+       "word": "calls"
+      },
+      {
+       "sfx": "thump",
+       "gain_db": -10,
+       "word": "pushing"
+      },
+      {
+       "sfx": "thump",
+       "gain_db": -10,
+       "word": "middle"
+      },
+      {
+       "sfx": "thump",
+       "gain_db": -10,
+       "word": "chest"
+      },
+      {
+       "sfx": "thump",
+       "gain_db": -8,
+       "word": "hard"
+      },
+      {
+       "sfx": "thump",
+       "gain_db": -8,
+       "word": "fast"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

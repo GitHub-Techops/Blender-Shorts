@@ -1,0 +1,953 @@
+{
+  "fps": 24,
+  "total_seconds": 40.58,
+  "total_frames": 974,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "About nine in ten people who are hit by lightning survive it. That's usually where the story ends. It's not where it ended for Leo.",
+      "start": 0.0,
+      "end": 6.543,
+      "frame_start": 0,
+      "frame_end": 157,
+      "frames": 157
+    },
+    {
+      "shot": 2,
+      "beat": 1,
+      "text": "Three months later, he walks into his own kitchen garden and can't remember why. He can't sleep. Loud sounds go right through him. His hands burn when nothing is touching them.",
+      "start": 6.543,
+      "end": 15.658,
+      "frame_start": 157,
+      "frame_end": 376,
+      "frames": 219
+    },
+    {
+      "shot": 3,
+      "beat": 2,
+      "text": "His scans look normal. That happens a lot. The trouble is in how the signals travel, and that's very hard to take a picture of.",
+      "start": 15.658,
+      "end": 22.094,
+      "frame_start": 376,
+      "frame_end": 530,
+      "frames": 154
+    },
+    {
+      "shot": 4,
+      "beat": 3,
+      "text": "So people tell him he's lucky. They tell him that a lot. One of them asks if he got any powers.",
+      "start": 22.094,
+      "end": 27.087,
+      "frame_start": 530,
+      "frame_end": 650,
+      "frames": 120
+    },
+    {
+      "shot": 5,
+      "beat": 4,
+      "text": "Many survivors live with some of this for years. From the outside, they look fine. That might be the hardest part.",
+      "start": 27.087,
+      "end": 33.187,
+      "frame_start": 650,
+      "frame_end": 796,
+      "frames": 146
+    },
+    {
+      "shot": 6,
+      "beat": 5,
+      "text": "For most, it gets easier to manage. Leo writes everything down now. Maya has seen the list. Item one is, remember the list.",
+      "start": 33.187,
+      "end": 40.58,
+      "frame_start": 796,
+      "frame_end": 974,
+      "frames": 178
+    }
+  ],
+  "words": [
+    {
+      "word": "About",
+      "start": 0.05,
+      "end": 0.323,
+      "beat": 0
+    },
+    {
+      "word": "nine",
+      "start": 0.323,
+      "end": 0.557,
+      "beat": 0
+    },
+    {
+      "word": "in",
+      "start": 0.557,
+      "end": 0.713,
+      "beat": 0
+    },
+    {
+      "word": "ten",
+      "start": 0.713,
+      "end": 0.908,
+      "beat": 0
+    },
+    {
+      "word": "people",
+      "start": 0.908,
+      "end": 1.219,
+      "beat": 0
+    },
+    {
+      "word": "who",
+      "start": 1.219,
+      "end": 1.414,
+      "beat": 0
+    },
+    {
+      "word": "are",
+      "start": 1.414,
+      "end": 1.609,
+      "beat": 0
+    },
+    {
+      "word": "hit",
+      "start": 1.609,
+      "end": 1.804,
+      "beat": 0
+    },
+    {
+      "word": "by",
+      "start": 1.804,
+      "end": 1.96,
+      "beat": 0
+    },
+    {
+      "word": "lightning",
+      "start": 1.96,
+      "end": 2.389,
+      "beat": 0
+    },
+    {
+      "word": "survive",
+      "start": 2.389,
+      "end": 2.74,
+      "beat": 0
+    },
+    {
+      "word": "it.",
+      "start": 2.74,
+      "end": 3.052,
+      "beat": 0
+    },
+    {
+      "word": "That's",
+      "start": 3.052,
+      "end": 3.324,
+      "beat": 0
+    },
+    {
+      "word": "usually",
+      "start": 3.324,
+      "end": 3.675,
+      "beat": 0
+    },
+    {
+      "word": "where",
+      "start": 3.675,
+      "end": 3.948,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 3.948,
+      "end": 4.143,
+      "beat": 0
+    },
+    {
+      "word": "story",
+      "start": 4.143,
+      "end": 4.416,
+      "beat": 0
+    },
+    {
+      "word": "ends.",
+      "start": 4.416,
+      "end": 4.806,
+      "beat": 0
+    },
+    {
+      "word": "It's",
+      "start": 4.806,
+      "end": 5.001,
+      "beat": 0
+    },
+    {
+      "word": "not",
+      "start": 5.001,
+      "end": 5.196,
+      "beat": 0
+    },
+    {
+      "word": "where",
+      "start": 5.196,
+      "end": 5.468,
+      "beat": 0
+    },
+    {
+      "word": "it",
+      "start": 5.468,
+      "end": 5.624,
+      "beat": 0
+    },
+    {
+      "word": "ended",
+      "start": 5.624,
+      "end": 5.897,
+      "beat": 0
+    },
+    {
+      "word": "for",
+      "start": 5.897,
+      "end": 6.092,
+      "beat": 0
+    },
+    {
+      "word": "Leo.",
+      "start": 6.092,
+      "end": 6.443,
+      "beat": 0
+    },
+    {
+      "word": "Three",
+      "start": 6.543,
+      "end": 6.823,
+      "beat": 1
+    },
+    {
+      "word": "months",
+      "start": 6.823,
+      "end": 7.083,
+      "beat": 1
+    },
+    {
+      "word": "later,",
+      "start": 7.083,
+      "end": 7.403,
+      "beat": 1
+    },
+    {
+      "word": "he",
+      "start": 7.543,
+      "end": 7.643,
+      "beat": 1
+    },
+    {
+      "word": "walks",
+      "start": 7.643,
+      "end": 7.903,
+      "beat": 1
+    },
+    {
+      "word": "into",
+      "start": 7.903,
+      "end": 8.183,
+      "beat": 1
+    },
+    {
+      "word": "his",
+      "start": 8.183,
+      "end": 8.363,
+      "beat": 1
+    },
+    {
+      "word": "own",
+      "start": 8.363,
+      "end": 8.583,
+      "beat": 1
+    },
+    {
+      "word": "kitchen",
+      "start": 8.583,
+      "end": 8.823,
+      "beat": 1
+    },
+    {
+      "word": "garden",
+      "start": 8.823,
+      "end": 9.223,
+      "beat": 1
+    },
+    {
+      "word": "and",
+      "start": 9.223,
+      "end": 9.503,
+      "beat": 1
+    },
+    {
+      "word": "can't",
+      "start": 9.503,
+      "end": 9.803,
+      "beat": 1
+    },
+    {
+      "word": "remember",
+      "start": 9.803,
+      "end": 10.023,
+      "beat": 1
+    },
+    {
+      "word": "why.",
+      "start": 10.023,
+      "end": 10.383,
+      "beat": 1
+    },
+    {
+      "word": "He",
+      "start": 10.723,
+      "end": 10.803,
+      "beat": 1
+    },
+    {
+      "word": "can't",
+      "start": 10.803,
+      "end": 11.143,
+      "beat": 1
+    },
+    {
+      "word": "sleep.",
+      "start": 11.143,
+      "end": 11.383,
+      "beat": 1
+    },
+    {
+      "word": "Loud",
+      "start": 11.743,
+      "end": 11.963,
+      "beat": 1
+    },
+    {
+      "word": "sounds",
+      "start": 11.963,
+      "end": 12.383,
+      "beat": 1
+    },
+    {
+      "word": "go",
+      "start": 12.383,
+      "end": 12.603,
+      "beat": 1
+    },
+    {
+      "word": "right",
+      "start": 12.603,
+      "end": 12.843,
+      "beat": 1
+    },
+    {
+      "word": "through",
+      "start": 12.843,
+      "end": 13.103,
+      "beat": 1
+    },
+    {
+      "word": "him.",
+      "start": 13.103,
+      "end": 13.283,
+      "beat": 1
+    },
+    {
+      "word": "His",
+      "start": 13.483,
+      "end": 13.583,
+      "beat": 1
+    },
+    {
+      "word": "hands",
+      "start": 13.583,
+      "end": 13.863,
+      "beat": 1
+    },
+    {
+      "word": "burn",
+      "start": 13.863,
+      "end": 14.203,
+      "beat": 1
+    },
+    {
+      "word": "when",
+      "start": 14.203,
+      "end": 14.483,
+      "beat": 1
+    },
+    {
+      "word": "nothing",
+      "start": 14.483,
+      "end": 14.723,
+      "beat": 1
+    },
+    {
+      "word": "is",
+      "start": 14.723,
+      "end": 14.923,
+      "beat": 1
+    },
+    {
+      "word": "touching",
+      "start": 14.923,
+      "end": 15.303,
+      "beat": 1
+    },
+    {
+      "word": "them.",
+      "start": 15.303,
+      "end": 15.403,
+      "beat": 1
+    },
+    {
+      "word": "His",
+      "start": 15.658,
+      "end": 15.818,
+      "beat": 2
+    },
+    {
+      "word": "scans",
+      "start": 15.818,
+      "end": 16.178,
+      "beat": 2
+    },
+    {
+      "word": "look",
+      "start": 16.178,
+      "end": 16.418,
+      "beat": 2
+    },
+    {
+      "word": "normal.",
+      "start": 16.418,
+      "end": 16.758,
+      "beat": 2
+    },
+    {
+      "word": "That",
+      "start": 17.098,
+      "end": 17.238,
+      "beat": 2
+    },
+    {
+      "word": "happens",
+      "start": 17.238,
+      "end": 17.538,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 17.538,
+      "end": 17.678,
+      "beat": 2
+    },
+    {
+      "word": "lot.",
+      "start": 17.678,
+      "end": 17.918,
+      "beat": 2
+    },
+    {
+      "word": "The",
+      "start": 18.158,
+      "end": 18.258,
+      "beat": 2
+    },
+    {
+      "word": "trouble",
+      "start": 18.258,
+      "end": 18.578,
+      "beat": 2
+    },
+    {
+      "word": "is",
+      "start": 18.578,
+      "end": 18.778,
+      "beat": 2
+    },
+    {
+      "word": "in",
+      "start": 18.778,
+      "end": 18.918,
+      "beat": 2
+    },
+    {
+      "word": "how",
+      "start": 18.918,
+      "end": 19.058,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 19.058,
+      "end": 19.178,
+      "beat": 2
+    },
+    {
+      "word": "signals",
+      "start": 19.178,
+      "end": 19.498,
+      "beat": 2
+    },
+    {
+      "word": "travel,",
+      "start": 19.498,
+      "end": 19.958,
+      "beat": 2
+    },
+    {
+      "word": "and",
+      "start": 20.158,
+      "end": 20.258,
+      "beat": 2
+    },
+    {
+      "word": "that's",
+      "start": 20.258,
+      "end": 20.478,
+      "beat": 2
+    },
+    {
+      "word": "very",
+      "start": 20.478,
+      "end": 20.678,
+      "beat": 2
+    },
+    {
+      "word": "hard",
+      "start": 20.678,
+      "end": 20.978,
+      "beat": 2
+    },
+    {
+      "word": "to",
+      "start": 20.978,
+      "end": 21.138,
+      "beat": 2
+    },
+    {
+      "word": "take",
+      "start": 21.138,
+      "end": 21.278,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 21.278,
+      "end": 21.398,
+      "beat": 2
+    },
+    {
+      "word": "picture",
+      "start": 21.398,
+      "end": 21.618,
+      "beat": 2
+    },
+    {
+      "word": "of.",
+      "start": 21.618,
+      "end": 21.858,
+      "beat": 2
+    },
+    {
+      "word": "So",
+      "start": 22.094,
+      "end": 22.254,
+      "beat": 3
+    },
+    {
+      "word": "people",
+      "start": 22.254,
+      "end": 22.454,
+      "beat": 3
+    },
+    {
+      "word": "tell",
+      "start": 22.454,
+      "end": 22.794,
+      "beat": 3
+    },
+    {
+      "word": "him",
+      "start": 22.794,
+      "end": 22.894,
+      "beat": 3
+    },
+    {
+      "word": "he's",
+      "start": 22.894,
+      "end": 23.094,
+      "beat": 3
+    },
+    {
+      "word": "lucky.",
+      "start": 23.094,
+      "end": 23.354,
+      "beat": 3
+    },
+    {
+      "word": "They",
+      "start": 23.594,
+      "end": 23.694,
+      "beat": 3
+    },
+    {
+      "word": "tell",
+      "start": 23.694,
+      "end": 23.934,
+      "beat": 3
+    },
+    {
+      "word": "him",
+      "start": 23.934,
+      "end": 24.034,
+      "beat": 3
+    },
+    {
+      "word": "that",
+      "start": 24.034,
+      "end": 24.154,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 24.154,
+      "end": 24.254,
+      "beat": 3
+    },
+    {
+      "word": "lot.",
+      "start": 24.254,
+      "end": 24.474,
+      "beat": 3
+    },
+    {
+      "word": "One",
+      "start": 24.734,
+      "end": 24.974,
+      "beat": 3
+    },
+    {
+      "word": "of",
+      "start": 24.974,
+      "end": 25.074,
+      "beat": 3
+    },
+    {
+      "word": "them",
+      "start": 25.074,
+      "end": 25.214,
+      "beat": 3
+    },
+    {
+      "word": "asks",
+      "start": 25.214,
+      "end": 25.574,
+      "beat": 3
+    },
+    {
+      "word": "if",
+      "start": 25.574,
+      "end": 25.874,
+      "beat": 3
+    },
+    {
+      "word": "he",
+      "start": 25.874,
+      "end": 25.974,
+      "beat": 3
+    },
+    {
+      "word": "got",
+      "start": 25.974,
+      "end": 26.134,
+      "beat": 3
+    },
+    {
+      "word": "any",
+      "start": 26.134,
+      "end": 26.354,
+      "beat": 3
+    },
+    {
+      "word": "powers.",
+      "start": 26.354,
+      "end": 26.694,
+      "beat": 3
+    },
+    {
+      "word": "Many",
+      "start": 27.087,
+      "end": 27.447,
+      "beat": 4
+    },
+    {
+      "word": "survivors",
+      "start": 27.447,
+      "end": 27.947,
+      "beat": 4
+    },
+    {
+      "word": "live",
+      "start": 27.947,
+      "end": 28.327,
+      "beat": 4
+    },
+    {
+      "word": "with",
+      "start": 28.327,
+      "end": 28.527,
+      "beat": 4
+    },
+    {
+      "word": "some",
+      "start": 28.527,
+      "end": 28.727,
+      "beat": 4
+    },
+    {
+      "word": "of",
+      "start": 28.727,
+      "end": 28.847,
+      "beat": 4
+    },
+    {
+      "word": "this",
+      "start": 28.847,
+      "end": 29.007,
+      "beat": 4
+    },
+    {
+      "word": "for",
+      "start": 29.007,
+      "end": 29.187,
+      "beat": 4
+    },
+    {
+      "word": "years.",
+      "start": 29.187,
+      "end": 29.527,
+      "beat": 4
+    },
+    {
+      "word": "From",
+      "start": 29.987,
+      "end": 30.107,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 30.107,
+      "end": 30.227,
+      "beat": 4
+    },
+    {
+      "word": "outside,",
+      "start": 30.227,
+      "end": 30.567,
+      "beat": 4
+    },
+    {
+      "word": "they",
+      "start": 30.567,
+      "end": 31.027,
+      "beat": 4
+    },
+    {
+      "word": "look",
+      "start": 31.027,
+      "end": 31.187,
+      "beat": 4
+    },
+    {
+      "word": "fine.",
+      "start": 31.187,
+      "end": 31.507,
+      "beat": 4
+    },
+    {
+      "word": "That",
+      "start": 31.767,
+      "end": 31.907,
+      "beat": 4
+    },
+    {
+      "word": "might",
+      "start": 31.907,
+      "end": 32.067,
+      "beat": 4
+    },
+    {
+      "word": "be",
+      "start": 32.067,
+      "end": 32.227,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 32.227,
+      "end": 32.367,
+      "beat": 4
+    },
+    {
+      "word": "hardest",
+      "start": 32.367,
+      "end": 32.587,
+      "beat": 4
+    },
+    {
+      "word": "part.",
+      "start": 32.587,
+      "end": 32.907,
+      "beat": 4
+    },
+    {
+      "word": "For",
+      "start": 33.187,
+      "end": 33.347,
+      "beat": 5
+    },
+    {
+      "word": "most,",
+      "start": 33.347,
+      "end": 33.587,
+      "beat": 5
+    },
+    {
+      "word": "it",
+      "start": 33.727,
+      "end": 33.737,
+      "beat": 5
+    },
+    {
+      "word": "gets",
+      "start": 33.727,
+      "end": 33.907,
+      "beat": 5
+    },
+    {
+      "word": "easier",
+      "start": 33.907,
+      "end": 34.187,
+      "beat": 5
+    },
+    {
+      "word": "to",
+      "start": 34.187,
+      "end": 34.427,
+      "beat": 5
+    },
+    {
+      "word": "manage.",
+      "start": 34.427,
+      "end": 34.747,
+      "beat": 5
+    },
+    {
+      "word": "Leo",
+      "start": 35.067,
+      "end": 35.327,
+      "beat": 5
+    },
+    {
+      "word": "writes",
+      "start": 35.327,
+      "end": 35.687,
+      "beat": 5
+    },
+    {
+      "word": "everything",
+      "start": 35.687,
+      "end": 36.047,
+      "beat": 5
+    },
+    {
+      "word": "down",
+      "start": 36.047,
+      "end": 36.427,
+      "beat": 5
+    },
+    {
+      "word": "now.",
+      "start": 36.427,
+      "end": 36.727,
+      "beat": 5
+    },
+    {
+      "word": "Maya",
+      "start": 36.967,
+      "end": 37.207,
+      "beat": 5
+    },
+    {
+      "word": "has",
+      "start": 37.207,
+      "end": 37.487,
+      "beat": 5
+    },
+    {
+      "word": "seen",
+      "start": 37.487,
+      "end": 37.707,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 37.707,
+      "end": 37.867,
+      "beat": 5
+    },
+    {
+      "word": "list.",
+      "start": 37.867,
+      "end": 38.127,
+      "beat": 5
+    },
+    {
+      "word": "Item",
+      "start": 38.447,
+      "end": 38.667,
+      "beat": 5
+    },
+    {
+      "word": "one",
+      "start": 38.667,
+      "end": 38.947,
+      "beat": 5
+    },
+    {
+      "word": "is,",
+      "start": 38.947,
+      "end": 39.167,
+      "beat": 5
+    },
+    {
+      "word": "remember",
+      "start": 39.447,
+      "end": 39.707,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 39.707,
+      "end": 39.967,
+      "beat": 5
+    },
+    {
+      "word": "list.",
+      "start": 39.967,
+      "end": 40.227,
+      "beat": 5
+    }
+  ],
+  "word_timing": {
+    "0": "estimate (alignment failed)",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned"
+  }
+}

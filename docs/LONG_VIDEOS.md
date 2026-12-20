@@ -23,6 +23,8 @@ camera path, resumable frames), in landscape. `tools/make_long.py` runs the stag
 3. `make_long.py voice <episode>` (all chapters in one model load).
 4. **One chapter first**: plan its shots, write `scripts/shots/<episode>_chNN.py` (shared set and cast in
    `scripts/shots/<episode>_set.py`), `make_long.py final <episode> N`, and show it before building the others.
+   Cameras and sounds live in `longs/<episode>/plan.py` (one `C(...)` per beat, `R(...)` = reframe on a word);
+   `make_long.py plan <episode>` merges them into script.json. Template: `longs/lightning/plan.py`.
 5. The other chapters, then `make_long.py join <episode>`.
 6. Hand-off: `<YouTube title>.mp4`, `upload.txt` (chapter times, credits), `subtitles.srt`, `thumbnail.jpg`.
 
@@ -33,4 +35,11 @@ clock, with x-ray parts on the light-blue stage. Avoid topics that need a new se
 
 `python tests/long_smoke.py` tests the whole chain with stand-in audio and test-quality frames.
 
-Open: no music bed yet (the mixer has none); no thumbnail script for 16:9 yet; camera rhythm values are a first guess.
+## Learned on 'lightning' (first episode)
+
+- Check frames before the long render: 6-7 full-quality frames per shot tiled into one sheet shows almost every fault.
+- Poses interpolate from the last key: `person.freeze(f)` before the next pose, also for props (a bowl needs its hold key).
+- `reach()` moves the wrist; the hand is 12-18 cm longer. Move park <-> stage only with `cut=True` (the two frames around
+  a cut render without motion blur: scene["cut_frames"]).
+- `outdoor.pbr_material(tint=)` is (hue, saturation, value), hue 0.5 = unchanged. AgX turns strong coloured glow white.
+- Sound beds are pad_dark / pad_warm / rain / birds in tools/assemble.py. Thumbnail 16:9: `scripts/thumbs/lightning_*.py`.
