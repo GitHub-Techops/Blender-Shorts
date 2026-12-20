@@ -1,0 +1,589 @@
+{
+ "youtube_title": "How A Tiny Domino Topples A Giant 🤯",
+ "upload_title": "How A Tiny Domino Topples A Giant 🤯",
+ "description": "",
+ "idea_id": "domino_chain",
+ "cast": "man (flicks and lifts the dominoes), woman (the physicist with the cotton, then the sensible one)",
+ "status": "draft, waiting for approval",
+ "target_seconds": [
+  45,
+  50
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "If you flick this tiny domino, the twenty-ninth in line could be as tall as the Empire State Building. No pressure.",
+   "humour": "no pressure",
+   "shots": [
+    {
+     "text": "If you flick this tiny domino, the twenty-ninth in line could be as tall as the Empire State Building. No pressure.",
+     "visual_prompt": "Frame 1: macro on a domino smaller than his fingernail; his fingertip is already moving in and it wobbles. Whip up the row: each one bigger, the last so tall it vanishes into cloud behind a house.",
+     "world_cam": {
+      "target": "tiny",
+      "size": 0.8,
+      "end_size": 0.95,
+      "dir": [
+       0.4,
+       -1,
+       0.25
+      ],
+      "lens": 60,
+      "in": "cut",
+      "reframe": [
+       {
+        "word": "twenty-ninth",
+        "target": "row",
+        "size": 0.9,
+        "dir": [
+         -0.5,
+         -1,
+         0.2
+        ],
+        "in_frames": 8
+       },
+       {
+        "word": "Empire",
+        "target": "giant",
+        "size": 0.95,
+        "dir": [
+         0.2,
+         -1,
+         -0.1
+        ],
+        "in": "cut"
+       },
+       {
+        "word": "pressure",
+        "target": "man_face",
+        "size": 0.65,
+        "dir": [
+         0.2,
+         -1,
+         0.05
+        ],
+        "in": "cut"
+       }
+      ]
+     },
+     "caption_highlight": [
+      "domino",
+      "Empire"
+     ],
+     "sfx": [
+      {
+       "sfx": "tick",
+       "word": "flick",
+       "gain_db": -8
+      },
+      {
+       "sfx": "rumble",
+       "word": "Empire",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "rule",
+   "narration": "One domino can knock over another about one and a half times its size. And that one does the same. It's bullying, with math.",
+   "humour": "bullying, with math",
+   "shots": [
+    {
+     "text": "One domino can knock over another about one and a half times its size. And that one does the same. It's bullying, with math.",
+     "visual_prompt": "Slow motion on the park path: a small wooden domino tips into a bigger one, which rocks, then goes; 1x and 1.5x labels pop. Real rigid-body fall.",
+     "world_cam": {
+      "target": "pair_small",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       0.3,
+       -1,
+       0.15
+      ],
+      "lens": 55,
+      "in": "cut",
+      "reframe": [
+       {
+        "word": "half",
+        "target": "pair_big",
+        "size": 0.85,
+        "dir": [
+         -0.3,
+         -1,
+         0.15
+        ],
+        "in_frames": 8
+       },
+       {
+        "word": "bullying",
+        "target": "row",
+        "size": 0.85,
+        "dir": [
+         0.6,
+         -1,
+         0.2
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "half"
+     ],
+     "sfx": [
+      {
+       "sfx": "clunk",
+       "word": "knock",
+       "gain_db": -8
+      },
+      {
+       "sfx": "clunk",
+       "word": "same",
+       "gain_db": -8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "cotton",
+   "narration": "In 1983, a physicist started a chain with a piece of cotton. Thirteen dominoes later, that nudge had grown two billion times. Cotton has never been so dangerous.",
+   "humour": "dangerous cotton",
+   "shots": [
+    {
+     "text": "In 1983, a physicist started a chain with a piece of cotton.",
+     "visual_prompt": "She leans in, very serious, holding a wisp of cotton in two fingers, and touches the tiny first domino.",
+     "world_cam": {
+      "target": "cotton",
+      "size": 0.75,
+      "end_size": 0.9,
+      "dir": [
+       -0.3,
+       -1,
+       0.2
+      ],
+      "lens": 55,
+      "in": "cut",
+      "reframe": [
+       {
+        "word": "cotton",
+        "target": "woman_face",
+        "size": 0.65,
+        "dir": [
+         0.2,
+         -1,
+         0.05
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "cotton"
+     ],
+     "sfx": [
+      {
+       "sfx": "pop",
+       "word": "cotton",
+       "gain_db": -12
+      }
+     ]
+    },
+    {
+     "text": "Thirteen dominoes later, that nudge had grown two billion times. Cotton has never been so dangerous.",
+     "visual_prompt": "The row falls tick, tack, thud, each hit heavier; number thirteen, taller than her knee, slams down in a ring of dust. She slowly hides the cotton behind her back.",
+     "world_cam": {
+      "target": "row",
+      "size": 0.85,
+      "end_size": 0.95,
+      "dir": [
+       0.5,
+       -1,
+       0.2
+      ],
+      "lens": 35,
+      "in": "glide",
+      "reframe": [
+       {
+        "word": "billion",
+        "target": "thirteen",
+        "size": 0.85,
+        "dir": [
+         -0.3,
+         -1,
+         0.1
+        ],
+        "in_frames": 8
+       },
+       {
+        "word": "dangerous",
+        "target": "woman",
+        "size": 0.75,
+        "dir": [
+         0.2,
+         -1,
+         0.1
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "billion"
+     ],
+     "sfx": [
+      {
+       "sfx": "tick",
+       "word": "Thirteen",
+       "gain_db": -10
+      },
+      {
+       "sfx": "thump",
+       "word": "billion",
+       "gain_db": -6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "energy",
+   "narration": "The energy comes from whoever stood them up. Lifting each one stores energy, and falling lets it go. They're basically very heavy batteries.",
+   "humour": "heavy batteries",
+   "shots": [
+    {
+     "text": "The energy comes from whoever stood them up. Lifting each one stores energy, and falling lets it go. They're basically very heavy batteries.",
+     "visual_prompt": "He heaves a thigh-high stone domino upright, shaking; a magenta glow fills it from the bottom like a charge bar. It tips and the glow drains out on impact.",
+     "world_cam": {
+      "target": "lift",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       0.35,
+       -1,
+       0.12
+      ],
+      "lens": 38,
+      "in": "cut",
+      "reframe": [
+       {
+        "word": "stores",
+        "target": "thirteen",
+        "size": 0.85,
+        "dir": [
+         -0.25,
+         -1,
+         0.1
+        ],
+        "in_frames": 8
+       },
+       {
+        "word": "batteries",
+        "target": "man_face",
+        "size": 0.65,
+        "dir": [
+         0.2,
+         -1,
+         0.05
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "energy",
+      "stores"
+     ],
+     "sfx": [
+      {
+       "sfx": "whir",
+       "word": "stores",
+       "gain_db": -12
+      },
+      {
+       "sfx": "thump",
+       "word": "falling",
+       "gain_db": -8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "limit",
+   "narration": "Make the jump too big, and the next one just stands there, looking disappointed. In a perfect world, the limit is about double.",
+   "humour": "a disappointed domino",
+   "shots": [
+    {
+     "text": "Make the jump too big, and the next one just stands there, looking disappointed. In a perfect world, the limit is about double.",
+     "visual_prompt": "A small domino bonks a huge one and slides down its face; the huge one does not move. He and she both lean in and wait. Nothing. Then a 2x label stamps on.",
+     "world_cam": {
+      "target": "bonk",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       -0.3,
+       -1,
+       0.1
+      ],
+      "lens": 45,
+      "in": "cut",
+      "reframe": [
+       {
+        "word": "stands",
+        "target": "couple",
+        "size": 0.85,
+        "dir": [
+         0.2,
+         -1,
+         0.12
+        ],
+        "in_frames": 8
+       },
+       {
+        "word": "double",
+        "target": "bonk",
+        "size": 0.85,
+        "dir": [
+         0.3,
+         -1,
+         0.15
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "double"
+     ],
+     "sfx": [
+      {
+       "sfx": "tick",
+       "word": "jump",
+       "gain_db": -8
+      },
+      {
+       "sfx": "stamp",
+       "word": "double",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "scale",
+   "narration": "Number twenty is as tall as a three-storey house. Number twenty-nine would need a building permit.",
+   "humour": "a domino with paperwork",
+   "shots": [
+    {
+     "text": "Number twenty is as tall as a three-storey house. Number twenty-nine would need a building permit.",
+     "visual_prompt": "A stone domino stands beside a real house, taller than the roof, with him tiny at its foot; tilt up number twenty-nine until it disappears through a cloud. She holds up a clipboard.",
+     "world_cam": {
+      "target": "twenty",
+      "size": 0.9,
+      "end_size": 0.95,
+      "dir": [
+       0.3,
+       -1,
+       -0.05
+      ],
+      "lens": 28,
+      "in": "cut",
+      "reframe": [
+       {
+        "word": "twenty-nine",
+        "target": "giant",
+        "size": 0.95,
+        "dir": [
+         -0.2,
+         -1,
+         -0.15
+        ],
+        "in_frames": 8
+       },
+       {
+        "word": "permit",
+        "target": "woman",
+        "size": 0.7,
+        "dir": [
+         0.2,
+         -1,
+         0.08
+        ],
+        "in": "cut"
+       }
+      ]
+     },
+     "caption_highlight": [
+      "twenty"
+     ],
+     "sfx": [
+      {
+       "sfx": "rumble",
+       "word": "Number",
+       "gain_db": -12
+      },
+      {
+       "sfx": "stamp",
+       "word": "permit",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "safety",
+   "narration": "So stand well clear of the big ones. In one real chain, number thirteen weighed forty-five kilos. That part isn't a joke.",
+   "humour": "serious",
+   "shots": [
+    {
+     "text": "So stand well clear of the big ones. In one real chain, number thirteen weighed forty-five kilos. That part isn't a joke.",
+     "visual_prompt": "Number thirteen falls in slow motion onto the spot where a garden gnome stood; she has already pulled the gnome, and him, out of the way. Dust rolls past their feet.",
+     "world_cam": {
+      "target": "couple",
+      "size": 0.85,
+      "end_size": 0.9,
+      "dir": [
+       0.3,
+       -1,
+       0.12
+      ],
+      "lens": 35,
+      "in": "cut",
+      "reframe": [
+       {
+        "word": "thirteen",
+        "target": "thirteen",
+        "size": 0.85,
+        "dir": [
+         -0.35,
+         -1,
+         0.1
+        ],
+        "in_frames": 8
+       },
+       {
+        "word": "joke",
+        "target": "man_face",
+        "size": 0.65,
+        "dir": [
+         0.2,
+         -1,
+         0.05
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "clear"
+     ],
+     "sfx": [
+      {
+       "sfx": "thump",
+       "word": "weighed",
+       "gain_db": -6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "label": "ending",
+   "narration": "And remember, whoever flicks the first one has to stand them all back up. Suddenly, nobody wants to flick it.",
+   "humour": "someone has to stand them up again",
+   "shots": [
+    {
+     "text": "And remember, whoever flicks the first one has to stand them all back up. Suddenly, nobody wants to flick it.",
+     "visual_prompt": "Dust settles over the long row of fallen giants. She hands him the first tiny domino. He looks at it, looks at the row, and both quietly step back. Push in on the tiny domino, still standing, wobbling.",
+     "world_cam": {
+      "target": "couple",
+      "size": 0.85,
+      "end_size": 0.9,
+      "dir": [
+       -0.2,
+       -1,
+       0.15
+      ],
+      "lens": 32,
+      "in": "cut",
+      "reframe": [
+       {
+        "word": "stand",
+        "target": "row",
+        "size": 0.9,
+        "dir": [
+         0.5,
+         -1,
+         0.3
+        ],
+        "in_frames": 8
+       },
+       {
+        "word": "nobody",
+        "target": "tiny",
+        "size": 0.9,
+        "dir": [
+         0.3,
+         -1,
+         0.3
+        ],
+        "in": "cut"
+       }
+      ]
+     },
+     "caption_highlight": [
+      "first"
+     ],
+     "sfx": [
+      {
+       "sfx": "boing",
+       "word": "Suddenly",
+       "gain_db": -12
+      },
+      {
+       "sfx": "tick",
+       "word": "flick",
+       "gain_db": -8
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "A domino can topple one about 1.5 times its size",
+  "Whitehead 1983: cotton, 13 dominoes, about 2 billion times the energy",
+  "The energy is stored by standing the dominoes up",
+  "Ideal growth limit is about 2",
+  "Number 20 is about 11 m, number 29 about 426 m, starting at 5 mm",
+  "A real 13th domino weighed 45 kg"
+ ],
+ "story": {
+  "situation": "you flick a tiny domino",
+  "object": "this tiny domino",
+  "secret": "could start a chain up to skyscraper size",
+  "instinct": "flick it",
+  "payoff_beat": 5,
+  "hook_anchor": "tiny"
+ },
+ "world": {
+  "set": "outdoor.build('park') with the paved path as the domino run; a house lawn for number twenty; rigid-body falls baked to keyframes, dust on the big hits"
+ },
+ "roster": {
+  "male": "mike",
+  "female": "claudia"
+ }
+}

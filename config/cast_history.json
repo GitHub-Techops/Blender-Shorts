@@ -47,5 +47,12 @@
    "male": "manuel",
    "female": "carla"
   }
+ },
+ {
+  "topic": "domino_chain",
+  "cast": {
+   "male": "mike",
+   "female": "claudia"
+  }
  }
 ]
