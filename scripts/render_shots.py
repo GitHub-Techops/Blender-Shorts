@@ -28,7 +28,7 @@ import bpy
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
-from lib import common, director, speed  # noqa: E402  (same module objects the shot scripts use)
+from lib import common, config, director, speed  # noqa: E402  (same module objects the shot scripts use)
 
 args = sys.argv[sys.argv.index("--") + 1:]
 samples = None
@@ -117,7 +117,6 @@ def build_key(quality):
     h = hashlib.sha1(quality.encode())
     imported = {m.rsplit(".", 1)[-1] for m in sys.modules if m.startswith("shots.")}
     files = sorted(glob.glob(os.path.join(ROOT, "scripts", "**", "*.py"), recursive=True)
-                   + glob.glob(os.path.join(ROOT, "config", "*.json"))
                    + [os.path.join(vdir, "script.json"), os.path.join(vdir, "timeline.json")])
     for f in files:
         if ("__pycache__" in f or os.path.basename(f) == "render_shots.py"
@@ -129,6 +128,10 @@ def build_key(quality):
         h.update(os.path.relpath(f, ROOT).encode())
         with open(f, "rb") as fh:
             h.update(fh.read())
+    # config: only what reaches the 3D scene. Finish, sound and encode belong to tools/assemble.py: changing them must
+    # not throw away hours of finished frames (2026-12-20). style() already has format_long.json merged in.
+    st = {k: v for k, v in config.style().items() if k not in ("finish", "audio", "encode", "lead_in", "thumbnail_tail")}
+    h.update(json.dumps([st, config.render_profile("standard"), config.render_profile("hero")], sort_keys=True).encode())
     return h.hexdigest()
 
 
