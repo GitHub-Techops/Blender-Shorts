@@ -33,12 +33,15 @@ def prompt_for(d, clip):
     at = 0
     for ln in clip["lines"]:
         key = ln["speaker"]
-        for i in range(at, len(shots)):
+        if "shot" in ln:                           # explicit: line spoken in shot N (0-based)
+            at = ln["shot"]
+        for i in ([] if "shot" in ln else range(at, len(shots))):
             if key in shots[i].lower():
                 at = i
                 break
         else:
-            at = len(shots) - 1
+            if "shot" not in ln:
+                at = len(shots) - 1
         verb = "says" if not shots[at].rstrip().endswith('"') else "answers"
         shots[at] = (shots[at].rstrip(". ") + f"; the {key} {verb} in {chars[key]['voice']}: \"{ln['line']}\"")
     looks = " ".join(f"{c['look'][0].upper()}{c['look'][1:]}." for c in chars.values())

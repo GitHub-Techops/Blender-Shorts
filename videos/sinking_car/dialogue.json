@@ -47,11 +47,13 @@
       "lines": [
         {
           "speaker": "passenger",
-          "line": "Seatbelts off. Right now."
+          "line": "Seatbelts off. Right now.",
+          "shot": 0
         },
         {
           "speaker": "driver",
-          "line": "Fine. My belt is off."
+          "line": "Fine. My belt is off.",
+          "shot": 1
         }
       ],
       "audio": "seatbelt clicks, gurgling water, rain drumming on the roof, the two voices"
@@ -66,11 +68,13 @@
       "lines": [
         {
           "speaker": "passenger",
-          "line": "Windows down, while the water is still below them."
+          "line": "Windows down, while the water is still below them.",
+          "shot": 0
         },
         {
           "speaker": "driver",
-          "line": "Why not just use the door?"
+          "line": "Why not just use the door?",
+          "shot": 1
         }
       ],
       "audio": "an electric window motor, lapping water, rain, the two voices"
@@ -85,11 +89,13 @@
       "lines": [
         {
           "speaker": "driver",
-          "line": "It won't budge. It weighs a ton!"
+          "line": "It won't budge. It weighs a ton!",
+          "shot": 0
         },
         {
           "speaker": "passenger",
-          "line": "The water pushes it shut. Doors only open once the car is full."
+          "line": "The water pushes it shut. Doors only open once the car is full.",
+          "shot": 1
         }
       ],
       "audio": "a creaking door, muffled water pressure, bubbles, the two voices"
@@ -104,11 +110,13 @@
       "lines": [
         {
           "speaker": "passenger",
-          "line": "Out the window. Kids first, if you have them."
+          "line": "Out the window. Kids first, if you have them.",
+          "shot": 0
         },
         {
           "speaker": "driver",
-          "line": "Right behind you. Go!"
+          "line": "Right behind you. Go!",
+          "shot": 1
         }
       ],
       "audio": "splashing, rain on the lake, the car gurgling under, the two voices"
@@ -123,11 +131,13 @@
       "lines": [
         {
           "speaker": "passenger",
-          "line": "Seatbelts, windows, out. Children first."
+          "line": "Seatbelts, windows, out. Children first.",
+          "shot": 0
         },
         {
           "speaker": "driver",
-          "line": "And never trust the movies."
+          "line": "And never trust the movies.",
+          "shot": 1
         }
       ],
       "audio": "wind, dripping water, the rain stopping, the two voices"
