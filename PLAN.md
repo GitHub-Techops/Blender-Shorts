@@ -171,6 +171,14 @@ Results on brainfreeze (frames swapped in, Blender originals in frames_blender/)
 Workflow from now on: for organic and face shots, build only the Blender FIRST frame (no IK/rig animation needed),
 LTX animates it; x-ray and diagram shots stay full Blender. Biggest saving = no animation iteration on faces/hands.
 Check: LTX-2.x Community License for monetized use; YouTube altered/synthetic disclosure for realistic AI people.
+Licence checked 2026-12-21 (LICENSE-2_x on github.com/Lightricks/LTX-2, dated 2026-08-11, amended 2026-11-11; covers
+LTX-2.5; AUP of 2026-11-03): an individual is an "Entity"; under $10M annual revenue = free commercial use, Lightricks
+claims no rights in outputs. Conditions: Attachment A item 5 + AUP forbid presenting output without disclosing it is
+machine generated -> any Short with LTX clips needs YouTube "altered or synthetic content" = Yes (overrides the
+"altered content = No" upload default for those videos only); no deepfakes/impersonation; keep provenance metadata.
+Test 2026-12-21: quicksand shot 13 (woman on phone, waving), start frame f_0014 (f_0001 is whip-blurred), seed 11,
+strength 0.85, 138 s. Identity, clothes, set and push-in held; natural waving, talking mouth, phone grip. Much better
+than the rigid Blender pose. Hand smears on the fastest wave frames. Output videos/quicksand/ltx/ (not swapped in).
 
 ## Improvement Phase 1 (2026-12-10, see PROJECT_AUDIT.md)
 - Decisions (user): target 45-50 s, keep 24 fps, keep Cycles, keep the no-preview rule, dolly first (orbit only for
