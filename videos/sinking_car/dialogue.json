@@ -57,7 +57,8 @@
         }
       ],
       "audio": "seatbelt clicks, gurgling water, rain drumming on the roof, the two voices",
-      "setting": "Inside a sinking bright cherry-red station wagon in a dark lake at dusk during a storm: dark green lake water halfway up the side windows outside, rain streaming down the windshield, the faces lit warmly by the dashboard lights, lightning flashing outside. The whole clip stays inside the car."
+      "setting": "Inside a sinking bright cherry-red station wagon in a dark lake at dusk during a storm: dark green lake water halfway up the side windows outside, rain streaming down the windshield, the faces lit warmly by the dashboard lights, lightning flashing outside. The whole clip stays inside the car.",
+      "chain": true
     },
     {
       "n": 3,
@@ -79,7 +80,8 @@
         }
       ],
       "audio": "an electric window motor, lapping water, rain, the two voices",
-      "setting": "Inside a sinking bright cherry-red station wagon in a dark lake at dusk during a storm: dark green lake water halfway up the side windows outside, rain streaming down the windshield, the faces lit warmly by the dashboard lights, lightning flashing outside. The whole clip stays inside the car."
+      "setting": "Inside a sinking bright cherry-red station wagon in a dark lake at dusk during a storm: dark green lake water halfway up the side windows outside, rain streaming down the windshield, the faces lit warmly by the dashboard lights, lightning flashing outside. The whole clip stays inside the car.",
+      "chain": true
     },
     {
       "n": 4,
@@ -101,7 +103,8 @@
         }
       ],
       "audio": "a creaking door, muffled water pressure, bubbles, the two voices",
-      "setting": "Inside a sinking bright cherry-red station wagon in a dark lake at dusk during a storm: dark green lake water halfway up the side windows outside, rain streaming down the windshield, the faces lit warmly by the dashboard lights, lightning flashing outside. The whole clip stays inside the car."
+      "setting": "Inside a sinking bright cherry-red station wagon in a dark lake at dusk during a storm: dark green lake water halfway up the side windows outside, rain streaming down the windshield, the faces lit warmly by the dashboard lights, lightning flashing outside. The whole clip stays inside the car.",
+      "chain": true
     },
     {
       "n": 5,
@@ -123,7 +126,8 @@
         }
       ],
       "audio": "splashing, rain on the lake, the car gurgling under, the two voices",
-      "setting": "At the open side window of a sinking bright cherry-red station wagon in a dark lake at dusk, rain hammering the water, only the roof and the windows still above the surface. No road, no shore."
+      "setting": "At the open side window of a sinking bright cherry-red station wagon in a dark lake at dusk, rain hammering the water, only the roof and the windows still above the surface. No road, no shore.",
+      "chain": true
     },
     {
       "n": 6,

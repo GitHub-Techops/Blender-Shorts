@@ -49,10 +49,13 @@ def prompt_for(d, clip):
             + f" Audio: {clip.get('audio', 'the voices')}, no music.")
 
 
-def workflow(prompt, frames, seed, fight=True):
-    wf = L.workflow(prompt, "x.png", frames, seed, 0.85)
+def workflow(prompt, frames, seed, fight=True, start_image=None, strength=0.9):
+    """start_image (a file name in ComfyUI/input): image-to-video from it (a chained clip); else text-to-video."""
+    wf = L.workflow(prompt, start_image or "x.png", frames, seed, strength)
     neg = STYLE["negative"] + (", " + STYLE["extra_negative_for_fights"] if fight else "")
     wf["7"]["inputs"]["text"] = neg
+    if start_image:
+        return wf
     for k in ("30", "32", "33", "34"):            # text-to-video, like the seed-7 reference
         wf.pop(k)
     wf["11"]["inputs"]["video_latent"] = ["9", 0]

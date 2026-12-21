@@ -106,7 +106,7 @@ def main():
         prompt = S.prompt_for(d, clip)
         tried = 0
         for seed in (a.seeds or SEEDS):
-            if any(t["pass"] for t in takes.values()) or tried >= a.tries:
+            if any(t["pass"] and not t.get("rejected") for t in takes.values()) or tried >= a.tries:
                 break
             if str(seed) in takes:
                 continue
@@ -114,9 +114,16 @@ def main():
             mp4 = out / f"clip{n:02}_seed{seed}.mp4"
             dt = None
             if not mp4.exists():                   # a take made before a crash is scored, not made again
+                start = None
+                if clip.get("chain"):                  # start on the previous clip's picked take's last frame
+                    pp = out / f"clip{n - 1:02}_pick.txt"
+                    prev = out / f"clip{n - 1:02}_seed{pp.read_text().strip() if pp.exists() else 7}.mp4"
+                    start = f"bshorts_{a.topic}_clip{n:02}_start.png"
+                    subprocess.run(["ffmpeg", "-v", "error", "-y", "-sseof", "-0.1", "-i", str(prev), "-frames:v", "1",
+                                    "-update", "1", str(L.COMFY_ROOT / "input" / start)], check=True)
                 L.free()
                 t0 = time.time()
-                mp4.write_bytes(L.run(S.workflow(prompt, S.STYLE["clip_frames"], seed)))
+                mp4.write_bytes(L.run(S.workflow(prompt, S.STYLE["clip_frames"], seed, start_image=start)))
                 dt = round(time.time() - t0)
                 L.free()
             (out / f"clip{n:02}_seed{seed}.txt").write_text(f"seed {seed}\n{prompt}\n", encoding="utf-8")
@@ -129,7 +136,7 @@ def main():
             print(f"clip {n} seed {seed}: {dt} s match {r['match']} pass {r['pass']} "
                   f"{[(x['speaker'], x['hz']) for x in r['lines']]}\n  heard: {r['heard']}", flush=True)
         if takes:
-            best = max(takes, key=lambda s: (takes[s]["pass"], takes[s]["score"]))
+            best = max(takes, key=lambda s: (not takes[s].get("rejected"), takes[s]["pass"], takes[s]["score"]))
             print(f"clip {n}: pick seed {best}", flush=True)
             (out / f"clip{n:02}_pick.txt").write_text(best)
     return 0
