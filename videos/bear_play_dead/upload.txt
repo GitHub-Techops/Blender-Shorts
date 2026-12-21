@@ -1,0 +1,18 @@
+FILE
+Should You Play Dead For A Bear 🐻.mp4
+
+TITLE
+Should You Play Dead For A Bear? 🐻
+
+DESCRIPTION
+(empty)
+
+TAGS
+(none)
+
+ALTERED OR SYNTHETIC CONTENT
+Yes (made with the LTX-2.5 video model; its licence asks that AI-made output is disclosed)
+
+THUMBNAIL
+D:\AI\Blender-Shorts\videos\bear_play_dead\thumbnail.jpg
+(also the last 1 s of the video: pick it in the mobile app's frame picker)

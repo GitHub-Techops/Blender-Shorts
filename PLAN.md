@@ -543,3 +543,19 @@ Then: stills of shots 5-9, motion-blurred frames, thumbnail (copy quicksand_*), 
 - Snyder-style Superman vs Doom (private test, DC/Marvel, never for the channel): one 8 s clip (193 frames) with three shots,
   two hard cuts and two speakers, lines exact, 149-171 s. User: seed 7 is better, stick to the 3D animation style
   (renders/tests/ltx_snyder/prompt.txt). Multi-shot clips are the efficient unit: ~6 per 45 s Short.
+
+## bear_play_dead (LTX only, 2026-12-21, made while the user was away)
+- Topic from a trend check in Chrome: our best Shorts are survival myths (falling elevator 2.5K, quicksand 2.4K);
+  the genre leader's recent hits are danger/animal Shorts. Facts: NPS "Staying Safe Around Bears" (research.md).
+- `tools/ltx_auto.py`: each clip seed 7 first, then 21/11/3/42 until whisper match >= 0.85, speech inside the clip and
+  per-speaker pitch fits (male < 185 Hz, female > 165 Hz); every take kept with a frame strip for an eye check.
+  `tools/ltx_assemble.py`: picked takes joined with hard cuts, per-clip `trim_start_frames` (LTX fades in from black
+  over ~6 frames), whisper captions (initial_prompt = script, so spelling matches), 1080x1920 lanczos, -14 LUFS,
+  thumbnail card as the last 1 s, ALAC, Veyra lead-in, upload.txt with altered content = Yes.
+- Results: 5/6 clips passed on seed 7. Clip 3 passed the audio checks but showed two identical rangers (eye check
+  caught it; prompt now "the ranger alone, one single woman"). Clip 5: a one-word shouted "What?!" came out squeaky on
+  3 seeds -> line changed to "Wait. Seriously?", seed 3 picked.
+- Notes for next video: pyin readings at the 60/70 Hz floor or "None" are gravelly voices, not failures - read
+  voiced-frame counts before rejecting; avoid one-word shouted lines for male characters; 3 refine steps at
+  704x1280 kept (user: good enough and faster). A background run was killed once for low RAM: ComfyUI kept ~17 GB
+  after the run; POST /free before starting anything else.
