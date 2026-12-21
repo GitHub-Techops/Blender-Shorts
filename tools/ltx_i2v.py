@@ -178,17 +178,22 @@ def main():
     ap.add_argument("topic")
     ap.add_argument("shot", type=int)
     ap.add_argument("--prompt")
+    ap.add_argument("--prompt-file", type=Path, help="read the prompt from a UTF-8 file (dialogue in quotes)")
     ap.add_argument("--seed", type=int, default=7)
     ap.add_argument("--strength", type=float, default=0.7)
     ap.add_argument("--start", type=Path, help="start image (default frames/shotNN/f_0001.png)")
     ap.add_argument("--use", type=int, metavar="SEED", help="swap that seed's frames into frames/shotNN")
+    ap.add_argument("--frames", type=int, help="clip length in frames (default: the shot's length; dialogue tests)")
+    ap.add_argument("--tag", help="output name instead of shotNN (tests)")
     a = ap.parse_args()
+    if a.prompt_file:
+        a.prompt = a.prompt_file.read_text(encoding="utf-8").strip()
     vdir = ROOT / "videos" / a.topic
     tl = json.loads((vdir / "timeline.json").read_text())
-    n = next(s["frames"] for s in tl["shots"] if s["shot"] == a.shot)
+    n = a.frames or next(s["frames"] for s in tl["shots"] if s["shot"] == a.shot)
     out = vdir / "ltx"
     out.mkdir(exist_ok=True)
-    tag = f"shot{a.shot:02}"
+    tag = a.tag or f"shot{a.shot:02}"
 
     if a.use is not None:
         src = out / f"{tag}_seed{a.use}"
@@ -202,9 +207,10 @@ def main():
         print(f"frames/{tag} <- ltx seed {a.use} (Blender frames kept in frames_blender/{tag})")
         return 0
 
-    start = a.start or vdir / "frames" / tag / "f_0001.png"
+    shot_dir = f"shot{a.shot:02}"
+    start = a.start or vdir / "frames" / shot_dir / "f_0001.png"
     if not start.exists():
-        start = vdir / "frames_blender" / tag / "f_0001.png"
+        start = vdir / "frames_blender" / shot_dir / "f_0001.png"
     name = f"bshorts_{a.topic}_{tag}.png"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(start), "-vf", f"scale={W}:{H}:flags=lanczos",
                     str(COMFY_ROOT / "input" / name)], check=True)          # start frame at LTX size
