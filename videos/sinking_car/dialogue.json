@@ -1,0 +1,94 @@
+{
+  "youtube_title": "Never Open The Door In A Sinking Car 🚗",
+  "thumb_text": "NOT THE|DOOR!",
+  "idea_id": "trend check 2026-12-21 (Chrome): 'car sinking in water what to do' high volume / low competition, genre leader 22M (2 mo), new uploads today at 150-1K views/hour; our 'Never ...' survival titles do best. Own script, characters, look.",
+  "status": "made 2026-12-21 the same way as bear_play_dead (user: 'make the next trending video the same way'); not yet reviewed by the user",
+  "pipeline": "LTX only, house style config/ltx_style.json + its prompt_rules, tools/ltx_auto.py (seed retries + checks), tools/ltx_assemble.py. YouTube 'altered or synthetic content' = Yes.",
+  "setting": "A rain-swept country road beside a dark lake at dusk, a bright cherry-red station wagon, lightning over the water, god rays breaking through storm clouds; inside the car the faces are lit warmly by the dashboard lights.",
+  "characters": {
+    "driver": {
+      "look": "the driver, a stocky man in his forties with a thick black moustache and round glasses, wearing a bright mustard-yellow flannel shirt",
+      "voice": "a deep, low-pitched, flustered American male voice",
+      "sex": "male"
+    },
+    "passenger": {
+      "look": "the passenger, a woman in her thirties with short bleached-blonde hair, wearing a bright teal raincoat",
+      "voice": "a calm, firm, clear American female voice",
+      "sex": "female"
+    }
+  },
+  "clips": [
+    {
+      "n": 1, "label": "hook: the myth",
+      "shots": [
+        "Shot one: extreme slow motion, the bright cherry-red station wagon plunges nose-first off the road into the lake with a huge white splash, seen through the windshield the driver grips the wheel and says it calmly.",
+        "A hard cut transitions to shot two: a medium shot inside the car of the passenger turning to him, water sloshing against the windows behind her."
+      ],
+      "lines": [
+        {"speaker": "driver", "line": "Stay calm. We wait till it fills up, then open the door."},
+        {"speaker": "passenger", "line": "That's how people drown. We have one minute."}
+      ],
+      "audio": "a huge splash, rushing water, rain, thunder, the two voices"
+    },
+    {
+      "n": 2, "label": "seatbelts",
+      "shots": [
+        "Shot one: a medium close-up inside the car, the passenger slams her seatbelt buckle open and turns to the driver.",
+        "A hard cut transitions to shot two: a medium close-up of the driver fumbling his seatbelt off, glasses crooked, water rising outside his window."
+      ],
+      "lines": [
+        {"speaker": "passenger", "line": "Seatbelts off. Right now."},
+        {"speaker": "driver", "line": "Okay, okay, the belt is off!"}
+      ],
+      "audio": "seatbelt clicks, gurgling water, rain on the roof, the two voices"
+    },
+    {
+      "n": 3, "label": "windows",
+      "shots": [
+        "Shot one: a medium close-up of the passenger pressing the window button while she speaks, her side window sliding down, the lake water just below the window edge outside.",
+        "A hard cut transitions to shot two: a medium close-up of the driver, puzzled, pointing at his door handle."
+      ],
+      "lines": [
+        {"speaker": "passenger", "line": "Windows down, while the water is still below them."},
+        {"speaker": "driver", "line": "Why not just use the door?"}
+      ],
+      "audio": "an electric window motor, lapping water, rain, the two voices"
+    },
+    {
+      "n": 4, "label": "why not the door",
+      "shots": [
+        "Shot one: an underwater view outside the car, the dark green lake water pressing against the closed driver's door while the driver pushes it with both hands from inside and it does not move.",
+        "A hard cut transitions to shot two: a medium close-up inside of the passenger, calm, water up to her chest."
+      ],
+      "lines": [
+        {"speaker": "driver", "line": "It won't budge! It weighs a ton!"},
+        {"speaker": "passenger", "line": "The water pushes it shut. Doors only open once the car is full."}
+      ],
+      "audio": "muffled underwater pressure, a creaking door, bubbles, the two voices"
+    },
+    {
+      "n": 5, "label": "out",
+      "shots": [
+        "Shot one: extreme slow motion, the passenger climbs out through the open side window into the lake, rain hitting the water; she turns back and calls to him.",
+        "A hard cut transitions to shot two: a medium shot of the driver squeezing out through the window behind her, the red station wagon sinking under them."
+      ],
+      "lines": [
+        {"speaker": "passenger", "line": "Out the window! Kids first, if you have them."},
+        {"speaker": "driver", "line": "Right behind you!"}
+      ],
+      "audio": "splashing, rain on the lake, the car gurgling under, the two voices"
+    },
+    {
+      "n": 6, "label": "ending",
+      "shots": [
+        "Shot one: a wide shot of the driver and the passenger wading up onto the shore, soaked, the last bubbles rising where the car sank, god rays breaking through the clouds.",
+        "A hard cut transitions to shot two: a medium close-up of the driver, dripping wet, glasses crooked, looking at the camera."
+      ],
+      "lines": [
+        {"speaker": "passenger", "line": "Seatbelts, windows, out. Children first."},
+        {"speaker": "driver", "line": "And never trust the movies."}
+      ],
+      "audio": "wind, dripping water, the rain stopping, the two voices"
+    }
+  ]
+}
