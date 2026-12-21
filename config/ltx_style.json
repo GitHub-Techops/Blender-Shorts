@@ -1,0 +1,15 @@
+{
+  "_doc": "House style for every LTX-made video (user, 2026-12-21: 'always create videos inspired by Zack Snyder, with seed 7'). Reference takes: renders/tests/ltx_snyder/snyder_seed7.mp4 (look) and renders/tests/ltx_snyder_fight/superman_vs_doom_fight.mp4 (16 s fight, two chained 8 s clips). Read by tools/ltx_dialogue.py; any new LTX script starts its prompt with 'style' and uses 'negative', 'seed', 'width', 'height'. Our own characters only on the channel (the Superman/Doom tests were private).",
+  "seed": 7,
+  "width": 704,
+  "height": 1280,
+  "fps": 24,
+  "clip_frames": 193,
+  "clip_seconds_note": "193 frames = ~8 s, 2-3 shots joined by 'A hard cut transitions to ...', up to 2 speakers with lines in quotes; ~140-170 s per clip on the 4070 SUPER. Longer scenes: chain clips, next clip starts on the previous clip's last frame (image-to-video strength 0.9), drop the repeated first frame when joining.",
+  "style": "A high-end stylized 3D animated feature film, cinematic CGI animation with sculpted stylized characters, epic Zack Snyder style: extreme slow motion on key moments and impacts, low heroic camera angles, desaturated steel-blue and teal colour grade with crushed blacks and high contrast, god rays through dramatic clouds, rain or dust in the air, strong rim backlight, anamorphic lens flare.",
+  "negative": "photograph, live action, ugly, text, watermark, subtitles, distorted faces, morphing, extra fingers, blood, gore, bright cheerful colours, cartoon for kids, music, singing",
+  "audio_note": "End every prompt with an 'Audio:' sentence listing the sound effects and voices, and 'no music'.",
+  "voice_note": "Characters speak with LTX-2.5's own voices (option 1, user 2026-12-21): one fixed voice description per character, reused word for word in every clip.",
+  "first_stage_strength_i2v": 0.9,
+  "speed_findings": "Keep 704x1280 (512x896 saved only 12-20 %). Unload ComfyUI models before every clip: keeping them loaded filled the 32 GB RAM and made steps 7x slower. HDR (SDR-to-HDR IC-LoRA) needs the bf16 22B model: not possible on 12 GB VRAM."
+}
