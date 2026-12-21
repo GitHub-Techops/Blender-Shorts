@@ -29,8 +29,9 @@ import ltx_i2v as L  # noqa: E402
 ROOT = L.ROOT
 WORDS_PER_S = 2.6          # LTX speech pace measured on the quicksand tests (13 words in 4.7 s, ~2.8/s)
 PAD_S = 1.2                # breath before + after the line
-NEGATIVE = ("photograph, live action, photorealistic skin pores, ugly, text, watermark, subtitles, distorted faces, "
-            "morphing, extra fingers, scene cut, camera shake, music, background music, singing")
+NEGATIVE = ("cartoon, animation, pixar style, 3d render, plastic skin, video game, ugly, text, watermark, subtitles, "
+            "distorted faces, morphing, extra fingers, scene cut, camera shake, music, background music, singing, "
+            "hands in fire, burns")
 
 
 def frames_for(line):
@@ -42,7 +43,7 @@ def prompt_for(d, clip):
     who = d["characters"][clip["speaker"]]
     others = [f"{k.capitalize()} is {v['look']}." for k, v in d["characters"].items()]
     return (f"{d['look']} {' '.join(others)} "
-            f"{clip['shot']} "
+            f"{clip['shot']} Everyone stays at least a step away from the pot and their hands never go near the flames. "
             f"{clip['speaker'].capitalize()} says: \"{clip['line']}\" "
             f"{who['voice']} Only {clip['speaker'].capitalize()} speaks, the line is said once, clearly and completely. "
             f"Audio: only the voice and soft backyard ambience, birds, no music. Smooth slow camera, the same two "
@@ -87,6 +88,13 @@ def measure(mp4, line, work):
             "start": round(words[0].start, 2) if words else None, "end": round(words[-1].end, 2) if words else None}
 
 
+def cuts(mp4, thresh=0.15):
+    """Times of hard cuts inside a take (LTX sometimes cuts mid-clip): ffmpeg scene score above thresh."""
+    r = subprocess.run(["ffmpeg", "-v", "info", "-i", str(mp4), "-vf", f"select='gt(scene,{thresh})',showinfo",
+                        "-an", "-f", "null", "-"], capture_output=True, text=True)
+    return [round(float(x), 2) for x in re.findall(r"pts_time:([0-9.]+)", r.stderr)]
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("topic")
@@ -103,6 +111,8 @@ def main():
     vpath = out / "voices.json"
     voices = json.loads(vpath.read_text()) if vpath.exists() else {}
     L.ensure_comfy()
+    # Unload before EVERY take: keeping the 14 GB text encoder cached next to the 12.6 GB model filled the 32 GB RAM,
+    # Windows paged to disk and a step took 28 s instead of 3.8 s (2026-12-21).
     for n in a.clips:
         clip = next(c for c in d["clips"] if c["n"] == n)
         frames = frames_for(clip["line"])
@@ -127,13 +137,13 @@ def main():
                 (out / f"clip{n:02}_seed{seed}.txt").write_text(
                     f"seed {seed} frames {frames} start {start}\n{prompt}\n", encoding="utf-8")
                 print(f"clip {n} seed {seed}: {frames} frames, {time.time() - t0:.0f} s", flush=True)
-            L.free()
             m = measure(mp4, clip["line"], out)
             m["seed"] = seed
+            m["cuts"] = cuts(mp4)
             takes.append(m)
-            print(f"  seed {seed}: match {m['match']} pitch {m['pitch']} heard: {m['heard']}", flush=True)
+            print(f"  seed {seed}: match {m['match']} pitch {m['pitch']} cuts {m['cuts']} heard: {m['heard']}", flush=True)
         ref = voices.get(clip["speaker"])
-        ok = [t for t in takes if t["match"] >= 0.9] or takes
+        ok = [t for t in takes if t["match"] >= 0.9 and not t["cuts"]] or [t for t in takes if not t["cuts"]] or takes
 
         def score(t):
             return (-(t["match"] >= 0.9), abs((t["pitch"] or 0) - ref) if ref else -t["match"])

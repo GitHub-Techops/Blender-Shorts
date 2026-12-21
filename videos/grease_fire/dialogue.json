@@ -2,7 +2,7 @@
   "youtube_title": "Never Throw Water On A Grease Fire 🔥",
   "status": "draft 2026-12-21, waiting for approval",
   "pipeline": "LTX only (user, 2026-12-21): every clip is made by LTX-2.5 (local, ComfyUI) with its own voice and lip sync; no Blender, no narrator. Option 1 for voices: one fixed voice description per character, 2-3 seeds per line, keep the take whose words match exactly and whose voice is closest to that character's first approved take. YouTube 'altered or synthetic content' = Yes (LTX licence, Attachment A item 5).",
-  "look": "Bright high-quality 3D CGI animation look (the channel's style), sunny suburban backyard cookout, green lawn, wooden fence, folding table, propane camp burner with a deep steel pot of oil, green garden hose. Not photoreal people.",
+  "look": "Realistic cinematic live-action look, natural skin and real fabrics, 35mm lens, shallow depth of field, warm late-afternoon sunlight, deep blue sky, rich green lawn, vivid natural colours. A sunny suburban backyard cookout: wooden fence, folding table, a propane camp burner with a deep steel pot of oil, a green garden hose on the grass.",
   "characters": {
     "nathan": {
       "look": "a man in his early thirties, short brown hair, light stubble, light grey t-shirt, blue jeans",
@@ -14,33 +14,90 @@
     }
   },
   "clips": [
-    {"n": 1, "speaker": "nathan", "line": "The oil's on fire! I got the hose!",
-     "shot": "Frame 1 close on the steel pot on the camp burner, tall flames already leaping off the oil; Nathan rushes in behind it with the hose, shouting."},
-    {"n": 2, "speaker": "sophia", "line": "No! Water on burning oil makes it explode.",
-     "shot": "Sophia grabs Nathan's forearm and pulls the hose down, looking him in the eye."},
-    {"n": 3, "speaker": "nathan", "line": "Explode? It's water. Water puts out fire.",
-     "shot": "Medium close on Nathan, confused, water dripping from the hose nozzle."},
-    {"n": 4, "speaker": "sophia", "line": "Water is heavier than oil. It sinks to the bottom, where it's way past boiling.",
-     "shot": "Sophia explains, pointing down into the burning pot, the flames beside her."},
-    {"n": 5, "speaker": "sophia", "line": "It flashes into steam, seventeen hundred times bigger, and throws burning oil everywhere.",
-     "shot": "Sophia talks while spreading her hands apart in a big burst gesture; one drip from the hose nozzle falls into the pot and a burst of flame jumps up, both lean back (nobody hurt)."},
-    {"n": 6, "speaker": "nathan", "line": "So my eyebrows almost left early.",
-     "shot": "Close on Nathan touching his eyebrows with two fingers, relieved."},
-    {"n": 7, "speaker": "sophia", "line": "Turn off the gas. Don't carry the pot. Slide a metal lid on from the side.",
-     "shot": "Sophia turns the burner knob off, then slides a big steel lid over the pot from the side, arm low and away from the flames."},
-    {"n": 8, "speaker": "sophia", "line": "No air, no fire.",
-     "shot": "Close on the lidded pot: flames squeeze out at the rim, flicker and die; a thin curl of smoke. Sophia dusts off her hands."},
-    {"n": 9, "speaker": "nathan", "line": "Okay. Can I peek now?",
-     "shot": "Nathan bends down, fingers on the edge of the lid, about to lift it."},
-    {"n": 10, "speaker": "sophia", "line": "Not until it's cool. Peeking is how you get round two.",
-     "shot": "Sophia presses the lid back down with one hand without looking, deadpan."},
-    {"n": 11, "speaker": "nathan", "line": "And if there's no lid? My soda?",
-     "shot": "Nathan holds his soda can over a small frying pan with a little flame in it, hopeful."},
-    {"n": 12, "speaker": "sophia", "line": "Your soda is mostly water. Use lots of baking soda or salt.",
-     "shot": "Sophia takes the can from him and pours a whole box of baking soda over the pan; the white powder smothers the flame."},
-    {"n": 13, "speaker": "sophia", "line": "And if the fire spreads past the pot, get away and call the fire department.",
-     "shot": "Sophia, serious, looks straight into the camera, phone in her hand.", "humour": "serious"},
-    {"n": 14, "speaker": "nathan", "line": "Fine. The hose can just water the lawn.",
-     "shot": "Nathan, smiling, sprays a gentle sparkling arc of water over the sunny lawn; slow push-in to the end."}
+    {
+      "n": 1,
+      "speaker": "nathan",
+      "line": "The oil's on fire! I got the hose!",
+      "shot": "Close on the steel pot on the camp burner, tall flames already leaping from the oil. Nathan runs in holding a green garden hose with a spray nozzle in both hands and stops a big step away from the pot, shouting."
+    },
+    {
+      "n": 2,
+      "speaker": "sophia",
+      "line": "No! Water on burning oil makes it explode.",
+      "shot": "Sophia steps in, grabs Nathan's forearm and pushes the hose nozzle down toward the grass, looking him in the eye. Both stand a big step back from the burning pot."
+    },
+    {
+      "n": 3,
+      "speaker": "nathan",
+      "line": "Explode? It's water. Water puts out fire.",
+      "shot": "Medium close on Nathan, confused, water dripping from the hose nozzle."
+    },
+    {
+      "n": 4,
+      "speaker": "sophia",
+      "line": "Water is heavier than oil. It sinks to the bottom, where it's way past boiling.",
+      "shot": "Sophia explains, pointing down into the burning pot, the flames beside her."
+    },
+    {
+      "n": 5,
+      "speaker": "sophia",
+      "line": "It flashes into steam, seventeen hundred times bigger, and throws burning oil everywhere.",
+      "shot": "Sophia talks while spreading her hands apart in a big burst gesture; one drip from the hose nozzle falls into the pot and a burst of flame jumps up, both lean back (nobody hurt)."
+    },
+    {
+      "n": 6,
+      "speaker": "nathan",
+      "line": "So my eyebrows almost left early.",
+      "shot": "Close on Nathan touching his eyebrows with two fingers, relieved."
+    },
+    {
+      "n": 7,
+      "speaker": "sophia",
+      "line": "Turn off the gas. Don't carry the pot. Slide a metal lid on from the side.",
+      "shot": "Sophia turns the burner knob off, then slides a big steel lid over the pot from the side, arm low and away from the flames."
+    },
+    {
+      "n": 8,
+      "speaker": "sophia",
+      "line": "No air, no fire.",
+      "shot": "Close on the lidded pot: flames squeeze out at the rim, flicker and die; a thin curl of smoke. Sophia dusts off her hands."
+    },
+    {
+      "n": 9,
+      "speaker": "nathan",
+      "line": "Okay. Can I peek now?",
+      "shot": "Nathan bends down, fingers on the edge of the lid, about to lift it."
+    },
+    {
+      "n": 10,
+      "speaker": "sophia",
+      "line": "Not until it's cool. Peeking is how you get round two.",
+      "shot": "Sophia presses the lid back down with one hand without looking, deadpan."
+    },
+    {
+      "n": 11,
+      "speaker": "nathan",
+      "line": "And if there's no lid? My soda?",
+      "shot": "Nathan holds his soda can over a small frying pan with a little flame in it, hopeful."
+    },
+    {
+      "n": 12,
+      "speaker": "sophia",
+      "line": "Your soda is mostly water. Use lots of baking soda or salt.",
+      "shot": "Sophia takes the can from him and pours a whole box of baking soda over the pan; the white powder smothers the flame."
+    },
+    {
+      "n": 13,
+      "speaker": "sophia",
+      "line": "And if the fire spreads past the pot, get away and call the fire department.",
+      "shot": "Sophia, serious, looks straight into the camera, phone in her hand.",
+      "humour": "serious"
+    },
+    {
+      "n": 14,
+      "speaker": "nathan",
+      "line": "Fine. The hose can just water the lawn.",
+      "shot": "Nathan, smiling, sprays a gentle sparkling arc of water over the sunny lawn; slow push-in to the end."
+    }
   ]
 }

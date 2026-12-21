@@ -531,3 +531,15 @@ To fix, seen in the first stills:
 - Cloud does not swallow number 29's top. Chest print is cut by Mike's hoodie.
 - Framing: number 13 cropped at the right in shots 1 and 4; trio partly out of frame in shot 2.
 Then: stills of shots 5-9, motion-blurred frames, thumbnail (copy quicksand_*), tools/credits.py, make.py final domino_chain, QC.
+
+## LTX-only tests (2026-12-21)
+- User: "create new video using ltx" -> LTX only (no Blender), characters speak the lines with LTX-2.5's own voices (option 1:
+  fixed voice text per character + seeds picked by whisper match and pitch, tools/ltx_dialogue.py). grease_fire dialogue.json
+  (14 lines) approved; clips 1-2 made (realistic golden-hour look, hose in hand, safety distance). Clip 1's Nathan came out
+  261 Hz (shouting or a female voice): add an expected pitch range per character before the next clips.
+- Speed (same 4 s clip): 704x1280 8+3 steps 100 s, 512x896 88 s, 512x896 8+2 80 s -> keep 704x1280. Most of a take is model
+  loading + Gemma text encoding. Keeping models loaded between takes filled the 32 GB RAM (step 3.8 s -> 28 s): unload per take.
+  HDR (SDR-to-HDR IC-LoRA) needs the bf16 22B model: not possible on 12 GB VRAM / 32 GB RAM.
+- Snyder-style Superman vs Doom (private test, DC/Marvel, never for the channel): one 8 s clip (193 frames) with three shots,
+  two hard cuts and two speakers, lines exact, 149-171 s. User: seed 7 is better, stick to the 3D animation style
+  (renders/tests/ltx_snyder/prompt.txt). Multi-shot clips are the efficient unit: ~6 per 45 s Short.
