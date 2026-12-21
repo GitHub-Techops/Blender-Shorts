@@ -1,0 +1,91 @@
+{
+  "youtube_title": "Was Knight Armor Bulletproof? 🛡️",
+  "idea_id": "ZACK_TOPICS #4 'Could Ancient Armor Stop Bullets?' (157M views); our own script, characters and look",
+  "status": "draft 2026-12-21, waiting for approval",
+  "pipeline": "LTX only, house style config/ltx_style.json (Zack Snyder inspired 3D animation, exact settings of renders/tests/ltx_snyder/snyder_seed7.mp4). 6 text-to-video clips of 193 frames (~8 s), 2-3 shots each joined by 'A hard cut transitions to', characters speak with LTX-2.5 voices. Clip prompt = style + setting + character looks + shots with quoted lines + voices + 'Audio: ..., no music.' Negative = config negative + 'blood, gore'. YouTube 'altered or synthetic content' = Yes.",
+  "setting": "A 17th-century armourer's yard at the edge of a muddy field: a forge under a timber roof, an anvil, a wooden stand holding a polished steel breastplate, a row of musket smoke drifting in the distance, dark storm clouds with god rays, light rain.",
+  "characters": {
+    "knight": {
+      "look": "the knight, a broad-shouldered man in his forties with a short red beard and slicked-back hair, wearing dark steel plate armour on his arms and legs over a quilted padded jacket",
+      "voice": "a booming, proud, slightly pompous British male voice, deep pitch"
+    },
+    "armourer": {
+      "look": "the armourer, a woman in her early thirties with dark curly hair tied up, a smudge of soot on her cheek, a brown leather apron over a rolled-sleeve linen shirt",
+      "voice": "a dry, calm, confident British female voice, medium pitch"
+    }
+  },
+  "clips": [
+    {
+      "n": 1, "label": "hook",
+      "shots": [
+        "Shot one: extreme slow motion, a close-up of a polished steel breastplate on a wooden stand as a lead musket ball strikes its chest, sparks burst, the ball flattens and bounces away, the steel rings.",
+        "A hard cut transitions to shot two: the armourer lowers a smoking pistol and turns to the knight, who stares at her with his mouth open."
+      ],
+      "lines": [
+        {"speaker": "armourer", "line": "In the sixteen hundreds, new armour got tested. We shot it."},
+        {"speaker": "knight", "line": "You shot my armour?!"}
+      ],
+      "audio": "a pistol shot, a ringing metal clang, the ball pinging away, rain, the two voices"
+    },
+    {
+      "n": 2, "label": "proof mark",
+      "shots": [
+        "Shot one: a low-angle close-up as the armourer runs her finger over a small round dent on the breastplate.",
+        "A hard cut transitions to shot two: the knight lifts the breastplate in both hands like a trophy, lightning flashing behind him."
+      ],
+      "lines": [
+        {"speaker": "armourer", "line": "See this dent? That's the proof mark. It stopped the bullet."},
+        {"speaker": "knight", "line": "So I'm bulletproof."}
+      ],
+      "audio": "rain, thunder, the two voices"
+    },
+    {
+      "n": 3, "label": "the catch",
+      "shots": [
+        "Shot one: the armourer shakes her head slightly, arms crossed, deadpan.",
+        "A hard cut transitions to shot two: extreme slow motion across the muddy field, a line of soldiers fires muskets, white smoke rolling out, rain hanging in the air.",
+        "A hard cut transitions to shot three: a close-up of the knight's proud smile freezing."
+      ],
+      "lines": [
+        {"speaker": "armourer", "line": "Against pistols, mostly. A musket up close goes straight through."}
+      ],
+      "audio": "a volley of musket fire in slow motion, rain, thunder, the voice"
+    },
+    {
+      "n": 4, "label": "thicker",
+      "shots": [
+        "Shot one: the knight points at the anvil, demanding.",
+        "A hard cut transitions to shot two: the armourer drops a huge, thick, dark cavalry armour into his arms; in slow motion his knees buckle and he sinks into the mud up to his ankles."
+      ],
+      "lines": [
+        {"speaker": "knight", "line": "Then make it thicker!"},
+        {"speaker": "armourer", "line": "They did. Some cavalry armour weighed up to forty-five kilos."}
+      ],
+      "audio": "a heavy metal thud, squelching mud, rain, the two voices"
+    },
+    {
+      "n": 5, "label": "too heavy",
+      "shots": [
+        "Shot one: the knight lies on his back in the mud in the heavy armour, arms and legs waving slowly like an upturned beetle, rain falling on his face.",
+        "A hard cut transitions to shot two: the armourer crouches beside him, calm, rain dripping from her hair."
+      ],
+      "lines": [
+        {"speaker": "knight", "line": "I can't get up."},
+        {"speaker": "armourer", "line": "Exactly. Too heavy, and muskets kept getting stronger. So armies gave it up."}
+      ],
+      "audio": "rain on steel, squelching mud, distant thunder, the two voices"
+    },
+    {
+      "n": 6, "label": "ending",
+      "shots": [
+        "Shot one: the knight stands up again wearing only the dented breastplate and backplate, the storm breaking and god rays falling on him.",
+        "A hard cut transitions to shot two: a slow push-in as he proudly taps the dent with one finger and grins at the camera."
+      ],
+      "lines": [
+        {"speaker": "armourer", "line": "Riders kept just the breastplate for another hundred years."},
+        {"speaker": "knight", "line": "And the dent stays. It's my warranty."}
+      ],
+      "audio": "the rain stopping, wind, a soft metal tap, the two voices"
+    }
+  ]
+}
