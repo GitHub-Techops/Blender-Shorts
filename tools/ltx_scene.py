@@ -45,7 +45,7 @@ def prompt_for(d, clip):
         verb = "says" if not shots[at].rstrip().endswith('"') else "answers"
         shots[at] = (shots[at].rstrip(". ") + f"; the {key} {verb} in {chars[key]['voice']}: \"{ln['line']}\"")
     looks = " ".join(f"{c['look'][0].upper()}{c['look'][1:]}." for c in chars.values())
-    return (f"{STYLE['style']} {d['setting']} {looks} " + " ".join(s if s.endswith(('.', '"')) else s + "." for s in shots)
+    return (f"{STYLE['style']} {clip.get('setting', d['setting'])} {looks} " + " ".join(s if s.endswith(('.', '"')) else s + "." for s in shots)
             + f" Audio: {clip.get('audio', 'the voices')}, no music.")
 
 

@@ -56,7 +56,8 @@
           "shot": 1
         }
       ],
-      "audio": "seatbelt clicks, gurgling water, rain drumming on the roof, the two voices"
+      "audio": "seatbelt clicks, gurgling water, rain drumming on the roof, the two voices",
+      "setting": "Inside a sinking bright cherry-red station wagon in a dark lake at dusk during a storm: dark green lake water halfway up the side windows outside, rain streaming down the windshield, the faces lit warmly by the dashboard lights, lightning flashing outside. The whole clip stays inside the car."
     },
     {
       "n": 3,
@@ -77,7 +78,8 @@
           "shot": 1
         }
       ],
-      "audio": "an electric window motor, lapping water, rain, the two voices"
+      "audio": "an electric window motor, lapping water, rain, the two voices",
+      "setting": "Inside a sinking bright cherry-red station wagon in a dark lake at dusk during a storm: dark green lake water halfway up the side windows outside, rain streaming down the windshield, the faces lit warmly by the dashboard lights, lightning flashing outside. The whole clip stays inside the car."
     },
     {
       "n": 4,
@@ -98,7 +100,8 @@
           "shot": 1
         }
       ],
-      "audio": "a creaking door, muffled water pressure, bubbles, the two voices"
+      "audio": "a creaking door, muffled water pressure, bubbles, the two voices",
+      "setting": "Inside a sinking bright cherry-red station wagon in a dark lake at dusk during a storm: dark green lake water halfway up the side windows outside, rain streaming down the windshield, the faces lit warmly by the dashboard lights, lightning flashing outside. The whole clip stays inside the car."
     },
     {
       "n": 5,
@@ -119,7 +122,8 @@
           "shot": 1
         }
       ],
-      "audio": "splashing, rain on the lake, the car gurgling under, the two voices"
+      "audio": "splashing, rain on the lake, the car gurgling under, the two voices",
+      "setting": "At the open side window of a sinking bright cherry-red station wagon in a dark lake at dusk, rain hammering the water, only the roof and the windows still above the surface. No road, no shore."
     },
     {
       "n": 6,
@@ -140,7 +144,8 @@
           "shot": 1
         }
       ],
-      "audio": "wind, dripping water, the rain stopping, the two voices"
+      "audio": "wind, dripping water, the rain stopping, the two voices",
+      "setting": "The muddy shore of a dark lake at dusk after a storm, god rays breaking through the clouds; far out on the water the last bubbles rise where the red station wagon sank. No road, no car on land."
     }
   ]
 }

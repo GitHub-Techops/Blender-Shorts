@@ -36,6 +36,7 @@
   "show_the_fact_exactly": "When the action IS the advice, spell out the body position ('lying completely flat, face down, cheek on the ground, hands clasped behind the neck').",
   "cut_dips": "LTX renders 'A hard cut transitions to' as a ~0.4 s dip to black and fades in from black; tools/ltx_assemble.py fills those frames by holding the nearest bright frame (audio untouched).",
   "close_by_default": "User, 2026-12-21: close shots come out much clearer (snyder_seed7 is nearly all close-ups). Every shot is a close-up or medium close-up; at most one wide establishing shot per video, with nobody speaking in it. Show facts as macro inserts (hands, objects, animal faces) cut with a face reacting. Two shots per clip.",
-  "say_where_every_shot": "Each shot names where it is ('inside the sinking car, lake water at the window'): sinking_car clip 2 without it jumped back to the car driving on a dry road."
+  "say_where_every_shot": "Each shot names where it is ('inside the sinking car, lake water at the window'): sinking_car clip 2 without it jumped back to the car driving on a dry road.",
+  "setting_per_clip": "LTX opens on whatever the prompt describes first: a shared 'road beside a lake' setting made every clip start with the car driving on the road (sinking_car clip 2, twice). Give each clip its own 'setting' for where THAT clip happens, and say what must not appear ('No road')."
  }
 }
