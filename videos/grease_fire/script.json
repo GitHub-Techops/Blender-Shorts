@@ -1,0 +1,525 @@
+{
+ "youtube_title": "Never Throw Water On A Grease Fire 🔥",
+ "upload_title": "Never Throw Water On A Grease Fire 🔥",
+ "description": "",
+ "idea_id": "grease_fire",
+ "cast": "man (frying at a backyard cookout, grabs the hose), woman (stops him, slides the lid on, calls for help)",
+ "status": "draft 2026-12-21, waiting for approval",
+ "target_seconds": [
+  45,
+  50
+ ],
+ "voice_tempo": 1.0,
+ "pipeline": "hybrid (user, 2026-12-21: 'create new video using ltx'): every shot's FIRST frame is a Blender render of our set and cast; shots marked \"ltx\" are animated from that frame by tools/ltx_i2v.py (LTX-2.5, local). X-ray cutaways, arrows, glows and anything timed to a word stay full Blender. YouTube 'altered or synthetic content' = Yes for this video (LTX licence, Attachment A item 5).",
+ "story": {
+  "situation": "your frying oil catches fire",
+  "object": "frying oil",
+  "secret": "water makes it explode",
+  "instinct": "grab the garden hose",
+  "payoff_beat": 2,
+  "hook_anchor": "pot"
+ },
+ "world": {
+  "set": "outdoor.build('backyard') with a cookout: folding table, propane camp burner with a deep pot of oil, garden hose on the lawn; a sliced-open x-ray cutaway of the pot on signature light blue; hide_sets per shot"
+ },
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "If your frying oil catches fire, drop the garden hose. Water makes it explode.",
+   "humour": "the hose is the worst idea in the yard",
+   "shots": [
+    {
+     "text": "If your frying oil catches fire,",
+     "visual_prompt": "Frame 1: close on the pot on the camp burner, flames already leaping off the oil and licking the rim.",
+     "world_cam": {
+      "target": "pot",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       0.4,
+       -1,
+       0.3
+      ],
+      "in": "cut",
+      "lens": 45
+     },
+     "ltx": "Tall orange flames leap and roll off the oil in the steel pot on the camp burner, heat shimmer above, slow push-in.",
+     "caption_highlight": [
+      "fire"
+     ],
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "fire",
+       "gain_db": -8
+      }
+     ]
+    },
+    {
+     "text": "drop the garden hose. Water makes it explode.",
+     "visual_prompt": "He runs in with the garden hose, thumb on the nozzle; she grabs his arm and shakes her head; he freezes mid-step, nozzle dripping.",
+     "world_cam": {
+      "target": "hose",
+      "size": 0.75,
+      "end_size": 0.85,
+      "dir": [
+       0.3,
+       -1,
+       0.15
+      ],
+      "in": "glide",
+      "lens": 35
+     },
+     "ltx": "The man rushes toward the burning pot holding a garden hose; the woman grabs his forearm and shakes her head; he freezes, water dripping from the nozzle.",
+     "caption_highlight": [
+      "hose",
+      "explode"
+     ],
+     "sfx": [
+      {
+       "sfx": "thump",
+       "word": "drop",
+       "gain_db": -12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "sink",
+   "narration": "Water is heavier than oil, so it sinks straight to the bottom of the pot. Down there, it's way past boiling. The water has no idea what's about to happen.",
+   "humour": "the water has no idea",
+   "shots": [
+    {
+     "text": "Water is heavier than oil, so it sinks straight to the bottom of the pot.",
+     "visual_prompt": "X-ray cutaway of the pot on signature light blue: golden oil, a blue water drop falls in and sinks, a yellow arrow follows it down.",
+     "world_cam": {
+      "target": "cutaway",
+      "size": 0.85,
+      "end_size": 0.95,
+      "dir": [
+       0,
+       -1,
+       0.08
+      ],
+      "in": "cut",
+      "lens": 40,
+      "reframe": [
+       {
+        "word": "sinks",
+        "target": "drop",
+        "size": 0.75,
+        "dir": [
+         0.25,
+         -1,
+         0.1
+        ],
+        "in_frames": 8
+       },
+       {
+        "word": "bottom",
+        "target": "pot_bottom",
+        "size": 0.8,
+        "dir": [
+         -0.2,
+         -1,
+         0.12
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "heavier"
+     ],
+     "sfx": [
+      {
+       "sfx": "drip",
+       "word": "sinks",
+       "gain_db": -8
+      }
+     ]
+    },
+    {
+     "text": "Down there, it's way past boiling. The water has no idea what's about to happen.",
+     "visual_prompt": "The pot bottom glows red under the oil; the drop sits there, a tiny calm blue bead with two dot eyes, looking around.",
+     "world_cam": {
+      "target": "drop",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       0.2,
+       -1,
+       0.1
+      ],
+      "in": "glide",
+      "lens": 50,
+      "reframe": [
+       {
+        "word": "boiling",
+        "target": "pot_bottom",
+        "size": 0.7,
+        "dir": [
+         0.2,
+         -1,
+         0.15
+        ],
+        "in_frames": 8
+       },
+       {
+        "word": "idea",
+        "target": "drop",
+        "size": 0.55,
+        "dir": [
+         0,
+         -1,
+         0.05
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "boiling"
+     ],
+     "sfx": [
+      {
+       "sfx": "tick",
+       "word": "idea",
+       "gain_db": -14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "steam",
+   "narration": "It flashes into steam about seventeen hundred times bigger, and throws burning oil into the air. Your eyebrows will not be staying for dessert.",
+   "humour": "the eyebrows leave early",
+   "shots": [
+    {
+     "text": "It flashes into steam about seventeen hundred times bigger,",
+     "visual_prompt": "In the cutaway the drop bursts into a white steam bubble that balloons up through the oil; a counter pops 1x -> 1700x.",
+     "world_cam": {
+      "target": "drop",
+      "size": 0.85,
+      "end_size": 0.75,
+      "dir": [
+       0,
+       -1,
+       0.1
+      ],
+      "in": "glide",
+      "lens": 45,
+      "reframe": [
+       {
+        "word": "seventeen",
+        "target": "counter",
+        "size": 0.75,
+        "dir": [
+         -0.2,
+         -1,
+         0.1
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "steam"
+     ],
+     "sfx": [
+      {
+       "sfx": "pop",
+       "word": "flashes",
+       "gain_db": -8
+      }
+     ]
+    },
+    {
+     "text": "and throws burning oil into the air. Your eyebrows will not be staying for dessert.",
+     "visual_prompt": "Back in the yard: a fireball rolls up from the pot (shown from a safe distance, no one hurt); cut to his face, eyebrows singed into two tiny puffs, blinking.",
+     "world_cam": {
+      "target": "pot",
+      "size": 0.75,
+      "end_size": 0.9,
+      "dir": [
+       0.3,
+       -1,
+       0.2
+      ],
+      "in": "whip",
+      "lens": 32
+     },
+     "ltx": "A huge round fireball of burning oil mist rolls up from the pot into the sky, seen from across the yard; the man and the woman stand well back, shielding their faces.",
+     "caption_highlight": [
+      "burning"
+     ],
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "burning",
+       "gain_db": -6
+      },
+      {
+       "sfx": "boing",
+       "word": "eyebrows",
+       "gain_db": -12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "smother",
+   "narration": "So turn off the gas, and don't carry the pot. Slide a metal lid on from the side. No air, no fire. Like snuffing a candle, just angrier.",
+   "humour": "an angry candle",
+   "shots": [
+    {
+     "text": "So turn off the gas, and don't carry the pot.",
+     "visual_prompt": "Close on her hand turning the burner knob off; he reaches for the pot handles and she swats his hand away.",
+     "world_cam": {
+      "target": "knob",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       0.2,
+       -1,
+       0.3
+      ],
+      "in": "cut",
+      "lens": 50
+     },
+     "ltx": "Close-up: a woman's hand turns the black knob of the camp burner to off; a man's hand reaches for the pot handle and she pushes it away.",
+     "caption_highlight": [
+      "gas"
+     ],
+     "sfx": [
+      {
+       "sfx": "clunk",
+       "word": "gas",
+       "gain_db": -10
+      }
+     ]
+    },
+    {
+     "text": "Slide a metal lid on from the side. No air, no fire. Like snuffing a candle, just angrier.",
+     "visual_prompt": "She slides a big steel lid over the pot from the side, arm low and away from the flames; the flames squeeze out at the edge and die.",
+     "world_cam": {
+      "target": "lid",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       0.4,
+       -1,
+       0.25
+      ],
+      "in": "glide",
+      "lens": 40
+     },
+     "ltx": "The woman slides a large steel lid over the burning pot from the side, keeping her arm low and away; the flames squeeze out at the rim, flicker and die out, a thin curl of smoke.",
+     "caption_highlight": [
+      "lid",
+      "air"
+     ],
+     "sfx": [
+      {
+       "sfx": "clunk",
+       "word": "lid",
+       "gain_db": -8
+      },
+      {
+       "sfx": "hiss",
+       "word": "fire",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "wait",
+   "narration": "Leave the lid on until it's cool. Peeking is how you get round two.",
+   "humour": "round two",
+   "shots": [
+    {
+     "text": "Leave the lid on until it's cool. Peeking is how you get round two.",
+     "visual_prompt": "He bends down and slowly lifts the lid edge to peek; she slaps it shut without looking up from her phone.",
+     "world_cam": {
+      "target": "lid",
+      "size": 0.85,
+      "end_size": 0.95,
+      "dir": [
+       0.3,
+       -1,
+       0.2
+      ],
+      "in": "whip",
+      "lens": 40
+     },
+     "ltx": "The man bends down and slowly lifts the edge of the lid to peek inside; the woman, without looking, presses the lid back down with one hand.",
+     "caption_highlight": [
+      "cool"
+     ],
+     "sfx": [
+      {
+       "sfx": "clunk",
+       "word": "two",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "no_lid",
+   "narration": "No lid? Pour on lots of baking soda or salt. Not your drink. It's mostly water.",
+   "humour": "the drink is mostly water",
+   "shots": [
+    {
+     "text": "No lid? Pour on lots of baking soda or salt.",
+     "visual_prompt": "Over a small pan fire on the burner, she pours a whole box of baking soda; a white cloud covers the flames and they go out.",
+     "world_cam": {
+      "target": "pan",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       0.2,
+       -1,
+       0.35
+      ],
+      "in": "cut",
+      "lens": 45
+     },
+     "ltx": "A hand pours a large box of white baking soda over small flames in a frying pan; the white powder smothers the flames and they go out.",
+     "caption_highlight": [
+      "soda"
+     ],
+     "sfx": [
+      {
+       "sfx": "pour",
+       "word": "pour",
+       "gain_db": -10
+      }
+     ]
+    },
+    {
+     "text": "Not your drink. It's mostly water.",
+     "visual_prompt": "He raises his soda can over the pan; she takes it out of his hand and drinks it herself, eye contact.",
+     "world_cam": {
+      "target": "pair",
+      "size": 0.75,
+      "end_size": 0.85,
+      "dir": [
+       0.2,
+       -1,
+       0.15
+      ],
+      "in": "glide",
+      "lens": 35
+     },
+     "ltx": "The man raises a soda can over the pan as if to pour it; the woman takes the can out of his hand and calmly drinks from it, looking at him.",
+     "caption_highlight": [
+      "water"
+     ],
+     "sfx": [
+      {
+       "sfx": "pop",
+       "word": "drink",
+       "gain_db": -12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "danger",
+   "narration": "If the fire spreads past the pot, get away and call the fire department. That part isn't a joke.",
+   "humour": "serious",
+   "shots": [
+    {
+     "text": "If the fire spreads past the pot, get away and call the fire department. That part isn't a joke.",
+     "visual_prompt": "Both walk quickly away across the lawn; she has the phone at her ear, he points back toward the table.",
+     "world_cam": {
+      "target": "woman",
+      "size": 0.75,
+      "end_size": 0.9,
+      "dir": [
+       0.3,
+       -1,
+       0.1
+      ],
+      "in": "cut",
+      "lens": 40
+     },
+     "ltx": "The woman walks quickly across the lawn with a phone held to her ear, talking urgently; the man walks beside her, pointing back over his shoulder.",
+     "caption_highlight": [
+      "department"
+     ],
+     "sfx": [
+      {
+       "sfx": "tick",
+       "word": "call",
+       "gain_db": -12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "label": "ending",
+   "narration": "And the hose? It goes back to watering the lawn. Which is all it ever wanted.",
+   "humour": "callback: the hose finally gets its job",
+   "shots": [
+    {
+     "text": "And the hose? It goes back to watering the lawn. Which is all it ever wanted.",
+     "visual_prompt": "The hose lies on the grass, gently sprinkling the lawn in the sun; push in on it, the lidded pot calm in the background. The camera keeps pushing to the last frame.",
+     "world_cam": {
+      "target": "hose",
+      "size": 0.85,
+      "end_size": 0.95,
+      "dir": [
+       0.2,
+       -1,
+       0.2
+      ],
+      "in": "cut",
+      "lens": 40
+     },
+     "ltx": "A green garden hose lies on the sunny lawn, a gentle sparkling spray of water arcs over the grass; slow push-in to the end.",
+     "caption_highlight": [
+      "hose"
+     ],
+     "sfx": [
+      {
+       "sfx": "pour",
+       "word": "watering",
+       "gain_db": -14
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "Water is denser than oil and sinks to the hot bottom of the pot",
+  "The bottom is far above water's boiling point, so the water flashes to steam",
+  "Water expands about 1,700 times as steam, throwing burning oil into the air as a fireball",
+  "Turn off the heat, don't move the pot, slide a metal lid on to cut off the air",
+  "Leave the lid on until the pot is cool, or it can reignite",
+  "For a small fire without a lid, baking soda or salt",
+  "If the fire is too big, get away and call the fire department"
+ ],
+ "roster": {
+  "male": "nathan",
+  "female": "sophia"
+ }
+}

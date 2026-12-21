@@ -54,5 +54,12 @@
    "male": "mike",
    "female": "claudia"
   }
+ },
+ {
+  "topic": "grease_fire",
+  "cast": {
+   "male": "nathan",
+   "female": "sophia"
+  }
  }
 ]

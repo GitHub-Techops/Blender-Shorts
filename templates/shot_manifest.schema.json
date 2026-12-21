@@ -169,6 +169,10 @@
           ]
         }
       }
+    },
+    "pipeline": {
+      "type": "string",
+      "description": "Free note on how the video is made, e.g. the LTX hybrid (2026-12-21)"
     }
   },
   "additionalProperties": false,
@@ -434,6 +438,11 @@
               }
             }
           }
+        },
+        "ltx": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Hybrid shot (2026-12-21): Blender renders only the first frame, tools/ltx_i2v.py animates it with this prompt (LTX-2.5). Never for x-ray, arrows or anything timed to a word"
         }
       },
       "additionalProperties": false
