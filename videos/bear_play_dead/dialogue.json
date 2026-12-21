@@ -1,0 +1,90 @@
+{
+  "youtube_title": "Should You Play Dead For A Bear? 🐻",
+  "idea_id": "trend check 2026-12-21: our top Shorts are survival myths (falling elevator 2.5K, quicksand 2.4K); genre leader's recent hits are danger/animal Shorts. Our own script, characters and look.",
+  "status": "written 2026-12-21 while the user was away (user: 'do your best'); not yet reviewed by the user",
+  "pipeline": "LTX only, house style config/ltx_style.json (seed 7 first, other seeds when a clip fails the checks), 704x1280, t2v 193-frame clips, characters speak with LTX-2.5 voices. YouTube 'altered or synthetic content' = Yes.",
+  "setting": "A misty mountain pine forest trail at dawn, wet ferns and mossy boulders, a wooden trail sign, fog between the trunks, dark storm clouds with god rays falling through the trees, light rain.",
+  "characters": {
+    "hiker": {
+      "look": "the hiker, a lanky man in his late twenties with a scruffy brown beard, an orange beanie, a red puffer jacket and a huge overstuffed backpack",
+      "voice": "a panicky but deep, low-pitched American male voice"
+    },
+    "ranger": {
+      "look": "the ranger, a woman in her late thirties with a dark braid, a flat-brimmed park ranger hat and an olive-green ranger jacket, a can of bear spray on her belt",
+      "voice": "a calm, low, dry American female voice"
+    }
+  },
+  "clips": [
+    {
+      "n": 1, "label": "hook",
+      "shots": [
+        "Shot one: extreme slow motion, a huge brown grizzly bear charges out of the fog straight toward the camera along the trail, mud and rain spraying from its paws.",
+        "A hard cut transitions to shot two: a medium shot of the hiker frozen in terror with the ranger standing calmly beside him."
+      ],
+      "lines": [
+        {"speaker": "hiker", "line": "Bear! Do I play dead?!"},
+        {"speaker": "ranger", "line": "Depends. Brown or black?"}
+      ],
+      "audio": "heavy thudding paws, a deep bear huff, rain, the two voices"
+    },
+    {
+      "n": 2, "label": "brown = play dead",
+      "shots": [
+        "Shot one: the grizzly bear skids to a stop a few metres away in slow motion, the big muscular hump on its shoulders, breath steaming.",
+        "A hard cut transitions to shot two: the ranger speaks quickly to the hiker, who drops flat onto his stomach on the muddy trail, backpack still on, hands clasped behind his neck."
+      ],
+      "lines": [
+        {"speaker": "ranger", "line": "Shoulder hump, brown bear. Play dead. Flat on your stomach, hands behind your neck."}
+      ],
+      "audio": "a skid in mud, a deep bear huff, the hiker hitting the mud, rain, the voice"
+    },
+    {
+      "n": 3, "label": "legs + pack",
+      "shots": [
+        "Shot one: a low ground-level close-up of the hiker lying face-down in the mud, eyes wide, as the grizzly bear's huge nose sniffs his orange beanie.",
+        "A hard cut transitions to shot two: the ranger standing still a few steps back, whispering."
+      ],
+      "lines": [
+        {"speaker": "hiker", "line": "It's sniffing my hat."},
+        {"speaker": "ranger", "line": "Spread your legs, so it can't flip you over. Keep the pack on."}
+      ],
+      "audio": "loud bear sniffing, rain, the two whispered voices"
+    },
+    {
+      "n": 4, "label": "why it works",
+      "shots": [
+        "Shot one: extreme slow motion, the grizzly bear loses interest and lumbers away into the fog, god rays falling across the trail.",
+        "A hard cut transitions to shot two: the hiker lifts his muddy face from the trail, grinning proudly, the ranger standing over him."
+      ],
+      "lines": [
+        {"speaker": "ranger", "line": "Most brown bear attacks are defensive. No threat, no fight."},
+        {"speaker": "hiker", "line": "I'm amazing at being no threat."}
+      ],
+      "audio": "heavy paws fading away, birds returning, rain, the two voices"
+    },
+    {
+      "n": 5, "label": "black = don't",
+      "shots": [
+        "Shot one: a black bear steps out of the ferns onto the trail, smaller and with tall pointed ears and no shoulder hump.",
+        "A hard cut transitions to shot two: the hiker instantly flops face-down into the mud again and the ranger grabs his backpack and hauls him back up to his feet."
+      ],
+      "lines": [
+        {"speaker": "ranger", "line": "Black bear. Do not play dead with this one."},
+        {"speaker": "hiker", "line": "What?!"}
+      ],
+      "audio": "rustling ferns, a splat in the mud, rain, the two voices"
+    },
+    {
+      "n": 6, "label": "ending",
+      "shots": [
+        "Shot one: the ranger and the hiker stand tall side by side on a mossy boulder, slowly waving their arms above their heads, looking big, as the black bear turns around and walks off into the fog.",
+        "A hard cut transitions to shot two: a slow push-in on the hiker, still holding his arms up, as he looks at the camera."
+      ],
+      "lines": [
+        {"speaker": "ranger", "line": "Look big and back away. If it attacks, fight back. Aim for the face."},
+        {"speaker": "hiker", "line": "Can I play dead now?"}
+      ],
+      "audio": "the bear's paws fading, wind, rain easing, the two voices"
+    }
+  ]
+}
