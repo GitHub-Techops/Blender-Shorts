@@ -23,6 +23,28 @@ CFG = json.loads((ROOT / "config" / "style_profile.json").read_text(encoding="ut
 AUD = CFG["audio"]
 
 
+def dark_runs(mp4, rel=0.6, max_len=24):
+    """[(first, last)] frame runs much darker than the clip's median (LTX fade-ins and cut dips)."""
+    out = subprocess.run(["ffmpeg", "-v", "error", "-i", str(mp4), "-vf",
+                          "signalstats,metadata=print:key=lavfi.signalstats.YAVG:file=-", "-f", "null", "-"],
+                         capture_output=True, text=True).stdout
+    y = [float(l.split("=")[1]) for l in out.splitlines() if "YAVG=" in l]
+    med = sorted(y)[len(y) // 2]
+    lead = 0                                       # a fade-in: frames from 0 still below 85 % of the median
+    while lead < 12 and y[lead] < 0.85 * med:
+        lead += 1
+    runs, a = ([(0, lead - 1)] if lead else []), None
+    y = [med] * lead + y[lead:]
+    for k, v in enumerate(y + [med]):
+        if v < rel * med and a is None:
+            a = k
+        elif v >= rel * med and a is not None:
+            if k - a <= max_len and k < len(y):
+                runs.append((a, k - 1))
+            a = None
+    return runs
+
+
 def lead_in_s():
     import lead_in
     return f"{lead_in.seconds():g}"
@@ -50,13 +72,32 @@ def main():
     print("clips:", [p.name for p in clips])
 
     # 1. join (hard cuts) at the native size
-    # clip "trim_start_frames": LTX often fades in from black over the first ~6 frames; cut them where no word is lost
+    # LTX renders a "hard cut" as a ~0.4 s dip to black and often fades in from black: every dark run (luma below 60 %
+    # of the clip median) is filled by holding the nearest bright frame (first half: the frame before, second half: the
+    # frame after; a leading fade: the first bright frame). The audio is untouched, so no word is lost or shifted.
     ins = [x for p in clips for x in ("-i", str(p))]
-    pre = ""
-    for i, c in enumerate(d["clips"]):
-        k = int(c.get("trim_start_frames", 0))
-        pre += (f"[{i}:v]trim=start_frame={k},setpts=PTS-STARTPTS[v{i}];"
-                f"[{i}:a]atrim=start={k / 24:.4f},asetpts=PTS-STARTPTS[a{i}];")
+    pre, report = "", {}
+    for i, p in enumerate(clips):
+        runs = dark_runs(p)
+        report[p.name] = runs
+        segs, cur, pad_start = [], 0, 0
+        for ra, rb in runs:
+            n = rb - ra + 1
+            if ra == 0:
+                pad_start, cur = n, rb + 1
+                continue
+            h1 = n // 2
+            segs.append([cur, ra - 1, pad_start, h1])
+            cur, pad_start = rb + 1, n - h1
+        segs.append([cur, None, pad_start, 0])
+        pre += f"[{i}:v]split={len(segs)}" + "".join(f"[s{i}_{j}]" for j in range(len(segs))) + ";"
+        for j, (sa, sb, ps, pe) in enumerate(segs):
+            end = f":end_frame={sb + 1}" if sb is not None else ""
+            pre += (f"[s{i}_{j}]trim=start_frame={sa}{end},setpts=PTS-STARTPTS,"
+                    f"tpad=start={ps}:stop={pe}:start_mode=clone:stop_mode=clone[t{i}_{j}];")
+        pre += "".join(f"[t{i}_{j}]" for j in range(len(segs))) + f"concat=n={len(segs)}:v=1:a=0,fps=24[v{i}];"
+        pre += f"[{i}:a]anull[a{i}];"
+    print("dark runs filled:", report)
     fc = pre + "".join(f"[v{i}][a{i}]" for i in range(len(clips))) + f"concat=n={len(clips)}:v=1:a=1[v][a]"
     ff([*ins, "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "10", "-preset", "fast",
         "-c:a", "pcm_s24le", "joined.mov"], work)
@@ -70,7 +111,7 @@ def main():
     segs, _ = m.transcribe(str(work / "joined.mov"), language="en", word_timestamps=True, initial_prompt=script_words)
     ends, acc = [], 0.0
     for c in d["clips"]:
-        acc += 193 / 24 - int(c.get("trim_start_frames", 0)) / 24
+        acc += 193 / 24
         ends.append(acc)
     words = []
     for s in segs:

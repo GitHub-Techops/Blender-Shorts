@@ -34,8 +34,7 @@
           "line": "Depends. Brown or black?"
         }
       ],
-      "audio": "heavy thudding paws, a deep bear huff, rain, the two voices",
-      "trim_start_frames": 6
+      "audio": "heavy thudding paws, a deep bear huff, rain, the two voices"
     },
     {
       "n": 2,
@@ -88,8 +87,7 @@
           "line": "I'm amazing at being no threat."
         }
       ],
-      "audio": "heavy paws fading away, birds returning, rain, the two voices",
-      "trim_start_frames": 6
+      "audio": "heavy paws fading away, birds returning, rain, the two voices"
     },
     {
       "n": 5,
