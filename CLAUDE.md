@@ -130,6 +130,11 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
    -> `renders/thumbs/<topic>/thumbnail.jpg` AND a copy next to the video, `videos/<topic>/thumbnail.jpg` (user,
    2026-12-11); upload.txt's THUMBNAIL line points at the video-folder copy. Render the hero at 720x1280 and upscale
    in the design script (1080x1920 Cycles renders come out posterized here). Template: `scripts/thumbs/ear_water_*.py`.
+   **High-CTR rules** (user, 2026-12-22): made from our own finished scene, no AI image model. One person and one strange or
+   dangerous thing, filling the frame (the video's most surprising effect, e.g. current in see-through legs); 2-3 huge words that
+   raise a question the video answers; bright, strong contrast; face not covered; nothing important in the bottom fifth;
+   true to the video; check it at 180x320. Scout 3-4 cameras in one Blender run (~5 s each at 40-60 samples) before the final.
+   Template: `scripts/thumbs/power_line_v2_hero.py` + `big_text.py`. Extreme face close-ups of Mike look plastic (hair cap).
 5. **Hand-off**: tell the user the file path and the `upload.txt` title + credits; the user uploads it themselves.
    (The `explainer-shorts-uploader` skill is only for when the user explicitly asks Claude to upload.)
 
