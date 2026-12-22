@@ -580,3 +580,19 @@ Notes for next video:
   pushes. Topic modules call them in `def effects(w):`. Rebuilt power_line_v2 from it: 12 of 13 frames identical, last shot a hair off.
 - `tools/render_parallel.py` (used by make.py / make_long.py): up to 3 Blenders, count chosen from measured memory. Test: 107 frames, 55 s.
 - No hashtags = the build stops at voice / final. Veyra tool deleted. qc.py now counts single-set render time (it said 0.0 min).
+
+## Five survival Shorts in one batch (2026-12-22): lightning_hair, forest_floor, nuclear_flash, wildfire_car, rip_current
+- Topics came from a trend check; the user waived script approval for these five only.
+- `scripts/lib/story.py`: shared acting (stand, reach, run, lie, crouch, sit_in_car), signs, arrows, fire, smoke, heat threads, cloud
+  billows, apartment block. `tools/stills.py <topic> --shots 1,3 --at 0.5,0.9 --jobs 1`: full-quality check frames in ~1.5 min.
+  `scripts/thumbs/scene_hero.py`: thumbnail hero from any finished world.blend.
+- Render time is the processor's, not the graphics card's: these scenes leave it half idle. The lawn hair and motion blur cost most
+  (lightning: 2.9 s/frame, 1.4 without both). A second Blender on the same video roughly doubles the speed and needs ~14 GB more RAM.
+- Three at once ran out of memory: at most two Blenders on scenes with grass and big trees.
+- The assembly vignette (PI/5) plus storm light came out too dark: dark scenes need script.json `finish` (gamma 1.2, vignette PI/9).
+- Keyframe trap: a pose keyed a few frames before a cut slides from the previous key. Add a hold key on the last frame of the shot before.
+
+Notes for next video:
+1. Check brightness on an assembled frame, not only on the render.
+2. A strike or splash seen for under half a second is missed: give the shot's main event 1.5 s.
+3. Seated legs: look under the car; shoes went through the floor.

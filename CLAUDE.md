@@ -46,7 +46,8 @@ scripts/    render_shots.py, shots/<topic>.py, lib/ helpers (config, anim, commo
 videos/     <topic>/ script.json, research.md, timeline.json, frames/, blend/, audio/, "<YouTube title>.mp4",
             qc.json, contact_sheet.png, metrics.json
 tools/      make.py (stages), render_parallel.py (up to 3 Blenders at once), voice.py, timeline.py + align.py (word timing), assemble.py, qc.py, credits.py
-            validate_manifest.py, test_sheet.py
+            validate_manifest.py, test_sheet.py, stills.py (full-quality check frames of chosen shots, ~1.5 min)
+            shared acting, fire, smoke, signs, clouds: scripts/lib/story.py; thumbnail hero for any topic: scripts/thumbs/scene_hero.py
 templates/  shot_manifest.schema.json, research.md
 docs/       PRODUCTION_WORKFLOW.md, SHOT_MANIFEST.md, ASSET_CATALOG.md (generated), CAMERA_AND_ANIMATION.md
 tests/      camera_moves.py, manifest_smoke.py, asset_previews.py (full-quality test renders, never shown as videos)
