@@ -1,0 +1,580 @@
+{
+ "youtube_title": "Never Step Near A Fallen Power Line ⚡",
+ "upload_title": "Never Step Near A Fallen Power Line ⚡",
+ "description": "",
+ "idea_id": "power_line",
+ "cast": "man (walks toward the fallen line, then shuffles away), woman (stays back, later sits in the car the line falls on)",
+ "status": "v2 (2026-12-22): new effects by scripts/shots/power_line_v2.py on power_line's scene; same script, voice and timing",
+ "target_seconds": [
+  45,
+  50
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "If a power line falls on your street, the wire isn't the only danger. The ground around it might be live too.",
+   "humour": "the ground is in on it",
+   "shots": [
+    {
+     "text": "If a power line falls on your street,",
+     "visual_prompt": "Frame 1: close on the snapped line lying across the wet asphalt, its end twitching and spitting a few sparks, already moving.",
+     "world_cam": {
+      "target": "wire_end",
+      "size": 0.74,
+      "end_size": 0.9,
+      "dir": [
+       -0.35,
+       -1,
+       0.55
+      ],
+      "in": "cut",
+      "lens": 50
+     },
+     "caption_highlight": [
+      "line"
+     ],
+     "sfx": [
+      {
+       "sfx": "sizzle",
+       "word": "power",
+       "gain_db": -12
+      }
+     ]
+    },
+    {
+     "text": "the wire isn't the only danger. The ground around it might be live too.",
+     "visual_prompt": "Pull back: he walks toward it with his phone out, she stops on the sidewalk; a faint glow creeps out of the wire into the road under his feet.",
+     "world_cam": {
+      "target": "mike",
+      "size": 0.62,
+      "end_size": 0.72,
+      "dir": [
+       -1,
+       -0.45,
+       0.2
+      ],
+      "in": "glide",
+      "lens": 32,
+      "reframe": [
+       {
+        "word": "ground",
+        "target": "ground_glow",
+        "size": 0.55,
+        "dir": [
+         -0.6,
+         -0.9,
+         0.6
+        ],
+        "in_frames": 10
+       },
+       {
+        "word": "live",
+        "target": "claudia",
+        "size": 0.9,
+        "dir": [
+         1,
+         0.35,
+         0.1
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "ground"
+     ],
+     "sfx": [
+      {
+       "sfx": "buzz",
+       "word": "ground",
+       "gain_db": -16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "rings",
+   "narration": "Electricity spreads through the ground in rings, strongest near the wire, and it can reach thirty-five feet out. A pond ripple that bites.",
+   "humour": "a pond ripple that bites",
+   "shots": [
+    {
+     "text": "Electricity spreads through the ground in rings, strongest near the wire,",
+     "visual_prompt": "X-ray ground view: glowing magenta rings spread out from the wire across the street like a ripple, bright in the middle, fading outward.",
+     "world_cam": {
+      "target": "rings",
+      "size": 0.8,
+      "end_size": 0.7,
+      "dir": [
+       0.05,
+       -0.55,
+       1
+      ],
+      "in": "whip",
+      "lens": 32
+     },
+     "caption_highlight": [
+      "rings"
+     ],
+     "sfx": [
+      {
+       "sfx": "shimmer",
+       "word": "rings",
+       "gain_db": -12
+      }
+     ]
+    },
+    {
+     "text": "and it can reach thirty-five feet out. A pond ripple that bites.",
+     "visual_prompt": "Crane up: a yellow 35 FT ring marks the edge; a rubber duck floats past on a puddle and leaves fast.",
+     "world_cam": {
+      "target": "rings_wide",
+      "size": 0.85,
+      "end_size": 0.8,
+      "dir": [
+       0.1,
+       -0.6,
+       1
+      ],
+      "in": "glide",
+      "lens": 28,
+      "reframe": [
+       {
+        "word": "pond",
+        "target": "duck",
+        "size": 0.75,
+        "dir": [
+         0.3,
+         -1,
+         0.45
+        ],
+        "in_frames": 10
+       }
+      ]
+     },
+     "caption_highlight": [
+      "feet"
+     ],
+     "sfx": [
+      {
+       "sfx": "pop",
+       "word": "feet",
+       "gain_db": -10
+      },
+      {
+       "sfx": "quack",
+       "word": "bites",
+       "gain_db": -8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "step",
+   "narration": "Take a normal step and each foot lands on a different ring. Current goes up one leg, down the other. Your legs are the shortcut.",
+   "humour": "your legs are the shortcut",
+   "shots": [
+    {
+     "text": "Take a normal step and each foot lands on a different ring.",
+     "visual_prompt": "Low side angle: he takes a big stride, one shoe on a bright ring, the other on a dimmer one; yellow arrows on each ring.",
+     "world_cam": {
+      "target": "legs",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       -0.9,
+       -0.6,
+       0.12
+      ],
+      "in": "whip",
+      "lens": 40
+     },
+     "caption_highlight": [
+      "ring"
+     ],
+     "sfx": [
+      {
+       "sfx": "stamp",
+       "word": "step",
+       "gain_db": -10
+      }
+     ]
+    },
+    {
+     "text": "Current goes up one leg, down the other. Your legs are the shortcut.",
+     "visual_prompt": "X-ray legs: a blue current zips up one leg and down the other; a tiny 'SHORTCUT' road sign pops up between his knees. He freezes mid-stride.",
+     "world_cam": {
+      "target": "legs",
+      "size": 0.85,
+      "end_size": 0.95,
+      "dir": [
+       -0.75,
+       -0.8,
+       0.12
+      ],
+      "in": "glide",
+      "lens": 40,
+      "reframe": [
+       {
+        "word": "shortcut",
+        "target": "sign",
+        "size": 0.8,
+        "dir": [
+         -0.8,
+         -0.72,
+         0.12
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "shortcut"
+     ],
+     "sfx": [
+      {
+       "sfx": "zap",
+       "word": "Current",
+       "gain_db": -10
+      },
+      {
+       "sfx": "ding",
+       "word": "shortcut",
+       "gain_db": -14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "quiet",
+   "narration": "And quiet doesn't mean off. No sparks, no buzzing, and some lines switch back on by themselves. It's not dead. It's napping.",
+   "humour": "the wire is napping",
+   "shots": [
+    {
+     "text": "And quiet doesn't mean off. No sparks, no buzzing,",
+     "visual_prompt": "The wire lies still and silent; she leans in from far away and squints at it.",
+     "world_cam": {
+      "target": "wire_end",
+      "size": 0.75,
+      "end_size": 0.85,
+      "dir": [
+       -0.3,
+       -1,
+       0.45
+      ],
+      "in": "whip",
+      "lens": 45,
+      "reframe": [
+       {
+        "word": "No",
+        "target": "claudia_face",
+        "size": 0.5,
+        "dir": [
+         0.8,
+         0.7,
+         0.05
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "quiet",
+      "off"
+     ],
+     "sfx": []
+    },
+    {
+     "text": "and some lines switch back on by themselves. It's not dead. It's napping.",
+     "visual_prompt": "Cut up the pole to a small grey switch box that clicks; the wire jolts and sparks again; a cartoon 'Z' above the wire pops.",
+     "world_cam": {
+      "target": "pole_box",
+      "size": 0.7,
+      "end_size": 0.8,
+      "dir": [
+       0.25,
+       -1,
+       -0.35
+      ],
+      "in": "whip",
+      "lens": 50,
+      "reframe": [
+       {
+        "word": "dead",
+        "target": "wire_end",
+        "size": 0.8,
+        "dir": [
+         -0.3,
+         -1,
+         0.45
+        ],
+        "in_frames": 8
+       }
+      ]
+     },
+     "caption_highlight": [
+      "napping"
+     ],
+     "sfx": [
+      {
+       "sfx": "clunk",
+       "word": "switch",
+       "gain_db": -10
+      },
+      {
+       "sfx": "sizzle",
+       "word": "themselves",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "shuffle",
+   "narration": "So if you're close, shuffle away. Tiny steps, feet together, both shoes on the ground. You'll look like a nervous penguin. Worth it.",
+   "humour": "penguin shuffle",
+   "shots": [
+    {
+     "text": "So if you're close, shuffle away. Tiny steps, feet together, both shoes on the ground.",
+     "visual_prompt": "Feet close-up: his sneakers side by side shuffle a few centimetres at a time across the rings; both stay inside one ring each step.",
+     "world_cam": {
+      "target": "feet",
+      "size": 0.85,
+      "end_size": 0.9,
+      "dir": [
+       0.35,
+       -1,
+       0.35
+      ],
+      "in": "whip",
+      "lens": 40,
+      "move": "follow"
+     },
+     "caption_highlight": [
+      "shuffle"
+     ],
+     "sfx": [
+      {
+       "sfx": "rustle",
+       "word": "shuffle",
+       "gain_db": -12
+      }
+     ]
+    },
+    {
+     "text": "You'll look like a nervous penguin. Worth it.",
+     "visual_prompt": "Wide: he waddles away arms out, stiff as a penguin; she films him from the sidewalk.",
+     "world_cam": {
+      "target": "mike",
+      "size": 0.95,
+      "end_size": 0.85,
+      "dir": [
+       0.45,
+       -1,
+       0.15
+      ],
+      "in": "glide",
+      "lens": 32,
+      "move": "follow"
+     },
+     "caption_highlight": [
+      "penguin"
+     ],
+     "sfx": [
+      {
+       "sfx": "boing",
+       "word": "penguin",
+       "gain_db": -12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "car",
+   "narration": "If it falls on your car, stay inside and call 911. Only get out for fire: jump clear, feet together, never touching car and ground at once. That part isn't a joke.",
+   "humour": "serious",
+   "shots": [
+    {
+     "text": "If it falls on your car, stay inside and call 911.",
+     "visual_prompt": "The line drapes over a parked car with her inside; she stays seated, phone to her ear, calm.",
+     "world_cam": {
+      "target": "car_window",
+      "size": 0.75,
+      "end_size": 0.9,
+      "dir": [
+       -0.35,
+       -1,
+       0.1
+      ],
+      "in": "whip",
+      "lens": 40
+     },
+     "caption_highlight": [
+      "inside"
+     ],
+     "sfx": [
+      {
+       "sfx": "thump",
+       "word": "falls",
+       "gain_db": -8
+      },
+      {
+       "sfx": "sizzle",
+       "word": "car",
+       "gain_db": -12
+      }
+     ]
+    },
+    {
+     "text": "Only get out for fire: jump clear, feet together, never touching car and ground at once. That part isn't a joke.",
+     "visual_prompt": "Diagram replay with a ghost figure: hop out of the door with feet together, hands off the car, land, then shuffle; a red X over a hand on the door with a foot on the ground.",
+     "world_cam": {
+      "target": "hop",
+      "size": 0.95,
+      "end_size": 1.1,
+      "dir": [
+       0.15,
+       -1,
+       0.1
+      ],
+      "in": "glide",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "together"
+     ],
+     "sfx": [
+      {
+       "sfx": "stamp",
+       "word": "jump",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "ending",
+   "narration": "Then call the power company. The neighbors can laugh at your penguin shuffle. From thirty-five feet away.",
+   "humour": "callback: laugh from 35 ft",
+   "shots": [
+    {
+     "text": "Then call the power company.",
+     "visual_prompt": "Mike, safe on the far sidewalk, calls with the phone at his ear; an amber utility-truck light flashes at the end of the street.",
+     "world_cam": {
+      "target": "mike",
+      "size": 1.0,
+      "end_size": 0.85,
+      "dir": [
+       0.3,
+       -1,
+       0.1
+      ],
+      "in": "whip",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "company"
+     ],
+     "sfx": [
+      {
+       "sfx": "tick",
+       "word": "call",
+       "gain_db": -12
+      }
+     ]
+    },
+    {
+     "text": "The neighbors can laugh at your penguin shuffle. From thirty-five feet away.",
+     "visual_prompt": "Slow pull out: Mike still penguin-shuffling, the 35 FT ring glowing on the road, two neighbors giggling way behind it.",
+     "world_cam": {
+      "target": "mike",
+      "size": 0.8,
+      "end_size": 0.75,
+      "dir": [
+       0.4,
+       -1,
+       0.12
+      ],
+      "in": "glide",
+      "lens": 28,
+      "reframe": [
+       {
+        "word": "laugh",
+        "target": "neighbors",
+        "size": 0.95,
+        "dir": [
+         -1,
+         -0.5,
+         0.08
+        ],
+        "in_frames": 9
+       },
+       {
+        "word": "From",
+        "target": "finale",
+        "size": 1.0,
+        "end_size": 0.88,
+        "dir": [
+         0.2,
+         -1,
+         0.14
+        ],
+        "in_frames": 12
+       }
+      ]
+     },
+     "caption_highlight": [
+      "feet"
+     ],
+     "sfx": [
+      {
+       "sfx": "scratch",
+       "word": "laugh",
+       "gain_db": -14
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "A downed line can energize the ground around it, up to about 35 feet away",
+  "Ground voltage forms rings, highest at the contact point and falling with distance",
+  "Step potential: a step bridges two voltage levels so current flows through the legs",
+  "Assume every downed line is live; reclosers re-energize lines automatically after a fault",
+  "Move away with small shuffling steps, feet together and on the ground",
+  "Line on your car: stay inside, call 911; exit only for fire by jumping clear with feet together without touching car and ground at once",
+  "Call the utility and keep others away"
+ ],
+ "story": {
+  "situation": "a power line falls on your street",
+  "object": "a power line",
+  "secret": "the ground around it might be live too",
+  "instinct": "walk over to look at it",
+  "payoff_beat": 2,
+  "hook_anchor": "wire_end"
+ },
+ "world": {
+  "set": "outdoor.build('street') after a storm: wet asphalt, a snapped line from a pole lying across the road, a parked car, sidewalk; an x-ray ground view of the voltage rings; one camera path"
+ },
+ "roster": {
+  "male": "mike",
+  "female": "claudia"
+ },
+ "finish": {
+  "vignette": "angle=PI/8"
+ }
+}

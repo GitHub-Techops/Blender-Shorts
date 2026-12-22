@@ -1,0 +1,14 @@
+# power_line: research (checked 2026-12-17)
+
+| Claim | Source | What the source says / what is simplified |
+|---|---|---|
+| A fallen line can make the ground around it live, up to about 35 feet away | https://www.kcc.ks.gov/images/PDFs/electric/ESFI-Downed-Power-Lines.pdf (ESFI) | Downed lines "can energize the ground up to 35 feet away", more when wet. Utilities give other keep-away distances (Duke Energy: 30 ft for distribution lines, 100 ft for transmission lines); the video uses ESFI's 35 ft |
+| The voltage spreads in rings, strongest at the wire | https://ehss.energy.gov/sesa/Files/corporatesafety/advisory/SA_2010_05.pdf (US DOE safety advisory) ; Duke Energy first-responder material | DOE: concentric zones, "each area between these lines of concentric circles has a different electrical potential". Duke: voltage is highest at the contact point and drops with distance. "A pond ripple that bites" is our comparison |
+| A normal step puts each foot at a different voltage, so current flows up one leg and down the other | DOE advisory above (step potential) ; https://tdi.texas.gov/tips/safety/powerline.html | DOE: step potential is current flowing "from one area of electrical potential to another ... between your feet". "Your legs are the shortcut" simplifies the current path |
+| Quiet doesn't mean off: lines can switch back on by themselves | https://www.osha.gov/etools/electric-power/energized-deenergized-work/disabling-reclosers-remotely-operated-devices (OSHA) ; https://www.esfi.org/downed-power-line-electrical-safety-downed-and-dangerous/ | OSHA: reclosers "automatically reenergize" a line after a fault, retrying a set number of times. ESFI: assume every downed line is live. "No sparks, no buzzing" = a live line need not spark or hum (our wording); "napping" is the joke |
+| Shuffle away: small steps, feet together, both feet on the ground | https://www.esfi.org/power-lines-safety-tips/ ; https://tdi.texas.gov/tips/safety/powerline.html | ESFI: small steps, "keeping your feet together and on the ground at all times". TDI: keeps feet out of ripples with different voltage. The penguin is ours |
+| Line on your car: stay inside and call 911; leave only for fire, jump clear with feet together, never touching car and ground at once | https://www.tep.com/news/vehicle-safety-around-downed-power-lines/ (Tucson Electric Power) ; ESFI downed-lines PDF above | Stay in the vehicle and call for help; exit only for fire or smoke; jump so both feet land together without touching the car and ground at the same time, then shuffle away |
+| Call the power company and keep others away | ESFI downed-lines PDF above ; https://mypec.com/hop-or-shuffle-away-from-fallen-lines | Call 911 / the utility; warn others to stay at least 35 ft away |
+
+Simplified: "35 feet" is ESFI's figure; real distances depend on voltage and wet ground. Not claimed: anything about
+touching a person who is being shocked, or high-voltage transmission specifics.
