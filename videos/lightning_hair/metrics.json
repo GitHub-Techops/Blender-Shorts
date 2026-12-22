@@ -1,0 +1,47 @@
+{
+ "stages": [
+  {
+   "stage": "render",
+   "minutes": 37.15,
+   "at": "2026-12-22 15:30"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 1.59,
+   "at": "2026-12-22 15:32"
+  }
+ ],
+ "render": {
+  "final_minutes": 35.9,
+  "build_minutes": 1.2,
+  "frames": 1185,
+  "s_per_frame": 1.82,
+  "rerendered_shots": []
+ },
+ "assets": {
+  "used": [
+   "characters/carla",
+   "characters/manuel",
+   "hdri/approaching_storm",
+   "hdri/green_point_park",
+   "hdri/kloofendal_overcast_puresky",
+   "models/ace_11_car",
+   "models/polyhaven",
+   "textures/hexagonal_concrete_paving",
+   "textures/leafy_grass"
+  ],
+  "reused": [
+   "characters/carla",
+   "characters/manuel",
+   "hdri/green_point_park",
+   "models/ace_11_car",
+   "models/polyhaven",
+   "textures/hexagonal_concrete_paving",
+   "textures/leafy_grass"
+  ],
+  "new": [
+   "hdri/approaching_storm",
+   "hdri/kloofendal_overcast_puresky"
+  ]
+ }
+}

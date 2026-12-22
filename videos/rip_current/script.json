@@ -472,5 +472,8 @@
  "roster": {
   "male": "mike",
   "female": "claudia"
+ },
+ "finish": {
+  "vignette": "angle=PI/8"
  }
 }

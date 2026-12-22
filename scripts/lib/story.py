@@ -292,7 +292,7 @@ def sit_in_car(a, f, car_at, seat="driver", rot=180, dz=-0.42, **bones):
     turn = rad(rot - 180)
     p = Vector(car_at) + Matrix.Rotation(turn, 3, "Z") @ CAR_SEATS[seat]
     a.put(f, p, rad(-90) + turn, dz=dz)
-    a.P.pose(f, **{**dict(upperleg_l=(-84, 0, 0), upperleg_r=(-84, 0, 0), lowerleg_l=(48, 0, 0), lowerleg_r=(48, 0, 0),
+    a.P.pose(f, **{**dict(upperleg_l=(-84, 0, 0), upperleg_r=(-84, 0, 0), lowerleg_l=(14, 0, 0), lowerleg_r=(14, 0, 0),
                           head=(0, 0, 0), spine_02=(0, 0, 0)), **bones})
 
 
@@ -554,11 +554,11 @@ def cloud_ball(name, at, r, heat, size=(1, 1, 1), rough=0.35, seed=0):
         v.outputs[0].default_value = x
         v.outputs[0].keyframe_insert("default_value", frame=f)
     k = q.math("SUBTRACT", q.math("ADD", q.math("MULTIPLY", nz.outputs["Fac"], 1.7), v.outputs[0]), 0.95)
-    col = q.ramp(k, [(0.05, (0, 0, 0)), (0.3, (0.3, 0.035, 0.0)), (0.55, (1.0, 0.16, 0.0)), (0.8, (1.0, 0.42, 0.03)), (1.0, (1.0, 0.85, 0.5))])
+    col = q.ramp(k, [(0.05, (0, 0, 0)), (0.25, (0.35, 0.03, 0.0)), (0.45, (1.0, 0.13, 0.0)), (0.7, (1.0, 0.33, 0.015)), (1.0, (1.0, 0.68, 0.2))])
     b, out = q.n("ShaderNodeBsdfPrincipled"), q.n("ShaderNodeOutputMaterial")
-    b.inputs["Base Color"].default_value, b.inputs["Roughness"].default_value = (0.4, 0.34, 0.3, 1), 1.0
+    b.inputs["Base Color"].default_value, b.inputs["Roughness"].default_value = (0.17, 0.13, 0.11, 1), 1.0
     q.link(col, b.inputs["Emission Color"])
-    q.link(q.math("ADD", 0.7, q.math("MULTIPLY", v.outputs[0], 2.6)), b.inputs["Emission Strength"])
+    q.link(q.math("ADD", 0.5, q.math("MULTIPLY", v.outputs[0], 1.7)), b.inputs["Emission Strength"])
     lw, tr, mx = q.n("ShaderNodeLayerWeight"), q.n("ShaderNodeBsdfTransparent"), q.n("ShaderNodeMixShader")      # soft rim, like vapour
     lw.inputs["Blend"].default_value = 0.5
     q.link(q.math("POWER", lw.outputs["Facing"], 2.6), mx.inputs[0])
@@ -571,9 +571,9 @@ def cloud_ball(name, at, r, heat, size=(1, 1, 1), rough=0.35, seed=0):
     o.data.shade_smooth()
     o.scale = Vector(size) * r
     o.data.materials.append(q.m)
-    for i, (sc_, st) in enumerate(((0.55, rough), (0.2, rough * 0.45))):
-        t = bpy.data.textures.new(f"{name}T{i}", "CLOUDS")
-        t.noise_scale, t.noise_depth = sc_, 3
+    for i, (sc_, st) in enumerate(((0.62, -rough), (0.27, -rough * 0.5), (0.12, -rough * 0.22))):
+        t = bpy.data.textures.new(f"{name}T{i}", "VORONOI")                      # distance to a cell centre, turned inside out = round billows
+        t.noise_scale = sc_
         d = o.modifiers.new(f"D{i}", "DISPLACE")
         d.texture, d.strength, d.mid_level = t, st, 0.45
     return o

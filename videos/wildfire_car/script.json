@@ -467,5 +467,9 @@
  "roster": {
   "male": "manuel",
   "female": "carla"
+ },
+ "finish": {
+  "gamma": 1.06,
+  "vignette": "angle=PI/8"
  }
 }

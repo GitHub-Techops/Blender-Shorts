@@ -348,7 +348,7 @@ def build_world(w, quality="final"):
     dn = sr.straight_arrow("DownArrow", Vector((-0.95, -8.6, 1.25)), Vector((-0.95, -8.6, 0.25)), red, thick=0.045)
     pl.show(dn, W("under", 5) - 8, W("It", 5, 2) - 1)
     story.cross("NoDown", (-0.95, -8.85, 0.75), 0.36, (-0.3, -1, 0), W("under", 5), W("It", 5, 2) - 1)
-    oa = sr.straight_arrow("OutArrow", Vector((-1.15, -7.4, 0.3)), Vector((-1.15, -10.6, 0.3)), yel, thick=0.06)
+    oa = sr.straight_arrow("OutArrow", Vector((-0.8, -6.4, 0.3)), Vector((-0.8, -9.0, 0.3)), yel, thick=0.05)
     pl.show(oa, W("out", 5) - 5, f6 + 2)
     tx = story.sign("LabTaxi", "TAXI", (0, 0, 0), 0.15, f0=W("taxi", 6) - 3, f1=f7 - 1)
     tx0 = [o.location.copy() for o in tx]
@@ -357,7 +357,7 @@ def build_world(w, quality="final"):
         for o, o0 in zip(tx, tx0):
             o.location = o0 + Vector((0.15, -9.82 - 1.0 * t, 0.47 + bob(f)))
             o.keyframe_insert("location", frame=f)
-    story.sign("Lab0", "0 METERS", (0.1, -7.7, 0.55), 0.26, f0=W("nowhere", 7) - 3, f1=s[8][1], tilt=math.radians(-25))
+    story.sign("Lab0", "0 METERS", (-0.45, -7.75, 0.5), 0.23, f0=W("nowhere", 7) - 3, f1=s[8][1], tilt=math.radians(-25))
     q = fx.Nodes("FishM")
     sp = q.n("ShaderNodeSeparateXYZ")
     q.link(q.n("ShaderNodeTexCoord").outputs["Object"], sp.inputs[0])

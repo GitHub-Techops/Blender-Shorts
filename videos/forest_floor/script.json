@@ -476,5 +476,9 @@
  "roster": {
   "male": "mike",
   "female": "claudia"
+ },
+ "finish": {
+  "gamma": 1.2,
+  "vignette": "angle=PI/9"
  }
 }

@@ -141,7 +141,7 @@ def build_world(w, quality="final"):
     fl.angle, fl.color = 0.01, (1.0, 0.95, 0.86)
     fo = bpy.data.objects.new("FlashSun", fl)
     sc.collection.objects.link(fo)
-    for f, e, el in ((1, 90, 82), (5, 90, 79), (22, 34, 66), (s[2][1], 9, 62), (s[4][1], 5, 62), (f7, 3.5, 62), (s[9][0], 0.8, 62), (total, 0.4, 62)):
+    for f, e, el in ((1, 90, 82), (5, 90, 79), (22, 34, 66), (s[2][1], 4, 62), (s[4][1], 4, 62), (f7, 3.5, 62), (s[9][0], 0.8, 62), (total, 0.4, 62)):
         fl.energy = e
         fl.keyframe_insert("energy", frame=f)
         fo.rotation_euler = (math.radians(-el), 0, math.radians(6))                 # shines from +Y (behind the block) toward us
@@ -383,7 +383,7 @@ def build_world(w, quality="final"):
     w.anchor("flash", (0.0, 0.6, 1.35), 1.55)
     w.anchor("man", story.tracker(man, height=1.3, bone="hip"), 0.62)
     w.anchor("both", (0.05, -0.8, 1.2), 1.15)
-    w.anchor("wave", (-9.0, 70.0, 26.0), 34.0)
+    w.anchor("wave", (-8.0, 70.0, 40.0), 42.0)
     w.anchor("barrier", (0.1, 0.55, 0.45), 1.35)
     w.anchor("man_face", story.tracker(man, (0.0, 0, 0.0)), 0.33)
     w.anchor("windows", (0.0, 13.4, 5.6), 3.9)

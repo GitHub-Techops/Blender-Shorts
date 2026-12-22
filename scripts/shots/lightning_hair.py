@@ -16,6 +16,12 @@ CAR = Vector((9.5, 3.0, 0))
 UNDER = TRUNK + Vector((0.62, -0.55, 0))
 
 
+def far_strikes(f):
+    """Three strikes on the horizon, each closer and brighter, while the sky is in frame."""
+    for i, (top, foot, df, wd) in enumerate((((19, 70, 50), (14, 60, 0), 0, 0.3), ((9, 60, 46), (5, 48, 0), 11, 0.34), ((21, 46, 44), (17, 36, 0), 22, 0.36))):
+        story.sky_bolt(f"Far{i}", top, foot, f + df, dur=12, width=wd, seed=4 + 3 * i, branches=9, light=26000)
+
+
 def build_world(w, quality="final"):
     sc = bpy.context.scene
     total = w.total
@@ -129,7 +135,7 @@ def build_world(w, quality="final"):
         story.seen(a, [(s[12][0], total)])
 
     # ---- lightning and current
-    story.sky_bolt("Far", (19, 70, 50), (14, 60, 0), W("Lightning", 2), width=0.2, seed=4, light=0)
+    far_strikes(W("Lightning", 2))
     tt = TRUNK + Vector((0.2, -0.3, 9.6))
     story.sky_bolt("TreeHit", tt + Vector((3, 2, 24)), tt, f_hit, width=0.05, seed=8, light=9000)
     story.sky_bolt("Trunk", tt, TRUNK + Vector((0.1, -0.4, 1.5)), f_hit, width=0.03, seed=9, branches=3, light=2500)
