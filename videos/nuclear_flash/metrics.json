@@ -1,0 +1,51 @@
+{
+ "stages": [
+  {
+   "stage": "render",
+   "minutes": 13.15,
+   "at": "2026-12-22 16:15"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 1.31,
+   "at": "2026-12-22 16:17"
+  }
+ ],
+ "render": {
+  "final_minutes": 12.0,
+  "build_minutes": 1.1,
+  "frames": 1101,
+  "s_per_frame": 0.65,
+  "rerendered_shots": []
+ },
+ "assets": {
+  "used": [
+   "characters/nathan",
+   "characters/sophia",
+   "hdri/wide_street_02",
+   "models/polyhaven",
+   "textures/asphalt_02",
+   "textures/concrete_pavement",
+   "textures/dirt_floor",
+   "textures/leafy_grass",
+   "textures/pavement_02",
+   "textures/red_brick_03",
+   "textures/weathered_planks"
+  ],
+  "reused": [
+   "characters/nathan",
+   "characters/sophia",
+   "hdri/wide_street_02",
+   "models/polyhaven",
+   "textures/asphalt_02",
+   "textures/concrete_pavement",
+   "textures/dirt_floor",
+   "textures/leafy_grass",
+   "textures/weathered_planks"
+  ],
+  "new": [
+   "textures/pavement_02",
+   "textures/red_brick_03"
+  ]
+ }
+}

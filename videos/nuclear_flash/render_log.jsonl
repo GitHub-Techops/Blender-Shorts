@@ -1,0 +1,24 @@
+{"shot": 4, "mode": "world", "profile": "standard", "worker": 2, "frames": 8, "render_s": 8.9, "blur_frames": 0, "build_s": 0.9, "samples": 24, "pct": 100, "s_per_frame": 1.12}
+{"shot": 5, "mode": "world", "profile": "standard", "worker": 2, "frames": 35, "render_s": 34.5, "blur_frames": 8, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 0.99}
+{"shot": 6, "mode": "world", "profile": "standard", "worker": 2, "frames": 40, "render_s": 42.5, "blur_frames": 4, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 1.06}
+{"shot": 7, "mode": "world", "profile": "standard", "worker": 2, "frames": 40, "render_s": 52.4, "blur_frames": 0, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 1.31}
+{"shot": 8, "mode": "world", "profile": "standard", "worker": 2, "frames": 37, "render_s": 62.5, "blur_frames": 6, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 1.69}
+{"shot": 9, "mode": "world", "profile": "standard", "worker": 2, "frames": 56, "render_s": 91.6, "blur_frames": 1, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 1.64}
+{"shot": 10, "mode": "world", "profile": "standard", "worker": 2, "frames": 40, "render_s": 38.3, "blur_frames": 2, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 0.96}
+{"shot": 11, "mode": "world", "profile": "standard", "worker": 2, "frames": 64, "render_s": 64.2, "blur_frames": 2, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 1.0}
+{"shot": 12, "mode": "world", "profile": "standard", "worker": 2, "frames": 46, "render_s": 56.2, "blur_frames": 10, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 1.22}
+{"shot": 13, "mode": "world", "profile": "standard", "worker": 2, "frames": 49, "render_s": 51.2, "blur_frames": 0, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 1.04}
+{"shot": 1, "mode": "world", "profile": "standard", "worker": 1, "frames": 56, "render_s": 59.5, "blur_frames": 21, "build_s": 67.8, "samples": 24, "pct": 100, "s_per_frame": 1.06}
+{"shot": 2, "mode": "world", "profile": "standard", "worker": 1, "frames": 59, "render_s": 54.0, "blur_frames": 13, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 0.91}
+{"shot": 3, "mode": "world", "profile": "standard", "worker": 1, "frames": 120, "render_s": 71.5, "blur_frames": 10, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 0.6}
+{"shot": 4, "mode": "world", "profile": "standard", "worker": 1, "frames": 46, "render_s": 36.5, "blur_frames": 32, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 0.79}
+{"shot": 5, "mode": "world", "profile": "standard", "worker": 1, "frames": 40, "render_s": 39.5, "blur_frames": 13, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 0.99}
+{"shot": 6, "mode": "world", "profile": "standard", "worker": 1, "frames": 33, "render_s": 35.5, "blur_frames": 0, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 1.08}
+{"shot": 7, "mode": "world", "profile": "standard", "worker": 1, "frames": 47, "render_s": 67.8, "blur_frames": 16, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 1.44}
+{"shot": 8, "mode": "world", "profile": "standard", "worker": 1, "frames": 26, "render_s": 46.1, "blur_frames": 1, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 1.77}
+{"shot": 9, "mode": "world", "profile": "standard", "worker": 1, "frames": 58, "render_s": 96.6, "blur_frames": 10, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 1.67}
+{"shot": 10, "mode": "world", "profile": "standard", "worker": 1, "frames": 39, "render_s": 36.2, "blur_frames": 0, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 0.93}
+{"shot": 11, "mode": "world", "profile": "standard", "worker": 1, "frames": 62, "render_s": 62.4, "blur_frames": 2, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 1.01}
+{"shot": 12, "mode": "world", "profile": "standard", "worker": 1, "frames": 48, "render_s": 59.7, "blur_frames": 12, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 1.24}
+{"shot": 13, "mode": "world", "profile": "standard", "worker": 1, "frames": 52, "render_s": 54.6, "blur_frames": 11, "build_s": 0.0, "samples": 24, "pct": 100, "s_per_frame": 1.05}
+{"mode": "parallel", "workers": 1, "frames": 1101, "wall_s": 720.2}
