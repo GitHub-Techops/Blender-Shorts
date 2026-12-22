@@ -1,0 +1,1138 @@
+{
+  "fps": 24,
+  "total_seconds": 48.5,
+  "total_frames": 1164,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "If you're lost in the woods tonight, don't lie down on the ground.",
+      "start": 0.0,
+      "end": 2.84,
+      "frame_start": 0,
+      "frame_end": 68,
+      "frames": 68
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "The forest floor will quietly steal your heat.",
+      "start": 2.84,
+      "end": 5.36,
+      "frame_start": 68,
+      "frame_end": 129,
+      "frames": 61
+    },
+    {
+      "shot": 3,
+      "beat": 1,
+      "text": "Cold ground pulls the heat straight out of your body, and it never fills up.",
+      "start": 5.36,
+      "end": 9.26,
+      "frame_start": 129,
+      "frame_end": 222,
+      "frames": 93
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "You're trying to warm up an entire planet. It won't thank you.",
+      "start": 9.26,
+      "end": 12.506,
+      "frame_start": 222,
+      "frame_end": 300,
+      "frames": 78
+    },
+    {
+      "shot": 5,
+      "beat": 2,
+      "text": "Your jacket won't save you down there. Your weight squashes it flat,",
+      "start": 12.506,
+      "end": 15.826,
+      "frame_start": 300,
+      "frame_end": 380,
+      "frames": 80
+    },
+    {
+      "shot": 6,
+      "beat": 2,
+      "text": "and the trapped air was the warm part. Now it's a pancake with a zipper.",
+      "start": 15.826,
+      "end": 19.639,
+      "frame_start": 380,
+      "frame_end": 471,
+      "frames": 91
+    },
+    {
+      "shot": 7,
+      "beat": 3,
+      "text": "Damp leaves are even worse. Water carries heat away about twenty-five times faster than still air.",
+      "start": 19.639,
+      "end": 24.919,
+      "frame_start": 471,
+      "frame_end": 598,
+      "frames": 127
+    },
+    {
+      "shot": 8,
+      "beat": 3,
+      "text": "Basically, you've tucked yourself into cold soup.",
+      "start": 24.919,
+      "end": 27.445,
+      "frame_start": 598,
+      "frame_end": 659,
+      "frames": 61
+    },
+    {
+      "shot": 9,
+      "beat": 4,
+      "text": "So build a bed first. Pile up dry leaves and branches, then lie on top.",
+      "start": 27.445,
+      "end": 32.065,
+      "frame_start": 659,
+      "frame_end": 770,
+      "frames": 111
+    },
+    {
+      "shot": 10,
+      "beat": 4,
+      "text": "If it squashes thin, add more. One survival instructor used two whole feet of it.",
+      "start": 32.065,
+      "end": 36.955,
+      "frame_start": 770,
+      "frame_end": 887,
+      "frames": 117
+    },
+    {
+      "shot": 11,
+      "beat": 5,
+      "text": "Cover your head, stay dry, and stay put so rescuers can find you. That part isn't a joke.",
+      "start": 36.955,
+      "end": 42.318,
+      "frame_start": 887,
+      "frame_end": 1016,
+      "frames": 129
+    },
+    {
+      "shot": 12,
+      "beat": 6,
+      "text": "By morning, you'll be warmer, rested, and covered in bugs.",
+      "start": 42.318,
+      "end": 45.658,
+      "frame_start": 1016,
+      "frame_end": 1096,
+      "frames": 80
+    },
+    {
+      "shot": 13,
+      "beat": 6,
+      "text": "They loved the bed. Five stars. They're moving in.",
+      "start": 45.658,
+      "end": 48.5,
+      "frame_start": 1096,
+      "frame_end": 1164,
+      "frames": 68
+    }
+  ],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.18,
+      "beat": 0
+    },
+    {
+      "word": "you're",
+      "start": 0.18,
+      "end": 0.3,
+      "beat": 0
+    },
+    {
+      "word": "lost",
+      "start": 0.3,
+      "end": 0.52,
+      "beat": 0
+    },
+    {
+      "word": "in",
+      "start": 0.52,
+      "end": 0.74,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 0.74,
+      "end": 0.82,
+      "beat": 0
+    },
+    {
+      "word": "woods",
+      "start": 0.82,
+      "end": 0.98,
+      "beat": 0
+    },
+    {
+      "word": "tonight,",
+      "start": 0.98,
+      "end": 1.42,
+      "beat": 0
+    },
+    {
+      "word": "don't",
+      "start": 1.58,
+      "end": 1.78,
+      "beat": 0
+    },
+    {
+      "word": "lie",
+      "start": 1.78,
+      "end": 1.88,
+      "beat": 0
+    },
+    {
+      "word": "down",
+      "start": 1.88,
+      "end": 2.12,
+      "beat": 0
+    },
+    {
+      "word": "on",
+      "start": 2.12,
+      "end": 2.26,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 2.26,
+      "end": 2.34,
+      "beat": 0
+    },
+    {
+      "word": "ground.",
+      "start": 2.34,
+      "end": 2.58,
+      "beat": 0
+    },
+    {
+      "word": "The",
+      "start": 2.84,
+      "end": 2.92,
+      "beat": 0
+    },
+    {
+      "word": "forest",
+      "start": 2.92,
+      "end": 3.24,
+      "beat": 0
+    },
+    {
+      "word": "floor",
+      "start": 3.24,
+      "end": 3.6,
+      "beat": 0
+    },
+    {
+      "word": "will",
+      "start": 3.6,
+      "end": 3.82,
+      "beat": 0
+    },
+    {
+      "word": "quietly",
+      "start": 3.82,
+      "end": 4.28,
+      "beat": 0
+    },
+    {
+      "word": "steal",
+      "start": 4.28,
+      "end": 4.64,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 4.64,
+      "end": 4.88,
+      "beat": 0
+    },
+    {
+      "word": "heat.",
+      "start": 4.88,
+      "end": 5.08,
+      "beat": 0
+    },
+    {
+      "word": "Cold",
+      "start": 5.36,
+      "end": 5.62,
+      "beat": 1
+    },
+    {
+      "word": "ground",
+      "start": 5.62,
+      "end": 5.94,
+      "beat": 1
+    },
+    {
+      "word": "pulls",
+      "start": 5.94,
+      "end": 6.26,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 6.26,
+      "end": 6.48,
+      "beat": 1
+    },
+    {
+      "word": "heat",
+      "start": 6.48,
+      "end": 6.68,
+      "beat": 1
+    },
+    {
+      "word": "straight",
+      "start": 6.68,
+      "end": 7.0,
+      "beat": 1
+    },
+    {
+      "word": "out",
+      "start": 7.0,
+      "end": 7.24,
+      "beat": 1
+    },
+    {
+      "word": "of",
+      "start": 7.24,
+      "end": 7.34,
+      "beat": 1
+    },
+    {
+      "word": "your",
+      "start": 7.34,
+      "end": 7.44,
+      "beat": 1
+    },
+    {
+      "word": "body,",
+      "start": 7.44,
+      "end": 7.72,
+      "beat": 1
+    },
+    {
+      "word": "and",
+      "start": 7.98,
+      "end": 8.1,
+      "beat": 1
+    },
+    {
+      "word": "it",
+      "start": 8.1,
+      "end": 8.2,
+      "beat": 1
+    },
+    {
+      "word": "never",
+      "start": 8.2,
+      "end": 8.46,
+      "beat": 1
+    },
+    {
+      "word": "fills",
+      "start": 8.46,
+      "end": 8.76,
+      "beat": 1
+    },
+    {
+      "word": "up.",
+      "start": 8.76,
+      "end": 9.04,
+      "beat": 1
+    },
+    {
+      "word": "You're",
+      "start": 9.26,
+      "end": 9.34,
+      "beat": 1
+    },
+    {
+      "word": "trying",
+      "start": 9.34,
+      "end": 9.62,
+      "beat": 1
+    },
+    {
+      "word": "to",
+      "start": 9.62,
+      "end": 9.76,
+      "beat": 1
+    },
+    {
+      "word": "warm",
+      "start": 9.76,
+      "end": 10.04,
+      "beat": 1
+    },
+    {
+      "word": "up",
+      "start": 10.04,
+      "end": 10.22,
+      "beat": 1
+    },
+    {
+      "word": "an",
+      "start": 10.22,
+      "end": 10.34,
+      "beat": 1
+    },
+    {
+      "word": "entire",
+      "start": 10.34,
+      "end": 10.7,
+      "beat": 1
+    },
+    {
+      "word": "planet.",
+      "start": 10.7,
+      "end": 11.1,
+      "beat": 1
+    },
+    {
+      "word": "It",
+      "start": 11.46,
+      "end": 11.62,
+      "beat": 1
+    },
+    {
+      "word": "won't",
+      "start": 11.62,
+      "end": 11.92,
+      "beat": 1
+    },
+    {
+      "word": "thank",
+      "start": 11.92,
+      "end": 12.14,
+      "beat": 1
+    },
+    {
+      "word": "you.",
+      "start": 12.14,
+      "end": 12.28,
+      "beat": 1
+    },
+    {
+      "word": "Your",
+      "start": 12.506,
+      "end": 12.646,
+      "beat": 2
+    },
+    {
+      "word": "jacket",
+      "start": 12.646,
+      "end": 12.986,
+      "beat": 2
+    },
+    {
+      "word": "won't",
+      "start": 12.986,
+      "end": 13.306,
+      "beat": 2
+    },
+    {
+      "word": "save",
+      "start": 13.306,
+      "end": 13.526,
+      "beat": 2
+    },
+    {
+      "word": "you",
+      "start": 13.526,
+      "end": 13.666,
+      "beat": 2
+    },
+    {
+      "word": "down",
+      "start": 13.666,
+      "end": 13.846,
+      "beat": 2
+    },
+    {
+      "word": "there.",
+      "start": 13.846,
+      "end": 14.046,
+      "beat": 2
+    },
+    {
+      "word": "Your",
+      "start": 14.246,
+      "end": 14.326,
+      "beat": 2
+    },
+    {
+      "word": "weight",
+      "start": 14.326,
+      "end": 14.566,
+      "beat": 2
+    },
+    {
+      "word": "squashes",
+      "start": 14.566,
+      "end": 15.126,
+      "beat": 2
+    },
+    {
+      "word": "it",
+      "start": 15.126,
+      "end": 15.286,
+      "beat": 2
+    },
+    {
+      "word": "flat,",
+      "start": 15.286,
+      "end": 15.546,
+      "beat": 2
+    },
+    {
+      "word": "and",
+      "start": 15.826,
+      "end": 15.946,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 15.946,
+      "end": 16.046,
+      "beat": 2
+    },
+    {
+      "word": "trapped",
+      "start": 16.046,
+      "end": 16.426,
+      "beat": 2
+    },
+    {
+      "word": "air",
+      "start": 16.426,
+      "end": 16.626,
+      "beat": 2
+    },
+    {
+      "word": "was",
+      "start": 16.626,
+      "end": 16.826,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 16.826,
+      "end": 16.946,
+      "beat": 2
+    },
+    {
+      "word": "warm",
+      "start": 16.946,
+      "end": 17.206,
+      "beat": 2
+    },
+    {
+      "word": "part.",
+      "start": 17.206,
+      "end": 17.526,
+      "beat": 2
+    },
+    {
+      "word": "Now",
+      "start": 17.866,
+      "end": 18.046,
+      "beat": 2
+    },
+    {
+      "word": "it's",
+      "start": 18.046,
+      "end": 18.286,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 18.286,
+      "end": 18.326,
+      "beat": 2
+    },
+    {
+      "word": "pancake",
+      "start": 18.326,
+      "end": 18.706,
+      "beat": 2
+    },
+    {
+      "word": "with",
+      "start": 18.706,
+      "end": 18.986,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 18.986,
+      "end": 19.086,
+      "beat": 2
+    },
+    {
+      "word": "zipper.",
+      "start": 19.086,
+      "end": 19.286,
+      "beat": 2
+    },
+    {
+      "word": "Damp",
+      "start": 19.639,
+      "end": 19.919,
+      "beat": 3
+    },
+    {
+      "word": "leaves",
+      "start": 19.919,
+      "end": 20.139,
+      "beat": 3
+    },
+    {
+      "word": "are",
+      "start": 20.139,
+      "end": 20.339,
+      "beat": 3
+    },
+    {
+      "word": "even",
+      "start": 20.339,
+      "end": 20.519,
+      "beat": 3
+    },
+    {
+      "word": "worse.",
+      "start": 20.519,
+      "end": 20.819,
+      "beat": 3
+    },
+    {
+      "word": "Water",
+      "start": 21.179,
+      "end": 21.419,
+      "beat": 3
+    },
+    {
+      "word": "carries",
+      "start": 21.419,
+      "end": 21.799,
+      "beat": 3
+    },
+    {
+      "word": "heat",
+      "start": 21.799,
+      "end": 22.079,
+      "beat": 3
+    },
+    {
+      "word": "away",
+      "start": 22.079,
+      "end": 22.299,
+      "beat": 3
+    },
+    {
+      "word": "about",
+      "start": 22.299,
+      "end": 22.559,
+      "beat": 3
+    },
+    {
+      "word": "twenty-five",
+      "start": 22.559,
+      "end": 23.199,
+      "beat": 3
+    },
+    {
+      "word": "times",
+      "start": 23.199,
+      "end": 23.539,
+      "beat": 3
+    },
+    {
+      "word": "faster",
+      "start": 23.539,
+      "end": 23.799,
+      "beat": 3
+    },
+    {
+      "word": "than",
+      "start": 23.799,
+      "end": 24.159,
+      "beat": 3
+    },
+    {
+      "word": "still",
+      "start": 24.159,
+      "end": 24.419,
+      "beat": 3
+    },
+    {
+      "word": "air.",
+      "start": 24.419,
+      "end": 24.699,
+      "beat": 3
+    },
+    {
+      "word": "Basically,",
+      "start": 24.919,
+      "end": 25.279,
+      "beat": 3
+    },
+    {
+      "word": "you've",
+      "start": 25.639,
+      "end": 25.779,
+      "beat": 3
+    },
+    {
+      "word": "tucked",
+      "start": 25.779,
+      "end": 26.079,
+      "beat": 3
+    },
+    {
+      "word": "yourself",
+      "start": 26.079,
+      "end": 26.299,
+      "beat": 3
+    },
+    {
+      "word": "into",
+      "start": 26.299,
+      "end": 26.539,
+      "beat": 3
+    },
+    {
+      "word": "cold",
+      "start": 26.539,
+      "end": 26.879,
+      "beat": 3
+    },
+    {
+      "word": "soup.",
+      "start": 26.879,
+      "end": 27.159,
+      "beat": 3
+    },
+    {
+      "word": "So",
+      "start": 27.445,
+      "end": 27.665,
+      "beat": 4
+    },
+    {
+      "word": "build",
+      "start": 27.665,
+      "end": 27.925,
+      "beat": 4
+    },
+    {
+      "word": "a",
+      "start": 27.925,
+      "end": 28.025,
+      "beat": 4
+    },
+    {
+      "word": "bed",
+      "start": 28.025,
+      "end": 28.205,
+      "beat": 4
+    },
+    {
+      "word": "first.",
+      "start": 28.205,
+      "end": 28.525,
+      "beat": 4
+    },
+    {
+      "word": "Pile",
+      "start": 28.905,
+      "end": 29.145,
+      "beat": 4
+    },
+    {
+      "word": "up",
+      "start": 29.145,
+      "end": 29.265,
+      "beat": 4
+    },
+    {
+      "word": "dry",
+      "start": 29.265,
+      "end": 29.505,
+      "beat": 4
+    },
+    {
+      "word": "leaves",
+      "start": 29.505,
+      "end": 29.825,
+      "beat": 4
+    },
+    {
+      "word": "and",
+      "start": 29.825,
+      "end": 29.985,
+      "beat": 4
+    },
+    {
+      "word": "branches,",
+      "start": 29.985,
+      "end": 30.245,
+      "beat": 4
+    },
+    {
+      "word": "then",
+      "start": 30.245,
+      "end": 30.925,
+      "beat": 4
+    },
+    {
+      "word": "lie",
+      "start": 30.925,
+      "end": 31.125,
+      "beat": 4
+    },
+    {
+      "word": "on",
+      "start": 31.125,
+      "end": 31.325,
+      "beat": 4
+    },
+    {
+      "word": "top.",
+      "start": 31.325,
+      "end": 31.605,
+      "beat": 4
+    },
+    {
+      "word": "If",
+      "start": 32.065,
+      "end": 32.225,
+      "beat": 4
+    },
+    {
+      "word": "it",
+      "start": 32.225,
+      "end": 32.345,
+      "beat": 4
+    },
+    {
+      "word": "squashes",
+      "start": 32.345,
+      "end": 32.765,
+      "beat": 4
+    },
+    {
+      "word": "thin,",
+      "start": 32.765,
+      "end": 33.185,
+      "beat": 4
+    },
+    {
+      "word": "add",
+      "start": 33.365,
+      "end": 33.645,
+      "beat": 4
+    },
+    {
+      "word": "more.",
+      "start": 33.645,
+      "end": 33.865,
+      "beat": 4
+    },
+    {
+      "word": "One",
+      "start": 34.245,
+      "end": 34.425,
+      "beat": 4
+    },
+    {
+      "word": "survival",
+      "start": 34.425,
+      "end": 34.765,
+      "beat": 4
+    },
+    {
+      "word": "instructor",
+      "start": 34.765,
+      "end": 35.245,
+      "beat": 4
+    },
+    {
+      "word": "used",
+      "start": 35.245,
+      "end": 35.665,
+      "beat": 4
+    },
+    {
+      "word": "two",
+      "start": 35.665,
+      "end": 35.985,
+      "beat": 4
+    },
+    {
+      "word": "whole",
+      "start": 35.985,
+      "end": 36.225,
+      "beat": 4
+    },
+    {
+      "word": "feet",
+      "start": 36.225,
+      "end": 36.485,
+      "beat": 4
+    },
+    {
+      "word": "of",
+      "start": 36.485,
+      "end": 36.605,
+      "beat": 4
+    },
+    {
+      "word": "it.",
+      "start": 36.605,
+      "end": 36.725,
+      "beat": 4
+    },
+    {
+      "word": "Cover",
+      "start": 36.955,
+      "end": 37.175,
+      "beat": 5
+    },
+    {
+      "word": "your",
+      "start": 37.175,
+      "end": 37.355,
+      "beat": 5
+    },
+    {
+      "word": "head,",
+      "start": 37.355,
+      "end": 37.595,
+      "beat": 5
+    },
+    {
+      "word": "stay",
+      "start": 37.895,
+      "end": 38.095,
+      "beat": 5
+    },
+    {
+      "word": "dry,",
+      "start": 38.095,
+      "end": 38.455,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 38.715,
+      "end": 38.735,
+      "beat": 5
+    },
+    {
+      "word": "stay",
+      "start": 38.735,
+      "end": 39.035,
+      "beat": 5
+    },
+    {
+      "word": "put",
+      "start": 39.035,
+      "end": 39.255,
+      "beat": 5
+    },
+    {
+      "word": "so",
+      "start": 39.255,
+      "end": 39.435,
+      "beat": 5
+    },
+    {
+      "word": "rescuers",
+      "start": 39.435,
+      "end": 40.015,
+      "beat": 5
+    },
+    {
+      "word": "can",
+      "start": 40.015,
+      "end": 40.155,
+      "beat": 5
+    },
+    {
+      "word": "find",
+      "start": 40.155,
+      "end": 40.435,
+      "beat": 5
+    },
+    {
+      "word": "you.",
+      "start": 40.435,
+      "end": 40.635,
+      "beat": 5
+    },
+    {
+      "word": "That",
+      "start": 40.855,
+      "end": 41.015,
+      "beat": 5
+    },
+    {
+      "word": "part",
+      "start": 41.015,
+      "end": 41.275,
+      "beat": 5
+    },
+    {
+      "word": "isn't",
+      "start": 41.275,
+      "end": 41.695,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 41.695,
+      "end": 41.755,
+      "beat": 5
+    },
+    {
+      "word": "joke.",
+      "start": 41.755,
+      "end": 41.975,
+      "beat": 5
+    },
+    {
+      "word": "By",
+      "start": 42.318,
+      "end": 42.458,
+      "beat": 6
+    },
+    {
+      "word": "morning,",
+      "start": 42.458,
+      "end": 42.778,
+      "beat": 6
+    },
+    {
+      "word": "you'll",
+      "start": 43.038,
+      "end": 43.158,
+      "beat": 6
+    },
+    {
+      "word": "be",
+      "start": 43.158,
+      "end": 43.238,
+      "beat": 6
+    },
+    {
+      "word": "warmer,",
+      "start": 43.238,
+      "end": 43.578,
+      "beat": 6
+    },
+    {
+      "word": "rested,",
+      "start": 43.858,
+      "end": 44.198,
+      "beat": 6
+    },
+    {
+      "word": "and",
+      "start": 44.438,
+      "end": 44.498,
+      "beat": 6
+    },
+    {
+      "word": "covered",
+      "start": 44.498,
+      "end": 44.778,
+      "beat": 6
+    },
+    {
+      "word": "in",
+      "start": 44.778,
+      "end": 44.958,
+      "beat": 6
+    },
+    {
+      "word": "bugs.",
+      "start": 44.958,
+      "end": 45.218,
+      "beat": 6
+    },
+    {
+      "word": "They",
+      "start": 45.658,
+      "end": 45.778,
+      "beat": 6
+    },
+    {
+      "word": "loved",
+      "start": 45.778,
+      "end": 45.998,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 45.998,
+      "end": 46.178,
+      "beat": 6
+    },
+    {
+      "word": "bed.",
+      "start": 46.178,
+      "end": 46.358,
+      "beat": 6
+    },
+    {
+      "word": "Five",
+      "start": 46.698,
+      "end": 46.898,
+      "beat": 6
+    },
+    {
+      "word": "stars.",
+      "start": 46.898,
+      "end": 47.178,
+      "beat": 6
+    },
+    {
+      "word": "They're",
+      "start": 47.618,
+      "end": 47.758,
+      "beat": 6
+    },
+    {
+      "word": "moving",
+      "start": 47.758,
+      "end": 47.978,
+      "beat": 6
+    },
+    {
+      "word": "in.",
+      "start": 47.978,
+      "end": 48.258,
+      "beat": 6
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "aligned"
+  }
+}

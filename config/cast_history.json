@@ -61,5 +61,40 @@
    "male": "nathan",
    "female": "sophia"
   }
+ },
+ {
+  "topic": "lightning_hair",
+  "cast": {
+   "male": "manuel",
+   "female": "carla"
+  }
+ },
+ {
+  "topic": "forest_floor",
+  "cast": {
+   "male": "mike",
+   "female": "claudia"
+  }
+ },
+ {
+  "topic": "nuclear_flash",
+  "cast": {
+   "male": "nathan",
+   "female": "sophia"
+  }
+ },
+ {
+  "topic": "wildfire_car",
+  "cast": {
+   "male": "manuel",
+   "female": "carla"
+  }
+ },
+ {
+  "topic": "rip_current",
+  "cast": {
+   "male": "mike",
+   "female": "claudia"
+  }
  }
 ]

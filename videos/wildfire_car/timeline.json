@@ -1,0 +1,1042 @@
+{
+  "fps": 24,
+  "total_seconds": 44.605,
+  "total_frames": 1071,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "If a wildfire traps you on the road,",
+      "start": 0.0,
+      "end": 2.14,
+      "frame_start": 0,
+      "frame_end": 51,
+      "frames": 51
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "don't jump out and run. Your car might be the best shield you've got.",
+      "start": 2.14,
+      "end": 5.48,
+      "frame_start": 51,
+      "frame_end": 132,
+      "frames": 81
+    },
+    {
+      "shot": 3,
+      "beat": 1,
+      "text": "The heat hits you before the flames do. It travels through the air like sunlight.",
+      "start": 5.48,
+      "end": 9.52,
+      "frame_start": 132,
+      "frame_end": 228,
+      "frames": 96
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "Out there on foot, you're the marshmallow.",
+      "start": 9.52,
+      "end": 11.48,
+      "frame_start": 228,
+      "frame_end": 276,
+      "frames": 48
+    },
+    {
+      "shot": 5,
+      "beat": 2,
+      "text": "And a wildfire can outrun you, especially uphill.",
+      "start": 11.48,
+      "end": 14.56,
+      "frame_start": 276,
+      "frame_end": 349,
+      "frames": 73
+    },
+    {
+      "shot": 6,
+      "beat": 2,
+      "text": "It has wind. You have two legs and some regret.",
+      "start": 14.56,
+      "end": 17.369,
+      "frame_start": 349,
+      "frame_end": 417,
+      "frames": 68
+    },
+    {
+      "shot": 7,
+      "beat": 3,
+      "text": "If you can't drive out, park away from trees and bushes. Bare pavement is perfect.",
+      "start": 17.369,
+      "end": 21.949,
+      "frame_start": 417,
+      "frame_end": 527,
+      "frames": 110
+    },
+    {
+      "shot": 8,
+      "beat": 3,
+      "text": "For once, the worst parking spot wins.",
+      "start": 21.949,
+      "end": 24.264,
+      "frame_start": 527,
+      "frame_end": 582,
+      "frames": 55
+    },
+    {
+      "shot": 9,
+      "beat": 4,
+      "text": "Engine on, windows up, air on recirculate. Then lie on the floor under a wool blanket.",
+      "start": 24.264,
+      "end": 29.144,
+      "frame_start": 582,
+      "frame_end": 699,
+      "frames": 117
+    },
+    {
+      "shot": 10,
+      "beat": 4,
+      "text": "Yes, Grandma's itchy one. Grandma was right.",
+      "start": 29.144,
+      "end": 31.752,
+      "frame_start": 699,
+      "frame_end": 762,
+      "frames": 63
+    },
+    {
+      "shot": 11,
+      "beat": 5,
+      "text": "Call 911, and stay inside until the fire front passes. It gets hot, but outside is much hotter. That part isn't a joke.",
+      "start": 31.752,
+      "end": 39.228,
+      "frame_start": 762,
+      "frame_end": 941,
+      "frames": 179
+    },
+    {
+      "shot": 12,
+      "beat": 6,
+      "text": "The best plan? Leave early, before any of this happens.",
+      "start": 39.228,
+      "end": 42.148,
+      "frame_start": 941,
+      "frame_end": 1012,
+      "frames": 71
+    },
+    {
+      "shot": 13,
+      "beat": 6,
+      "text": "Then the only thing getting roasted is your parking.",
+      "start": 42.148,
+      "end": 44.605,
+      "frame_start": 1012,
+      "frame_end": 1071,
+      "frames": 59
+    }
+  ],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.16,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 0.16,
+      "end": 0.24,
+      "beat": 0
+    },
+    {
+      "word": "wildfire",
+      "start": 0.24,
+      "end": 0.76,
+      "beat": 0
+    },
+    {
+      "word": "traps",
+      "start": 0.76,
+      "end": 1.26,
+      "beat": 0
+    },
+    {
+      "word": "you",
+      "start": 1.26,
+      "end": 1.36,
+      "beat": 0
+    },
+    {
+      "word": "on",
+      "start": 1.36,
+      "end": 1.5,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 1.5,
+      "end": 1.6,
+      "beat": 0
+    },
+    {
+      "word": "road,",
+      "start": 1.6,
+      "end": 1.86,
+      "beat": 0
+    },
+    {
+      "word": "don't",
+      "start": 2.14,
+      "end": 2.36,
+      "beat": 0
+    },
+    {
+      "word": "jump",
+      "start": 2.36,
+      "end": 2.54,
+      "beat": 0
+    },
+    {
+      "word": "out",
+      "start": 2.54,
+      "end": 2.76,
+      "beat": 0
+    },
+    {
+      "word": "and",
+      "start": 2.76,
+      "end": 2.92,
+      "beat": 0
+    },
+    {
+      "word": "run.",
+      "start": 2.92,
+      "end": 3.14,
+      "beat": 0
+    },
+    {
+      "word": "Your",
+      "start": 3.42,
+      "end": 3.54,
+      "beat": 0
+    },
+    {
+      "word": "car",
+      "start": 3.54,
+      "end": 3.8,
+      "beat": 0
+    },
+    {
+      "word": "might",
+      "start": 3.8,
+      "end": 3.98,
+      "beat": 0
+    },
+    {
+      "word": "be",
+      "start": 3.98,
+      "end": 4.14,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 4.14,
+      "end": 4.26,
+      "beat": 0
+    },
+    {
+      "word": "best",
+      "start": 4.26,
+      "end": 4.52,
+      "beat": 0
+    },
+    {
+      "word": "shield",
+      "start": 4.52,
+      "end": 4.8,
+      "beat": 0
+    },
+    {
+      "word": "you've",
+      "start": 4.8,
+      "end": 5.08,
+      "beat": 0
+    },
+    {
+      "word": "got.",
+      "start": 5.08,
+      "end": 5.26,
+      "beat": 0
+    },
+    {
+      "word": "The",
+      "start": 5.48,
+      "end": 5.62,
+      "beat": 1
+    },
+    {
+      "word": "heat",
+      "start": 5.62,
+      "end": 5.88,
+      "beat": 1
+    },
+    {
+      "word": "hits",
+      "start": 5.88,
+      "end": 6.18,
+      "beat": 1
+    },
+    {
+      "word": "you",
+      "start": 6.18,
+      "end": 6.34,
+      "beat": 1
+    },
+    {
+      "word": "before",
+      "start": 6.34,
+      "end": 6.58,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 6.58,
+      "end": 6.76,
+      "beat": 1
+    },
+    {
+      "word": "flames",
+      "start": 6.76,
+      "end": 7.08,
+      "beat": 1
+    },
+    {
+      "word": "do.",
+      "start": 7.08,
+      "end": 7.32,
+      "beat": 1
+    },
+    {
+      "word": "It",
+      "start": 7.54,
+      "end": 7.64,
+      "beat": 1
+    },
+    {
+      "word": "travels",
+      "start": 7.64,
+      "end": 8.16,
+      "beat": 1
+    },
+    {
+      "word": "through",
+      "start": 8.16,
+      "end": 8.3,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 8.3,
+      "end": 8.42,
+      "beat": 1
+    },
+    {
+      "word": "air",
+      "start": 8.42,
+      "end": 8.64,
+      "beat": 1
+    },
+    {
+      "word": "like",
+      "start": 8.64,
+      "end": 8.86,
+      "beat": 1
+    },
+    {
+      "word": "sunlight.",
+      "start": 8.86,
+      "end": 9.2,
+      "beat": 1
+    },
+    {
+      "word": "Out",
+      "start": 9.52,
+      "end": 9.7,
+      "beat": 1
+    },
+    {
+      "word": "there",
+      "start": 9.7,
+      "end": 9.9,
+      "beat": 1
+    },
+    {
+      "word": "on",
+      "start": 9.9,
+      "end": 10.04,
+      "beat": 1
+    },
+    {
+      "word": "foot,",
+      "start": 10.04,
+      "end": 10.28,
+      "beat": 1
+    },
+    {
+      "word": "you're",
+      "start": 10.5,
+      "end": 10.64,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 10.64,
+      "end": 10.74,
+      "beat": 1
+    },
+    {
+      "word": "marshmallow.",
+      "start": 10.74,
+      "end": 11.1,
+      "beat": 1
+    },
+    {
+      "word": "And",
+      "start": 11.48,
+      "end": 11.64,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 11.64,
+      "end": 11.72,
+      "beat": 2
+    },
+    {
+      "word": "wildfire",
+      "start": 11.72,
+      "end": 12.28,
+      "beat": 2
+    },
+    {
+      "word": "can",
+      "start": 12.28,
+      "end": 12.54,
+      "beat": 2
+    },
+    {
+      "word": "outrun",
+      "start": 12.54,
+      "end": 12.96,
+      "beat": 2
+    },
+    {
+      "word": "you,",
+      "start": 12.96,
+      "end": 13.16,
+      "beat": 2
+    },
+    {
+      "word": "especially",
+      "start": 13.36,
+      "end": 13.72,
+      "beat": 2
+    },
+    {
+      "word": "uphill.",
+      "start": 13.72,
+      "end": 14.22,
+      "beat": 2
+    },
+    {
+      "word": "It",
+      "start": 14.56,
+      "end": 14.68,
+      "beat": 2
+    },
+    {
+      "word": "has",
+      "start": 14.68,
+      "end": 14.84,
+      "beat": 2
+    },
+    {
+      "word": "wind.",
+      "start": 14.84,
+      "end": 15.14,
+      "beat": 2
+    },
+    {
+      "word": "You",
+      "start": 15.4,
+      "end": 15.5,
+      "beat": 2
+    },
+    {
+      "word": "have",
+      "start": 15.5,
+      "end": 15.66,
+      "beat": 2
+    },
+    {
+      "word": "two",
+      "start": 15.66,
+      "end": 15.94,
+      "beat": 2
+    },
+    {
+      "word": "legs",
+      "start": 15.94,
+      "end": 16.2,
+      "beat": 2
+    },
+    {
+      "word": "and",
+      "start": 16.2,
+      "end": 16.48,
+      "beat": 2
+    },
+    {
+      "word": "some",
+      "start": 16.48,
+      "end": 16.68,
+      "beat": 2
+    },
+    {
+      "word": "regret.",
+      "start": 16.68,
+      "end": 16.98,
+      "beat": 2
+    },
+    {
+      "word": "If",
+      "start": 17.369,
+      "end": 17.549,
+      "beat": 3
+    },
+    {
+      "word": "you",
+      "start": 17.549,
+      "end": 17.629,
+      "beat": 3
+    },
+    {
+      "word": "can't",
+      "start": 17.629,
+      "end": 17.969,
+      "beat": 3
+    },
+    {
+      "word": "drive",
+      "start": 17.969,
+      "end": 18.149,
+      "beat": 3
+    },
+    {
+      "word": "out,",
+      "start": 18.149,
+      "end": 18.389,
+      "beat": 3
+    },
+    {
+      "word": "park",
+      "start": 18.569,
+      "end": 18.749,
+      "beat": 3
+    },
+    {
+      "word": "away",
+      "start": 18.749,
+      "end": 18.989,
+      "beat": 3
+    },
+    {
+      "word": "from",
+      "start": 18.989,
+      "end": 19.149,
+      "beat": 3
+    },
+    {
+      "word": "trees",
+      "start": 19.149,
+      "end": 19.609,
+      "beat": 3
+    },
+    {
+      "word": "and",
+      "start": 19.609,
+      "end": 19.689,
+      "beat": 3
+    },
+    {
+      "word": "bushes.",
+      "start": 19.689,
+      "end": 19.989,
+      "beat": 3
+    },
+    {
+      "word": "Bare",
+      "start": 20.369,
+      "end": 20.569,
+      "beat": 3
+    },
+    {
+      "word": "pavement",
+      "start": 20.569,
+      "end": 20.949,
+      "beat": 3
+    },
+    {
+      "word": "is",
+      "start": 20.949,
+      "end": 21.249,
+      "beat": 3
+    },
+    {
+      "word": "perfect.",
+      "start": 21.249,
+      "end": 21.629,
+      "beat": 3
+    },
+    {
+      "word": "For",
+      "start": 21.949,
+      "end": 22.089,
+      "beat": 3
+    },
+    {
+      "word": "once,",
+      "start": 22.089,
+      "end": 22.349,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 22.509,
+      "end": 22.569,
+      "beat": 3
+    },
+    {
+      "word": "worst",
+      "start": 22.569,
+      "end": 22.829,
+      "beat": 3
+    },
+    {
+      "word": "parking",
+      "start": 22.829,
+      "end": 23.249,
+      "beat": 3
+    },
+    {
+      "word": "spot",
+      "start": 23.249,
+      "end": 23.529,
+      "beat": 3
+    },
+    {
+      "word": "wins.",
+      "start": 23.529,
+      "end": 23.849,
+      "beat": 3
+    },
+    {
+      "word": "Engine",
+      "start": 24.264,
+      "end": 24.544,
+      "beat": 4
+    },
+    {
+      "word": "on,",
+      "start": 24.544,
+      "end": 24.884,
+      "beat": 4
+    },
+    {
+      "word": "windows",
+      "start": 25.124,
+      "end": 25.324,
+      "beat": 4
+    },
+    {
+      "word": "up,",
+      "start": 25.324,
+      "end": 25.664,
+      "beat": 4
+    },
+    {
+      "word": "air",
+      "start": 25.864,
+      "end": 26.004,
+      "beat": 4
+    },
+    {
+      "word": "on",
+      "start": 26.004,
+      "end": 26.164,
+      "beat": 4
+    },
+    {
+      "word": "recirculate.",
+      "start": 26.164,
+      "end": 26.904,
+      "beat": 4
+    },
+    {
+      "word": "Then",
+      "start": 26.984,
+      "end": 27.124,
+      "beat": 4
+    },
+    {
+      "word": "lie",
+      "start": 27.124,
+      "end": 27.344,
+      "beat": 4
+    },
+    {
+      "word": "on",
+      "start": 27.344,
+      "end": 27.484,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 27.484,
+      "end": 27.584,
+      "beat": 4
+    },
+    {
+      "word": "floor",
+      "start": 27.584,
+      "end": 27.864,
+      "beat": 4
+    },
+    {
+      "word": "under",
+      "start": 27.864,
+      "end": 28.124,
+      "beat": 4
+    },
+    {
+      "word": "a",
+      "start": 28.124,
+      "end": 28.284,
+      "beat": 4
+    },
+    {
+      "word": "wool",
+      "start": 28.284,
+      "end": 28.464,
+      "beat": 4
+    },
+    {
+      "word": "blanket.",
+      "start": 28.464,
+      "end": 28.844,
+      "beat": 4
+    },
+    {
+      "word": "Yes,",
+      "start": 29.144,
+      "end": 29.404,
+      "beat": 4
+    },
+    {
+      "word": "Grandma's",
+      "start": 29.624,
+      "end": 30.044,
+      "beat": 4
+    },
+    {
+      "word": "itchy",
+      "start": 30.044,
+      "end": 30.284,
+      "beat": 4
+    },
+    {
+      "word": "one.",
+      "start": 30.284,
+      "end": 30.564,
+      "beat": 4
+    },
+    {
+      "word": "Grandma",
+      "start": 30.744,
+      "end": 31.004,
+      "beat": 4
+    },
+    {
+      "word": "was",
+      "start": 31.004,
+      "end": 31.264,
+      "beat": 4
+    },
+    {
+      "word": "right.",
+      "start": 31.264,
+      "end": 31.504,
+      "beat": 4
+    },
+    {
+      "word": "Call",
+      "start": 31.752,
+      "end": 31.992,
+      "beat": 5
+    },
+    {
+      "word": "911,",
+      "start": 31.992,
+      "end": 32.432,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 32.852,
+      "end": 32.972,
+      "beat": 5
+    },
+    {
+      "word": "stay",
+      "start": 32.972,
+      "end": 33.212,
+      "beat": 5
+    },
+    {
+      "word": "inside",
+      "start": 33.212,
+      "end": 33.592,
+      "beat": 5
+    },
+    {
+      "word": "until",
+      "start": 33.592,
+      "end": 33.892,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 33.892,
+      "end": 34.052,
+      "beat": 5
+    },
+    {
+      "word": "fire",
+      "start": 34.052,
+      "end": 34.292,
+      "beat": 5
+    },
+    {
+      "word": "front",
+      "start": 34.292,
+      "end": 34.552,
+      "beat": 5
+    },
+    {
+      "word": "passes.",
+      "start": 34.552,
+      "end": 34.952,
+      "beat": 5
+    },
+    {
+      "word": "It",
+      "start": 35.392,
+      "end": 35.492,
+      "beat": 5
+    },
+    {
+      "word": "gets",
+      "start": 35.492,
+      "end": 35.692,
+      "beat": 5
+    },
+    {
+      "word": "hot,",
+      "start": 35.692,
+      "end": 35.972,
+      "beat": 5
+    },
+    {
+      "word": "but",
+      "start": 36.132,
+      "end": 36.232,
+      "beat": 5
+    },
+    {
+      "word": "outside",
+      "start": 36.232,
+      "end": 36.592,
+      "beat": 5
+    },
+    {
+      "word": "is",
+      "start": 36.592,
+      "end": 36.852,
+      "beat": 5
+    },
+    {
+      "word": "much",
+      "start": 36.852,
+      "end": 37.132,
+      "beat": 5
+    },
+    {
+      "word": "hotter.",
+      "start": 37.132,
+      "end": 37.412,
+      "beat": 5
+    },
+    {
+      "word": "That",
+      "start": 37.892,
+      "end": 38.052,
+      "beat": 5
+    },
+    {
+      "word": "part",
+      "start": 38.052,
+      "end": 38.272,
+      "beat": 5
+    },
+    {
+      "word": "isn't",
+      "start": 38.272,
+      "end": 38.672,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 38.672,
+      "end": 38.692,
+      "beat": 5
+    },
+    {
+      "word": "joke.",
+      "start": 38.692,
+      "end": 38.912,
+      "beat": 5
+    },
+    {
+      "word": "The",
+      "start": 39.228,
+      "end": 39.388,
+      "beat": 6
+    },
+    {
+      "word": "best",
+      "start": 39.388,
+      "end": 39.628,
+      "beat": 6
+    },
+    {
+      "word": "plan?",
+      "start": 39.628,
+      "end": 39.988,
+      "beat": 6
+    },
+    {
+      "word": "Leave",
+      "start": 40.208,
+      "end": 40.308,
+      "beat": 6
+    },
+    {
+      "word": "early,",
+      "start": 40.308,
+      "end": 40.648,
+      "beat": 6
+    },
+    {
+      "word": "before",
+      "start": 40.808,
+      "end": 40.968,
+      "beat": 6
+    },
+    {
+      "word": "any",
+      "start": 40.968,
+      "end": 41.268,
+      "beat": 6
+    },
+    {
+      "word": "of",
+      "start": 41.268,
+      "end": 41.408,
+      "beat": 6
+    },
+    {
+      "word": "this",
+      "start": 41.408,
+      "end": 41.568,
+      "beat": 6
+    },
+    {
+      "word": "happens.",
+      "start": 41.568,
+      "end": 41.868,
+      "beat": 6
+    },
+    {
+      "word": "Then",
+      "start": 42.148,
+      "end": 42.368,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 42.368,
+      "end": 42.528,
+      "beat": 6
+    },
+    {
+      "word": "only",
+      "start": 42.528,
+      "end": 42.728,
+      "beat": 6
+    },
+    {
+      "word": "thing",
+      "start": 42.728,
+      "end": 42.928,
+      "beat": 6
+    },
+    {
+      "word": "getting",
+      "start": 42.928,
+      "end": 43.108,
+      "beat": 6
+    },
+    {
+      "word": "roasted",
+      "start": 43.108,
+      "end": 43.508,
+      "beat": 6
+    },
+    {
+      "word": "is",
+      "start": 43.508,
+      "end": 43.868,
+      "beat": 6
+    },
+    {
+      "word": "your",
+      "start": 43.868,
+      "end": 43.988,
+      "beat": 6
+    },
+    {
+      "word": "parking.",
+      "start": 43.988,
+      "end": 44.268,
+      "beat": 6
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "aligned"
+  }
+}

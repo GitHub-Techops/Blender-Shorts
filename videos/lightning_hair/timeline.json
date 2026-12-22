@@ -1,0 +1,1178 @@
+{
+  "fps": 24,
+  "total_seconds": 49.38,
+  "total_frames": 1185,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "If your hair suddenly stands up outside,",
+      "start": 0.0,
+      "end": 2.3,
+      "frame_start": 0,
+      "frame_end": 55,
+      "frames": 55
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "don't fix it. Run. Lightning may be about to strike right where you're standing.",
+      "start": 2.3,
+      "end": 6.43,
+      "frame_start": 55,
+      "frame_end": 154,
+      "frames": 99
+    },
+    {
+      "shot": 3,
+      "beat": 1,
+      "text": "A storm cloud charges the ground below it, and that charge climbs up through you.",
+      "start": 6.43,
+      "end": 10.85,
+      "frame_start": 154,
+      "frame_end": 260,
+      "frames": 106
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "Each hair pushes the next one away. Free haircut, terrible salon.",
+      "start": 10.85,
+      "end": 14.986,
+      "frame_start": 260,
+      "frame_end": 360,
+      "frames": 100
+    },
+    {
+      "shot": 5,
+      "beat": 2,
+      "text": "So don't hide under a tree. Lightning hits tall things,",
+      "start": 14.986,
+      "end": 17.926,
+      "frame_start": 360,
+      "frame_end": 430,
+      "frames": 70
+    },
+    {
+      "shot": 6,
+      "beat": 2,
+      "text": "and it can jump sideways from the trunk to you. The tree won't even apologize.",
+      "start": 17.926,
+      "end": 21.822,
+      "frame_start": 430,
+      "frame_end": 524,
+      "frames": 94
+    },
+    {
+      "shot": 7,
+      "beat": 3,
+      "text": "Don't lie flat, either. Most lightning injuries come through the ground,",
+      "start": 21.822,
+      "end": 25.402,
+      "frame_start": 524,
+      "frame_end": 610,
+      "frames": 86
+    },
+    {
+      "shot": 8,
+      "beat": 3,
+      "text": "and lying down just gives it more of you. Congratulations, you're a welcome mat.",
+      "start": 25.402,
+      "end": 29.679,
+      "frame_start": 610,
+      "frame_end": 712,
+      "frames": 102
+    },
+    {
+      "shot": 9,
+      "beat": 4,
+      "text": "Even the famous crouch is out. Experts dropped it, because it doesn't really protect you.",
+      "start": 29.679,
+      "end": 34.119,
+      "frame_start": 712,
+      "frame_end": 819,
+      "frames": 107
+    },
+    {
+      "shot": 10,
+      "beat": 4,
+      "text": "You're just a shorter target with sore knees.",
+      "start": 34.119,
+      "end": 36.409,
+      "frame_start": 819,
+      "frame_end": 874,
+      "frames": 55
+    },
+    {
+      "shot": 11,
+      "beat": 5,
+      "text": "Run to a real building, or a car with a hard metal roof.",
+      "start": 36.409,
+      "end": 39.549,
+      "frame_start": 874,
+      "frame_end": 949,
+      "frames": 75
+    },
+    {
+      "shot": 12,
+      "beat": 5,
+      "text": "The metal carries the current around you. Windows up, hands off the metal. That part isn't a joke.",
+      "start": 39.549,
+      "end": 44.294,
+      "frame_start": 949,
+      "frame_end": 1063,
+      "frames": 114
+    },
+    {
+      "shot": 13,
+      "beat": 6,
+      "text": "Then wait thirty minutes after the last thunder.",
+      "start": 44.294,
+      "end": 46.674,
+      "frame_start": 1063,
+      "frame_end": 1120,
+      "frames": 57
+    },
+    {
+      "shot": 14,
+      "beat": 6,
+      "text": "Your hair will calm down. The tree can keep your hat.",
+      "start": 46.674,
+      "end": 49.38,
+      "frame_start": 1120,
+      "frame_end": 1185,
+      "frames": 65
+    }
+  ],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.18,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 0.18,
+      "end": 0.28,
+      "beat": 0
+    },
+    {
+      "word": "hair",
+      "start": 0.28,
+      "end": 0.5,
+      "beat": 0
+    },
+    {
+      "word": "suddenly",
+      "start": 0.5,
+      "end": 0.92,
+      "beat": 0
+    },
+    {
+      "word": "stands",
+      "start": 0.92,
+      "end": 1.28,
+      "beat": 0
+    },
+    {
+      "word": "up",
+      "start": 1.28,
+      "end": 1.52,
+      "beat": 0
+    },
+    {
+      "word": "outside,",
+      "start": 1.52,
+      "end": 1.9,
+      "beat": 0
+    },
+    {
+      "word": "don't",
+      "start": 2.3,
+      "end": 2.52,
+      "beat": 0
+    },
+    {
+      "word": "fix",
+      "start": 2.52,
+      "end": 2.74,
+      "beat": 0
+    },
+    {
+      "word": "it.",
+      "start": 2.74,
+      "end": 2.94,
+      "beat": 0
+    },
+    {
+      "word": "Run.",
+      "start": 3.16,
+      "end": 3.34,
+      "beat": 0
+    },
+    {
+      "word": "Lightning",
+      "start": 3.76,
+      "end": 4.1,
+      "beat": 0
+    },
+    {
+      "word": "may",
+      "start": 4.1,
+      "end": 4.4,
+      "beat": 0
+    },
+    {
+      "word": "be",
+      "start": 4.4,
+      "end": 4.5,
+      "beat": 0
+    },
+    {
+      "word": "about",
+      "start": 4.5,
+      "end": 4.68,
+      "beat": 0
+    },
+    {
+      "word": "to",
+      "start": 4.68,
+      "end": 4.88,
+      "beat": 0
+    },
+    {
+      "word": "strike",
+      "start": 4.88,
+      "end": 5.2,
+      "beat": 0
+    },
+    {
+      "word": "right",
+      "start": 5.2,
+      "end": 5.52,
+      "beat": 0
+    },
+    {
+      "word": "where",
+      "start": 5.52,
+      "end": 5.72,
+      "beat": 0
+    },
+    {
+      "word": "you're",
+      "start": 5.72,
+      "end": 5.88,
+      "beat": 0
+    },
+    {
+      "word": "standing.",
+      "start": 5.88,
+      "end": 6.18,
+      "beat": 0
+    },
+    {
+      "word": "A",
+      "start": 6.43,
+      "end": 6.59,
+      "beat": 1
+    },
+    {
+      "word": "storm",
+      "start": 6.59,
+      "end": 6.91,
+      "beat": 1
+    },
+    {
+      "word": "cloud",
+      "start": 6.91,
+      "end": 7.23,
+      "beat": 1
+    },
+    {
+      "word": "charges",
+      "start": 7.23,
+      "end": 7.57,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 7.57,
+      "end": 7.85,
+      "beat": 1
+    },
+    {
+      "word": "ground",
+      "start": 7.85,
+      "end": 8.13,
+      "beat": 1
+    },
+    {
+      "word": "below",
+      "start": 8.13,
+      "end": 8.43,
+      "beat": 1
+    },
+    {
+      "word": "it,",
+      "start": 8.43,
+      "end": 8.65,
+      "beat": 1
+    },
+    {
+      "word": "and",
+      "start": 8.81,
+      "end": 8.91,
+      "beat": 1
+    },
+    {
+      "word": "that",
+      "start": 8.91,
+      "end": 9.09,
+      "beat": 1
+    },
+    {
+      "word": "charge",
+      "start": 9.09,
+      "end": 9.35,
+      "beat": 1
+    },
+    {
+      "word": "climbs",
+      "start": 9.35,
+      "end": 9.77,
+      "beat": 1
+    },
+    {
+      "word": "up",
+      "start": 9.77,
+      "end": 10.03,
+      "beat": 1
+    },
+    {
+      "word": "through",
+      "start": 10.03,
+      "end": 10.31,
+      "beat": 1
+    },
+    {
+      "word": "you.",
+      "start": 10.31,
+      "end": 10.51,
+      "beat": 1
+    },
+    {
+      "word": "Each",
+      "start": 10.85,
+      "end": 11.07,
+      "beat": 1
+    },
+    {
+      "word": "hair",
+      "start": 11.07,
+      "end": 11.31,
+      "beat": 1
+    },
+    {
+      "word": "pushes",
+      "start": 11.31,
+      "end": 11.57,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 11.57,
+      "end": 11.89,
+      "beat": 1
+    },
+    {
+      "word": "next",
+      "start": 11.89,
+      "end": 12.11,
+      "beat": 1
+    },
+    {
+      "word": "one",
+      "start": 12.11,
+      "end": 12.29,
+      "beat": 1
+    },
+    {
+      "word": "away.",
+      "start": 12.29,
+      "end": 12.55,
+      "beat": 1
+    },
+    {
+      "word": "Free",
+      "start": 12.89,
+      "end": 13.15,
+      "beat": 1
+    },
+    {
+      "word": "haircut,",
+      "start": 13.15,
+      "end": 13.57,
+      "beat": 1
+    },
+    {
+      "word": "terrible",
+      "start": 13.95,
+      "end": 14.35,
+      "beat": 1
+    },
+    {
+      "word": "salon.",
+      "start": 14.35,
+      "end": 14.63,
+      "beat": 1
+    },
+    {
+      "word": "So",
+      "start": 14.986,
+      "end": 15.146,
+      "beat": 2
+    },
+    {
+      "word": "don't",
+      "start": 15.146,
+      "end": 15.426,
+      "beat": 2
+    },
+    {
+      "word": "hide",
+      "start": 15.426,
+      "end": 15.586,
+      "beat": 2
+    },
+    {
+      "word": "under",
+      "start": 15.586,
+      "end": 15.826,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 15.826,
+      "end": 15.986,
+      "beat": 2
+    },
+    {
+      "word": "tree.",
+      "start": 15.986,
+      "end": 16.266,
+      "beat": 2
+    },
+    {
+      "word": "Lightning",
+      "start": 16.466,
+      "end": 16.726,
+      "beat": 2
+    },
+    {
+      "word": "hits",
+      "start": 16.726,
+      "end": 17.026,
+      "beat": 2
+    },
+    {
+      "word": "tall",
+      "start": 17.026,
+      "end": 17.446,
+      "beat": 2
+    },
+    {
+      "word": "things,",
+      "start": 17.446,
+      "end": 17.906,
+      "beat": 2
+    },
+    {
+      "word": "and",
+      "start": 17.926,
+      "end": 18.026,
+      "beat": 2
+    },
+    {
+      "word": "it",
+      "start": 18.026,
+      "end": 18.126,
+      "beat": 2
+    },
+    {
+      "word": "can",
+      "start": 18.126,
+      "end": 18.246,
+      "beat": 2
+    },
+    {
+      "word": "jump",
+      "start": 18.246,
+      "end": 18.466,
+      "beat": 2
+    },
+    {
+      "word": "sideways",
+      "start": 18.466,
+      "end": 18.926,
+      "beat": 2
+    },
+    {
+      "word": "from",
+      "start": 18.926,
+      "end": 19.226,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 19.226,
+      "end": 19.346,
+      "beat": 2
+    },
+    {
+      "word": "trunk",
+      "start": 19.346,
+      "end": 19.606,
+      "beat": 2
+    },
+    {
+      "word": "to",
+      "start": 19.606,
+      "end": 19.746,
+      "beat": 2
+    },
+    {
+      "word": "you.",
+      "start": 19.746,
+      "end": 19.926,
+      "beat": 2
+    },
+    {
+      "word": "The",
+      "start": 20.166,
+      "end": 20.246,
+      "beat": 2
+    },
+    {
+      "word": "tree",
+      "start": 20.246,
+      "end": 20.546,
+      "beat": 2
+    },
+    {
+      "word": "won't",
+      "start": 20.546,
+      "end": 20.786,
+      "beat": 2
+    },
+    {
+      "word": "even",
+      "start": 20.786,
+      "end": 20.906,
+      "beat": 2
+    },
+    {
+      "word": "apologize.",
+      "start": 20.906,
+      "end": 21.326,
+      "beat": 2
+    },
+    {
+      "word": "Don't",
+      "start": 21.822,
+      "end": 22.142,
+      "beat": 3
+    },
+    {
+      "word": "lie",
+      "start": 22.142,
+      "end": 22.262,
+      "beat": 3
+    },
+    {
+      "word": "flat,",
+      "start": 22.262,
+      "end": 22.522,
+      "beat": 3
+    },
+    {
+      "word": "either.",
+      "start": 22.722,
+      "end": 22.902,
+      "beat": 3
+    },
+    {
+      "word": "Most",
+      "start": 23.242,
+      "end": 23.442,
+      "beat": 3
+    },
+    {
+      "word": "lightning",
+      "start": 23.442,
+      "end": 23.762,
+      "beat": 3
+    },
+    {
+      "word": "injuries",
+      "start": 23.762,
+      "end": 24.242,
+      "beat": 3
+    },
+    {
+      "word": "come",
+      "start": 24.242,
+      "end": 24.502,
+      "beat": 3
+    },
+    {
+      "word": "through",
+      "start": 24.502,
+      "end": 24.722,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 24.722,
+      "end": 24.822,
+      "beat": 3
+    },
+    {
+      "word": "ground,",
+      "start": 24.822,
+      "end": 25.122,
+      "beat": 3
+    },
+    {
+      "word": "and",
+      "start": 25.402,
+      "end": 25.482,
+      "beat": 3
+    },
+    {
+      "word": "lying",
+      "start": 25.482,
+      "end": 25.722,
+      "beat": 3
+    },
+    {
+      "word": "down",
+      "start": 25.722,
+      "end": 26.022,
+      "beat": 3
+    },
+    {
+      "word": "just",
+      "start": 26.022,
+      "end": 26.282,
+      "beat": 3
+    },
+    {
+      "word": "gives",
+      "start": 26.282,
+      "end": 26.542,
+      "beat": 3
+    },
+    {
+      "word": "it",
+      "start": 26.542,
+      "end": 26.682,
+      "beat": 3
+    },
+    {
+      "word": "more",
+      "start": 26.682,
+      "end": 26.902,
+      "beat": 3
+    },
+    {
+      "word": "of",
+      "start": 26.902,
+      "end": 27.062,
+      "beat": 3
+    },
+    {
+      "word": "you.",
+      "start": 27.062,
+      "end": 27.202,
+      "beat": 3
+    },
+    {
+      "word": "Congratulations,",
+      "start": 27.502,
+      "end": 27.982,
+      "beat": 3
+    },
+    {
+      "word": "you're",
+      "start": 28.602,
+      "end": 28.762,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 28.762,
+      "end": 28.822,
+      "beat": 3
+    },
+    {
+      "word": "welcome",
+      "start": 28.822,
+      "end": 29.122,
+      "beat": 3
+    },
+    {
+      "word": "mat.",
+      "start": 29.122,
+      "end": 29.402,
+      "beat": 3
+    },
+    {
+      "word": "Even",
+      "start": 29.679,
+      "end": 29.919,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 29.919,
+      "end": 30.079,
+      "beat": 4
+    },
+    {
+      "word": "famous",
+      "start": 30.079,
+      "end": 30.359,
+      "beat": 4
+    },
+    {
+      "word": "crouch",
+      "start": 30.359,
+      "end": 30.699,
+      "beat": 4
+    },
+    {
+      "word": "is",
+      "start": 30.699,
+      "end": 30.979,
+      "beat": 4
+    },
+    {
+      "word": "out.",
+      "start": 30.979,
+      "end": 31.139,
+      "beat": 4
+    },
+    {
+      "word": "Experts",
+      "start": 31.399,
+      "end": 31.859,
+      "beat": 4
+    },
+    {
+      "word": "dropped",
+      "start": 31.859,
+      "end": 32.079,
+      "beat": 4
+    },
+    {
+      "word": "it,",
+      "start": 32.079,
+      "end": 32.319,
+      "beat": 4
+    },
+    {
+      "word": "because",
+      "start": 32.459,
+      "end": 32.619,
+      "beat": 4
+    },
+    {
+      "word": "it",
+      "start": 32.619,
+      "end": 32.779,
+      "beat": 4
+    },
+    {
+      "word": "doesn't",
+      "start": 32.779,
+      "end": 33.099,
+      "beat": 4
+    },
+    {
+      "word": "really",
+      "start": 33.099,
+      "end": 33.279,
+      "beat": 4
+    },
+    {
+      "word": "protect",
+      "start": 33.279,
+      "end": 33.639,
+      "beat": 4
+    },
+    {
+      "word": "you.",
+      "start": 33.639,
+      "end": 33.919,
+      "beat": 4
+    },
+    {
+      "word": "You're",
+      "start": 34.119,
+      "end": 34.259,
+      "beat": 4
+    },
+    {
+      "word": "just",
+      "start": 34.259,
+      "end": 34.419,
+      "beat": 4
+    },
+    {
+      "word": "a",
+      "start": 34.419,
+      "end": 34.559,
+      "beat": 4
+    },
+    {
+      "word": "shorter",
+      "start": 34.559,
+      "end": 34.799,
+      "beat": 4
+    },
+    {
+      "word": "target",
+      "start": 34.799,
+      "end": 35.299,
+      "beat": 4
+    },
+    {
+      "word": "with",
+      "start": 35.299,
+      "end": 35.499,
+      "beat": 4
+    },
+    {
+      "word": "sore",
+      "start": 35.499,
+      "end": 35.759,
+      "beat": 4
+    },
+    {
+      "word": "knees.",
+      "start": 35.759,
+      "end": 36.039,
+      "beat": 4
+    },
+    {
+      "word": "Run",
+      "start": 36.409,
+      "end": 36.629,
+      "beat": 5
+    },
+    {
+      "word": "to",
+      "start": 36.629,
+      "end": 36.809,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 36.809,
+      "end": 36.949,
+      "beat": 5
+    },
+    {
+      "word": "real",
+      "start": 36.949,
+      "end": 37.149,
+      "beat": 5
+    },
+    {
+      "word": "building,",
+      "start": 37.149,
+      "end": 37.549,
+      "beat": 5
+    },
+    {
+      "word": "or",
+      "start": 37.669,
+      "end": 37.809,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 37.809,
+      "end": 37.909,
+      "beat": 5
+    },
+    {
+      "word": "car",
+      "start": 37.909,
+      "end": 38.189,
+      "beat": 5
+    },
+    {
+      "word": "with",
+      "start": 38.189,
+      "end": 38.389,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 38.389,
+      "end": 38.509,
+      "beat": 5
+    },
+    {
+      "word": "hard",
+      "start": 38.509,
+      "end": 38.769,
+      "beat": 5
+    },
+    {
+      "word": "metal",
+      "start": 38.769,
+      "end": 39.009,
+      "beat": 5
+    },
+    {
+      "word": "roof.",
+      "start": 39.009,
+      "end": 39.289,
+      "beat": 5
+    },
+    {
+      "word": "The",
+      "start": 39.549,
+      "end": 39.589,
+      "beat": 5
+    },
+    {
+      "word": "metal",
+      "start": 39.589,
+      "end": 39.809,
+      "beat": 5
+    },
+    {
+      "word": "carries",
+      "start": 39.809,
+      "end": 40.129,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 40.129,
+      "end": 40.409,
+      "beat": 5
+    },
+    {
+      "word": "current",
+      "start": 40.409,
+      "end": 40.689,
+      "beat": 5
+    },
+    {
+      "word": "around",
+      "start": 40.689,
+      "end": 40.989,
+      "beat": 5
+    },
+    {
+      "word": "you.",
+      "start": 40.989,
+      "end": 41.229,
+      "beat": 5
+    },
+    {
+      "word": "Windows",
+      "start": 41.349,
+      "end": 41.549,
+      "beat": 5
+    },
+    {
+      "word": "up,",
+      "start": 41.549,
+      "end": 41.869,
+      "beat": 5
+    },
+    {
+      "word": "hands",
+      "start": 42.089,
+      "end": 42.249,
+      "beat": 5
+    },
+    {
+      "word": "off",
+      "start": 42.249,
+      "end": 42.449,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 42.449,
+      "end": 42.609,
+      "beat": 5
+    },
+    {
+      "word": "metal.",
+      "start": 42.609,
+      "end": 42.829,
+      "beat": 5
+    },
+    {
+      "word": "That",
+      "start": 43.009,
+      "end": 43.129,
+      "beat": 5
+    },
+    {
+      "word": "part",
+      "start": 43.129,
+      "end": 43.349,
+      "beat": 5
+    },
+    {
+      "word": "isn't",
+      "start": 43.349,
+      "end": 43.769,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 43.769,
+      "end": 43.779,
+      "beat": 5
+    },
+    {
+      "word": "joke.",
+      "start": 43.769,
+      "end": 43.989,
+      "beat": 5
+    },
+    {
+      "word": "Then",
+      "start": 44.294,
+      "end": 44.474,
+      "beat": 6
+    },
+    {
+      "word": "wait",
+      "start": 44.474,
+      "end": 44.634,
+      "beat": 6
+    },
+    {
+      "word": "thirty",
+      "start": 44.634,
+      "end": 45.014,
+      "beat": 6
+    },
+    {
+      "word": "minutes",
+      "start": 45.014,
+      "end": 45.314,
+      "beat": 6
+    },
+    {
+      "word": "after",
+      "start": 45.314,
+      "end": 45.594,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 45.594,
+      "end": 45.754,
+      "beat": 6
+    },
+    {
+      "word": "last",
+      "start": 45.754,
+      "end": 46.014,
+      "beat": 6
+    },
+    {
+      "word": "thunder.",
+      "start": 46.014,
+      "end": 46.414,
+      "beat": 6
+    },
+    {
+      "word": "Your",
+      "start": 46.674,
+      "end": 46.774,
+      "beat": 6
+    },
+    {
+      "word": "hair",
+      "start": 46.774,
+      "end": 47.014,
+      "beat": 6
+    },
+    {
+      "word": "will",
+      "start": 47.014,
+      "end": 47.174,
+      "beat": 6
+    },
+    {
+      "word": "calm",
+      "start": 47.174,
+      "end": 47.434,
+      "beat": 6
+    },
+    {
+      "word": "down.",
+      "start": 47.434,
+      "end": 47.714,
+      "beat": 6
+    },
+    {
+      "word": "The",
+      "start": 47.974,
+      "end": 48.094,
+      "beat": 6
+    },
+    {
+      "word": "tree",
+      "start": 48.094,
+      "end": 48.334,
+      "beat": 6
+    },
+    {
+      "word": "can",
+      "start": 48.334,
+      "end": 48.494,
+      "beat": 6
+    },
+    {
+      "word": "keep",
+      "start": 48.494,
+      "end": 48.694,
+      "beat": 6
+    },
+    {
+      "word": "your",
+      "start": 48.694,
+      "end": 48.894,
+      "beat": 6
+    },
+    {
+      "word": "hat.",
+      "start": 48.894,
+      "end": 49.114,
+      "beat": 6
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "aligned"
+  }
+}

@@ -1,0 +1,480 @@
+{
+ "youtube_title": "Never Sleep On The Forest Floor 🌲",
+ "hashtags": [
+  "shorts",
+  "survival",
+  "camping"
+ ],
+ "upload_title": "Never Sleep On The Forest Floor 🌲",
+ "description": "",
+ "idea_id": "forest_floor",
+ "status": "user approved the topic and waived per-script approval, 2026-12-22",
+ "target_seconds": [
+  45,
+  50
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "If you're lost in the woods tonight, don't lie down on the ground. The forest floor will quietly steal your heat.",
+   "humour": "quiet thief",
+   "shots": [
+    {
+     "text": "If you're lost in the woods tonight, don't lie down on the ground.",
+     "visual_prompt": "Frame 1: close on his back hitting the leaves, orange heat already pouring into the soil.",
+     "world_cam": {
+      "target": "ground_heat",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       0.5,
+       -1,
+       0.3
+      ],
+      "in": "cut",
+      "lens": 45
+     },
+     "caption_highlight": [
+      "ground"
+     ],
+     "sfx": [
+      {
+       "sfx": "rustle",
+       "word": "down",
+       "gain_db": -10
+      }
+     ]
+    },
+    {
+     "text": "The forest floor will quietly steal your heat.",
+     "visual_prompt": "The glow drains out of him, he opens one eye.",
+     "world_cam": {
+      "target": "man",
+      "size": 0.85,
+      "end_size": 0.95,
+      "dir": [
+       0.1,
+       -0.8,
+       0.8
+      ],
+      "in": "glide",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "heat"
+     ],
+     "sfx": [
+      {
+       "sfx": "suck",
+       "word": "steal",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "planet",
+   "narration": "Cold ground pulls the heat straight out of your body, and it never fills up. You're trying to warm up an entire planet. It won't thank you.",
+   "humour": "warming a planet",
+   "shots": [
+    {
+     "text": "Cold ground pulls the heat straight out of your body, and it never fills up.",
+     "visual_prompt": "Glass body, orange heat streams down, blue soil swallows it.",
+     "world_cam": {
+      "target": "cut_man",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       0.12,
+       -1,
+       0.12
+      ],
+      "in": "cut",
+      "lens": 35,
+      "reframe": [
+       {
+        "word": "never",
+        "target": "cut_soil",
+        "size": 0.8,
+        "dir": [
+         -0.2,
+         -1,
+         0.02
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "heat"
+     ],
+     "sfx": [
+      {
+       "sfx": "shimmer",
+       "word": "heat",
+       "gain_db": -12
+      }
+     ]
+    },
+    {
+     "text": "You're trying to warm up an entire planet. It won't thank you.",
+     "visual_prompt": "Camera rises: tiny glowing man, huge cold forest.",
+     "world_cam": {
+      "target": "planet",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       0.15,
+       -1,
+       0.3
+      ],
+      "in": "cut",
+      "lens": 28
+     },
+     "caption_highlight": [
+      "planet"
+     ],
+     "sfx": [
+      {
+       "sfx": "wind",
+       "word": "planet",
+       "gain_db": -14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "jacket",
+   "narration": "Your jacket won't save you down there. Your weight squashes it flat, and the trapped air was the warm part. Now it's a pancake with a zipper.",
+   "humour": "pancake with a zipper",
+   "shots": [
+    {
+     "text": "Your jacket won't save you down there. Your weight squashes it flat,",
+     "visual_prompt": "Cutaway: puffy layer under him collapses.",
+     "world_cam": {
+      "target": "jacket",
+      "size": 0.85,
+      "end_size": 0.94,
+      "dir": [
+       0.15,
+       -1,
+       0.12
+      ],
+      "in": "cut",
+      "lens": 50
+     },
+     "caption_highlight": [
+      "flat"
+     ],
+     "sfx": [
+      {
+       "sfx": "suck",
+       "word": "squashes",
+       "gain_db": -8
+      }
+     ]
+    },
+    {
+     "text": "and the trapped air was the warm part. Now it's a pancake with a zipper.",
+     "visual_prompt": "Air bubbles escape; he looks at his flat jacket.",
+     "world_cam": {
+      "target": "jacket",
+      "size": 0.95,
+      "end_size": 1.04,
+      "dir": [
+       -0.2,
+       -1,
+       0.15
+      ],
+      "in": "glide",
+      "lens": 50,
+      "reframe": [
+       {
+        "word": "zipper",
+        "target": "man_face",
+        "size": 0.65,
+        "dir": [
+         -0.5,
+         -1,
+         0.5
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "air"
+     ],
+     "sfx": [
+      {
+       "sfx": "boing",
+       "word": "pancake",
+       "gain_db": -12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "wet",
+   "narration": "Damp leaves are even worse. Water carries heat away about twenty-five times faster than still air. Basically, you've tucked yourself into cold soup.",
+   "humour": "cold soup",
+   "shots": [
+    {
+     "text": "Damp leaves are even worse. Water carries heat away about twenty-five times faster than still air.",
+     "visual_prompt": "Wet leaves glisten, blue drops race away with orange glow.",
+     "world_cam": {
+      "target": "leaves",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       0.2,
+       -1,
+       0.45
+      ],
+      "in": "whip",
+      "lens": 50,
+      "reframe": [
+       {
+        "word": "faster",
+        "target": "cut_soil",
+        "size": 0.85,
+        "dir": [
+         -0.1,
+         -1,
+         0.05
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "Water"
+     ],
+     "sfx": [
+      {
+       "sfx": "drip",
+       "word": "Water",
+       "gain_db": -6
+      }
+     ]
+    },
+    {
+     "text": "Basically, you've tucked yourself into cold soup.",
+     "visual_prompt": "He pulls a wet leaf off his face.",
+     "world_cam": {
+      "target": "man_face",
+      "size": 0.62,
+      "end_size": 0.68,
+      "dir": [
+       -0.45,
+       -1,
+       0.6
+      ],
+      "in": "glide",
+      "lens": 40
+     },
+     "caption_highlight": [
+      "soup"
+     ],
+     "sfx": [
+      {
+       "sfx": "bloop",
+       "word": "soup",
+       "gain_db": -8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "bed",
+   "narration": "So build a bed first. Pile up dry leaves and branches, then lie on top. If it squashes thin, add more. One survival instructor used two whole feet of it.",
+   "humour": "build a bed",
+   "shots": [
+    {
+     "text": "So build a bed first. Pile up dry leaves and branches, then lie on top.",
+     "visual_prompt": "A thick bed grows branch by branch, he drops onto it.",
+     "world_cam": {
+      "target": "bed",
+      "size": 0.75,
+      "end_size": 0.83,
+      "dir": [
+       -0.35,
+       -1,
+       0.35
+      ],
+      "in": "cut",
+      "lens": 32
+     },
+     "caption_highlight": [
+      "bed"
+     ],
+     "sfx": [
+      {
+       "sfx": "rustle",
+       "word": "Pile",
+       "gain_db": -8
+      }
+     ]
+    },
+    {
+     "text": "If it squashes thin, add more. One survival instructor used two whole feet of it.",
+     "visual_prompt": "A 2 FT marker pops; his glow now stays in him.",
+     "world_cam": {
+      "target": "bed",
+      "size": 0.92,
+      "end_size": 1.01,
+      "dir": [
+       0.2,
+       -1,
+       0.3
+      ],
+      "in": "glide",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "two"
+     ],
+     "sfx": [
+      {
+       "sfx": "ding",
+       "word": "two",
+       "gain_db": -12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "safe",
+   "narration": "Cover your head, stay dry, and stay put so rescuers can find you. That part isn't a joke.",
+   "humour": "serious",
+   "shots": [
+    {
+     "text": "Cover your head, stay dry, and stay put so rescuers can find you. That part isn't a joke.",
+     "visual_prompt": "Hood up, lantern on, a search light sweeps between the firs.",
+     "world_cam": {
+      "target": "guy",
+      "size": 0.75,
+      "end_size": 0.83,
+      "dir": [
+       0.3,
+       -1,
+       0.12
+      ],
+      "in": "whip",
+      "lens": 35,
+      "reframe": [
+       {
+        "word": "rescuers",
+        "target": "searcher",
+        "size": 0.8,
+        "dir": [
+         0.1,
+         -1,
+         0.1
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "stay"
+     ],
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "ending",
+   "narration": "By morning, you'll be warmer, rested, and covered in bugs. They loved the bed. Five stars. They're moving in.",
+   "humour": "bugs give five stars",
+   "shots": [
+    {
+     "text": "By morning, you'll be warmer, rested, and covered in bugs.",
+     "visual_prompt": "Morning light, he stretches, bugs march over the bed.",
+     "world_cam": {
+      "target": "guy",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       0.5,
+       -1,
+       0.15
+      ],
+      "in": "cut",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "bugs"
+     ],
+     "sfx": [
+      {
+       "sfx": "birds",
+       "word": "morning",
+       "gain_db": -12
+      }
+     ]
+    },
+    {
+     "text": "They loved the bed. Five stars. They're moving in.",
+     "visual_prompt": "Five gold stars pop over a tiny beetle on his chest.",
+     "world_cam": {
+      "target": "bug",
+      "size": 0.75,
+      "end_size": 0.83,
+      "dir": [
+       0.35,
+       -1,
+       0.12
+      ],
+      "in": "glide",
+      "lens": 55
+     },
+     "caption_highlight": [
+      "Five"
+     ],
+     "sfx": [
+      {
+       "sfx": "ding",
+       "word": "Five",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "Lying on cold ground drains body heat by conduction",
+  "Your weight squashes insulation under you",
+  "Water carries heat about 25 times faster than still air",
+  "Build a thick, dry bed; one instructor used about two feet"
+ ],
+ "story": {
+  "situation": "lost in the woods tonight",
+  "object": "ground",
+  "secret": "the forest floor quietly steals your heat",
+  "instinct": "lie down and rest",
+  "payoff_beat": 4,
+  "hook_anchor": "ground_heat"
+ },
+ "world": {
+  "set": "outdoor fir forest at dusk: a man on bare ground, a leaf-and-branch bed, glowing body heat"
+ },
+ "roster": {
+  "male": "mike",
+  "female": "claudia"
+ }
+}

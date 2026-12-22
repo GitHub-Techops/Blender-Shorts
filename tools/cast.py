@@ -17,7 +17,7 @@ HIST = ROOT / "config" / "cast_history.json"
 
 # Same keys as scripts/lib/people.py PEOPLE (kept here so this runs without Blender).
 ROSTER = {"male": ["nathan", "manuel", "mike"],
-          "female": ["carla", "claudia", "sophia", "rosalynx"]}
+          "female": ["carla", "claudia", "sophia"]}          # rosalynx has no skeleton: cannot act
 
 
 def pick(topic, hist):

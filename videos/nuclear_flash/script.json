@@ -1,0 +1,470 @@
+{
+ "youtube_title": "If You See A Nuclear Flash, Do This ☢️",
+ "hashtags": [
+  "shorts",
+  "survival",
+  "nuclear"
+ ],
+ "upload_title": "If You See A Nuclear Flash, Do This ☢️",
+ "description": "",
+ "idea_id": "nuclear_flash",
+ "status": "user approved the topic and waived per-script approval, 2026-12-22",
+ "target_seconds": [
+  45,
+  50
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "If you ever see a flash brighter than the sun, don't look at it. You may only have a few seconds.",
+   "humour": "stop filming",
+   "shots": [
+    {
+     "text": "If you ever see a flash brighter than the sun,",
+     "visual_prompt": "Frame 1: the street blows out to white, shadows sweep over the road.",
+     "world_cam": {
+      "target": "flash",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       0.12,
+       -1,
+       0.05
+      ],
+      "in": "cut",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "flash"
+     ],
+     "sfx": [
+      {
+       "sfx": "shimmer",
+       "word": "flash",
+       "gain_db": -6
+      }
+     ]
+    },
+    {
+     "text": "don't look at it. You may only have a few seconds.",
+     "visual_prompt": "He squints with his phone out; she is already turning away.",
+     "world_cam": {
+      "target": "man",
+      "size": 0.75,
+      "end_size": 0.83,
+      "dir": [
+       0.9,
+       -0.5,
+       0.06
+      ],
+      "in": "glide",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "seconds"
+     ],
+     "sfx": [
+      {
+       "sfx": "tick",
+       "word": "seconds",
+       "gain_db": -6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "wave",
+   "narration": "Light gets there first. The blast wave comes behind it, slower, like thunder after lightning. So use the gap. Do not spend it filming.",
+   "humour": "don't spend them filming",
+   "shots": [
+    {
+     "text": "Light gets there first. The blast wave comes behind it, slower, like thunder after lightning.",
+     "visual_prompt": "High view: a glowing dome of air crosses the city toward them.",
+     "world_cam": {
+      "target": "wave",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       0.05,
+       -1,
+       0.16
+      ],
+      "in": "whip",
+      "lens": 28
+     },
+     "caption_highlight": [
+      "blast"
+     ],
+     "sfx": [
+      {
+       "sfx": "rumble",
+       "word": "blast",
+       "gain_db": -6
+      }
+     ]
+    },
+    {
+     "text": "So use the gap. Do not spend it filming.",
+     "visual_prompt": "She slaps his phone hand down.",
+     "world_cam": {
+      "target": "both",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       0.3,
+       -1,
+       0.08
+      ],
+      "in": "whip",
+      "lens": 40
+     },
+     "caption_highlight": [
+      "gap"
+     ],
+     "sfx": [
+      {
+       "sfx": "pop",
+       "word": "filming",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "drop",
+   "narration": "Drop face down behind something solid, and cover your head. The ground is your best friend now. Hug it like it owes you money.",
+   "humour": "hug the ground",
+   "shots": [
+    {
+     "text": "Drop face down behind something solid, and cover your head.",
+     "visual_prompt": "Both dive behind a concrete barrier.",
+     "world_cam": {
+      "target": "barrier",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       -0.35,
+       -1,
+       0.4
+      ],
+      "in": "whip",
+      "lens": 32
+     },
+     "caption_highlight": [
+      "face"
+     ],
+     "sfx": [
+      {
+       "sfx": "thump",
+       "word": "Drop",
+       "gain_db": -6
+      }
+     ]
+    },
+    {
+     "text": "The ground is your best friend now. Hug it like it owes you money.",
+     "visual_prompt": "He hugs the asphalt, cheek flat.",
+     "world_cam": {
+      "target": "man_face",
+      "size": 0.7,
+      "end_size": 0.77,
+      "dir": [
+       0.25,
+       -1,
+       0.3
+      ],
+      "in": "glide",
+      "lens": 45
+     },
+     "caption_highlight": [
+      "Hug"
+     ],
+     "sfx": [
+      {
+       "sfx": "boing",
+       "word": "money",
+       "gain_db": -12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "glass",
+   "narration": "Stay down until the shock wave passes, because windows are sneaky. They look harmless, and then they're suddenly everywhere.",
+   "humour": "suddenly everywhere",
+   "shots": [
+    {
+     "text": "Stay down until the shock wave passes, because windows are sneaky.",
+     "visual_prompt": "The wave rolls over them, dust and leaves fly.",
+     "world_cam": {
+      "target": "barrier",
+      "size": 0.75,
+      "end_size": 0.83,
+      "dir": [
+       0.3,
+       -1,
+       0.25
+      ],
+      "in": "whip",
+      "lens": 30
+     },
+     "caption_highlight": [
+      "shock"
+     ],
+     "sfx": [
+      {
+       "sfx": "thunder",
+       "word": "shock",
+       "gain_db": -4
+      }
+     ]
+    },
+    {
+     "text": "They look harmless, and then they're suddenly everywhere.",
+     "visual_prompt": "Panes burst in slow motion above the barrier.",
+     "world_cam": {
+      "target": "windows",
+      "size": 0.75,
+      "end_size": 0.83,
+      "dir": [
+       0.1,
+       -1,
+       -0.22
+      ],
+      "in": "glide",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "everywhere"
+     ],
+     "sfx": [
+      {
+       "sfx": "crack",
+       "word": "suddenly",
+       "gain_db": -4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "fallout",
+   "narration": "Now you have a timer. Radioactive dust, called fallout, may take ten minutes or more to arrive. Get inside brick or concrete. Basement, or the middle of the building.",
+   "humour": "a timer",
+   "shots": [
+    {
+     "text": "Now you have a timer. Radioactive dust, called fallout, may take ten minutes or more to arrive.",
+     "visual_prompt": "A 10:00 clock pops; grey dust drifts high above.",
+     "world_cam": {
+      "target": "dust",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       0.1,
+       -1,
+       -0.12
+      ],
+      "in": "cut",
+      "lens": 30,
+      "reframe": [
+       {
+        "word": "ten",
+        "target": "timer",
+        "size": 0.8,
+        "dir": [
+         0.05,
+         -1,
+         0.02
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "ten"
+     ],
+     "sfx": [
+      {
+       "sfx": "tick",
+       "word": "timer",
+       "gain_db": -6
+      }
+     ]
+    },
+    {
+     "text": "Get inside brick or concrete. Basement, or the middle of the building.",
+     "visual_prompt": "X-ray building: the basement and centre glow green.",
+     "world_cam": {
+      "target": "building",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       -0.18,
+       -1,
+       0.1
+      ],
+      "in": "cut",
+      "lens": 28
+     },
+     "caption_highlight": [
+      "inside"
+     ],
+     "sfx": [
+      {
+       "sfx": "ding",
+       "word": "Basement",
+       "gain_db": -12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "clean",
+   "narration": "Take off your outer clothes, wash, and stay inside for at least a day. That part isn't a joke.",
+   "humour": "serious",
+   "shots": [
+    {
+     "text": "Take off your outer clothes, wash, and stay inside for at least a day. That part isn't a joke.",
+     "visual_prompt": "Glowing dust falls off a jacket dropped at the door.",
+     "world_cam": {
+      "target": "jacket",
+      "size": 0.75,
+      "end_size": 0.83,
+      "dir": [
+       0.2,
+       -1,
+       0.08
+      ],
+      "in": "cut",
+      "lens": 38,
+      "reframe": [
+       {
+        "word": "inside",
+        "target": "shelter",
+        "size": 0.8,
+        "dir": [
+         0.1,
+         -1,
+         0.08
+        ],
+        "in_frames": 9,
+        "in": "cut"
+       }
+      ]
+     },
+     "caption_highlight": [
+      "day"
+     ],
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "ending",
+   "narration": "Why a day? Fallout fades fast, so the first hours are the worst. And finally, you have a perfect excuse to cancel everything. Even the dentist.",
+   "humour": "cancel everything",
+   "shots": [
+    {
+     "text": "Why a day? Fallout fades fast, so the first hours are the worst.",
+     "visual_prompt": "The glow over the street fades hour by hour.",
+     "world_cam": {
+      "target": "street",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       0.1,
+       -1,
+       0.4
+      ],
+      "in": "cut",
+      "lens": 28
+     },
+     "caption_highlight": [
+      "fades"
+     ],
+     "sfx": [
+      {
+       "sfx": "shimmer",
+       "word": "fades",
+       "gain_db": -12
+      }
+     ]
+    },
+    {
+     "text": "And finally, you have a perfect excuse to cancel everything. Even the dentist.",
+     "visual_prompt": "They look out of the door; he smiles with all his teeth.",
+     "world_cam": {
+      "target": "shelter",
+      "size": 0.75,
+      "end_size": 0.83,
+      "dir": [
+       -0.1,
+       -1,
+       0.05
+      ],
+      "in": "cut",
+      "lens": 42,
+      "reframe": [
+       {
+        "word": "Even",
+        "target": "grin",
+        "size": 0.68,
+        "dir": [
+         0.05,
+         -1,
+         0.02
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "dentist"
+     ],
+     "sfx": [
+      {
+       "sfx": "ding",
+       "word": "dentist",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "Do not look at the flash",
+  "Lie face down behind something that protects you; go inside after the shock wave passes",
+  "Fallout: 10 minutes or more to find shelter",
+  "Brick or concrete, basement or centre, first 24 hours",
+  "Remove the outer clothes",
+  "The blast travels slower than light"
+ ],
+ "story": {
+  "situation": "a flash brighter than the sun",
+  "object": "flash",
+  "secret": "the blast wave has not arrived yet",
+  "instinct": "stare at it or film it",
+  "payoff_beat": 2,
+  "hook_anchor": "flash"
+ },
+ "world": {
+  "set": "outdoor street: a far white flash behind the skyline, a shock wave crossing the road, a brick building"
+ },
+ "roster": {
+  "male": "nathan",
+  "female": "sophia"
+ }
+}

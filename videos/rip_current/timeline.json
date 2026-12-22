@@ -1,0 +1,1084 @@
+{
+  "fps": 24,
+  "total_seconds": 42.412,
+  "total_frames": 1018,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "If the ocean starts dragging you away from the beach,",
+      "start": 0.0,
+      "end": 2.62,
+      "frame_start": 0,
+      "frame_end": 63,
+      "frames": 63
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "don't swim straight back. That's exactly how a rip current wins.",
+      "start": 2.62,
+      "end": 6.269,
+      "frame_start": 63,
+      "frame_end": 150,
+      "frames": 87
+    },
+    {
+      "shot": 3,
+      "beat": 1,
+      "text": "A rip current is like a fast river hiding in the sea. It can move eight feet a second.",
+      "start": 6.269,
+      "end": 10.669,
+      "frame_start": 150,
+      "frame_end": 256,
+      "frames": 106
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "That's faster than an Olympic swimmer. And you brought floaties.",
+      "start": 10.669,
+      "end": 13.582,
+      "frame_start": 256,
+      "frame_end": 326,
+      "frames": 70
+    },
+    {
+      "shot": 5,
+      "beat": 2,
+      "text": "It won't pull you under, though. It pulls you out.",
+      "start": 13.582,
+      "end": 15.902,
+      "frame_start": 326,
+      "frame_end": 382,
+      "frames": 56
+    },
+    {
+      "shot": 6,
+      "beat": 2,
+      "text": "Think of it as a very rude taxi.",
+      "start": 15.902,
+      "end": 17.797,
+      "frame_start": 382,
+      "frame_end": 427,
+      "frames": 45
+    },
+    {
+      "shot": 7,
+      "beat": 3,
+      "text": "The mistake is fighting it. You swim as hard as you can and go nowhere.",
+      "start": 17.797,
+      "end": 21.857,
+      "frame_start": 427,
+      "frame_end": 525,
+      "frames": 98
+    },
+    {
+      "shot": 8,
+      "beat": 3,
+      "text": "Congratulations, you found a treadmill with fish.",
+      "start": 21.857,
+      "end": 24.421,
+      "frame_start": 525,
+      "frame_end": 586,
+      "frames": 61
+    },
+    {
+      "shot": 9,
+      "beat": 4,
+      "text": "So swim sideways, along the beach. Rip currents are usually narrow.",
+      "start": 24.421,
+      "end": 28.101,
+      "frame_start": 586,
+      "frame_end": 674,
+      "frames": 88
+    },
+    {
+      "shot": 10,
+      "beat": 4,
+      "text": "When the pull lets go, angle back to the sand.",
+      "start": 28.101,
+      "end": 30.381,
+      "frame_start": 674,
+      "frame_end": 729,
+      "frames": 55
+    },
+    {
+      "shot": 11,
+      "beat": 5,
+      "text": "Too tired? Float, and wave for help. If it's someone else, throw them something that floats. That part isn't a joke.",
+      "start": 30.381,
+      "end": 36.331,
+      "frame_start": 729,
+      "frame_end": 872,
+      "frames": 143
+    },
+    {
+      "shot": 12,
+      "beat": 6,
+      "text": "Then walk back up the beach like you meant to do that.",
+      "start": 36.331,
+      "end": 39.167,
+      "frame_start": 872,
+      "frame_end": 940,
+      "frames": 68
+    },
+    {
+      "shot": 13,
+      "beat": 6,
+      "text": "Your towel is now a very long way away. Nobody saw anything.",
+      "start": 39.167,
+      "end": 42.412,
+      "frame_start": 940,
+      "frame_end": 1018,
+      "frames": 78
+    }
+  ],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.16,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 0.16,
+      "end": 0.3,
+      "beat": 0
+    },
+    {
+      "word": "ocean",
+      "start": 0.3,
+      "end": 0.56,
+      "beat": 0
+    },
+    {
+      "word": "starts",
+      "start": 0.56,
+      "end": 0.9,
+      "beat": 0
+    },
+    {
+      "word": "dragging",
+      "start": 0.9,
+      "end": 1.28,
+      "beat": 0
+    },
+    {
+      "word": "you",
+      "start": 1.28,
+      "end": 1.54,
+      "beat": 0
+    },
+    {
+      "word": "away",
+      "start": 1.54,
+      "end": 1.76,
+      "beat": 0
+    },
+    {
+      "word": "from",
+      "start": 1.76,
+      "end": 1.96,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 1.96,
+      "end": 2.06,
+      "beat": 0
+    },
+    {
+      "word": "beach,",
+      "start": 2.06,
+      "end": 2.34,
+      "beat": 0
+    },
+    {
+      "word": "don't",
+      "start": 2.62,
+      "end": 2.84,
+      "beat": 0
+    },
+    {
+      "word": "swim",
+      "start": 2.84,
+      "end": 3.06,
+      "beat": 0
+    },
+    {
+      "word": "straight",
+      "start": 3.06,
+      "end": 3.38,
+      "beat": 0
+    },
+    {
+      "word": "back.",
+      "start": 3.38,
+      "end": 3.7,
+      "beat": 0
+    },
+    {
+      "word": "That's",
+      "start": 4.04,
+      "end": 4.32,
+      "beat": 0
+    },
+    {
+      "word": "exactly",
+      "start": 4.32,
+      "end": 4.76,
+      "beat": 0
+    },
+    {
+      "word": "how",
+      "start": 4.76,
+      "end": 5.02,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 5.02,
+      "end": 5.1,
+      "beat": 0
+    },
+    {
+      "word": "rip",
+      "start": 5.1,
+      "end": 5.28,
+      "beat": 0
+    },
+    {
+      "word": "current",
+      "start": 5.28,
+      "end": 5.6,
+      "beat": 0
+    },
+    {
+      "word": "wins.",
+      "start": 5.6,
+      "end": 5.88,
+      "beat": 0
+    },
+    {
+      "word": "A",
+      "start": 6.269,
+      "end": 6.409,
+      "beat": 1
+    },
+    {
+      "word": "rip",
+      "start": 6.409,
+      "end": 6.609,
+      "beat": 1
+    },
+    {
+      "word": "current",
+      "start": 6.609,
+      "end": 6.889,
+      "beat": 1
+    },
+    {
+      "word": "is",
+      "start": 6.889,
+      "end": 7.069,
+      "beat": 1
+    },
+    {
+      "word": "like",
+      "start": 7.069,
+      "end": 7.249,
+      "beat": 1
+    },
+    {
+      "word": "a",
+      "start": 7.249,
+      "end": 7.329,
+      "beat": 1
+    },
+    {
+      "word": "fast",
+      "start": 7.329,
+      "end": 7.669,
+      "beat": 1
+    },
+    {
+      "word": "river",
+      "start": 7.669,
+      "end": 7.989,
+      "beat": 1
+    },
+    {
+      "word": "hiding",
+      "start": 7.989,
+      "end": 8.309,
+      "beat": 1
+    },
+    {
+      "word": "in",
+      "start": 8.309,
+      "end": 8.509,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 8.509,
+      "end": 8.609,
+      "beat": 1
+    },
+    {
+      "word": "sea.",
+      "start": 8.609,
+      "end": 8.849,
+      "beat": 1
+    },
+    {
+      "word": "It",
+      "start": 9.149,
+      "end": 9.249,
+      "beat": 1
+    },
+    {
+      "word": "can",
+      "start": 9.249,
+      "end": 9.389,
+      "beat": 1
+    },
+    {
+      "word": "move",
+      "start": 9.389,
+      "end": 9.589,
+      "beat": 1
+    },
+    {
+      "word": "eight",
+      "start": 9.589,
+      "end": 9.809,
+      "beat": 1
+    },
+    {
+      "word": "feet",
+      "start": 9.809,
+      "end": 10.009,
+      "beat": 1
+    },
+    {
+      "word": "a",
+      "start": 10.009,
+      "end": 10.129,
+      "beat": 1
+    },
+    {
+      "word": "second.",
+      "start": 10.129,
+      "end": 10.449,
+      "beat": 1
+    },
+    {
+      "word": "That's",
+      "start": 10.669,
+      "end": 10.829,
+      "beat": 1
+    },
+    {
+      "word": "faster",
+      "start": 10.829,
+      "end": 11.129,
+      "beat": 1
+    },
+    {
+      "word": "than",
+      "start": 11.129,
+      "end": 11.369,
+      "beat": 1
+    },
+    {
+      "word": "an",
+      "start": 11.369,
+      "end": 11.489,
+      "beat": 1
+    },
+    {
+      "word": "Olympic",
+      "start": 11.489,
+      "end": 11.749,
+      "beat": 1
+    },
+    {
+      "word": "swimmer.",
+      "start": 11.749,
+      "end": 12.249,
+      "beat": 1
+    },
+    {
+      "word": "And",
+      "start": 12.389,
+      "end": 12.529,
+      "beat": 1
+    },
+    {
+      "word": "you",
+      "start": 12.529,
+      "end": 12.629,
+      "beat": 1
+    },
+    {
+      "word": "brought",
+      "start": 12.629,
+      "end": 12.849,
+      "beat": 1
+    },
+    {
+      "word": "floaties.",
+      "start": 12.849,
+      "end": 13.309,
+      "beat": 1
+    },
+    {
+      "word": "It",
+      "start": 13.582,
+      "end": 13.722,
+      "beat": 2
+    },
+    {
+      "word": "won't",
+      "start": 13.722,
+      "end": 13.942,
+      "beat": 2
+    },
+    {
+      "word": "pull",
+      "start": 13.942,
+      "end": 14.122,
+      "beat": 2
+    },
+    {
+      "word": "you",
+      "start": 14.122,
+      "end": 14.282,
+      "beat": 2
+    },
+    {
+      "word": "under,",
+      "start": 14.282,
+      "end": 14.502,
+      "beat": 2
+    },
+    {
+      "word": "though.",
+      "start": 14.622,
+      "end": 14.702,
+      "beat": 2
+    },
+    {
+      "word": "It",
+      "start": 14.982,
+      "end": 15.082,
+      "beat": 2
+    },
+    {
+      "word": "pulls",
+      "start": 15.082,
+      "end": 15.342,
+      "beat": 2
+    },
+    {
+      "word": "you",
+      "start": 15.342,
+      "end": 15.522,
+      "beat": 2
+    },
+    {
+      "word": "out.",
+      "start": 15.522,
+      "end": 15.702,
+      "beat": 2
+    },
+    {
+      "word": "Think",
+      "start": 15.902,
+      "end": 16.022,
+      "beat": 2
+    },
+    {
+      "word": "of",
+      "start": 16.022,
+      "end": 16.162,
+      "beat": 2
+    },
+    {
+      "word": "it",
+      "start": 16.162,
+      "end": 16.262,
+      "beat": 2
+    },
+    {
+      "word": "as",
+      "start": 16.262,
+      "end": 16.382,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 16.382,
+      "end": 16.482,
+      "beat": 2
+    },
+    {
+      "word": "very",
+      "start": 16.482,
+      "end": 16.762,
+      "beat": 2
+    },
+    {
+      "word": "rude",
+      "start": 16.762,
+      "end": 17.022,
+      "beat": 2
+    },
+    {
+      "word": "taxi.",
+      "start": 17.022,
+      "end": 17.502,
+      "beat": 2
+    },
+    {
+      "word": "The",
+      "start": 17.797,
+      "end": 17.937,
+      "beat": 3
+    },
+    {
+      "word": "mistake",
+      "start": 17.937,
+      "end": 18.277,
+      "beat": 3
+    },
+    {
+      "word": "is",
+      "start": 18.277,
+      "end": 18.497,
+      "beat": 3
+    },
+    {
+      "word": "fighting",
+      "start": 18.497,
+      "end": 18.817,
+      "beat": 3
+    },
+    {
+      "word": "it.",
+      "start": 18.817,
+      "end": 19.077,
+      "beat": 3
+    },
+    {
+      "word": "You",
+      "start": 19.357,
+      "end": 19.457,
+      "beat": 3
+    },
+    {
+      "word": "swim",
+      "start": 19.457,
+      "end": 19.757,
+      "beat": 3
+    },
+    {
+      "word": "as",
+      "start": 19.757,
+      "end": 19.977,
+      "beat": 3
+    },
+    {
+      "word": "hard",
+      "start": 19.977,
+      "end": 20.237,
+      "beat": 3
+    },
+    {
+      "word": "as",
+      "start": 20.237,
+      "end": 20.377,
+      "beat": 3
+    },
+    {
+      "word": "you",
+      "start": 20.377,
+      "end": 20.497,
+      "beat": 3
+    },
+    {
+      "word": "can",
+      "start": 20.497,
+      "end": 20.757,
+      "beat": 3
+    },
+    {
+      "word": "and",
+      "start": 20.757,
+      "end": 21.057,
+      "beat": 3
+    },
+    {
+      "word": "go",
+      "start": 21.057,
+      "end": 21.217,
+      "beat": 3
+    },
+    {
+      "word": "nowhere.",
+      "start": 21.217,
+      "end": 21.577,
+      "beat": 3
+    },
+    {
+      "word": "Congratulations,",
+      "start": 21.857,
+      "end": 22.317,
+      "beat": 3
+    },
+    {
+      "word": "you",
+      "start": 22.837,
+      "end": 22.897,
+      "beat": 3
+    },
+    {
+      "word": "found",
+      "start": 22.897,
+      "end": 23.137,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 23.137,
+      "end": 23.237,
+      "beat": 3
+    },
+    {
+      "word": "treadmill",
+      "start": 23.237,
+      "end": 23.637,
+      "beat": 3
+    },
+    {
+      "word": "with",
+      "start": 23.637,
+      "end": 23.837,
+      "beat": 3
+    },
+    {
+      "word": "fish.",
+      "start": 23.837,
+      "end": 24.057,
+      "beat": 3
+    },
+    {
+      "word": "So",
+      "start": 24.421,
+      "end": 24.621,
+      "beat": 4
+    },
+    {
+      "word": "swim",
+      "start": 24.621,
+      "end": 24.921,
+      "beat": 4
+    },
+    {
+      "word": "sideways,",
+      "start": 24.921,
+      "end": 25.401,
+      "beat": 4
+    },
+    {
+      "word": "along",
+      "start": 25.701,
+      "end": 25.841,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 25.841,
+      "end": 26.041,
+      "beat": 4
+    },
+    {
+      "word": "beach.",
+      "start": 26.041,
+      "end": 26.261,
+      "beat": 4
+    },
+    {
+      "word": "Rip",
+      "start": 26.541,
+      "end": 26.661,
+      "beat": 4
+    },
+    {
+      "word": "currents",
+      "start": 26.661,
+      "end": 26.981,
+      "beat": 4
+    },
+    {
+      "word": "are",
+      "start": 26.981,
+      "end": 27.181,
+      "beat": 4
+    },
+    {
+      "word": "usually",
+      "start": 27.181,
+      "end": 27.461,
+      "beat": 4
+    },
+    {
+      "word": "narrow.",
+      "start": 27.461,
+      "end": 27.901,
+      "beat": 4
+    },
+    {
+      "word": "When",
+      "start": 28.101,
+      "end": 28.201,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 28.201,
+      "end": 28.301,
+      "beat": 4
+    },
+    {
+      "word": "pull",
+      "start": 28.301,
+      "end": 28.521,
+      "beat": 4
+    },
+    {
+      "word": "lets",
+      "start": 28.521,
+      "end": 28.741,
+      "beat": 4
+    },
+    {
+      "word": "go,",
+      "start": 28.741,
+      "end": 29.001,
+      "beat": 4
+    },
+    {
+      "word": "angle",
+      "start": 29.141,
+      "end": 29.321,
+      "beat": 4
+    },
+    {
+      "word": "back",
+      "start": 29.321,
+      "end": 29.561,
+      "beat": 4
+    },
+    {
+      "word": "to",
+      "start": 29.561,
+      "end": 29.721,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 29.721,
+      "end": 29.821,
+      "beat": 4
+    },
+    {
+      "word": "sand.",
+      "start": 29.821,
+      "end": 30.081,
+      "beat": 4
+    },
+    {
+      "word": "Too",
+      "start": 30.381,
+      "end": 30.541,
+      "beat": 5
+    },
+    {
+      "word": "tired?",
+      "start": 30.541,
+      "end": 30.981,
+      "beat": 5
+    },
+    {
+      "word": "Float,",
+      "start": 31.161,
+      "end": 31.441,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 31.481,
+      "end": 31.541,
+      "beat": 5
+    },
+    {
+      "word": "wave",
+      "start": 31.541,
+      "end": 31.781,
+      "beat": 5
+    },
+    {
+      "word": "for",
+      "start": 31.781,
+      "end": 32.001,
+      "beat": 5
+    },
+    {
+      "word": "help.",
+      "start": 32.001,
+      "end": 32.201,
+      "beat": 5
+    },
+    {
+      "word": "If",
+      "start": 32.481,
+      "end": 32.561,
+      "beat": 5
+    },
+    {
+      "word": "it's",
+      "start": 32.561,
+      "end": 32.741,
+      "beat": 5
+    },
+    {
+      "word": "someone",
+      "start": 32.741,
+      "end": 32.981,
+      "beat": 5
+    },
+    {
+      "word": "else,",
+      "start": 32.981,
+      "end": 33.221,
+      "beat": 5
+    },
+    {
+      "word": "throw",
+      "start": 33.441,
+      "end": 33.641,
+      "beat": 5
+    },
+    {
+      "word": "them",
+      "start": 33.641,
+      "end": 33.781,
+      "beat": 5
+    },
+    {
+      "word": "something",
+      "start": 33.781,
+      "end": 34.101,
+      "beat": 5
+    },
+    {
+      "word": "that",
+      "start": 34.101,
+      "end": 34.321,
+      "beat": 5
+    },
+    {
+      "word": "floats.",
+      "start": 34.321,
+      "end": 34.561,
+      "beat": 5
+    },
+    {
+      "word": "That",
+      "start": 34.941,
+      "end": 35.121,
+      "beat": 5
+    },
+    {
+      "word": "part",
+      "start": 35.121,
+      "end": 35.361,
+      "beat": 5
+    },
+    {
+      "word": "isn't",
+      "start": 35.361,
+      "end": 35.741,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 35.741,
+      "end": 35.801,
+      "beat": 5
+    },
+    {
+      "word": "joke.",
+      "start": 35.801,
+      "end": 36.001,
+      "beat": 5
+    },
+    {
+      "word": "Then",
+      "start": 36.381,
+      "end": 36.62,
+      "beat": 6
+    },
+    {
+      "word": "walk",
+      "start": 36.62,
+      "end": 36.859,
+      "beat": 6
+    },
+    {
+      "word": "back",
+      "start": 36.859,
+      "end": 37.097,
+      "beat": 6
+    },
+    {
+      "word": "up",
+      "start": 37.097,
+      "end": 37.257,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 37.257,
+      "end": 37.456,
+      "beat": 6
+    },
+    {
+      "word": "beach",
+      "start": 37.456,
+      "end": 37.734,
+      "beat": 6
+    },
+    {
+      "word": "like",
+      "start": 37.734,
+      "end": 37.973,
+      "beat": 6
+    },
+    {
+      "word": "you",
+      "start": 37.973,
+      "end": 38.172,
+      "beat": 6
+    },
+    {
+      "word": "meant",
+      "start": 38.172,
+      "end": 38.451,
+      "beat": 6
+    },
+    {
+      "word": "to",
+      "start": 38.451,
+      "end": 38.61,
+      "beat": 6
+    },
+    {
+      "word": "do",
+      "start": 38.61,
+      "end": 38.769,
+      "beat": 6
+    },
+    {
+      "word": "that.",
+      "start": 38.769,
+      "end": 39.167,
+      "beat": 6
+    },
+    {
+      "word": "Your",
+      "start": 39.167,
+      "end": 39.406,
+      "beat": 6
+    },
+    {
+      "word": "towel",
+      "start": 39.406,
+      "end": 39.685,
+      "beat": 6
+    },
+    {
+      "word": "is",
+      "start": 39.685,
+      "end": 39.844,
+      "beat": 6
+    },
+    {
+      "word": "now",
+      "start": 39.844,
+      "end": 40.043,
+      "beat": 6
+    },
+    {
+      "word": "a",
+      "start": 40.043,
+      "end": 40.163,
+      "beat": 6
+    },
+    {
+      "word": "very",
+      "start": 40.163,
+      "end": 40.401,
+      "beat": 6
+    },
+    {
+      "word": "long",
+      "start": 40.401,
+      "end": 40.64,
+      "beat": 6
+    },
+    {
+      "word": "way",
+      "start": 40.64,
+      "end": 40.839,
+      "beat": 6
+    },
+    {
+      "word": "away.",
+      "start": 40.839,
+      "end": 41.237,
+      "beat": 6
+    },
+    {
+      "word": "Nobody",
+      "start": 41.237,
+      "end": 41.556,
+      "beat": 6
+    },
+    {
+      "word": "saw",
+      "start": 41.556,
+      "end": 41.755,
+      "beat": 6
+    },
+    {
+      "word": "anything.",
+      "start": 41.755,
+      "end": 42.312,
+      "beat": 6
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "estimate (alignment failed)"
+  }
+}

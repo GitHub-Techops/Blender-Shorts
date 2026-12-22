@@ -1,0 +1,577 @@
+{
+ "youtube_title": "If Your Hair Stands Up Outside, Do This ⚡",
+ "hashtags": [
+  "shorts",
+  "lightning",
+  "survival"
+ ],
+ "upload_title": "If Your Hair Stands Up Outside, Do This ⚡",
+ "description": "",
+ "idea_id": "lightning_hair",
+ "status": "user approved the topic and waived per-script approval, 2026-12-22",
+ "target_seconds": [
+  45,
+  50
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "If your hair suddenly stands up outside, don't fix it. Run. Lightning may be about to strike right where you're standing.",
+   "humour": "don't fix your hair",
+   "shots": [
+    {
+     "text": "If your hair suddenly stands up outside,",
+     "visual_prompt": "Frame 1: close on her hair lifting strand by strand, a hat floating up off it.",
+     "world_cam": {
+      "target": "hair",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       0.25,
+       -1,
+       0.12
+      ],
+      "in": "cut",
+      "lens": 50
+     },
+     "caption_highlight": [
+      "hair"
+     ],
+     "sfx": [
+      {
+       "sfx": "shimmer",
+       "word": "hair",
+       "gain_db": -12
+      }
+     ]
+    },
+    {
+     "text": "don't fix it. Run. Lightning may be about to strike right where you're standing.",
+     "visual_prompt": "She pats it down, it springs back; the sky flickers behind her.",
+     "world_cam": {
+      "target": "woman",
+      "size": 0.75,
+      "end_size": 0.84,
+      "dir": [
+       -0.6,
+       -1,
+       0.15
+      ],
+      "in": "glide",
+      "lens": 35,
+      "reframe": [
+       {
+        "word": "Lightning",
+        "target": "sky",
+        "size": 0.75,
+        "dir": [
+         -0.1,
+         -1,
+         -0.1
+        ],
+        "in_frames": 9
+       },
+       {
+        "word": "standing",
+        "target": "woman",
+        "size": 0.8,
+        "dir": [
+         -0.35,
+         -1,
+         0.03
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "Run"
+     ],
+     "sfx": [
+      {
+       "sfx": "rumble",
+       "word": "Lightning",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "charge",
+   "narration": "A storm cloud charges the ground below it, and that charge climbs up through you. Each hair pushes the next one away. Free haircut, terrible salon.",
+   "humour": "free haircut, terrible salon",
+   "shots": [
+    {
+     "text": "A storm cloud charges the ground below it, and that charge climbs up through you.",
+     "visual_prompt": "Blue charge glows across the grass and climbs her glass body to her hair.",
+     "world_cam": {
+      "target": "woman",
+      "size": 0.7,
+      "end_size": 0.78,
+      "dir": [
+       0.7,
+       -1,
+       0.12
+      ],
+      "in": "whip",
+      "lens": 35,
+      "reframe": [
+       {
+        "word": "climbs",
+        "target": "body",
+        "size": 0.8,
+        "dir": [
+         0.25,
+         -1,
+         0.12
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "charge"
+     ],
+     "sfx": [
+      {
+       "sfx": "buzz",
+       "word": "charges",
+       "gain_db": -16
+      }
+     ]
+    },
+    {
+     "text": "Each hair pushes the next one away. Free haircut, terrible salon.",
+     "visual_prompt": "Macro: glowing strands push apart; her look says no tip.",
+     "world_cam": {
+      "target": "hair",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       1,
+       -0.35,
+       0.1
+      ],
+      "in": "glide",
+      "lens": 50,
+      "reframe": [
+       {
+        "word": "Free",
+        "target": "her_face",
+        "size": 0.6,
+        "dir": [
+         0.25,
+         -1,
+         0.12
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "hair"
+     ],
+     "sfx": [
+      {
+       "sfx": "boing",
+       "word": "salon",
+       "gain_db": -12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "tree",
+   "narration": "So don't hide under a tree. Lightning hits tall things, and it can jump sideways from the trunk to you. The tree won't even apologize.",
+   "humour": "the tree won't apologize",
+   "shots": [
+    {
+     "text": "So don't hide under a tree. Lightning hits tall things,",
+     "visual_prompt": "He hugs the big trunk, relieved. The bolt hits the treetop.",
+     "world_cam": {
+      "target": "tree",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       -0.35,
+       -1,
+       0.03
+      ],
+      "in": "whip",
+      "lens": 28,
+      "reframe": [
+       {
+        "word": "Lightning",
+        "target": "treetop",
+        "size": 0.7,
+        "dir": [
+         0.1,
+         -1,
+         -0.3
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "tree"
+     ],
+     "sfx": [
+      {
+       "sfx": "thunder",
+       "word": "hits",
+       "gain_db": -6
+      }
+     ]
+    },
+    {
+     "text": "and it can jump sideways from the trunk to you. The tree won't even apologize.",
+     "visual_prompt": "A side flash leaps from the trunk to his glass figure; smoke curls from his hair.",
+     "world_cam": {
+      "target": "trunk",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       0.25,
+       -1,
+       0.12
+      ],
+      "in": "glide",
+      "lens": 35,
+      "reframe": [
+       {
+        "word": "apologize",
+        "target": "man",
+        "size": 0.65,
+        "dir": [
+         0.7,
+         -1,
+         0.12
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "sideways"
+     ],
+     "sfx": [
+      {
+       "sfx": "zap",
+       "word": "sideways",
+       "gain_db": -6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "flat",
+   "narration": "Don't lie flat, either. Most lightning injuries come through the ground, and lying down just gives it more of you. Congratulations, you're a welcome mat.",
+   "humour": "a welcome mat",
+   "shots": [
+    {
+     "text": "Don't lie flat, either. Most lightning injuries come through the ground,",
+     "visual_prompt": "He lies flat like a starfish; glowing rings race through the grass under him.",
+     "world_cam": {
+      "target": "flat",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       0.1,
+       -0.8,
+       0.8
+      ],
+      "in": "cut",
+      "lens": 32,
+      "reframe": [
+       {
+        "word": "ground",
+        "target": "rings",
+        "size": 0.8,
+        "dir": [
+         0.1,
+         -0.8,
+         0.8
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "flat"
+     ],
+     "sfx": [
+      {
+       "sfx": "sizzle",
+       "word": "ground",
+       "gain_db": -10
+      }
+     ]
+    },
+    {
+     "text": "and lying down just gives it more of you. Congratulations, you're a welcome mat.",
+     "visual_prompt": "Current crosses his whole glass body, one eye opens.",
+     "world_cam": {
+      "target": "flat",
+      "size": 0.95,
+      "end_size": 1.06,
+      "dir": [
+       0.6,
+       -1,
+       0.45
+      ],
+      "in": "glide",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "more"
+     ],
+     "sfx": [
+      {
+       "sfx": "ding",
+       "word": "mat",
+       "gain_db": -14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "crouch",
+   "narration": "Even the famous crouch is out. Experts dropped it, because it doesn't really protect you. You're just a shorter target with sore knees.",
+   "humour": "sore knees",
+   "shots": [
+    {
+     "text": "Even the famous crouch is out. Experts dropped it, because it doesn't really protect you.",
+     "visual_prompt": "She crouches on her toes, a big red X pops over her.",
+     "world_cam": {
+      "target": "crouch",
+      "size": 0.75,
+      "end_size": 0.84,
+      "dir": [
+       0.25,
+       -1,
+       0.12
+      ],
+      "in": "whip",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "crouch"
+     ],
+     "sfx": [
+      {
+       "sfx": "scratch",
+       "word": "out",
+       "gain_db": -10
+      }
+     ]
+    },
+    {
+     "text": "You're just a shorter target with sore knees.",
+     "visual_prompt": "Her legs wobble.",
+     "world_cam": {
+      "target": "crouch",
+      "size": 0.95,
+      "end_size": 1.06,
+      "dir": [
+       -0.35,
+       -1,
+       0.03
+      ],
+      "in": "glide",
+      "lens": 40
+     },
+     "caption_highlight": [
+      "shorter"
+     ],
+     "sfx": [
+      {
+       "sfx": "boing",
+       "word": "knees",
+       "gain_db": -12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "car",
+   "narration": "Run to a real building, or a car with a hard metal roof. The metal carries the current around you. Windows up, hands off the metal. That part isn't a joke.",
+   "humour": "serious",
+   "shots": [
+    {
+     "text": "Run to a real building, or a car with a hard metal roof.",
+     "visual_prompt": "Both sprint to the car.",
+     "world_cam": {
+      "target": "run",
+      "size": 0.75,
+      "end_size": 0.8,
+      "dir": [
+       -0.35,
+       -1,
+       0.1
+      ],
+      "in": "whip",
+      "lens": 28
+     },
+     "caption_highlight": [
+      "car"
+     ],
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "Run",
+       "gain_db": -10
+      }
+     ]
+    },
+    {
+     "text": "The metal carries the current around you. Windows up, hands off the metal. That part isn't a joke.",
+     "visual_prompt": "The bolt hits the roof, current flows over the shell into the ground, both sit safe inside.",
+     "world_cam": {
+      "target": "car",
+      "size": 0.85,
+      "end_size": 0.95,
+      "dir": [
+       0.7,
+       -1,
+       0.12
+      ],
+      "in": "cut",
+      "lens": 32,
+      "reframe": [
+       {
+        "word": "Windows",
+        "target": "car_window",
+        "size": 0.75,
+        "dir": [
+         0.25,
+         -1,
+         0.12
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "around"
+     ],
+     "sfx": [
+      {
+       "sfx": "thunder",
+       "word": "metal",
+       "gain_db": -6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "ending",
+   "narration": "Then wait thirty minutes after the last thunder. Your hair will calm down. The tree can keep your hat.",
+   "humour": "the tree keeps the hat",
+   "shots": [
+    {
+     "text": "Then wait thirty minutes after the last thunder.",
+     "visual_prompt": "Sun returns; both wait in the car.",
+     "world_cam": {
+      "target": "car_window",
+      "size": 0.75,
+      "end_size": 0.84,
+      "dir": [
+       -0.35,
+       -1,
+       0.08
+      ],
+      "in": "whip",
+      "lens": 40
+     },
+     "caption_highlight": [
+      "thirty"
+     ],
+     "sfx": [
+      {
+       "sfx": "birds",
+       "word": "thunder",
+       "gain_db": -12
+      }
+     ]
+    },
+    {
+     "text": "Your hair will calm down. The tree can keep your hat.",
+     "visual_prompt": "The smoking tree wears the hat on a branch.",
+     "world_cam": {
+      "target": "woman_face",
+      "size": 0.65,
+      "end_size": 0.73,
+      "dir": [
+       -0.5,
+       -1,
+       0.05
+      ],
+      "in": "glide",
+      "lens": 40,
+      "reframe": [
+       {
+        "word": "tree",
+        "target": "hat",
+        "size": 0.7,
+        "dir": [
+         0.1,
+         -1,
+         -0.1
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "hat"
+     ],
+     "sfx": [
+      {
+       "sfx": "pop",
+       "word": "hat",
+       "gain_db": -8
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "Hair standing on end outside can mean lightning is about to strike",
+  "Trees: side flash jumps from a taller object to a person beside it",
+  "Most lightning deaths and injuries come through the ground",
+  "Do not lie flat",
+  "The crouch is no longer advised",
+  "Hard-topped car: the metal shell helps, not the tires; wait 30 minutes after the last thunder"
+ ],
+ "story": {
+  "situation": "your hair suddenly stands up outside",
+  "object": "hair",
+  "secret": "lightning may be about to strike where you stand",
+  "instinct": "fix it, hide under a tree or lie down",
+  "payoff_beat": 5,
+  "hook_anchor": "hair"
+ },
+ "world": {
+  "set": "outdoor park meadow under an approaching storm: one big tree, a parked car, a person whose hair rises"
+ },
+ "roster": {
+  "male": "manuel",
+  "female": "carla"
+ }
+}

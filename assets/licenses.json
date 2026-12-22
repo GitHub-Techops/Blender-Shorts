@@ -264,5 +264,29 @@
   "title": "rocky_trail",
   "author": "Poly Haven",
   "url": "https://polyhaven.com/a/rocky_trail"
+ },
+ "hdri/dikhololo_night": {
+  "license": "CC0",
+  "title": "dikhololo_night HDRI",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/dikhololo_night"
+ },
+ "hdri/industrial_sunset_puresky": {
+  "license": "CC0",
+  "title": "industrial_sunset_puresky HDRI",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/industrial_sunset_puresky"
+ },
+ "hdri/kloofendal_overcast_puresky": {
+  "license": "CC0",
+  "title": "kloofendal_overcast_puresky HDRI",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/kloofendal_overcast_puresky"
+ },
+ "textures/earth_blue_marble": {
+  "license": "Public domain",
+  "title": "Blue Marble: Land Surface, Shallow Water, and Shaded Topography",
+  "author": "NASA Goddard Space Flight Center",
+  "url": "https://visibleearth.nasa.gov/images/57752"
  }
-}
+}

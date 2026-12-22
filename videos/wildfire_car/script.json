@@ -1,0 +1,471 @@
+{
+ "youtube_title": "Never Leave Your Car In A Wildfire 🔥",
+ "hashtags": [
+  "shorts",
+  "wildfire",
+  "survival"
+ ],
+ "upload_title": "Never Leave Your Car In A Wildfire 🔥",
+ "description": "",
+ "idea_id": "wildfire_car",
+ "status": "user approved the topic and waived per-script approval, 2026-12-22",
+ "target_seconds": [
+  45,
+  50
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "If a wildfire traps you on the road, don't jump out and run. Your car might be the best shield you've got.",
+   "humour": "best shield",
+   "shots": [
+    {
+     "text": "If a wildfire traps you on the road,",
+     "visual_prompt": "Frame 1: flames lick past the car's windshield, embers streaming.",
+     "world_cam": {
+      "target": "car",
+      "size": 0.8,
+      "end_size": 0.9,
+      "dir": [
+       -0.6,
+       -1,
+       0.15
+      ],
+      "in": "cut",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "wildfire"
+     ],
+     "sfx": [
+      {
+       "sfx": "sizzle",
+       "word": "wildfire",
+       "gain_db": -6
+      }
+     ]
+    },
+    {
+     "text": "don't jump out and run. Your car might be the best shield you've got.",
+     "visual_prompt": "His hand grabs the door handle, hers grabs his collar.",
+     "world_cam": {
+      "target": "car_window",
+      "size": 0.75,
+      "end_size": 0.84,
+      "dir": [
+       -0.45,
+       -1,
+       0.1
+      ],
+      "in": "glide",
+      "lens": 40
+     },
+     "caption_highlight": [
+      "shield"
+     ],
+     "sfx": [
+      {
+       "sfx": "clunk",
+       "word": "run",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "heat",
+   "narration": "The heat hits you before the flames do. It travels through the air like sunlight. Out there on foot, you're the marshmallow.",
+   "humour": "the marshmallow",
+   "shots": [
+    {
+     "text": "The heat hits you before the flames do. It travels through the air like sunlight.",
+     "visual_prompt": "Orange heat rays sweep from the trees to a glass figure on the road.",
+     "world_cam": {
+      "target": "runner",
+      "size": 0.72,
+      "end_size": 0.79,
+      "dir": [
+       -0.55,
+       -1,
+       0.1
+      ],
+      "in": "cut",
+      "lens": 32
+     },
+     "caption_highlight": [
+      "heat"
+     ],
+     "sfx": [
+      {
+       "sfx": "hiss",
+       "word": "heat",
+       "gain_db": -8
+      }
+     ]
+    },
+    {
+     "text": "Out there on foot, you're the marshmallow.",
+     "visual_prompt": "The figure glows toasty brown at the edges.",
+     "world_cam": {
+      "target": "melt",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       0.15,
+       -1,
+       0.06
+      ],
+      "in": "glide",
+      "lens": 40
+     },
+     "caption_highlight": [
+      "marshmallow"
+     ],
+     "sfx": [
+      {
+       "sfx": "pop",
+       "word": "marshmallow",
+       "gain_db": -8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "race",
+   "narration": "And a wildfire can outrun you, especially uphill. It has wind. You have two legs and some regret.",
+   "humour": "two legs and regret",
+   "shots": [
+    {
+     "text": "And a wildfire can outrun you, especially uphill.",
+     "visual_prompt": "The fire front races a running figure and wins.",
+     "world_cam": {
+      "target": "front",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       -0.05,
+       -1,
+       0.12
+      ],
+      "in": "cut",
+      "lens": 28
+     },
+     "caption_highlight": [
+      "outrun"
+     ],
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "outrun",
+       "gain_db": -6
+      }
+     ]
+    },
+    {
+     "text": "It has wind. You have two legs and some regret.",
+     "visual_prompt": "He runs in place, looking back.",
+     "world_cam": {
+      "target": "runner",
+      "size": 0.75,
+      "end_size": 0.83,
+      "dir": [
+       0.12,
+       -1,
+       0.06
+      ],
+      "in": "glide",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "regret"
+     ],
+     "sfx": [
+      {
+       "sfx": "scratch",
+       "word": "regret",
+       "gain_db": -12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "park",
+   "narration": "If you can't drive out, park away from trees and bushes. Bare pavement is perfect. For once, the worst parking spot wins.",
+   "humour": "boring parking wins",
+   "shots": [
+    {
+     "text": "If you can't drive out, park away from trees and bushes. Bare pavement is perfect.",
+     "visual_prompt": "The car rolls to a wide bare spot; a green ring marks it.",
+     "world_cam": {
+      "target": "car_wide",
+      "size": 0.62,
+      "end_size": 0.68,
+      "dir": [
+       0.1,
+       -0.9,
+       0.62
+      ],
+      "in": "cut",
+      "lens": 28
+     },
+     "caption_highlight": [
+      "park"
+     ],
+     "sfx": [
+      {
+       "sfx": "ding",
+       "word": "perfect",
+       "gain_db": -12
+      }
+     ]
+    },
+    {
+     "text": "For once, the worst parking spot wins.",
+     "visual_prompt": "A lonely car in a huge empty space.",
+     "world_cam": {
+      "target": "car_wide",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       -0.1,
+       -0.9,
+       0.6
+      ],
+      "in": "glide",
+      "lens": 28
+     },
+     "caption_highlight": [
+      "wins"
+     ],
+     "sfx": [
+      {
+       "sfx": "pop",
+       "word": "wins",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "inside",
+   "narration": "Engine on, windows up, air on recirculate. Then lie on the floor under a wool blanket. Yes, Grandma's itchy one. Grandma was right.",
+   "humour": "grandma's blanket",
+   "shots": [
+    {
+     "text": "Engine on, windows up, air on recirculate. Then lie on the floor under a wool blanket.",
+     "visual_prompt": "X-ray car: air loops inside, both duck down under a blanket.",
+     "world_cam": {
+      "target": "car",
+      "size": 0.85,
+      "end_size": 0.95,
+      "dir": [
+       0.5,
+       -1,
+       0.16
+      ],
+      "in": "whip",
+      "lens": 32,
+      "reframe": [
+       {
+        "word": "Then",
+        "target": "cabin",
+        "size": 0.8,
+        "dir": [
+         -0.35,
+         -1,
+         0.3
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "floor"
+     ],
+     "sfx": [
+      {
+       "sfx": "whir",
+       "word": "Engine",
+       "gain_db": -10
+      }
+     ]
+    },
+    {
+     "text": "Yes, Grandma's itchy one. Grandma was right.",
+     "visual_prompt": "The heat bounces off the blanket; one hand scratches.",
+     "world_cam": {
+      "target": "itch",
+      "size": 0.7,
+      "end_size": 0.77,
+      "dir": [
+       -0.7,
+       -1,
+       0.25
+      ],
+      "in": "glide",
+      "lens": 42
+     },
+     "caption_highlight": [
+      "Grandma's"
+     ],
+     "sfx": [
+      {
+       "sfx": "rustle",
+       "word": "itchy",
+       "gain_db": -8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "stay",
+   "narration": "Call 911, and stay inside until the fire front passes. It gets hot, but outside is much hotter. That part isn't a joke.",
+   "humour": "serious",
+   "shots": [
+    {
+     "text": "Call 911, and stay inside until the fire front passes. It gets hot, but outside is much hotter. That part isn't a joke.",
+     "visual_prompt": "The front rolls past the car and moves on.",
+     "world_cam": {
+      "target": "cabin",
+      "size": 0.75,
+      "end_size": 0.83,
+      "dir": [
+       -0.3,
+       -1,
+       0.22
+      ],
+      "in": "whip",
+      "lens": 30,
+      "reframe": [
+       {
+        "word": "outside",
+        "target": "fire",
+        "size": 0.8,
+        "dir": [
+         0.3,
+         -1,
+         0.05
+        ],
+        "in_frames": 9
+       },
+       {
+        "word": "That",
+        "target": "cabin",
+        "size": 0.8,
+        "dir": [
+         -0.5,
+         -1,
+         0.25
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "inside"
+     ],
+     "sfx": [
+      {
+       "sfx": "hiss",
+       "word": "front",
+       "gain_db": -8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "ending",
+   "narration": "The best plan? Leave early, before any of this happens. Then the only thing getting roasted is your parking.",
+   "humour": "roasted parking",
+   "shots": [
+    {
+     "text": "The best plan? Leave early, before any of this happens.",
+     "visual_prompt": "Blue sky replay: they drive off early.",
+     "world_cam": {
+      "target": "drive",
+      "size": 0.7,
+      "end_size": 0.77,
+      "dir": [
+       -0.4,
+       -1,
+       0.14
+      ],
+      "in": "cut",
+      "lens": 30
+     },
+     "caption_highlight": [
+      "early"
+     ],
+     "sfx": [
+      {
+       "sfx": "birds",
+       "word": "early",
+       "gain_db": -12
+      }
+     ]
+    },
+    {
+     "text": "Then the only thing getting roasted is your parking.",
+     "visual_prompt": "The car sits badly across two spots.",
+     "world_cam": {
+      "target": "bay",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       0.15,
+       -1,
+       0.2
+      ],
+      "in": "cut",
+      "lens": 30
+     },
+     "caption_highlight": [
+      "parking"
+     ],
+     "sfx": [
+      {
+       "sfx": "ding",
+       "word": "parking",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "If trapped, stay in the vehicle; it is safer than open exposure to flames and radiant heat; a building is better",
+  "Engine on, windows up, AC on recirculation, lie on the floor under a natural-fibre blanket, stay until the fire passes",
+  "Park clear of vegetation, call 911",
+  "A wildfire can outrun a person, faster uphill"
+ ],
+ "story": {
+  "situation": "a wildfire traps you on the road",
+  "object": "car",
+  "secret": "the car can be a heat shield",
+  "instinct": "jump out and run",
+  "payoff_beat": 4,
+  "hook_anchor": "car"
+ },
+ "world": {
+  "set": "outdoor road between burning firs under an orange smoky sky, a car with two people"
+ },
+ "roster": {
+  "male": "manuel",
+  "female": "carla"
+ }
+}

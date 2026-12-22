@@ -1,0 +1,1120 @@
+{
+  "fps": 24,
+  "total_seconds": 45.855,
+  "total_frames": 1101,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "If you ever see a flash brighter than the sun,",
+      "start": 0.0,
+      "end": 2.32,
+      "frame_start": 0,
+      "frame_end": 56,
+      "frames": 56
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "don't look at it. You may only have a few seconds.",
+      "start": 2.32,
+      "end": 4.784,
+      "frame_start": 56,
+      "frame_end": 115,
+      "frames": 59
+    },
+    {
+      "shot": 3,
+      "beat": 1,
+      "text": "Light gets there first. The blast wave comes behind it, slower, like thunder after lightning.",
+      "start": 4.784,
+      "end": 9.804,
+      "frame_start": 115,
+      "frame_end": 235,
+      "frames": 120
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "So use the gap. Do not spend it filming.",
+      "start": 9.804,
+      "end": 12.044,
+      "frame_start": 235,
+      "frame_end": 289,
+      "frames": 54
+    },
+    {
+      "shot": 5,
+      "beat": 2,
+      "text": "Drop face down behind something solid, and cover your head.",
+      "start": 12.044,
+      "end": 15.164,
+      "frame_start": 289,
+      "frame_end": 364,
+      "frames": 75
+    },
+    {
+      "shot": 6,
+      "beat": 2,
+      "text": "The ground is your best friend now. Hug it like it owes you money.",
+      "start": 15.164,
+      "end": 18.195,
+      "frame_start": 364,
+      "frame_end": 437,
+      "frames": 73
+    },
+    {
+      "shot": 7,
+      "beat": 3,
+      "text": "Stay down until the shock wave passes, because windows are sneaky.",
+      "start": 18.195,
+      "end": 21.835,
+      "frame_start": 437,
+      "frame_end": 524,
+      "frames": 87
+    },
+    {
+      "shot": 8,
+      "beat": 3,
+      "text": "They look harmless, and then they're suddenly everywhere.",
+      "start": 21.835,
+      "end": 24.458,
+      "frame_start": 524,
+      "frame_end": 587,
+      "frames": 63
+    },
+    {
+      "shot": 9,
+      "beat": 4,
+      "text": "Now you have a timer. Radioactive dust, called fallout, may take ten minutes or more to arrive.",
+      "start": 24.458,
+      "end": 29.218,
+      "frame_start": 587,
+      "frame_end": 701,
+      "frames": 114
+    },
+    {
+      "shot": 10,
+      "beat": 4,
+      "text": "Get inside brick or concrete. Basement, or the middle of the building.",
+      "start": 29.218,
+      "end": 32.491,
+      "frame_start": 701,
+      "frame_end": 780,
+      "frames": 79
+    },
+    {
+      "shot": 11,
+      "beat": 5,
+      "text": "Take off your outer clothes, wash, and stay inside for at least a day. That part isn't a joke.",
+      "start": 32.491,
+      "end": 37.734,
+      "frame_start": 780,
+      "frame_end": 906,
+      "frames": 126
+    },
+    {
+      "shot": 12,
+      "beat": 6,
+      "text": "Why a day? Fallout fades fast, so the first hours are the worst.",
+      "start": 37.734,
+      "end": 41.654,
+      "frame_start": 906,
+      "frame_end": 1000,
+      "frames": 94
+    },
+    {
+      "shot": 13,
+      "beat": 6,
+      "text": "And finally, you have a perfect excuse to cancel everything. Even the dentist.",
+      "start": 41.654,
+      "end": 45.855,
+      "frame_start": 1000,
+      "frame_end": 1101,
+      "frames": 101
+    }
+  ],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.18,
+      "beat": 0
+    },
+    {
+      "word": "you",
+      "start": 0.18,
+      "end": 0.28,
+      "beat": 0
+    },
+    {
+      "word": "ever",
+      "start": 0.28,
+      "end": 0.48,
+      "beat": 0
+    },
+    {
+      "word": "see",
+      "start": 0.48,
+      "end": 0.72,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 0.72,
+      "end": 0.8,
+      "beat": 0
+    },
+    {
+      "word": "flash",
+      "start": 0.8,
+      "end": 1.08,
+      "beat": 0
+    },
+    {
+      "word": "brighter",
+      "start": 1.08,
+      "end": 1.42,
+      "beat": 0
+    },
+    {
+      "word": "than",
+      "start": 1.42,
+      "end": 1.7,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 1.7,
+      "end": 1.84,
+      "beat": 0
+    },
+    {
+      "word": "sun,",
+      "start": 1.84,
+      "end": 2.08,
+      "beat": 0
+    },
+    {
+      "word": "don't",
+      "start": 2.32,
+      "end": 2.54,
+      "beat": 0
+    },
+    {
+      "word": "look",
+      "start": 2.54,
+      "end": 2.68,
+      "beat": 0
+    },
+    {
+      "word": "at",
+      "start": 2.68,
+      "end": 2.88,
+      "beat": 0
+    },
+    {
+      "word": "it.",
+      "start": 2.88,
+      "end": 2.96,
+      "beat": 0
+    },
+    {
+      "word": "You",
+      "start": 3.08,
+      "end": 3.18,
+      "beat": 0
+    },
+    {
+      "word": "may",
+      "start": 3.18,
+      "end": 3.32,
+      "beat": 0
+    },
+    {
+      "word": "only",
+      "start": 3.32,
+      "end": 3.56,
+      "beat": 0
+    },
+    {
+      "word": "have",
+      "start": 3.56,
+      "end": 3.78,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 3.78,
+      "end": 3.9,
+      "beat": 0
+    },
+    {
+      "word": "few",
+      "start": 3.9,
+      "end": 4.08,
+      "beat": 0
+    },
+    {
+      "word": "seconds.",
+      "start": 4.08,
+      "end": 4.4,
+      "beat": 0
+    },
+    {
+      "word": "Light",
+      "start": 4.784,
+      "end": 5.004,
+      "beat": 1
+    },
+    {
+      "word": "gets",
+      "start": 5.004,
+      "end": 5.224,
+      "beat": 1
+    },
+    {
+      "word": "there",
+      "start": 5.224,
+      "end": 5.504,
+      "beat": 1
+    },
+    {
+      "word": "first.",
+      "start": 5.504,
+      "end": 5.804,
+      "beat": 1
+    },
+    {
+      "word": "The",
+      "start": 6.084,
+      "end": 6.164,
+      "beat": 1
+    },
+    {
+      "word": "blast",
+      "start": 6.164,
+      "end": 6.504,
+      "beat": 1
+    },
+    {
+      "word": "wave",
+      "start": 6.504,
+      "end": 6.744,
+      "beat": 1
+    },
+    {
+      "word": "comes",
+      "start": 6.744,
+      "end": 7.044,
+      "beat": 1
+    },
+    {
+      "word": "behind",
+      "start": 7.044,
+      "end": 7.384,
+      "beat": 1
+    },
+    {
+      "word": "it,",
+      "start": 7.384,
+      "end": 7.664,
+      "beat": 1
+    },
+    {
+      "word": "slower,",
+      "start": 7.744,
+      "end": 8.004,
+      "beat": 1
+    },
+    {
+      "word": "like",
+      "start": 8.344,
+      "end": 8.484,
+      "beat": 1
+    },
+    {
+      "word": "thunder",
+      "start": 8.484,
+      "end": 8.904,
+      "beat": 1
+    },
+    {
+      "word": "after",
+      "start": 8.904,
+      "end": 9.184,
+      "beat": 1
+    },
+    {
+      "word": "lightning.",
+      "start": 9.184,
+      "end": 9.564,
+      "beat": 1
+    },
+    {
+      "word": "So",
+      "start": 9.804,
+      "end": 9.904,
+      "beat": 1
+    },
+    {
+      "word": "use",
+      "start": 9.904,
+      "end": 10.164,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 10.164,
+      "end": 10.344,
+      "beat": 1
+    },
+    {
+      "word": "gap.",
+      "start": 10.344,
+      "end": 10.584,
+      "beat": 1
+    },
+    {
+      "word": "Do",
+      "start": 10.784,
+      "end": 10.844,
+      "beat": 1
+    },
+    {
+      "word": "not",
+      "start": 10.844,
+      "end": 11.024,
+      "beat": 1
+    },
+    {
+      "word": "spend",
+      "start": 11.024,
+      "end": 11.264,
+      "beat": 1
+    },
+    {
+      "word": "it",
+      "start": 11.264,
+      "end": 11.424,
+      "beat": 1
+    },
+    {
+      "word": "filming.",
+      "start": 11.424,
+      "end": 11.704,
+      "beat": 1
+    },
+    {
+      "word": "Drop",
+      "start": 12.044,
+      "end": 12.244,
+      "beat": 2
+    },
+    {
+      "word": "face",
+      "start": 12.244,
+      "end": 12.584,
+      "beat": 2
+    },
+    {
+      "word": "down",
+      "start": 12.584,
+      "end": 12.844,
+      "beat": 2
+    },
+    {
+      "word": "behind",
+      "start": 12.844,
+      "end": 13.104,
+      "beat": 2
+    },
+    {
+      "word": "something",
+      "start": 13.104,
+      "end": 13.504,
+      "beat": 2
+    },
+    {
+      "word": "solid,",
+      "start": 13.504,
+      "end": 13.964,
+      "beat": 2
+    },
+    {
+      "word": "and",
+      "start": 14.124,
+      "end": 14.184,
+      "beat": 2
+    },
+    {
+      "word": "cover",
+      "start": 14.184,
+      "end": 14.444,
+      "beat": 2
+    },
+    {
+      "word": "your",
+      "start": 14.444,
+      "end": 14.644,
+      "beat": 2
+    },
+    {
+      "word": "head.",
+      "start": 14.644,
+      "end": 14.904,
+      "beat": 2
+    },
+    {
+      "word": "The",
+      "start": 15.164,
+      "end": 15.264,
+      "beat": 2
+    },
+    {
+      "word": "ground",
+      "start": 15.264,
+      "end": 15.504,
+      "beat": 2
+    },
+    {
+      "word": "is",
+      "start": 15.504,
+      "end": 15.684,
+      "beat": 2
+    },
+    {
+      "word": "your",
+      "start": 15.684,
+      "end": 15.784,
+      "beat": 2
+    },
+    {
+      "word": "best",
+      "start": 15.784,
+      "end": 16.024,
+      "beat": 2
+    },
+    {
+      "word": "friend",
+      "start": 16.024,
+      "end": 16.304,
+      "beat": 2
+    },
+    {
+      "word": "now.",
+      "start": 16.304,
+      "end": 16.524,
+      "beat": 2
+    },
+    {
+      "word": "Hug",
+      "start": 16.844,
+      "end": 16.984,
+      "beat": 2
+    },
+    {
+      "word": "it",
+      "start": 16.984,
+      "end": 17.144,
+      "beat": 2
+    },
+    {
+      "word": "like",
+      "start": 17.144,
+      "end": 17.284,
+      "beat": 2
+    },
+    {
+      "word": "it",
+      "start": 17.284,
+      "end": 17.404,
+      "beat": 2
+    },
+    {
+      "word": "owes",
+      "start": 17.404,
+      "end": 17.564,
+      "beat": 2
+    },
+    {
+      "word": "you",
+      "start": 17.564,
+      "end": 17.744,
+      "beat": 2
+    },
+    {
+      "word": "money.",
+      "start": 17.744,
+      "end": 17.944,
+      "beat": 2
+    },
+    {
+      "word": "Stay",
+      "start": 18.195,
+      "end": 18.475,
+      "beat": 3
+    },
+    {
+      "word": "down",
+      "start": 18.475,
+      "end": 18.755,
+      "beat": 3
+    },
+    {
+      "word": "until",
+      "start": 18.755,
+      "end": 18.975,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 18.975,
+      "end": 19.155,
+      "beat": 3
+    },
+    {
+      "word": "shock",
+      "start": 19.155,
+      "end": 19.395,
+      "beat": 3
+    },
+    {
+      "word": "wave",
+      "start": 19.395,
+      "end": 19.615,
+      "beat": 3
+    },
+    {
+      "word": "passes,",
+      "start": 19.615,
+      "end": 20.075,
+      "beat": 3
+    },
+    {
+      "word": "because",
+      "start": 20.315,
+      "end": 20.495,
+      "beat": 3
+    },
+    {
+      "word": "windows",
+      "start": 20.495,
+      "end": 20.835,
+      "beat": 3
+    },
+    {
+      "word": "are",
+      "start": 20.835,
+      "end": 21.055,
+      "beat": 3
+    },
+    {
+      "word": "sneaky.",
+      "start": 21.055,
+      "end": 21.375,
+      "beat": 3
+    },
+    {
+      "word": "They",
+      "start": 21.835,
+      "end": 21.955,
+      "beat": 3
+    },
+    {
+      "word": "look",
+      "start": 21.955,
+      "end": 22.155,
+      "beat": 3
+    },
+    {
+      "word": "harmless,",
+      "start": 22.155,
+      "end": 22.535,
+      "beat": 3
+    },
+    {
+      "word": "and",
+      "start": 22.835,
+      "end": 22.955,
+      "beat": 3
+    },
+    {
+      "word": "then",
+      "start": 22.955,
+      "end": 23.075,
+      "beat": 3
+    },
+    {
+      "word": "they're",
+      "start": 23.075,
+      "end": 23.235,
+      "beat": 3
+    },
+    {
+      "word": "suddenly",
+      "start": 23.235,
+      "end": 23.555,
+      "beat": 3
+    },
+    {
+      "word": "everywhere.",
+      "start": 23.555,
+      "end": 24.035,
+      "beat": 3
+    },
+    {
+      "word": "Now",
+      "start": 24.458,
+      "end": 24.678,
+      "beat": 4
+    },
+    {
+      "word": "you",
+      "start": 24.678,
+      "end": 24.838,
+      "beat": 4
+    },
+    {
+      "word": "have",
+      "start": 24.838,
+      "end": 24.998,
+      "beat": 4
+    },
+    {
+      "word": "a",
+      "start": 24.998,
+      "end": 25.058,
+      "beat": 4
+    },
+    {
+      "word": "timer.",
+      "start": 25.058,
+      "end": 25.458,
+      "beat": 4
+    },
+    {
+      "word": "Radioactive",
+      "start": 25.698,
+      "end": 26.118,
+      "beat": 4
+    },
+    {
+      "word": "dust,",
+      "start": 26.118,
+      "end": 26.418,
+      "beat": 4
+    },
+    {
+      "word": "called",
+      "start": 26.618,
+      "end": 26.778,
+      "beat": 4
+    },
+    {
+      "word": "fallout,",
+      "start": 26.778,
+      "end": 27.278,
+      "beat": 4
+    },
+    {
+      "word": "may",
+      "start": 27.378,
+      "end": 27.458,
+      "beat": 4
+    },
+    {
+      "word": "take",
+      "start": 27.458,
+      "end": 27.678,
+      "beat": 4
+    },
+    {
+      "word": "ten",
+      "start": 27.678,
+      "end": 27.918,
+      "beat": 4
+    },
+    {
+      "word": "minutes",
+      "start": 27.918,
+      "end": 28.118,
+      "beat": 4
+    },
+    {
+      "word": "or",
+      "start": 28.118,
+      "end": 28.318,
+      "beat": 4
+    },
+    {
+      "word": "more",
+      "start": 28.318,
+      "end": 28.498,
+      "beat": 4
+    },
+    {
+      "word": "to",
+      "start": 28.498,
+      "end": 28.678,
+      "beat": 4
+    },
+    {
+      "word": "arrive.",
+      "start": 28.678,
+      "end": 28.978,
+      "beat": 4
+    },
+    {
+      "word": "Get",
+      "start": 29.218,
+      "end": 29.298,
+      "beat": 4
+    },
+    {
+      "word": "inside",
+      "start": 29.298,
+      "end": 29.538,
+      "beat": 4
+    },
+    {
+      "word": "brick",
+      "start": 29.538,
+      "end": 29.858,
+      "beat": 4
+    },
+    {
+      "word": "or",
+      "start": 29.858,
+      "end": 30.238,
+      "beat": 4
+    },
+    {
+      "word": "concrete.",
+      "start": 30.238,
+      "end": 30.618,
+      "beat": 4
+    },
+    {
+      "word": "Basement,",
+      "start": 30.838,
+      "end": 31.138,
+      "beat": 4
+    },
+    {
+      "word": "or",
+      "start": 31.298,
+      "end": 31.418,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 31.418,
+      "end": 31.538,
+      "beat": 4
+    },
+    {
+      "word": "middle",
+      "start": 31.538,
+      "end": 31.758,
+      "beat": 4
+    },
+    {
+      "word": "of",
+      "start": 31.758,
+      "end": 31.918,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 31.918,
+      "end": 32.018,
+      "beat": 4
+    },
+    {
+      "word": "building.",
+      "start": 32.018,
+      "end": 32.238,
+      "beat": 4
+    },
+    {
+      "word": "Take",
+      "start": 32.491,
+      "end": 32.671,
+      "beat": 5
+    },
+    {
+      "word": "off",
+      "start": 32.671,
+      "end": 32.891,
+      "beat": 5
+    },
+    {
+      "word": "your",
+      "start": 32.891,
+      "end": 33.011,
+      "beat": 5
+    },
+    {
+      "word": "outer",
+      "start": 33.011,
+      "end": 33.211,
+      "beat": 5
+    },
+    {
+      "word": "clothes,",
+      "start": 33.211,
+      "end": 33.571,
+      "beat": 5
+    },
+    {
+      "word": "wash,",
+      "start": 33.911,
+      "end": 34.251,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 34.531,
+      "end": 34.571,
+      "beat": 5
+    },
+    {
+      "word": "stay",
+      "start": 34.571,
+      "end": 34.851,
+      "beat": 5
+    },
+    {
+      "word": "inside",
+      "start": 34.851,
+      "end": 35.211,
+      "beat": 5
+    },
+    {
+      "word": "for",
+      "start": 35.211,
+      "end": 35.491,
+      "beat": 5
+    },
+    {
+      "word": "at",
+      "start": 35.491,
+      "end": 35.611,
+      "beat": 5
+    },
+    {
+      "word": "least",
+      "start": 35.611,
+      "end": 35.811,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 35.811,
+      "end": 35.991,
+      "beat": 5
+    },
+    {
+      "word": "day.",
+      "start": 35.991,
+      "end": 36.191,
+      "beat": 5
+    },
+    {
+      "word": "That",
+      "start": 36.391,
+      "end": 36.551,
+      "beat": 5
+    },
+    {
+      "word": "part",
+      "start": 36.551,
+      "end": 36.771,
+      "beat": 5
+    },
+    {
+      "word": "isn't",
+      "start": 36.771,
+      "end": 37.171,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 37.171,
+      "end": 37.191,
+      "beat": 5
+    },
+    {
+      "word": "joke.",
+      "start": 37.191,
+      "end": 37.391,
+      "beat": 5
+    },
+    {
+      "word": "Why",
+      "start": 37.734,
+      "end": 37.954,
+      "beat": 6
+    },
+    {
+      "word": "a",
+      "start": 37.954,
+      "end": 38.114,
+      "beat": 6
+    },
+    {
+      "word": "day?",
+      "start": 38.114,
+      "end": 38.334,
+      "beat": 6
+    },
+    {
+      "word": "Fallout",
+      "start": 38.594,
+      "end": 38.914,
+      "beat": 6
+    },
+    {
+      "word": "fades",
+      "start": 38.914,
+      "end": 39.354,
+      "beat": 6
+    },
+    {
+      "word": "fast,",
+      "start": 39.354,
+      "end": 39.714,
+      "beat": 6
+    },
+    {
+      "word": "so",
+      "start": 39.974,
+      "end": 40.074,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 40.074,
+      "end": 40.234,
+      "beat": 6
+    },
+    {
+      "word": "first",
+      "start": 40.234,
+      "end": 40.414,
+      "beat": 6
+    },
+    {
+      "word": "hours",
+      "start": 40.414,
+      "end": 40.774,
+      "beat": 6
+    },
+    {
+      "word": "are",
+      "start": 40.774,
+      "end": 40.934,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 40.934,
+      "end": 41.054,
+      "beat": 6
+    },
+    {
+      "word": "worst.",
+      "start": 41.054,
+      "end": 41.334,
+      "beat": 6
+    },
+    {
+      "word": "And",
+      "start": 41.654,
+      "end": 41.774,
+      "beat": 6
+    },
+    {
+      "word": "finally,",
+      "start": 41.774,
+      "end": 42.134,
+      "beat": 6
+    },
+    {
+      "word": "you",
+      "start": 42.314,
+      "end": 42.414,
+      "beat": 6
+    },
+    {
+      "word": "have",
+      "start": 42.414,
+      "end": 42.554,
+      "beat": 6
+    },
+    {
+      "word": "a",
+      "start": 42.554,
+      "end": 42.634,
+      "beat": 6
+    },
+    {
+      "word": "perfect",
+      "start": 42.634,
+      "end": 42.974,
+      "beat": 6
+    },
+    {
+      "word": "excuse",
+      "start": 42.974,
+      "end": 43.314,
+      "beat": 6
+    },
+    {
+      "word": "to",
+      "start": 43.314,
+      "end": 43.634,
+      "beat": 6
+    },
+    {
+      "word": "cancel",
+      "start": 43.634,
+      "end": 43.934,
+      "beat": 6
+    },
+    {
+      "word": "everything.",
+      "start": 43.934,
+      "end": 44.414,
+      "beat": 6
+    },
+    {
+      "word": "Even",
+      "start": 44.754,
+      "end": 44.954,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 44.954,
+      "end": 45.134,
+      "beat": 6
+    },
+    {
+      "word": "dentist.",
+      "start": 45.134,
+      "end": 45.414,
+      "beat": 6
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "aligned"
+  }
+}

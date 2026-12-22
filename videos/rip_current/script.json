@@ -1,0 +1,476 @@
+{
+ "youtube_title": "Never Swim Straight Back From A Rip Current 🌊",
+ "hashtags": [
+  "shorts",
+  "ocean",
+  "survival"
+ ],
+ "upload_title": "Never Swim Straight Back From A Rip Current 🌊",
+ "description": "",
+ "idea_id": "rip_current",
+ "status": "user approved the topic and waived per-script approval, 2026-12-22",
+ "target_seconds": [
+  45,
+  50
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "If the ocean starts dragging you away from the beach, don't swim straight back. That's exactly how a rip current wins.",
+   "humour": "how it wins",
+   "shots": [
+    {
+     "text": "If the ocean starts dragging you away from the beach,",
+     "visual_prompt": "Frame 1: close on a man sliding backwards through the waves, arms out.",
+     "world_cam": {
+      "target": "swimmer",
+      "size": 0.76,
+      "end_size": 0.84,
+      "dir": [
+       0.25,
+       -1,
+       0.12
+      ],
+      "in": "cut",
+      "lens": 40
+     },
+     "caption_highlight": [
+      "dragging"
+     ],
+     "sfx": [
+      {
+       "sfx": "splash",
+       "word": "ocean",
+       "gain_db": -6
+      }
+     ]
+    },
+    {
+     "text": "don't swim straight back. That's exactly how a rip current wins.",
+     "visual_prompt": "A glowing blue lane opens under him, pointing out to sea.",
+     "world_cam": {
+      "target": "rip",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       0.1,
+       -0.8,
+       0.7
+      ],
+      "in": "cut",
+      "lens": 28
+     },
+     "caption_highlight": [
+      "rip"
+     ],
+     "sfx": [
+      {
+       "sfx": "suck",
+       "word": "rip",
+       "gain_db": -8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "river",
+   "narration": "A rip current is like a fast river hiding in the sea. It can move eight feet a second. That's faster than an Olympic swimmer. And you brought floaties.",
+   "humour": "you brought floaties",
+   "shots": [
+    {
+     "text": "A rip current is like a fast river hiding in the sea. It can move eight feet a second.",
+     "visual_prompt": "From above: arrows stream out through a gap in the breaking waves.",
+     "world_cam": {
+      "target": "lane",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       -0.1,
+       -0.8,
+       0.75
+      ],
+      "in": "glide",
+      "lens": 28
+     },
+     "caption_highlight": [
+      "river"
+     ],
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "fast",
+       "gain_db": -8
+      }
+     ]
+    },
+    {
+     "text": "That's faster than an Olympic swimmer. And you brought floaties.",
+     "visual_prompt": "A tiny duck zooms past him.",
+     "world_cam": {
+      "target": "duck",
+      "size": 0.75,
+      "end_size": 0.83,
+      "dir": [
+       0.25,
+       -1,
+       0.12
+      ],
+      "in": "cut",
+      "lens": 45
+     },
+     "caption_highlight": [
+      "Olympic"
+     ],
+     "sfx": [
+      {
+       "sfx": "quack",
+       "word": "floaties",
+       "gain_db": -6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "taxi",
+   "narration": "It won't pull you under, though. It pulls you out. Think of it as a very rude taxi.",
+   "humour": "a rude taxi",
+   "shots": [
+    {
+     "text": "It won't pull you under, though. It pulls you out.",
+     "visual_prompt": "Split water view: his legs hang in calm water while the lane slides him seaward.",
+     "world_cam": {
+      "target": "pull",
+      "size": 0.75,
+      "end_size": 0.83,
+      "dir": [
+       -0.5,
+       -1,
+       0.42
+      ],
+      "in": "whip",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "out"
+     ],
+     "sfx": [
+      {
+       "sfx": "bloop",
+       "word": "under",
+       "gain_db": -8
+      }
+     ]
+    },
+    {
+     "text": "Think of it as a very rude taxi.",
+     "visual_prompt": "A little yellow TAXI sign pops on his head.",
+     "world_cam": {
+      "target": "swimmer",
+      "size": 0.72,
+      "end_size": 0.8,
+      "dir": [
+       0.35,
+       -1,
+       0.1
+      ],
+      "in": "glide",
+      "lens": 45
+     },
+     "caption_highlight": [
+      "taxi"
+     ],
+     "sfx": [
+      {
+       "sfx": "ding",
+       "word": "taxi",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "treadmill",
+   "narration": "The mistake is fighting it. You swim as hard as you can and go nowhere. Congratulations, you found a treadmill with fish.",
+   "humour": "treadmill with fish",
+   "shots": [
+    {
+     "text": "The mistake is fighting it. You swim as hard as you can and go nowhere.",
+     "visual_prompt": "He splashes hard toward shore and slides back.",
+     "world_cam": {
+      "target": "body",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       -0.6,
+       -1,
+       0.3
+      ],
+      "in": "cut",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "nowhere"
+     ],
+     "sfx": [
+      {
+       "sfx": "splash",
+       "word": "hard",
+       "gain_db": -6
+      }
+     ]
+    },
+    {
+     "text": "Congratulations, you found a treadmill with fish.",
+     "visual_prompt": "A red X on the straight arrow to the beach.",
+     "world_cam": {
+      "target": "body",
+      "size": 0.72,
+      "end_size": 0.79,
+      "dir": [
+       0.15,
+       -0.8,
+       0.75
+      ],
+      "in": "glide",
+      "lens": 30
+     },
+     "caption_highlight": [
+      "treadmill"
+     ],
+     "sfx": [
+      {
+       "sfx": "scratch",
+       "word": "treadmill",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "sideways",
+   "narration": "So swim sideways, along the beach. Rip currents are usually narrow. When the pull lets go, angle back to the sand.",
+   "humour": "sideways",
+   "shots": [
+    {
+     "text": "So swim sideways, along the beach. Rip currents are usually narrow.",
+     "visual_prompt": "A yellow arrow points sideways; he crosses the edge of the glow.",
+     "world_cam": {
+      "target": "edge",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       0.1,
+       -0.8,
+       0.7
+      ],
+      "in": "cut",
+      "lens": 30
+     },
+     "caption_highlight": [
+      "sideways"
+     ],
+     "sfx": [
+      {
+       "sfx": "shimmer",
+       "word": "sideways",
+       "gain_db": -10
+      }
+     ]
+    },
+    {
+     "text": "When the pull lets go, angle back to the sand.",
+     "visual_prompt": "He rides a small wave in at an angle.",
+     "world_cam": {
+      "target": "body",
+      "size": 0.7,
+      "end_size": 0.77,
+      "dir": [
+       -0.35,
+       -1,
+       0.7
+      ],
+      "in": "glide",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "angle"
+     ],
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "angle",
+       "gain_db": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "float",
+   "narration": "Too tired? Float, and wave for help. If it's someone else, throw them something that floats. That part isn't a joke.",
+   "humour": "serious",
+   "shots": [
+    {
+     "text": "Too tired? Float, and wave for help. If it's someone else, throw them something that floats. That part isn't a joke.",
+     "visual_prompt": "He floats and waves; she throws the lifebuoy.",
+     "world_cam": {
+      "target": "body",
+      "size": 0.8,
+      "end_size": 0.88,
+      "dir": [
+       0.5,
+       -1,
+       0.45
+      ],
+      "in": "cut",
+      "lens": 38,
+      "reframe": [
+       {
+        "word": "someone",
+        "target": "woman",
+        "size": 0.75,
+        "dir": [
+         0.25,
+         -1,
+         0.05
+        ],
+        "in_frames": 9
+       },
+       {
+        "word": "floats",
+        "target": "buoy",
+        "size": 0.8,
+        "dir": [
+         0.25,
+         -1,
+         0.35
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "Float"
+     ],
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "ending",
+   "narration": "Then walk back up the beach like you meant to do that. Your towel is now a very long way away. Nobody saw anything.",
+   "humour": "you meant to do that",
+   "shots": [
+    {
+     "text": "Then walk back up the beach like you meant to do that.",
+     "visual_prompt": "He strides out of the water, chin up.",
+     "world_cam": {
+      "target": "man",
+      "size": 0.75,
+      "end_size": 0.83,
+      "dir": [
+       0.25,
+       -1,
+       0.12
+      ],
+      "in": "cut",
+      "lens": 35
+     },
+     "caption_highlight": [
+      "meant"
+     ],
+     "sfx": [
+      {
+       "sfx": "stamp",
+       "word": "walk",
+       "gain_db": -10
+      }
+     ]
+    },
+    {
+     "text": "Your towel is now a very long way away. Nobody saw anything.",
+     "visual_prompt": "She saw everything. So did the duck.",
+     "world_cam": {
+      "target": "man",
+      "size": 0.75,
+      "end_size": 0.83,
+      "dir": [
+       0.2,
+       -1,
+       0.08
+      ],
+      "in": "glide",
+      "lens": 35,
+      "reframe": [
+       {
+        "word": "towel",
+        "target": "towel",
+        "size": 0.8,
+        "dir": [
+         0.15,
+         -1,
+         0.1
+        ],
+        "in_frames": 9
+       },
+       {
+        "word": "Nobody",
+        "target": "two",
+        "size": 0.8,
+        "dir": [
+         0.1,
+         -1,
+         0.05
+        ],
+        "in_frames": 9
+       }
+      ]
+     },
+     "caption_highlight": [
+      "towel"
+     ],
+     "sfx": [
+      {
+       "sfx": "quack",
+       "word": "anything",
+       "gain_db": -8
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "Up to eight feet per second, faster than an Olympic swimmer; swim parallel, then back at an angle",
+  "It pulls you away from shore, not under",
+  "If you can't escape, float and call or wave for help",
+  "Throw something that floats, don't become a victim"
+ ],
+ "story": {
+  "situation": "the ocean drags you away from the beach",
+  "object": "rip current",
+  "secret": "swimming straight back is how it wins",
+  "instinct": "swim straight back",
+  "payoff_beat": 4,
+  "hook_anchor": "swimmer"
+ },
+ "world": {
+  "set": "outdoor beach seen from the water: a glowing rip channel through the waves, a swimmer, a woman with a lifebuoy"
+ },
+ "roster": {
+  "male": "mike",
+  "female": "claudia"
+ }
+}

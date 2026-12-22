@@ -39,7 +39,6 @@ Avoid: any "NonCommercial" or "NoDerivs" license; "Free Standard" only after rea
 
 | Asset | Source | License | Note |
 |---|---|---|---|
-| NASA Blue Marble Next Generation | https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/ | Free, CREDIT "NASA Earth Observatory" | Earth topics |
 | CMU motion capture (BVH conversion) | https://mocap.cs.cmu.edu/ | Free for research and commercial products, no resale | Walk/run cycles |
 | Sound effects library | to be chosen (CC0, no account) | - | Pops, whooshes, room tones |
 
@@ -152,3 +151,6 @@ floating blocks); assemble them before use.
 |---|---|---|---|---|---|
 | [downloaded] wooden_bowl_01, sweet_potato, wicker_basket_01, fishermans_hat, watering_can_metal_01, digital_wrist_watch, metal_toolbox, binder_notebook (glTF 2k) | https://polyhaven.com/models | CC0 | 61 MB | assets/models/polyhaven/<name>/ | salad bowl, picnic, ranger's hat, garden, metal gag (sweet_potato and binder_notebook: not used in the film) |
 | [downloaded] weathered_planks (texture 2k) | https://polyhaven.com/a/weathered_planks | CC0 | 10 MB | assets/textures/weathered_planks/ | picnic shelter |
+| [downloaded] pine_tree_01 (982 MB), fir_sapling_medium (88 MB), lifebuoy (9 MB), life_jacket (9 MB) (glTF 2k) | https://polyhaven.com/models | CC0 | 1.09 GB | assets/models/polyhaven/<name>/ | 2026-12-22 survival Shorts |
+| [downloaded] dikhololo_night, industrial_sunset_puresky, kloofendal_overcast_puresky (HDRI 2k) | https://polyhaven.com/hdris | CC0 | 16 MB | assets/hdri/<name>/ | 2026-12-22 survival Shorts |
+| [downloaded] Blue Marble land_shallow_topo, 3840x1920 as earth_day.jpg | https://visibleearth.nasa.gov/images/57752 (NASA; file from Wikimedia Commons) | public domain | <1 MB | assets/textures/earth_blue_marble/ | forest_floor globe |

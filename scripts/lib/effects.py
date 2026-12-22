@@ -381,6 +381,7 @@ def point_light(name, at, color, size, keys):
     bpy.context.scene.collection.objects.link(o)
     o.location = at
     o.visible_glossy = False            # its mirror image on the wet road sat half a metre from the source
+    o.visible_camera = o.visible_transmission = False      # no white disc seen through a car window
     for f, e in keys:
         ld.energy = e
         ld.keyframe_insert("energy", frame=f)
