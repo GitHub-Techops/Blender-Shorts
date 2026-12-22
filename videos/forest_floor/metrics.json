@@ -1,0 +1,61 @@
+{
+ "stages": [
+  {
+   "stage": "render",
+   "minutes": 23.52,
+   "at": "2026-12-22 15:59"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 1.4,
+   "at": "2026-12-22 16:01"
+  }
+ ],
+ "render": {
+  "final_minutes": 21.4,
+  "build_minutes": 2.1,
+  "frames": 2328,
+  "s_per_frame": 0.55,
+  "rerendered_shots": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ]
+ },
+ "assets": {
+  "used": [
+   "characters/claudia",
+   "characters/mike",
+   "hdri/autumn_park",
+   "models/bee",
+   "models/polyhaven",
+   "textures/dirt_floor",
+   "textures/earth_blue_marble",
+   "textures/forest_ground_04",
+   "textures/forest_leaves_02"
+  ],
+  "reused": [
+   "characters/claudia",
+   "characters/mike",
+   "models/polyhaven"
+  ],
+  "new": [
+   "hdri/autumn_park",
+   "models/bee",
+   "textures/dirt_floor",
+   "textures/earth_blue_marble",
+   "textures/forest_ground_04",
+   "textures/forest_leaves_02"
+  ]
+ }
+}

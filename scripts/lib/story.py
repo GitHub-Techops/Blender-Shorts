@@ -365,7 +365,8 @@ def flow(name, paths, total, f0, f1, stops, width=0.012, speed=1.0, strength=9.0
     soft = q.math("POWER", q.math("SUBTRACT", 1.0, lw.outputs["Facing"]), 2.0)
     ends = q.math("MULTIPLY", q.math("MULTIPLY", t, 9.0, clamp=True), q.math("MULTIPLY", q.math("SUBTRACT", 1.0, t), 5.0, clamp=True))
     v = q.n("ShaderNodeValue")
-    for f, x in ((f0 - 1, 0.0), (f0 + fade, 1.0), (f1 - fade, 1.0), (f1, 0.0)):
+    f1 += fade <= 2                                              # a flow that ends on a cut stays on through the last frame
+    for f, x in ((f0 - 1, 0.0), (f0 + fade, 1.0), (f1 - (1 if fade <= 2 else fade), 1.0), (f1, 0.0)):
         v.outputs[0].default_value = x
         v.outputs[0].keyframe_insert("default_value", frame=f)
     front = q.math("SUBTRACT", 1.0, q.n("ShaderNodeNewGeometry").outputs["Backfacing"])
