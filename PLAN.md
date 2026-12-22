@@ -559,3 +559,18 @@ Then: stills of shots 5-9, motion-blurred frames, thumbnail (copy quicksand_*), 
   voiced-frame counts before rejecting; avoid one-word shouted lines for male characters; 3 refine steps at
   704x1280 kept (user: good enough and faster). A background run was killed once for low RAM: ComfyUI kept ~17 GB
   after the run; POST /free before starting anything else.
+
+## power_line_v2 (2026-12-22): same Short, new effects (user on shots 1 and 6: "amazing too good")
+- `scripts/shots/power_line_v2.py` opens the finished power_line world.blend (never saved over) and swaps the effects: additive
+  rings (light on the asphalt, not paint), ballistic sparks that bounce and cool, branching arcs, glass trousers with current
+  inside, glass ghost, curled fingers round phones, face fill light, lens pushes. Voice, script and timing unchanged.
+- "heat" is a reserved attribute name in Cycles (fire grid): a mesh attribute with that name reads 0. Use "hotness".
+- Confetti sparks were camera blur smearing each streak into a plank: `camera_tubes()` parents them to the camera.
+- Three Blenders side by side on frame ranges (`--as-is --final`): 1138 frames in 10 min 40 s vs 13.1 min with one; ~9.4 GB VRAM.
+- outdoor.lawn() on the verge looked dark and patchy with a visible end: removed.
+- C++ motion guide (github cth9191/cpp-motion-guide) tested on power_line: 25x faster, but no textures/reflections; not for finals.
+- User, 2026-12-22: thumbnail is a separate file only, and no 2 s lead-in copy (config thumbnail_tail and lead_in = 0).
+
+Notes for next video:
+1. Effect setup took ~2.5 min with the GPU idle: cache camera matrices and avoid per-frame scene updates.
+2. The finale is still a third lawn; the neighbours' arms are very dark on the shadow side.

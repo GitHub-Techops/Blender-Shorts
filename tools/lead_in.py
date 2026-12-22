@@ -33,6 +33,8 @@ def make(vdir: Path, src: Path | None = None) -> Path:
     """src: the finished video when the folder has no script.json (a long video: tools/make_long.py)."""
     from assemble import video_file
     src = src or video_file(vdir)
+    if seconds() <= 0:                                  # off since 2026-12-22 (user)
+        return src
     dst = src.with_name(f"{src.stem} ({seconds():g}s lead-in for Veyra){src.suffix}")
     if not src.exists():
         raise SystemExit(f"lead_in: {src.name} missing; assemble the video first")

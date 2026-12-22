@@ -426,7 +426,7 @@ def main(video_dir: str):
     title = video_title(script)
     desc = "\n".join(credits) or "(empty)"
     (vdir / "upload.txt").write_text(f"FILE\n{out_file.name}\n\nTITLE\n{title}\n\nDESCRIPTION\n{desc}\n\nTAGS\n(none)\n"
-                                     + (f"\nTHUMBNAIL\n{thumb}\n(also the last {tail:g} s of the video: pick it in the mobile app's frame picker)\n"
+                                     + (f"\nTHUMBNAIL (separate file: attach it while uploading)\n{thumb}\n"
                                         if thumb.exists() else ""),
                                      encoding="utf-8")
     print(f"{out_file.name} and upload.txt written")

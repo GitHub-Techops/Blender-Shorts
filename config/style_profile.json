@@ -511,11 +511,11 @@
   "shot_crf": 12
  },
  "lead_in": {
-  "_doc": "user 2026-12-15: every finished video also gets '<title> (2s lead-in for Veyra).mp4' (tools/lead_in.py, run by make.py final/assemble/leadin): first frame held, silent, for this many seconds, so Veyra's upscale does not cut the first words; the user trims it in Premiere. The upload file is unchanged.",
-  "seconds": 2.0
+  "_doc": "user 2026-12-22: OFF (0), no 2 s pause at the start is needed any more. Above 0, tools/lead_in.py also writes a copy with the first frame held silent for that long (was 2.0 for Veyra from 2026-12-15).",
+  "seconds": 0
  },
  "thumbnail_tail": {
-  "_doc": "user 2026-12-11: the thumbnail (videos/<topic>/thumbnail.jpg) is appended as the last frames of the video so it can be picked as the cover from the frame picker in the YouTube mobile app. Silent tail; assembly stops if the thumbnail is missing.",
-  "seconds": 1.0
+  "_doc": "user 2026-12-22: NOT in the video any more (0). The thumbnail is only a separate file, videos/<topic>/thumbnail.jpg, which the user attaches while uploading. (Was 1.0 from 2026-12-11.)",
+  "seconds": 0
  }
 }

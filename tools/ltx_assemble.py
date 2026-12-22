@@ -1,7 +1,7 @@
 """Assemble an LTX dialogue Short (user, 2026-12-21): the picked take of every clip (ltx/clipNN_pick.txt from
 tools/ltx_auto.py, else seed 7) joined with hard cuts, upscaled 704x1280 -> 1080x1920 (lanczos), captions from
 whisper word times (config captions, the same writer as tools/assemble.py), loudness to config audio.lufs / true_peak,
-a 1 s thumbnail card at the end (a picked frame + big Impact text), ALAC audio in .mp4, then the Veyra lead-in copy and
+a separate thumbnail.jpg (a picked frame + big Impact text; not in the video), ALAC audio in .mp4 and
 upload.txt (altered or synthetic content = Yes, the LTX licence asks for disclosure).
 
     python tools/ltx_assemble.py <topic> [--thumb CLIP:SECONDS] [--thumb-text "PLAY DEAD?"]
@@ -121,7 +121,7 @@ def main():
     (work / "words.json").write_text(json.dumps(words, indent=1), encoding="utf-8")
     A.captions(words, work / "captions.ass", total=total)
 
-    # 3. thumbnail card (last 1 s)
+    # 3. thumbnail: a separate file only, never in the video (user, 2026-12-22)
     tclip, tsec = (a.thumb or "1:4").split(":")
     tsrc = clips[int(tclip) - 1]
     text = (a.thumb_text or d.get("thumb_text") or "").upper()
@@ -136,13 +136,11 @@ def main():
     ff(["-i", "thumb_raw.png", "-vf", draw or "null", "-q:v", "2", "thumbnail.jpg"], work)
     (vdir / "thumbnail.jpg").write_bytes((work / "thumbnail.jpg").read_bytes())
 
-    # 4. final: upscale + captions, thumbnail second, loudness, ALAC
+    # 4. final: upscale + captions, loudness, ALAC
     fonts = os.path.relpath(ROOT / "assets" / "fonts", work).replace("\\", "/")
-    fc = (f"[0:v]scale=1080:1920:flags=lanczos,setsar=1,fps=24,subtitles=captions.ass:fontsdir={fonts},format=yuv420p[m];"
-          f"[1:v]scale=1080:1920,setsar=1,fps=24,format=yuv420p,trim=duration=1[t];"
-          f"[0:a]loudnorm=I={AUD['lufs']}:TP={AUD['true_peak']}:LRA={AUD['lra']},aresample=48000[ma];"
-          f"anullsrc=r=48000:cl=stereo,atrim=duration=1[ta];[m][ma][t][ta]concat=n=2:v=1:a=1[v][a]")
-    ff(["-i", "joined.mov", "-loop", "1", "-t", "1", "-i", "thumbnail.jpg", "-filter_complex", fc, "-map", "[v]",
+    fc = (f"[0:v]scale=1080:1920:flags=lanczos,setsar=1,fps=24,subtitles=captions.ass:fontsdir={fonts},format=yuv420p[v];"
+          f"[0:a]loudnorm=I={AUD['lufs']}:TP={AUD['true_peak']}:LRA={AUD['lra']},aresample=48000[a]")
+    ff(["-i", "joined.mov", "-filter_complex", fc, "-map", "[v]",
         "-map", "[a]", "-c:v", "libx264", "-crf", str(CFG["encode"]["crf"]), "-preset", CFG["encode"]["preset"],
         "-profile:v", "high", "-r", "24", "-c:a", "alac", "-sample_fmt", "s32p", "-ar", "48000",
         "-movflags", "+faststart", "final.mp4"], work)
@@ -156,8 +154,7 @@ def main():
     (vdir / "upload.txt").write_text(
         f"FILE\n{dst.name}\n\nTITLE\n{title}\n\nDESCRIPTION\n(empty)\n\nTAGS\n(none)\n\n"
         f"ALTERED OR SYNTHETIC CONTENT\nYes (made with the LTX-2.5 video model; its licence asks that AI-made output is "
-        f"disclosed)\n\nTHUMBNAIL\n{vdir / 'thumbnail.jpg'}\n(also the last 1 s of the video: pick it in the mobile app's "
-        f"frame picker)\n", encoding="utf-8")
+        f"disclosed)\n\nTHUMBNAIL (separate file: attach it while uploading)\n{vdir / 'thumbnail.jpg'}\n", encoding="utf-8")
     print("done:", dst)
 
 

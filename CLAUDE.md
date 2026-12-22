@@ -20,9 +20,8 @@ copying, never by importing.
 - **The user uploads the videos themselves** (2026-12-09). Claude's job ends with the finished video named exactly
   like its YouTube title (`videos/<topic>/<YouTube title>.mp4`) plus `upload.txt` (title, CC BY credits). Don't upload
   unless the user asks for it in that message.
-  Every finished video also gets `<YouTube title> (2s lead-in for Veyra).mp4` (user, 2026-12-15): first frame held
-  silent for 2 s so the user's Veyra upscale doesn't cut the first words; they trim it in Premiere. `tools/lead_in.py`,
-  run automatically by `make.py final`/`assemble` (`make.py leadin <topic>` alone); length in config `lead_in.seconds`.
+  **No 2 s lead-in copy any more** (user, 2026-12-22): deliver one .mp4 only. `tools/lead_in.py` stays but is off
+  (config `lead_in.seconds` = 0).
 
 ## Machine and tools
 
@@ -123,8 +122,8 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
      `upload.txt`, then QC (`tools/qc.py`, also `make.py qc <topic>`): size/fps/codec/audio, duration, -14 LUFS,
      true peak, silences, black frames, decode, missing frames, caption safe area, research.md, plus
      `contact_sheet.png` from the finished file and `metrics.json` (stage + render times, asset reuse).
-4. **Thumbnail** (since 2026-12-11; from the yawn video on it is made BEFORE assembly by `make.py final` / `make.py thumb <topic>`
-   and appended as the video's last 1 s, so the user can pick it in the YouTube mobile app's frame picker; user, 2026-12-11): a dedicated hero frame, NOT a video frame. Open `videos/<topic>/blend/world.blend`
+4. **Thumbnail**: a separate file only, **never inside the video** (user, 2026-12-22: they attach it while uploading; config
+   `thumbnail_tail.seconds` = 0). Made by `make.py final` / `make.py thumb <topic>`: a dedicated hero frame, NOT a video frame. Open `videos/<topic>/blend/world.blend`
    (or the shot's .blend), add its own camera, lights and close-up effects, render 1080x1920 at high samples without
    motion blur, then grade + 2-4 words of big Impact text (yellow/white, thick black outline) + one yellow ring on the
    key detail, keeping the face clear. Template: `scripts/thumbs/sneeze_hero.py` + `sneeze_design.py`
