@@ -20,8 +20,7 @@ copying, never by importing.
 - **The user uploads the videos themselves** (2026-12-09). Claude's job ends with the finished video named exactly
   like its YouTube title (`videos/<topic>/<YouTube title>.mp4`) plus `upload.txt` (title, CC BY credits). Don't upload
   unless the user asks for it in that message.
-  **No 2 s lead-in copy any more** (user, 2026-12-22): deliver one .mp4 only. `tools/lead_in.py` stays but is off
-  (config `lead_in.seconds` = 0).
+  Deliver one .mp4 only: no 2 s pause at the start, no Veyra copy (user, 2026-12-22; that tool is deleted).
 
 ## Machine and tools
 
@@ -43,10 +42,10 @@ assets/     characters anatomy hdri models textures mocap earth sfx   (reusable 
 config/     style_profile.json (palette, lights, camera, finish, captions, audio, encode, 1080x1920 24 fps)
             render_profiles.json (standard = every video so far, hero, smoke = tests only, never shown)
 scenes/     reusable .blend building blocks (character rigs, sets, x-ray materials)
-scripts/    render_shots.py, shots/<topic>.py, lib/ helpers (config, anim, common, stage, xray, fx, skin, ...)
+scripts/    render_shots.py, shots/<topic>.py, lib/ helpers (config, anim, common, stage, xray, fx, effects, skin, ...)
 videos/     <topic>/ script.json, research.md, timeline.json, frames/, blend/, audio/, "<YouTube title>.mp4",
             qc.json, contact_sheet.png, metrics.json
-tools/      make.py (stages), voice.py, timeline.py + align.py (word timing), assemble.py, qc.py, credits.py
+tools/      make.py (stages), render_parallel.py (up to 3 Blenders at once), voice.py, timeline.py + align.py (word timing), assemble.py, qc.py, credits.py
             validate_manifest.py, test_sheet.py
 templates/  shot_manifest.schema.json, research.md
 docs/       PRODUCTION_WORKFLOW.md, SHOT_MANIFEST.md, ASSET_CATALOG.md (generated), CAMERA_AND_ANIMATION.md
@@ -109,7 +108,10 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
    (see docs/CAMERA_AND_ANIMATION.md; first used for `sneeze`, 2026-12-10). Load every asset
    through `common.asset()` so credits are tracked. Run `python tools/validate_manifest.py videos/<topic>` before
    voicing and rendering.
-3. **Stages** (one GPU job at a time; each is resumable):
+   **Effects** (user loved power_line_v2, 2026-12-22): glowing rings, bouncing sparks, lightning, see-through clothes with
+   current, glass people come from `scripts/lib/effects.py`. Sparks, arcs and lens pushes go in `def effects(w):` of the topic
+   module (called after the camera path is baked). Example and test: `tests/effects_kit.py`.
+3. **Stages** (one kind of GPU job at a time; each is resumable):
    - `python tools/make.py voice <topic> [...]`: VoxCPM2 loads once for all topics, then builds `timeline.json`
      with word times aligned to the real voice (faster-whisper small, CPU, cached; falls back to an estimate).
    - Check shots at FULL quality only: render one shot with
@@ -117,7 +119,8 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
      (the built scene is saved to `blend/shotNN.blend`); fix and re-render
      that shot. **No low-quality preview stage** (removed at the user's request, 2026-12-09); never show the user
      low-quality renders.
-   - `python tools/make.py final <topic> [...]`: final Cycles render, `<YouTube title>.mp4` (full quality, lossless ALAC audio; .mp4 since 2026-12-12, user, the file that
+   - `python tools/make.py final <topic> [...]`: final Cycles render (tools/render_parallel.py starts as many Blenders as
+     fit, at most 3; don't start other GPU work meanwhile; stops first if the script has no `hashtags`), `<YouTube title>.mp4` (full quality, lossless ALAC audio; .mp4 since 2026-12-12, user, the file that
      gets uploaded; no separate upload copy: user, 2026-12-09),
      `upload.txt`, then QC (`tools/qc.py`, also `make.py qc <topic>`): size/fps/codec/audio, duration, -14 LUFS,
      true peak, silences, black frames, decode, missing frames, caption safe area, research.md, plus

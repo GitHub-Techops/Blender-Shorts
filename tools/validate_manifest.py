@@ -112,6 +112,12 @@ def validate(vdir: Path) -> tuple[list[str], list[str]]:
         errors.append(f"schema: {'/'.join(map(str, e.path)) or '(root)'}: {e.message}")
     if errors:
         return errors, warns
+    if "videos" in vdir.parts:                       # Shorts only: chapters and test folders have no upload title
+        import assemble
+        try:
+            assemble.check_hashtags(vdir.name, script)
+        except SystemExit as e:
+            errors.append(f"hashtags: {e}")
     errors += check_style_long(script) if config.is_long() else check_style(vdir.name, script)
 
     cat = json.loads((ROOT / "assets" / "catalog.json").read_text(encoding="utf-8"))

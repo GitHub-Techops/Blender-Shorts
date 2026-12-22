@@ -10,7 +10,7 @@ Rules live in `CLAUDE.md`; this is the order of work with the commands. One GPU 
 | 3 | Missing assets | add to `assets/catalog.json`, `ASSETS.md`; downloads free CC0/CC BY only | catalog entry + preview | download asked or covered by the standing OK |
 | 4 | Voice + aligned timing | `python tools/make.py voice <topic>` | `audio/`, `timeline.json` (aligned word times) | listen |
 | 5 | Check shots at full quality, one by one | `blender.exe -b --python scripts/render_shots.py -- <topic> <n> [--profile hero]` | `frames/shotNN`, `blend/shotNN.blend`, `checks.json` | look at frames; checks clean or explained |
-| 6 | Final render + assembly + QC | `python tools/make.py final <topic>` | `<YouTube title>.mp4`, `upload.txt`, `qc.json`, `contact_sheet.png`, `metrics.json` | QC passes |
+| 6 | Final render (up to 3 Blenders at once) + assembly + QC | `python tools/make.py final <topic>` | `<YouTube title>.mp4`, `upload.txt`, `qc.json`, `contact_sheet.png`, `metrics.json` | QC passes |
 | 7 | Hand-off | path + `upload.txt` (title, CC BY credits) | | user uploads |
 | 8 | Notes for next video | `PLAN.md` | | commit |
 

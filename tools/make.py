@@ -1,10 +1,10 @@
 """Run production stages for one or more videos, one GPU job at a time.
 
   python tools/make.py voice   kneecap sneeze ...   voice all lines in ONE model load, then build timelines
-  python tools/make.py final   kneecap sneeze ...   final render -> thumbnail -> "<YouTube title>.mp4" (thumbnail.jpg is a
+  python tools/make.py final   kneecap sneeze ...   final render (up to 3 Blenders at once,
+                                                    tools/render_parallel.py) -> thumbnail -> "<YouTube title>.mp4" (thumbnail.jpg is a
                                                     separate file, user 2026-12-22) / upload.txt + QC
   python tools/make.py thumb   kneecap ...          thumbnail only (hero render + design -> videos/<topic>/thumbnail.jpg)
-  python tools/make.py leadin  kneecap ...          only the Veyra copy with the 2 s silent lead-in (tools/lead_in.py)
   python tools/make.py qc      kneecap ...          QC only: checks, contact_sheet.png, metrics.json (tools/qc.py)
 
 Batch workflow (4 videos a day): write and approve several scripts together -> voice them together ->
@@ -37,7 +37,8 @@ def run(cmd, log: Path):
 
 
 def render(topic: str, log: Path):
-    run([BLENDER, "-b", "--python", "scripts/render_shots.py", "--", topic], log)
+    import render_parallel
+    render_parallel.render(f"videos/{topic}", log)
 
 
 def log_stage(topic: str, stage: str, seconds: float) -> None:
@@ -56,7 +57,7 @@ def thumb(topic: str, log: Path):
     hero, design = ROOT / f"scripts/thumbs/{topic}_hero.py", ROOT / f"scripts/thumbs/{topic}_design.py"
     blend = ROOT / f"videos/{topic}/blend/world.blend"
     if not (hero.exists() and design.exists()):
-        raise SystemExit(f"{topic}: write {hero.name} and {design.name} (template: ear_water_*) before assembly")
+        raise SystemExit(f"{topic}: write {hero.name} and {design.name} (template: power_line_v2_*) before assembly")
     full = ROOT / f"renders/thumbs/{topic}/hero_full.png"
     full.parent.mkdir(parents=True, exist_ok=True)
     if not full.exists() or full.stat().st_mtime < max(hero.stat().st_mtime, blend.stat().st_mtime):
@@ -66,11 +67,6 @@ def thumb(topic: str, log: Path):
     if not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime:
         shutil.copy2(src, dst)
     print(f"{topic}: thumbnail {dst}")
-
-
-def lead_in(topic: str, log: Path):
-    """Every finished video also gets "<title> (2s lead-in for Veyra).mp4" (tools/lead_in.py)."""
-    run([sys.executable, "tools/lead_in.py", f"videos/{topic}"], log)
 
 
 def qc(topic: str) -> bool:
@@ -93,27 +89,27 @@ def main():
             log_stage(t, "voice (batch of %d)" % len(topics), (time.time() - t0) / len(topics))
         print("voice + timelines done:", ", ".join(topics))
         return
+    if stage in ("final", "assemble"):                  # all of them before the first long render
+        import assemble
+        for t in topics:
+            assemble.check_hashtags(t, json.loads((ROOT / "videos" / t / "script.json").read_text(encoding="utf-8")))
     for t in topics:
         log = ROOT / "tmp" / f"make_{t}.log"
         t0 = time.time()
         if stage == "final":
             render(t, log)
             log_stage(t, "render", time.time() - t0)
-            thumb(t, log)                       # before assembly: it becomes the video's last second
+            thumb(t, log)                       # videos/<topic>/thumbnail.jpg, a separate file
             t1 = time.time()
             run([sys.executable, "tools/assemble.py", f"videos/{t}"], log)
             log_stage(t, "assemble", time.time() - t1)
-            lead_in(t, log)                     # Veyra copy with a silent lead-in (user, 2026-12-15)
             print(f"{t}: final ready in {(time.time() - t0) / 60:.1f} min")
             qc(t)
         elif stage == "thumb":
             thumb(t, log)
         elif stage == "assemble":
             run([sys.executable, "tools/assemble.py", f"videos/{t}"], log)
-            lead_in(t, log)
             qc(t)
-        elif stage == "leadin":
-            lead_in(t, log)
         elif stage == "qc":
             print(t)
             qc(t)

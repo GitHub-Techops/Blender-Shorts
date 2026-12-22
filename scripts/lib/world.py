@@ -282,6 +282,10 @@ def build(script, tl, vdir, shots_mod, quality="final"):
     shots_mod.build_world(w, quality)
     rig = camera_path(w, script)
     w.rig = rig
+    if hasattr(shots_mod, "effects"):        # sparks, arcs, lens pushes (lib/effects.py): they need the baked camera
+        from . import effects
+        effects.new_camera_path()
+        shots_mod.effects(w)
     anim.shot_render_settings(w.total, quality=quality)
     return w
 

@@ -13,7 +13,7 @@ scripts/shots/<episode>_chNN.py  build_world() of a chapter (share the set: scri
   python tools/make_long.py voice  <episode>            all chapters in one model load, then timelines
   python tools/make_long.py plan   <episode>            longs/<episode>/plan.py (cameras + sounds) -> script.json shots
   python tools/make_long.py final  <episode> [NN ...]   render + assemble + QC the chapters (all, or only these)
-  python tools/make_long.py join   <episode>            chapters -> one video, subtitles.srt, upload.txt, Veyra copy
+  python tools/make_long.py join   <episode>            chapters -> one video, subtitles.srt, upload.txt
   python tools/make_long.py status <episode>            what is done per chapter
 
 script.md: "## Chapter title", then one paragraph per beat, each followed by "> humour: ..." and "> see: ...".
@@ -35,7 +35,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 for _s in (sys.stdout, sys.stderr):
     _s.reconfigure(encoding="utf-8", errors="replace")
-from make import BLENDER, run  # noqa: E402
+from make import run  # noqa: E402
 
 RULES = json.loads((ROOT / "config" / "narration_style_long.json").read_text(encoding="utf-8"))["check"]
 
@@ -195,11 +195,12 @@ def validate(ds: list[Path]) -> None:
 
 def final(ep: str, only) -> None:
     import qc
+    import render_parallel
     ds, failed = chapters(ep, only), []
     validate(ds)
     for d in ds:
         log, t0 = ROOT / "tmp" / f"make_{d.name}.log", time.time()
-        run([BLENDER, "-b", "--python", "scripts/render_shots.py", "--", rel(d)], log)
+        render_parallel.render(rel(d), log)
         if not fresh(d):
             run([sys.executable, "tools/assemble.py", rel(d), "--no-thumb"], log)
         print(f"{d.name}: ready in {(time.time() - t0) / 60:.1f} min", flush=True)
@@ -239,7 +240,6 @@ def subtitles(tls: list[tuple[float, dict]]) -> str:
 
 
 def join(ep: str) -> None:
-    import lead_in
     from assemble import ff, video_file
     from credits import credit_lines
     from qc import probe
@@ -282,7 +282,6 @@ def join(ep: str) -> None:
         f"FILE\n{out.name}\n\nTITLE\n{e['youtube_title']}\n\nDESCRIPTION\n" + "\n\n".join(x for x in desc if x)
         + "\n\nTAGS\n(none)\n\nSUBTITLES (English)\nsubtitles.srt\n\nTHUMBNAIL\n"
         + (str(thumb) if thumb.exists() else "MISSING: thumbnail.jpg (1280x720)") + "\n", encoding="utf-8")
-    lead_in.make(edir, out) if "--no-lead-in" not in sys.argv else None
     print("subtitles.srt and upload.txt written" + ("" if thumb.exists() else "; thumbnail.jpg still missing"))
 
 

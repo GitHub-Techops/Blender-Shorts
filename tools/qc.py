@@ -157,16 +157,20 @@ def metrics(vdir: Path) -> dict:
     m = json.loads((vdir / "metrics.json").read_text()) if (vdir / "metrics.json").exists() else {}
     log = vdir / "render_log.jsonl"
     recs = [json.loads(x) for x in log.read_text().splitlines() if x.strip()] if log.exists() else []
-    final = [r for r in recs if r.get("mode", "final") == "final"]
+    final = [r for r in recs if r.get("mode", "final") in ("final", "world")]
     per_shot = {}
     for r in final:
         per_shot.setdefault(r["shot"], []).append(r)
+    runs = [r for r in recs if r.get("mode") == "parallel"]        # several Blenders at once: count the real time
+    seconds = sum(r["wall_s"] for r in runs) + sum(r["render_s"] for r in final if not r.get("worker"))
+    shot_len = {s["shot"]: s["frames"] for s in json.loads((vdir / "timeline.json").read_text(encoding="utf-8"))["shots"]}
     m["render"] = {
-        "final_minutes": round(sum(r["render_s"] for r in final) / 60, 1),
+        "final_minutes": round(seconds / 60, 1),
         "build_minutes": round(sum(r.get("build_s", 0) for r in final) / 60, 1),
         "frames": sum(r["frames"] for r in final),
-        "s_per_frame": round(sum(r["render_s"] for r in final) / max(1, sum(r["frames"] for r in final)), 2),
-        "rerendered_shots": sorted(k for k, v in per_shot.items() if len(v) > 1),
+        "s_per_frame": round(seconds / max(1, sum(r["frames"] for r in final)), 2),
+        "rerendered_shots": sorted(k for k, v in per_shot.items()
+                                   if sum(r["frames"] for r in v) > shot_len.get(k, 0)),
     }
     used = json.loads((vdir / "assets_used.json").read_text()) if (vdir / "assets_used.json").exists() else {}
     mine = {a for v in used.values() for a in v}

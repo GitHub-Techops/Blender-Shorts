@@ -14,7 +14,7 @@ import bpy
 from bpy_extras.object_utils import world_to_camera_view
 from mathutils import Quaternion, Vector
 
-P = {"samples": 160, "ang": 20, "dist": 1.85, "z": 0.3, "lens": 25, "aim": 1.04, "yaw": 0, "part": 0.55, "fill": 40, "out": "hero_close"}
+P = {"samples": 160, "ang": 20, "dist": 1.85, "z": 0.3, "lens": 25, "aim": 1.04, "yaw": 0, "part": 0.55, "fill": 40, "out": "hero_full"}
 for a in sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []:
     k, v = a.split("=")
     P[k] = v if k == "out" else float(v)

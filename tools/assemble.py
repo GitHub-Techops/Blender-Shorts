@@ -39,6 +39,14 @@ def video_title(script: dict) -> str:
     return full
 
 
+def check_hashtags(name: str, script: dict) -> None:
+    """Stop early, before hours of voice or rendering, when a Short has no usable hashtags (user, 2026-12-22)."""
+    tags = [t for t in script.get("hashtags", []) if t.strip().lstrip("#")]
+    if len(tags) < 2:
+        raise SystemExit(f'{name}: no hashtags. Add "hashtags": ["shorts", "<topic word>", "<topic word>"] to its script')
+    video_title(script)                                    # stops when title + hashtags is over 100 characters
+
+
 def video_file(vdir: Path, script: dict | None = None) -> Path:
     """The finished video is named exactly like its YouTube title (user, 2026-12-09), minus characters Windows
     forbids in file names. It is the full-quality file that gets uploaded (no separate upload copy)."""

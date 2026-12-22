@@ -45,11 +45,6 @@ def dark_runs(mp4, rel=0.6, max_len=24):
     return runs
 
 
-def lead_in_s():
-    import lead_in
-    return f"{lead_in.seconds():g}"
-
-
 def ff(args, cwd):
     subprocess.run(["ffmpeg", "-v", "error", "-y", *args], check=True, cwd=cwd)
 
@@ -62,6 +57,7 @@ def main():
     a = ap.parse_args()
     vdir = ROOT / "videos" / a.topic
     d = json.loads((vdir / "dialogue.json").read_text(encoding="utf-8"))
+    A.check_hashtags(a.topic, d)
     ltx, work = vdir / "ltx", vdir / "work"
     work.mkdir(exist_ok=True)
     clips = []
@@ -146,11 +142,7 @@ def main():
         "-movflags", "+faststart", "final.mp4"], work)
     title = A.video_title(d)                         # title + hashtags
     dst = A.video_file(vdir, d)                     # title minus characters Windows forbids
-    for old in (dst, dst.with_name(f"{dst.stem} ({lead_in_s()}s lead-in for Veyra).mp4")):
-        old.unlink(missing_ok=True)
     (work / "final.mp4").replace(dst)
-    import lead_in
-    lead_in.make(vdir, dst)
     (vdir / "upload.txt").write_text(
         f"FILE\n{dst.name}\n\nTITLE\n{title}\n\nDESCRIPTION\n(empty)\n\nTAGS\n(none)\n\n"
         f"ALTERED OR SYNTHETIC CONTENT\nYes (made with the LTX-2.5 video model; its licence asks that AI-made output is "

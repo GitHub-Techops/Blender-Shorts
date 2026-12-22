@@ -9,6 +9,8 @@ Usage: blender.exe -b --python scripts/render_shots.py -- <topic or folder> [sho
   --check    full quality, only the first, middle and last frame (into frames_check/; for fixing a shot fast)
   --redo     delete the shot's frames first, then render them all again
   --scan     build every shot without rendering, only to record which asset folders each shot loads.
+  --worker K single-set mode, started by tools/render_parallel.py: worker 1 builds the scene and writes the plan
+             (frames/.work/plan.json), the others open the saved scene; all take frame runs from the plan.
   --rebuild  single-set mode: build the scene again even if blend/world.blend matches the code and script
              (it is otherwise reused: blend/world.key holds the hash of scripts/, config/, script + timeline).
 
@@ -50,6 +52,11 @@ frames_override = None                     # --frames-dir frames_720: write test
 if "--frames-dir" in args:
     i = args.index("--frames-dir")
     frames_override = args[i + 1]
+    del args[i:i + 2]
+worker = 0                                 # 0 = render alone
+if "--worker" in args:
+    i = args.index("--worker")
+    worker = int(args[i + 1])
     del args[i:i + 2]
 save_blend = "--no-blend" not in args
 if not save_blend:
@@ -130,9 +137,104 @@ def build_key(quality):
             h.update(fh.read())
     # config: only what reaches the 3D scene. Finish, sound and encode belong to tools/assemble.py: changing them must
     # not throw away hours of finished frames (2026-12-20). style() already has format_long.json merged in.
-    st = {k: v for k, v in config.style().items() if k not in ("finish", "audio", "encode", "lead_in", "thumbnail_tail")}
+    st = {k: v for k, v in config.style().items() if k not in ("finish", "audio", "encode", "thumbnail_tail")}
     h.update(json.dumps([st, config.render_profile("standard"), config.render_profile("hero")], sort_keys=True).encode())
     return h.hexdigest()
+
+
+def work_units(scene, key):
+    """Prepare every wanted shot's folder (stale frames out) and list the missing frames as short runs of equal
+    motion blur: [{shot, start, first, last, blur}], global frame numbers."""
+    segs, units = speed.segments(scene, tl["total_frames"]), []
+    for s in tl["shots"]:
+        n, frames, fs = s["shot"], s["frames"], s["frame_start"]
+        if wanted and n not in wanted:
+            continue
+        out_dir = os.path.join(vdir, frames_dir, f"shot{n:02}")
+        os.makedirs(out_dir, exist_ok=True)
+        clear_stale(n, out_dir, key)
+        for f in range(1, frames + 1):
+            if os.path.exists(os.path.join(out_dir, f"f_{f:04}.png")):
+                continue
+            g = fs + f
+            blur = next(v for a, b, v in segs if a <= g <= b)
+            u = units[-1] if units else None
+            if u and u["shot"] == n and u["last"] == g - 1 and u["blur"] == blur and g - u["first"] < 12:
+                u["last"] = g
+            else:
+                units.append({"shot": n, "start": fs, "first": g, "last": g, "blur": bool(blur)})
+    return units
+
+
+def clear_stale(n, out_dir, key):
+    """Frames from an older build of the world are stale: resuming must not keep them (2026-12-17: gas_pump's rebuilt
+    final silently reused the first build's frames). frames/shotNN/.key = the world key they came from."""
+    fkey = os.path.join(out_dir, ".key")
+    old = open(fkey).read().strip() if os.path.exists(fkey) else None
+    if old == key and not redo:
+        return
+    stale = [f for f in os.listdir(out_dir) if f.endswith(".png")]
+    for f in stale:
+        os.remove(os.path.join(out_dir, f))
+    if stale:
+        print(f"[render] shot {n}: {len(stale)} frames from an older build removed", flush=True)
+    with open(fkey, "w") as fh:
+        fh.write(key)
+
+
+def unbaked_physics(scene):
+    """Name of something that only looks right when frames run in order, or None."""
+    rw = scene.rigidbody_world
+    if rw and rw.enabled and rw.collection and len(rw.collection.objects) and not rw.point_cache.is_baked:
+        return "rigid bodies"
+    for o in scene.objects:
+        hidden = o.hide_render and not (o.animation_data and o.animation_data.action)
+        for m in () if hidden else o.modifiers:
+            if not m.show_render:
+                continue
+            if m.type == "PARTICLE_SYSTEM":
+                ps = m.particle_system
+                if ps.settings.type == "EMITTER" and not ps.point_cache.is_baked:
+                    return f"particles on {o.name}"
+            elif m.type in ("CLOTH", "SOFT_BODY") and not m.point_cache.is_baked:
+                return f"{m.type.lower()} on {o.name}"
+            elif m.type == "DYNAMIC_PAINT":
+                return f"dynamic paint on {o.name}"
+    return None
+
+
+def render_units(scene, units, build_s):
+    """Take runs from the shared plan until none is left. A run is claimed by creating its file (one winner)."""
+    work, mine = os.path.join(vdir, "frames", ".work"), {}
+    for i, u in enumerate(units):
+        try:
+            os.close(os.open(os.path.join(work, f"claim_{i:05}"), os.O_CREAT | os.O_EXCL))
+        except FileExistsError:
+            continue
+        t, n = time.time(), u["shot"]
+        out_dir = os.path.join(vdir, frames_dir, f"shot{n:02}")
+        scene.render.use_motion_blur = u["blur"]
+        for g in range(u["first"], u["last"] + 1):
+            if os.path.exists(os.path.join(out_dir, f"f_{g - u['start']:04}.png")):
+                continue                                       # a second pass over a dead worker's run
+            scene.frame_set(g)
+            tmp = os.path.join(out_dir, f"g_{g:04}.png")
+            scene.render.filepath = tmp
+            bpy.ops.render.render(write_still=True)
+            os.replace(tmp, os.path.join(out_dir, f"f_{g - u['start']:04}.png"))
+        r = mine.setdefault(n, {"frames": 0, "render_s": 0.0, "blur_frames": 0})
+        k = u["last"] - u["first"] + 1
+        r["frames"] += k
+        r["render_s"] += time.time() - t
+        r["blur_frames"] += k * u["blur"]
+    for n, r in sorted(mine.items()):
+        rec = {"shot": n, "mode": "world", "profile": scene.get("render_profile"), "worker": worker, **r,
+               "render_s": round(r["render_s"], 1), "build_s": round(build_s, 1), "samples": scene.cycles.samples,
+               "pct": scene.render.resolution_percentage, "s_per_frame": round(r["render_s"] / r["frames"], 2)}
+        build_s = 0.0
+        with open(log_path, "a") as fh:
+            fh.write(json.dumps(rec) + "\n")
+    print(f"[render] worker {worker}: {sum(r['frames'] for r in mine.values())} frames, finished", flush=True)
 
 
 def render_world():
@@ -144,6 +246,13 @@ def render_world():
     quality = profile or ("final" if mode == "scan" else mode)
     bdir = os.path.join(vdir, "blend")
     bpath, kpath = os.path.join(bdir, "world.blend"), os.path.join(bdir, "world.key")
+    if worker > 1:                              # worker 1 has just saved this scene: open it, whatever changed since
+        bpy.ops.wm.open_mainfile(filepath=bpath, load_ui=False)
+        common.use_gpu()
+        bpy.context.scene.render.use_persistent_data = True
+        with open(os.path.join(vdir, "frames", ".work", "plan.json")) as fh:
+            render_units(bpy.context.scene, json.load(fh)["units"], time.time() - t0)
+        return
     key = build_key(quality)
     if (mode != "scan" and "--rebuild" not in sys.argv and os.path.exists(bpath) and os.path.exists(kpath)
             and open(kpath).read().strip() == key):
@@ -178,6 +287,15 @@ def render_world():
         print(f"[render] size override {size[0]}x{size[1]}", flush=True)
     scene.render.use_persistent_data = True
     build_s = time.time() - t0
+    if worker == 1:
+        units, work = work_units(scene, key), os.path.join(vdir, "frames", ".work")
+        serial = unbaked_physics(scene)
+        os.makedirs(work, exist_ok=True)
+        with open(os.path.join(work, "plan.tmp"), "w") as fh:
+            json.dump({"units": units, "serial": serial}, fh)
+        os.replace(os.path.join(work, "plan.tmp"), os.path.join(work, "plan.json"))
+        render_units(scene, units, build_s)
+        return
     segs = speed.segments(scene, tl["total_frames"])           # (first, last, motion blur) runs
     for s in tl["shots"]:
         n, frames, fs = s["shot"], s["frames"], s["frame_start"]
@@ -199,17 +317,10 @@ def render_world():
                 bpy.ops.render.render(write_still=True)
             print(f"[render] shot {n}: check frames in {out_dir}", flush=True)
             continue
-        # frames from an older build of the world are stale: resuming must not keep them (2026-12-17: gas_pump's
-        # rebuilt final silently reused the first build's frames). frames/shotNN/.key = the world key they came from
-        fkey = os.path.join(out_dir, ".key")
-        old = open(fkey).read().strip() if os.path.exists(fkey) else None
-        if old != key:
-            stale = [f for f in os.listdir(out_dir) if f.endswith(".png")]
-            for f in stale:
-                os.remove(os.path.join(out_dir, f))
-            if stale:
-                print(f"[render] shot {n}: {len(stale)} frames from an older build removed", flush=True)
-            with open(fkey, "w") as fh:
+        if not redo:                                   # (redo has emptied the folder already)
+            clear_stale(n, out_dir, key)
+        else:
+            with open(os.path.join(out_dir, ".key"), "w") as fh:
                 fh.write(key)
         done = {f for f in os.listdir(out_dir) if f.startswith("f_") and f.endswith(".png")}
         missing = [f for f in range(1, frames + 1) if f"f_{f:04}.png" not in done]

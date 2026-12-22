@@ -1,6 +1,8 @@
 {
   "_doc": "Render quality profiles for Cycles shots. 'standard' = what every video so far used ('final'). There is deliberately NO user-facing preview (user rule, 2026-12-09): 'smoke' is only for automated tests and is never shown. Override per run with render_shots.py --profile <name> / --samples N.",
   "aliases": {"final": "standard", "preview": "smoke"},
+  "parallel": {"max_workers": 3, "reserve_gpu_mb": 900, "reserve_ram_mb": 4000, "min_frames_per_extra_worker": 40,
+               "_note": "tools/render_parallel.py: Blenders rendering one video at once. Measured 2026-12-22 on power_line_v2: 3 = 90-100 % GPU, 9.4 of 12 GB, 1138 frames in 10.7 min vs 13.1 with one. Heavy scenes get fewer automatically. Same pictures, only faster."},
   "profiles": {
     "standard": {"engine": "CYCLES", "pct": 100, "size": [720, 1280], "samples": 24, "auto_speed": true,
                  "_size_note": "720x1280 render (user, 2026-12-11: every Short from now on). tools/assemble.py upscales to the 1080x1920 output (lanczos) and draws the captions at full size. Measured on sneeze shot 1: 2.27 s/frame vs 3.21 at 1080p (-30 %), softer lashes/hair/teeth edges (renders/tests/res_compare/).",

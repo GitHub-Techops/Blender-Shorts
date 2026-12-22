@@ -10,7 +10,7 @@ camera path, resumable frames), in landscape. `tools/make_long.py` runs the stag
 | Settings | `style_profile.json`, `render_profiles.json` | the same + `config/format_long.json` on top (automatic for any `longs/` path) |
 | Narration rules | `narration_style.json` | `narration_style_long.json` |
 | Captions | burned in | `subtitles.srt`, uploaded in Studio |
-| Thumbnail | last second of the video | custom 1280x720 `thumbnail.jpg` |
+| Thumbnail | separate `thumbnail.jpg`, attached while uploading | custom 1280x720 `thumbnail.jpg` |
 
 `world_cam` `size` is a share of the frame's SHORT side: the height in a long video, the width in a Short.
 

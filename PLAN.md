@@ -574,3 +574,9 @@ Then: stills of shots 5-9, motion-blurred frames, thumbnail (copy quicksand_*), 
 Notes for next video:
 1. Effect setup took ~2.5 min with the GPU idle: cache camera matrices and avoid per-frame scene updates.
 2. The finale is still a third lawn; the neighbours' arms are very dark on the shadow side.
+
+## Shared code updated from power_line_v2 (2026-12-22)
+- `scripts/lib/effects.py`: rings, sparks, lightning, see-through clothes with current, glass people, face light, finger curl, lens
+  pushes. Topic modules call them in `def effects(w):`. Rebuilt power_line_v2 from it: 12 of 13 frames identical, last shot a hair off.
+- `tools/render_parallel.py` (used by make.py / make_long.py): up to 3 Blenders, count chosen from measured memory. Test: 107 frames, 55 s.
+- No hashtags = the build stops at voice / final. Veyra tool deleted. qc.py now counts single-set render time (it said 0.0 min).
