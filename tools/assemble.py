@@ -30,7 +30,13 @@ BAD_CHARS = '<>:"/\\|?*'
 
 
 def video_title(script: dict) -> str:
-    return script.get("upload_title") or script["youtube_title"]
+    """YouTube title + the script's "hashtags" (user, 2026-12-22: also in the file name, for direct upload)."""
+    title = script.get("upload_title") or script["youtube_title"]
+    tags = ["#" + t.strip().lstrip("#").replace(" ", "") for t in script.get("hashtags", [])]
+    full = " ".join([title, *tags])
+    if len(full) > 100:
+        raise SystemExit(f"title + hashtags is {len(full)} characters (YouTube allows 100): {full}")
+    return full
 
 
 def video_file(vdir: Path, script: dict | None = None) -> Path:

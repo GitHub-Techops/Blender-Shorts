@@ -145,7 +145,8 @@ Free ComfyUI (`POST http://127.0.0.1:8188/free`) or stop it before voice or Blen
   YouTube refused "Why Inside Films"). Logo and banner: `assets/branding/` (made with `tools/zimage.py`, local Z-Image Turbo).
 - Schedule like Zack D. Films: 4-5 a day at 7 PM, 9 PM, 12 AM, 2 AM (4 AM spare) IST. Fill today's free slots
   first; never push a ready video to tomorrow.
-- Title Case title + one emoji at the end; no tags; category Travel & Events; description = CC BY credit lines
+- Title Case title + one emoji, then 3 hashtags (user, 2026-12-22): script.json / dialogue.json `"hashtags"` (e.g. shorts + 2 topic
+  words, title + hashtags <= 100 characters) goes into the title AND the file name, so the file can be uploaded as is; no tags; category Travel & Events; description = CC BY credit lines
   only, otherwise empty; altered content = No (don't ask again).
 
 ## Long videos (since 2026-12-20)

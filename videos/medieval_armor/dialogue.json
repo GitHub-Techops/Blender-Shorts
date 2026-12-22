@@ -1,5 +1,6 @@
 {
   "youtube_title": "Was Knight Armor Bulletproof? 🛡️",
+  "hashtags": ["shorts", "history", "knights"],
   "idea_id": "ZACK_TOPICS #4 'Could Ancient Armor Stop Bullets?' (157M views); our own script, characters and look",
   "status": "draft 2026-12-21, waiting for approval",
   "pipeline": "LTX only, house style config/ltx_style.json (Zack Snyder inspired 3D animation, exact settings of renders/tests/ltx_snyder/snyder_seed7.mp4). 6 text-to-video clips of 193 frames (~8 s), 2-3 shots each joined by 'A hard cut transitions to', characters speak with LTX-2.5 voices. Clip prompt = style + setting + character looks + shots with quoted lines + voices + 'Audio: ..., no music.' Negative = config negative + 'blood, gore'. YouTube 'altered or synthetic content' = Yes.",

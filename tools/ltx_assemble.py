@@ -144,7 +144,7 @@ def main():
         "-map", "[a]", "-c:v", "libx264", "-crf", str(CFG["encode"]["crf"]), "-preset", CFG["encode"]["preset"],
         "-profile:v", "high", "-r", "24", "-c:a", "alac", "-sample_fmt", "s32p", "-ar", "48000",
         "-movflags", "+faststart", "final.mp4"], work)
-    title = d["youtube_title"]
+    title = A.video_title(d)                         # title + hashtags
     dst = A.video_file(vdir, d)                     # title minus characters Windows forbids
     for old in (dst, dst.with_name(f"{dst.stem} ({lead_in_s()}s lead-in for Veyra).mp4")):
         old.unlink(missing_ok=True)

@@ -1,5 +1,6 @@
 {
   "youtube_title": "Never Throw Water On A Grease Fire 🔥",
+  "hashtags": ["shorts", "firesafety", "kitchen"],
   "status": "draft 2026-12-21, waiting for approval",
   "pipeline": "LTX only (user, 2026-12-21): every clip is made by LTX-2.5 (local, ComfyUI) with its own voice and lip sync; no Blender, no narrator. Option 1 for voices: one fixed voice description per character, 2-3 seeds per line, keep the take whose words match exactly and whose voice is closest to that character's first approved take. YouTube 'altered or synthetic content' = Yes (LTX licence, Attachment A item 5).",
   "look": "Realistic cinematic live-action look, natural skin and real fabrics, 35mm lens, shallow depth of field, warm late-afternoon sunlight, deep blue sky, rich green lawn, vivid natural colours. A sunny suburban backyard cookout: wooden fence, folding table, a propane camp burner with a deep steel pot of oil, a green garden hose on the grass.",
