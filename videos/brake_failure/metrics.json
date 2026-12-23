@@ -1,0 +1,50 @@
+{
+ "stages": [
+  {
+   "stage": "voice (batch of 2)",
+   "minutes": 2.18,
+   "at": "2026-12-23 17:04"
+  },
+  {
+   "stage": "render",
+   "minutes": 3.79,
+   "at": "2026-12-23 17:32"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 1.1,
+   "at": "2026-12-23 17:33"
+  }
+ ],
+ "render": {
+  "final_minutes": 0.0,
+  "build_minutes": 0.0,
+  "frames": 0,
+  "s_per_frame": 0.0,
+  "rerendered_shots": []
+ },
+ "assets": {
+  "used": [
+   "characters/carla",
+   "characters/manuel",
+   "hdri/alps_field",
+   "models/ace_11_car",
+   "models/mustang_65",
+   "models/polyhaven",
+   "textures/asphalt_02",
+   "textures/leafy_grass"
+  ],
+  "reused": [
+   "characters/carla",
+   "characters/manuel",
+   "models/ace_11_car",
+   "models/polyhaven",
+   "textures/asphalt_02",
+   "textures/leafy_grass"
+  ],
+  "new": [
+   "hdri/alps_field",
+   "models/mustang_65"
+  ]
+ }
+}
