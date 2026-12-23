@@ -144,7 +144,7 @@ def validate(vdir: Path) -> tuple[list[str], list[str]]:
     for n, b, s in flat_shots(script):
         tag = f"shot {n}"
         has_build = any(k in s for k in BUILD_FIELDS)
-        three = script.get("renderer") == "three"       # Three.js: three/topics/<topic>.js builds every shot
+        three = config.renderer(script, vdir.name) == "three"       # Three.js: three/topics/<topic>.js builds every shot
         if three:
             if n == 1 and not (ROOT / "three" / "topics" / f"{vdir.name}.js").exists():
                 warns.append(f"three/topics/{vdir.name}.js not written yet")

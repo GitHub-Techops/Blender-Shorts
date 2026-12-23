@@ -84,7 +84,7 @@ def checks(vdir: Path) -> tuple[list[dict], dict]:
     errs = [ln for ln in d.stderr.splitlines() if ln.strip()]
     add("decode", not errs, "clean" if not errs else f"{len(errs)} errors: {errs[0][:120]}", True)
 
-    fr_dir = vdir / json.loads((vdir / "script.json").read_text(encoding="utf-8")).get("frames_dir", "frames")
+    fr_dir = vdir / config.frames_dir(vdir)
     missing = []
     for s in tl["shots"]:
         have = len(list((fr_dir / f"shot{s['shot']:02}").glob("f_*.png"))) if fr_dir.exists() else 0

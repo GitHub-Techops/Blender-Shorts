@@ -1,7 +1,8 @@
 """Run production stages for one or more videos, one GPU job at a time.
 
   python tools/make.py voice   kneecap sneeze ...   voice all lines in ONE model load, then build timelines
-  python tools/make.py final   kneecap sneeze ...   final render (up to 3 Blenders at once,
+  python tools/make.py scene   kneecap              Three.js scene file from the script (then: python three/stills.py kneecap 1 2@.5)
+  python tools/make.py final   kneecap sneeze ...   final render (Three.js; older videos: up to 3 Blenders,
                                                     tools/render_parallel.py) -> thumbnail -> "<YouTube title>.mp4" (thumbnail.jpg is a
                                                     separate file, user 2026-12-22) / upload.txt + QC
   python tools/make.py thumb   kneecap ...          thumbnail only (hero render + design -> videos/<topic>/thumbnail.jpg)
@@ -40,8 +41,14 @@ def script_of(topic: str) -> dict:
     return json.loads((ROOT / "videos" / topic / "script.json").read_text(encoding="utf-8"))
 
 
+def renderer_of(topic: str) -> str:
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from lib import config
+    return config.renderer(script_of(topic), topic)
+
+
 def render(topic: str, log: Path):
-    if script_of(topic).get("renderer") == "three":
+    if renderer_of(topic) == "three":
         run([sys.executable, "three/render.py", topic, "--jobs", "5", "--n", "96"], log)
         return
     import render_parallel
@@ -62,7 +69,7 @@ def thumb(topic: str, log: Path):
     <topic>_design.py grades it and adds text; the result is copied to videos/<topic>/thumbnail.jpg."""
     import shutil
     s = script_of(topic)
-    if s.get("renderer") == "three":                     # the topic's own thumbnail scene: frame(<shots + 1>, 1)
+    if renderer_of(topic) == "three":                     # the topic's own thumbnail scene: frame(<shots + 1>, 1)
         n, th = sum(len(b["shots"]) for b in s["beats"]) + 1, s["thumbnail"]
         run([sys.executable, "three/stills.py", topic, f"{n}@0.01", "--n", "128"], log)
         run([sys.executable, "scripts/thumbs/big_text.py", f"three/out/still_{n:02}_001.png", f"videos/{topic}/thumbnail.jpg", *th["lines"], "--end", th.get("end", 455)], log)
@@ -102,6 +109,11 @@ def main():
         for t in topics:
             log_stage(t, "voice (batch of %d)" % len(topics), (time.time() - t0) / len(topics))
         print("voice + timelines done:", ", ".join(topics))
+        return
+    if stage == "scene":                                 # three/topics/<topic>.js, one function per shot
+        import new_scene
+        for t in topics:
+            new_scene.make(t)
         return
     if stage in ("final", "assemble"):                  # all of them before the first long render
         import assemble

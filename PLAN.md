@@ -618,3 +618,13 @@ Notes for next video:
 Notes for next video:
 1. Captions sit at 69 % of the height: frame close-up faces so the chin stays above that.
 2. thin_ice and avalanche need faces, rising, loop, sound and sfx fields before the validator lets them through.
+
+## Three.js is the default renderer (2026-12-23, user: "update the project to build with same for every new video")
+- Shared library lib/topic.js + lib/outdoor.js, `make.py scene`, light plants (tools/three_lite.py), automatic credits. A test Short built from
+  the starter went through render, thumbnail, assembly and QC. tidal_mud uses the library; its frames are unchanged except Claudia in shot 13,
+  who now stands on the sand (she floated a little). The finished video still has the old shot.
+- Manuel's stored head normals are about 45 degrees off (dark face): recomputed on load.
+
+Notes for next video:
+1. The forest HDRI shows a football goal behind the trees: use close trees or another HDRI. The beach set is plain: add rocks, driftwood.
+2. Six sets on one page need 10 GB of video memory: one or two sets per topic.

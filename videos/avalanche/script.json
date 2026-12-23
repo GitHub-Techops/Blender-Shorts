@@ -144,11 +144,9 @@
   "payoff_beat": 2,
   "hook_anchor": "buried_face"
  },
- "world": {
-  "set": "new snowy slope set with a sliced-open snow cutaway on signature light blue; moving snow is the hard part"
- },
  "roster": {
   "male": "manuel",
   "female": "carla"
- }
+ },
+ "renderer": "three"
 }

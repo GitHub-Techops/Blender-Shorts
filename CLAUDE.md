@@ -1,6 +1,7 @@
 # CLAUDE.md: Blender Shorts
 
-Claude drives Blender (headless, Python `bpy`) to build **real 3D** explainer YouTube Shorts in the genre of
+Claude builds **real 3D** explainer YouTube Shorts, rendered with **Three.js** since 2026-12-23 (before that, and for long videos:
+Blender, headless, Python `bpy`), in the genre of
 youtube.com/@zackdfilms: realistic-proportioned 3D people, bright clean sets, glowing x-ray cutaways, a slow
 dolly camera, calm "If you... / When you..." narration in the channel's soft narrator voice (VoxCPM2).
 
@@ -45,7 +46,8 @@ scenes/     reusable .blend building blocks (character rigs, sets, x-ray materia
 scripts/    render_shots.py, shots/<topic>.py, lib/ helpers (config, anim, common, stage, xray, fx, effects, skin, ...)
 videos/     <topic>/ script.json, research.md, timeline.json, frames/, blend/, audio/, "<YouTube title>.mp4",
             qc.json, contact_sheet.png, metrics.json
-tools/      make.py (stages), render_parallel.py (up to 3 Blenders at once), voice.py, timeline.py + align.py (word timing), assemble.py, qc.py, credits.py
+three/      Three.js renderer: lib/ (engine, topic, outdoor, people, face, hair, world), topics/<topic>.js, render.py, stills.py
+tools/      make.py (stages), new_scene.py (make.py scene), three_lite.py (light plants), render_parallel.py (up to 3 Blenders at once), voice.py, timeline.py + align.py (word timing), assemble.py, qc.py, credits.py
             validate_manifest.py, test_sheet.py, stills.py (full-quality check frames of chosen shots, ~1.5 min)
             shared acting, fire, smoke, signs, clouds: scripts/lib/story.py; thumbnail hero for any topic: scripts/thumbs/scene_hero.py
 templates/  shot_manifest.schema.json, research.md
@@ -59,7 +61,7 @@ videos/) into temp dirs or worktrees: a junction + `git worktree remove --force`
 
 ## Look (measured from the genre, see PLAN.md)
 
-- **Outdoor videos only** (user, 2026-12-17). Start every set from `scripts/lib/outdoor.py` (`outdoor.build(kind)`:
+- **Outdoor videos only** (user, 2026-12-17). Start every set from the outdoor kit (`three/lib/outdoor.js`; Blender: `scripts/lib/outdoor.py`; `outdoor.build(kind)`:
   park, backyard, street, city, forest, beach: real PBR ground with 3D grass, matching daylight HDRI whose horizon the
   ground fades into, Poly Haven trees/shrubs/props). Add topic hero models on top; never primitives. New CC0 kit
   items: `python tools/polyhaven_get.py model|hdri|texture <id> ...`. Check a set with `tests/outdoor_kit.py`.
@@ -115,7 +117,9 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
    hook lines built from it, and pick or rewrite one. The validator enforces the hook rules
    (config/narration_style.json "hook"): first fact by ~6 s (hook beat ≤ 22 words), the hook names the object,
    frame 1 shows that object close and already moving, shot 1 opens on a cut.
-2. **Shots**: add manifest fields to each shot in `script.json` (environment, assets from `assets/catalog.json`,
+2. **Shots, Three.js (default)**: give each shot its text, visual_prompt, sfx, caption_highlight, face / view fields, run
+   `python tools/validate_manifest.py videos/<topic>`, voice it, then `make.py scene <topic>` and fill in every shot function.
+   **Shots, Blender only** (older Shorts, long videos): add manifest fields to each shot in `script.json` (environment, assets from `assets/catalog.json`,
    camera, motion, sfx, caption_highlight, transition_out; see `docs/SHOT_MANIFEST.md`): `lib/director.py` builds
    those. Only shots the director can't do go in `scripts/shots/<topic>.py` (`"custom": true`).
    **Story topics in one place use single-set mode** (`"world"` in script.json, `world_cam` per shot,
@@ -129,19 +133,20 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
 3. **Stages** (one kind of GPU job at a time; each is resumable):
    - `python tools/make.py voice <topic> [...]`: VoxCPM2 loads once for all topics, then builds `timeline.json`
      with word times aligned to the real voice (faster-whisper small, CPU, cached; falls back to an estimate).
-   - Check shots at FULL quality only: render one shot with
+   - Three.js: check shots with `three/stills.py`, then `python tools/make.py final <topic>` (about 8 min in all).
+   - Blender only: check shots at FULL quality: render one shot with
      `blender.exe -b --python scripts/render_shots.py -- <topic> <shot> [--profile hero]` and look at its frames
      (the built scene is saved to `blend/shotNN.blend`); fix and re-render
      that shot. **No low-quality preview stage** (removed at the user's request, 2026-12-09); never show the user
      low-quality renders.
-   - `python tools/make.py final <topic> [...]`: final Cycles render (tools/render_parallel.py starts as many Blenders as
+   - `python tools/make.py final <topic> [...]`: final render: Three.js, 5 pages, native 1080x1920; Blender: Cycles (tools/render_parallel.py starts as many Blenders as
      fit, at most 3; don't start other GPU work meanwhile; stops first if the script has no `hashtags`), `<YouTube title>.mp4` (full quality, lossless ALAC audio; .mp4 since 2026-12-12, user, the file that
      gets uploaded; no separate upload copy: user, 2026-12-09),
      `upload.txt`, then QC (`tools/qc.py`, also `make.py qc <topic>`): size/fps/codec/audio, duration, -14 LUFS,
      true peak, silences, black frames, decode, missing frames, caption safe area, research.md, plus
      `contact_sheet.png` from the finished file and `metrics.json` (stage + render times, asset reuse).
 4. **Thumbnail**: a separate file only, **never inside the video** (user, 2026-12-22: they attach it while uploading; config
-   `thumbnail_tail.seconds` = 0). Made by `make.py final` / `make.py thumb <topic>`: a dedicated hero frame, NOT a video frame. Open `videos/<topic>/blend/world.blend`
+   `thumbnail_tail.seconds` = 0). Made by `make.py final` / `make.py thumb <topic>`: a dedicated hero frame, NOT a video frame. **Three.js**: the topic's last shot function (number = shots + 1), words in script.json `thumbnail`. **Blender**: open `videos/<topic>/blend/world.blend`
    (or the shot's .blend), add its own camera, lights and close-up effects, render 1080x1920 at high samples without
    motion blur, then grade + 2-4 words of big Impact text (yellow/white, thick black outline) + one yellow ring on the
    key detail, keeping the face clear. Template: `scripts/thumbs/sneeze_hero.py` + `sneeze_design.py`
@@ -157,16 +162,24 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
    (The `explainer-shorts-uploader` skill is only for when the user explicitly asks Claude to upload.)
 
 Keep: full-quality render settings in `config/render_profiles.json` (never trade quality for speed: user, 2026-12-09;
-one exception the user chose on 2026-12-11: every Short renders at 720x1280 and `tools/assemble.py` upscales to the
+one exception the user chose on 2026-12-11: every Blender Short renders at 720x1280 and `tools/assemble.py` upscales to the
 1080x1920 output, about 30 % faster),
 natural colour (no grade, user 2026-12-15), captions and x264 in `config/style_profile.json` (read by `tools/assemble.py`), credits from `tools/credits.py` (CC BY lines only; an unknown license stops the build).
 Free ComfyUI (`POST http://127.0.0.1:8188/free`) or stop it before voice or Blender work.
 
-## Three.js renderer (second renderer, 2026-12-23)
+## Three.js: the renderer of every new Short (user, 2026-12-23)
 
-`"renderer": "three"` + `"frames_dir": "frames_three"` in script.json: scenes live in `three/topics/<topic>.js`, `make.py final` and `thumb`
-use `three/render.py` (thumbnail = shot number <last + 1>, text from script.json `thumbnail`). Read `three/README.md`. Only the mud beach,
-the road and the cutaway stage exist there; other outdoor sets are still Blender only.
+"this three js looks good to me as compare to blender so update the project to build with same for every new video". Any Short that is not
+in `written_before_watch` (config/narration_style.json) renders with Three.js without setting anything (`config.renderer()`); Blender only
+for older Shorts, long 16:9 videos, or an explicit `"renderer": "blender"` the user asked for. Read `three/README.md` first.
+
+- `python tools/make.py scene <topic>` writes `three/topics/<topic>.js` from the script: one function per shot plus the thumbnail shot.
+- `three/lib/topic.js`: acting (pose, walk, faces), camera, word timing, cast from `roster`, light-blue cutaway stage, x-ray people, glow, arrow.
+- `three/lib/outdoor.js`: the outdoor kit: park, backyard, street, city, forest, beach (+ `prop(id)` for any Poly Haven model on disk).
+  Plants are light copies made by `tools/three_lite.py` (`three/lite/`, made again when missing; add new plants to its `KIT`).
+- Check frames: `python three/stills.py <topic> 1 5@.8` (seconds; look at `three/out/sheet.png`). Kit + cast test: topic `_kit_test`.
+- Credits (`assets_used.json`) are recorded by the render from what the page loads.
+- Example of a finished one: `three/topics/tidal_mud.js` + `videos/tidal_mud/script.json`.
 
 ## Channel and posting
 

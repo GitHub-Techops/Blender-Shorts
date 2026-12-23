@@ -52,7 +52,7 @@ def aligned(vdir: Path, index: int, key: str, words: list[str]):
 
 
 def has_renders(vdir: Path) -> bool:
-    fr = vdir / json.loads((vdir / "script.json").read_text(encoding="utf-8")).get("frames_dir", "frames")
+    fr = vdir / config.frames_dir(vdir)
     return fr.exists() and any(fr.glob("shot*/f_*.png"))
 
 

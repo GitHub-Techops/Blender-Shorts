@@ -1,0 +1,49 @@
+// Outdoor sets for every topic, the same recipes and assets as the Blender kit (scripts/lib/outdoor.py): real ground texture with 3D grass,
+// daylight HDRI whose horizon the ground fades into, light copies of the Poly Haven plants (tools/three_lite.py) and full props.
+// The action area is a clear 6 x 6 m at the origin; people look at +z, the camera stands at +z.
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { V, rng, mix } from './world.js';
+export const SETS = {
+  park: { hdri: 'green_point_park', ground: ['leafy_grass', 3], tint: [.78, 1.05, .55], lawn: true, path: ['hexagonal_concrete_paving', 2], trees: ['jacaranda_tree', 'island_tree_01', 'tree_small_02'], treeCount: 9, ring: [9, 26], shrubs: ['shrub_01', 'shrub_02', 'shrub_03', 'shrub_04'],
+    props: [['painted_wooden_bench', -2.9, -1.8, 10], ['street_lamp_01', 3.2, -2.4, 0], ['wooden_picnic_table', 5.5, -6, 25], ['rock_07', -5, -4, 40]] },
+  backyard: { hdri: 'meadow_2', ground: ['leafy_grass', 3], tint: [.78, 1.05, .55], lawn: true, path: ['pavement_02', 2], trees: ['jacaranda_tree', 'island_tree_01'], treeCount: 6, ring: [10, 24], shrubs: ['shrub_01', 'shrub_02', 'shrub_04'],
+    props: [['outdoor_table_chair_set_01', 3.4, -2.4, -20], ['stone_fire_pit', -2.8, -3, 0], ['garden_gnome', -1.7, -1.2, 30], ['planter_box_01', 4.4, -4.5, 0]] },
+  street: { hdri: 'wide_street_02', ground: ['asphalt_02', 4], path: ['concrete_pavement', 2], trees: ['island_tree_01'], treeCount: 3, ring: [10, 22], shrubs: ['shrub_02', 'shrub_03'], props: [['street_lamp_02', 3, -2.6, 180], ['painted_wooden_bench', -3.2, -2.6, 0], ['covered_car', -6, -7, 15]] },
+  city: { hdri: 'wide_street_01', ground: ['concrete_pavement', 2], path: ['asphalt_04', 4], pathX: 0, pathW: 9, trees: [], shrubs: [], props: [['street_lamp_02', -3, -2.8, 0], ['metal_trash_can', -2.3, -3.4, 0], ['fire_hydrant', 2.6, -1.6, 0], ['painted_wooden_bench', -4.5, -5, 0], ['modular_chainlink_fence', 5, -4, 90]] },
+  forest: { hdri: 'autumn_park', ground: ['forest_leaves_02', 2.5], trees: ['fir_tree_01', 'fir_tree_01', 'fir_tree_01', 'pine_tree_01', 'fir_sapling', 'pine_sapling_small'], treeCount: 60, ring: [6, 34], shrubs: ['fern_02', 'fern_02', 'moss_01', 'rock_moss_set_01', 'dry_branches_medium_01'], shrubCount: 130, props: [['tree_stump_01', -2.4, -2, 0], ['boulder_01', -5.5, -6, 20]] },
+  beach: { hdri: 'spiaggia_di_mondello', ground: ['coast_sand_01', 4], trees: [], shrubs: [], props: [['coast_rocks_05', -7, -9, 30], ['sand_rocks_small_01', 4, -6, 0]] },
+};
+const PH = '/assets/models/polyhaven/', gl = new GLTFLoader(), cache = new Map();
+const load = u => { if (!cache.has(u)) cache.set(u, gl.loadAsync(u)); return cache.get(u); };
+/** a full Poly Haven prop standing on the ground */
+export async function prop(id, x = 0, z = 0, rot = 0, scale = 1) { const g = (await load(`${PH}${id}/${id}_2k.gltf`)).scene.clone(true); const b = new THREE.Box3().setFromObject(g), w = new THREE.Group(); g.position.set(-(b.min.x + b.max.x) / 2, -b.min.y, -(b.min.z + b.max.z) / 2); w.add(g);
+  w.traverse(o => { if (o.isMesh) o.castShadow = o.receiveShadow = true; }); w.position.set(x, 0, z); w.rotation.y = rot * Math.PI / 180; w.scale.setScalar(scale); return w; }
+/** the variants of a light plant: [[{geometry, material}, ...], ...], each standing on the origin */
+export async function plants(id) { const s = (await load(`/three/lite/${id}.gltf`)).scene; s.updateMatrixWorld(true); const by = new Map(); s.traverse(o => { if (o.isMesh) { const k = o.parent.isGroup && o.parent !== s ? o.parent : o; if (!by.has(k)) by.set(k, []); by.get(k).push(o); } });
+  return [...by.values()].map(ms => { const b = new THREE.Box3(); ms.forEach(m => b.expandByObject(m)); const t = new THREE.Matrix4().makeTranslation(-(b.min.x + b.max.x) / 2, -b.min.y, -(b.min.z + b.max.z) / 2); return ms.map(m => { const g = m.geometry.clone(); g.applyMatrix4(t.clone().multiply(m.matrixWorld)); m.material.side = THREE.DoubleSide; m.material.shadowSide = THREE.DoubleSide; return { geometry: g, material: m.material, h: b.max.y - b.min.y }; }); }); }
+/** instances of one plant variant: at = [[x, z, rotation, scale], ...] */
+function instances(parts, at, shadow = true) { const g = new THREE.Group(), M = new THREE.Matrix4(), q = new THREE.Quaternion(); for (const p of parts) { const im = new THREE.InstancedMesh(p.geometry, p.material, at.length); at.forEach(([x, z, r, s], i) => im.setMatrixAt(i, M.compose(V(x, 0, z), q.setFromAxisAngle(V(0, 1, 0), r), V(s, s, s)))); im.castShadow = shadow; im.receiveShadow = true; im.frustumCulled = false; g.add(im); } return g; }
+export async function scatter(id, spots, r = rng(3), shadow = true) { const vs = await plants(id), by = vs.map(() => []); for (const s of spots) by[Math.floor(r() * vs.length)].push(s); const g = new THREE.Group(); by.forEach((a, i) => a.length && g.add(instances(vs[i], a, shadow))); return g; }
+/** Poly Haven texture set on a flat sheet; tile in metres; fade = [r0, r1] metres where it melts into the HDRI's own ground */
+export async function ground(id, tile, { w = 130, h = 130, x = 0, z = 0, y = 0, fade = [34, 60], tint } = {}) {
+  const tx = async (k, srgb) => { const t = await new THREE.TextureLoader().loadAsync(`/assets/textures/${id}/${id}_${k}_2k.jpg`); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(w / tile, h / tile); t.anisotropy = 16; if (srgb) t.colorSpace = THREE.SRGBColorSpace; return t; };
+  const [map, normalMap, roughnessMap] = await Promise.all([tx('diff', 1), tx('nor_gl'), tx('rough')]); const m = new THREE.MeshStandardMaterial({ map, normalMap, roughnessMap, transparent: true }); if (tint) m.color.setRGB(...tint);
+  m.onBeforeCompile = s => { s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec2 vG;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvG=(modelMatrix*vec4(position,1.)).xz;'); s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec2 vG;').replace('#include <map_fragment>', `#include <map_fragment>\ndiffuseColor.a*=1.-smoothstep(${fade[0].toFixed(1)},${fade[1].toFixed(1)},length(vG));`); };
+  const g = new THREE.Mesh(new THREE.PlaneGeometry(w, h), m); g.rotation.x = -Math.PI / 2; g.position.set(x, y, z); g.receiveShadow = true; return g; }
+/** real 3D grass, dense near the action, thinner far away; keep(x, z) = false leaves a spot bare */
+export async function lawn(r, keep = () => true) { const g = new THREE.Group(); for (const [id, n, sc] of [['grass_medium_01', 26000, .8], ['grass_medium_02', 16000, .9]]) { const at = []; for (let i = 0; i < n; i++) { const a = r() * 6.283, d = 24 * Math.pow(r(), .62), x = Math.cos(a) * d, z = Math.sin(a) * d - 3; if (z < 6 && keep(x, z)) at.push([x, z, r() * 6.283, sc * (.55 + .5 * r()) * (1 + d * .012)]); } g.add(await scatter(id, at, r, false)); } return g; }
+/** sun direction from the brightest spot of an HDRI texture (so shadows agree with the picture) */
+export function sunOf(tex, rotY = 0) { const { data, width: w, height: h } = tex.image, half = data instanceof Uint16Array, f = half ? THREE.DataUtils.fromHalfFloat : x => x; let best = -1, bi = 0; const n = 4; for (let y = 0; y < h * .5; y += 2) for (let x = 0; x < w; x += 2) { const i = (y * w + x) * n, l = f(data[i]) + f(data[i + 1]) + f(data[i + 2]); if (l > best) { best = l; bi = i; } }
+  const px = (bi / n) % w, py = Math.floor(bi / n / w), ph = (px / w - .5) * 2 * Math.PI, el = (0.5 - py / h) * Math.PI; return { dir: V(Math.cos(el) * Math.cos(ph), Math.sin(el), Math.cos(el) * Math.sin(ph)).applyAxisAngle(V(0, 1, 0), rotY), power: best }; }
+/** build('park', engine) -> {scene, look}. sunAt = where the sun should stand, degrees round from the camera side (30 = over its left shoulder) */
+export async function build(kind, e, { seed = 1, sunAt = 40, hdri, bare = [], props = true } = {}) {
+  const c = SETS[kind], r = rng(seed), sc = new THREE.Scene(), id = hdri ?? c.hdri, env = await e.hdri(`/assets/hdri/${id}/${id}_2k.hdr`); const s0 = sunOf(env.bg), want = Math.atan2(Math.sin(sunAt * Math.PI / 180), Math.cos(sunAt * Math.PI / 180)), have = Math.atan2(s0.dir.x, s0.dir.z), rot = want - have;
+  sc.environment = env.env; sc.background = env.bg; sc.backgroundRotation.y = sc.environmentRotation.y = rot; sc.backgroundIntensity = 1;
+  const px = c.pathX ?? 1.2, pw = c.pathW ?? 2.4; sc.add(await ground(...c.ground, { tint: c.tint })); if (c.path) { const p = await ground(...c.path, { w: pw, h: 120, x: px, y: .006, z: 0 }); p.renderOrder = 1; sc.add(p); }
+  const free = (x, z) => !(c.path && Math.abs(x - px) < pw / 2 + .06) && !bare.some(([bx, bz, br]) => Math.hypot(x - bx, z - bz) < br); if (c.lawn) sc.add(await lawn(r, free));
+  if (props) for (const [p, x, z, a] of c.props) sc.add(await prop(p, x, z, a));
+  const put = {}, spots = (list, n, r0, r1, a0, a1, s0_, s1_) => { for (let i = 0; i < n; i++) { let x, z, k = 0; do { const a = mix(a0, a1, r()) * Math.PI / 180, d = mix(r0, r1, Math.sqrt(r())); x = Math.cos(a) * d; z = -Math.sin(a) * d; } while (!free(x, z) && k++ < 20); const t = list[i % list.length]; (put[t] ??= []).push([x, z, r() * 6.283, mix(s0_, s1_, r())]); } };
+  if (c.trees.length) spots(c.trees, c.treeCount, ...c.ring, 15, 165, .85, 1.15); if (c.shrubs.length) spots(c.shrubs, c.shrubCount ?? 14, 4.5, 14, 8, 172, .8, 1.3); for (const [t, a] of Object.entries(put)) sc.add(await scatter(t, a, r));
+  const dir = s0.dir.clone().applyAxisAngle(V(0, 1, 0), rot); const el = THREE.MathUtils.clamp(dir.y, .42, .60), hz = Math.hypot(dir.x, dir.z); dir.set(dir.x / hz * Math.sqrt(1 - el * el), el, dir.z / hz * Math.sqrt(1 - el * el));   // low enough to light faces
+  return { scene: sc, kind, look: { sunDir: dir.normalize(), sunColor: new THREE.Color(1, .94, .84), sunI: 2.5, skyColor: new THREE.Color(.78, .88, 1), skyI: 1.75, sunSize: .025, exposure: .92 } }; }

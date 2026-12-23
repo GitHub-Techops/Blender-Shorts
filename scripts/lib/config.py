@@ -47,6 +47,18 @@ def style():
     return _load("style_profile.json")
 
 
+def renderer(script, topic):
+    """'three' for every new Short (user, 2026-12-23); older videos and an explicit "renderer": "blender" stay on Blender."""
+    return script.get("renderer") or ("blender" if topic in _load("narration_style.json")["written_before_watch"] or is_long() else "three")
+
+
+def frames_dir(vdir):
+    """Folder of a video's finished frames: frames_three (Three.js) or frames (Blender)."""
+    with open(os.path.join(str(vdir), "script.json"), encoding="utf-8") as fh:
+        s = json.load(fh)
+    return s.get("frames_dir") or ("frames_three" if renderer(s, os.path.basename(str(vdir))) == "three" else "frames")
+
+
 def color(name):
     """A palette colour as a tuple. Accepts a palette key or a concept name (concept_colors)."""
     s = style()

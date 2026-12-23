@@ -1,7 +1,7 @@
 <!doctype html><meta charset="utf-8"><style>body{margin:0;background:#222}canvas{display:block}</style>
 <script type="importmap">{"imports":{"three":"/three/node_modules/three/build/three.module.js","three/addons/":"/three/node_modules/three/examples/jsm/"}}</script>
 <script type="module">
-const topic=new URLSearchParams(location.search).get('topic');
+performance.setResourceTimingBufferSize(5000);const topic=new URLSearchParams(location.search).get('topic');
 try{ const m=await import(`/three/topics/${topic}.js`); await m.init(); window.ready=true; }
 catch(e){ console.error(e.stack||e); window.failed=String(e.stack||e); }
 </script>

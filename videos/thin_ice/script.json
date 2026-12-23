@@ -148,11 +148,9 @@
   "payoff_beat": 2,
   "hook_anchor": "hole"
  },
- "world": {
-  "set": "new frozen lake set (snowy shore, pines, a hole with loose slabs) plus an underwater view; no snow set exists in outdoor.py yet"
- },
  "roster": {
   "male": "nathan",
   "female": "sophia"
- }
+ },
+ "renderer": "three"
 }

@@ -2,6 +2,10 @@
 
 Rules live in `CLAUDE.md`; this is the order of work with the commands. One GPU job at a time.
 
+**New Shorts render with Three.js (2026-12-23).** Step 2: `three/topics/<topic>.js`, written by `python tools/make.py scene <topic>` after the
+voice (step 4), then filled in; no camera/environment manifest needed. Step 5: `python three/stills.py <topic> 1 5@.8`. Steps 6-8 are the same
+commands. The Blender commands below are for older Shorts and long videos.
+
 | # | Step | Command / file | Output | Gate |
 |---|---|---|---|---|
 | 0 | Review the newest finished video and the last "notes for next video" in `PLAN.md` | contact_sheet.png, key frames | fixes for this video | - |

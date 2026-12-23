@@ -1,32 +1,15 @@
 // "The Beach In Alaska That Won't Let Go": 18 shots + thumbnail. Every shot is a pure function of its own time s (seconds).
-import * as THREE from 'three'; import { addFace } from '../lib/face.js'; import { addHair } from '../lib/hair.js'; import { Engine } from '../lib/engine.js'; import { Person, Q } from '../lib/people.js';
+import * as THREE from 'three'; import { addFace } from '../lib/face.js'; import { addHair } from '../lib/hair.js'; import { Engine } from '../lib/engine.js'; import { Person } from '../lib/people.js';
 import { Mud, Water, mountains, miniMountain, grains, shard, gltf, dress, forest, iceMaterial, rng, V, kf, ss, mix, clamp } from '../lib/world.js';
-const C = (r, g, b) => new THREE.Color(r, g, b), FPS = 24, MAG = C(.80, .008, .20), GREY = C(.155, .150, .138);
+import * as shared from '../lib/topic.js'; import { C, pose, thigh, headW, Lk, wob, heave } from '../lib/topic.js';
+const FPS = 24, MAG = C(.80, .008, .20), GREY = C(.155, .150, .138);
 let e, beach, stage, macro, tl, W, H; const o = {};
 const HD = '/assets/hdri/kloofendal_48d_partly_cloudy_puresky/kloofendal_48d_partly_cloudy_puresky_2k.hdr';
-const word = (sh, w, k = 0) => { const S = tl.shots[sh - 1]; const n = x => x.toLowerCase().replace(/[^\w']/g, ''); return tl.words.filter(x => x.start >= S.start - .001 && x.start < S.end - .001 && n(x.word) === w)[k].start - S.start; };
 const visible = (...on) => { for (const k of ['mike', 'claudia', 'nathan', 'manuel', 'car', 'clock', 'mini', 'pipe', 'drops', 'bub', 'roadG', 'scoop', 'shoe']) o[k].visible = on.includes(k); };
 const to = (scene, ...ps) => ps.forEach(p => scene.add(p.group));
 
-// ---------------------------------------------------------------- acting
-/** a: at (Vector3 on the ground), yaw deg, hipY, hipX/Z, lean, twist, feet {l,r:[x,y,z,pitch,yaw]} (person space ankle), hands {l,r: Vector3 world or null}, head [pitch,yaw,roll], jaw, brow, curl */
-function pose(p, a) {
-  p.reset(); const g = p.group; g.position.copy(a.at); g.rotation.set(0, (a.yaw ?? 0) * Math.PI / 180, 0); g.updateMatrixWorld(true);
-  const h0 = p.at0('hip'), hip = V((a.hipX ?? 0), a.hipY ?? h0.y - .015, h0.z + (a.hipZ ?? 0)); p.hip(hip, Q((a.lean ?? 0) * .35, a.twist ?? 0, a.sway ?? 0));
-  const L = a.lean ?? 0; p.turn('spine_01', Q(L * .55, (a.twist ?? 0) * 1.1, (a.sway ?? 0) * .5)); p.turn('spine_02', Q(L * .8, (a.twist ?? 0) * 1.3, 0)); p.turn('spine_03', Q(L, (a.twist ?? 0) * 1.4, 0));
-  const hd = a.head ?? [0, 0, 0]; p.turn('neck', Q(L * .5 + hd[0] * .5, hd[1] * .5, hd[2] * .5)); p.turn('head', Q(hd[0], hd[1], hd[2]));
-  const w = v => g.localToWorld(v);
-  for (const s of ['l', 'r']) { const k = s === 'l' ? 1 : -1, f0 = p.at0('foot_' + s), f = a.feet?.[s] ?? [f0.x, f0.y, f0.z, 0, 0];
-    p.leg(s, w(V(f[0], f[1] + f0.y - .09, f[2])), V(k * (a.knee ?? .12), .1, 1).applyQuaternion(g.quaternion)); p.turn('foot_' + s, Q(f[3] ?? 0, f[4] ?? k * 6, 0));
-    let hh = a.hands?.[s]; if (typeof hh === 'function') hh = hh(p); hh = hh ?? w(V(k * .27, (a.hipY ?? h0.y) - .07, .10 + (a.armZ?.[s] ?? 0))); p.arm(s, hh, (a.pole?.[s] ?? V(k * .55, -.5, -.8)).clone().applyQuaternion(g.quaternion)); p.curl(s, a.curl?.[s] ?? 26); }
-  p.face?.({ jaw: (a.jaw ?? 0) / 15, ...a.face }); p.local('jaw', V(1, 0, 0), a.jaw ?? 0); for (const s of ['l', 'r']) { p.local('eyelid_' + s, V(1, 0, 0), a.lid ?? 0); }
-}
-const thigh = (p, k) => p.pos('upperleg_l').lerp(p.pos('lowerleg_l'), .72).add(V(k * .10 + .01, .02, .0));
 const grip = (p, k) => p.pos('lowerleg_l').lerp(p.pos('upperleg_l'), .12).add(V(k * .085, .02, -.01));   // both hands round his own knee
-const headW = p => p.pos('head').add(V(0, .09, 0)), breathe = s => Math.sin(s * 1.9) * .006;
-const Lk = (sun, sunI = 3.1, skyI = 2.5, x = {}) => ({ sunDir: sun, sunColor: C(1, .93, .82), sunI, skyColor: C(.72, .86, 1), skyI, sunSize: .02, exposure: .92, ...x });
-const cam = (s, ks, x = {}) => { const [px, py, pz, lx, ly, lz, fov] = kf(s, ks.map(k => [k[0], k.slice(1)])); return { pos: V(px, py, pz), look: V(lx, ly, lz), fov, aperture: .006, mirror: [o.mud.mesh, o.water.mesh], ...x }; };
-const wob = (v, s, a = .006) => { v.pos.add(V(Math.sin(s * 1.7) * a, Math.sin(s * 2.3 + 1) * a * .7, 0)); return v; };   // a held camera is never dead still
+const cam = (s, ks, x) => shared.cam(s, ks, { mirror: [o.mud.mesh, o.water.mesh], ...x }), word = (n, w, k) => shared.wordIn(tl, n, w, k);
 
 function spray(s, t0, at, n, pw = 1) { o.drops.visible = s > t0; const q = new THREE.Quaternion(), r = rng(5); for (let i = 0; i < 120; i++) { const a = r() * 6.283, v = (.5 + 1.3 * r()) * pw, up = (1.0 + 1.9 * r()) * pw, z = .004 + .012 * r() * r(), t = Math.max(0, s - t0 - r() * .05), y = .02 + up * t - 4.9 * t * t;
   o.dropsG.set(i, V(at.x + Math.cos(a) * (.09 + v * t), Math.max(y, -.05), at.z + Math.sin(a) * (.09 + v * t)), q.setFromAxisAngle(V(1, .3, .2).normalize(), t * 9 + i), i < n && y > -.04 && t > 0 ? z : 0); } o.dropsG.done(); }
@@ -38,7 +21,6 @@ const SUN = V(-.62, .62, .52), SUNB = V(-.75, .42, -.35);
 const tide = (edge, sc = 1, y = .012) => { o.water.mesh.visible = true; o.water.u.edge.value = edge; o.water.u.sc.value = sc; o.water.mesh.position.y = y; };
 const DEEP = .52, KNEES = { at: V(0, 0, 0), yaw: 0, hipY: .51, feet: { l: [.14, .09 - DEEP, .04, 0, 6], r: [-.14, .09 - DEEP, -.02, 0, -6] } };
 const kneeHoles = (k = 1) => [hole(o.mike, 'l', .100, .42 * k + .001), hole(o.mike, 'r', .100, .42 * k + .001)];
-const heave = (s, f = 9) => Math.pow(Math.max(0, Math.sin(s * f)), 2);       // one pull after the other
 const shots = {
   // hook: his face, already pulling, water moving right behind him
   1(s) { to(beach, o.mike); visible('mike'); o.mike.u.coat.value.set(.27, -1); const h = heave(s + .06, 10); tide(mix(-1.5, -1.15, s), .8);

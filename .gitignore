@@ -68,3 +68,4 @@ longs/*/joined/
 # Three.js renderer test (three/)
 three/node_modules/
 three/out/
+three/lite/

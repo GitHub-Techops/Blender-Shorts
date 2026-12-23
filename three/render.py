@@ -4,7 +4,24 @@ import argparse, json, subprocess, sys, threading, time
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 import serve, shot
+sys.path.insert(0, str(serve.ROOT / "tools"))
+import three_lite
+def record_assets(topic, urls, n):
+    """assets_used.json (credits) from what the page really loaded; people, models, HDRIs and textures by folder."""
+    used = set()
+    for u in urls:
+        p = u.split("?")[0].split("/")
+        if "assets" in p:
+            q = p[p.index("assets") + 1:]
+            if q[0] in ("characters", "hdri", "textures"): used.add("/".join(q[:2]))
+            elif q[0] == "models": used.add("models/polyhaven" if q[1] == "polyhaven" else "/".join(q[:2]))
+            elif q[0] not in ("fonts",): used.add("/".join(q[:2]))
+        elif "lite" in p: used.add("models/polyhaven")
+    f = serve.ROOT / f"videos/{topic}/assets_used.json"; old = json.loads(f.read_text(encoding="utf8")) if f.exists() else {}
+    if used <= {k for v in old.values() for k in v} and len(old) == n: return            # a finer hand-written record that covers everything stays
+    f.write_text(json.dumps({str(i): sorted(used) for i in range(1, n + 1)}, indent=1), encoding="utf8"); print("credits record:", ", ".join(sorted(used)))
 def main():
+    three_lite.ensure()
     a = argparse.ArgumentParser(); a.add_argument("topic"); a.add_argument("--jobs", type=int, default=4); a.add_argument("--n", type=int, default=48); a.add_argument("--shots"); a.add_argument("--force", action="store_true"); a.add_argument("--limit", type=int); a = a.parse_args()
     base = f"videos/{a.topic}/frames_three"; tl = json.loads((serve.ROOT / f"videos/{a.topic}/timeline.json").read_text(encoding="utf8"))["shots"]
     want = set(map(int, a.shots.split(","))) if a.shots else None; todo = []
@@ -24,6 +41,8 @@ def main():
         try:
             with sync_playwright() as p:
                 b, g = shot.page(p, port, a.topic); first.append(time.time())
+                with lock:
+                    if len(first) == 1: record_assets(a.topic, g.evaluate("performance.getEntriesByType('resource').map(e => e.name)"), len(tl))
                 while True:
                     with lock:
                         if not blocks or errs: break

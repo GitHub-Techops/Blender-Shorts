@@ -21,6 +21,7 @@ export function addFace(p, F = {}) {
       D[3].set(Math.sign(x) * .004 * k, .0065 * k, -.002 * k).multiplyScalar(g(ax - f.half - .002, .010) * g(y - f.mouth, .011) * front);
       D.forEach((d, j) => { d.applyMatrix3(inv); out[j].set([d.x, d.y, d.z], i * 3); }); }
     m.geometry.morphAttributes.position = out.map(a => new THREE.Float32BufferAttribute(a, 3)); m.geometry.morphTargetsRelative = true; m.updateMorphTargets(); (p.faceMeshes ??= []).push(m); });
-  p.face = o => { for (const m of p.faceMeshes ?? []) SHAPES.forEach((s, j) => { m.morphTargetInfluences[j] = o[s] ?? 0; }); };
+  const jawBone = p.bone('jaw');                       // scans with a jaw bone open the mouth with it
+  p.face = o => { for (const m of p.faceMeshes ?? []) SHAPES.forEach((s, j) => { m.morphTargetInfluences[j] = s === 'jaw' && jawBone ? 0 : o[s] ?? 0; }); };
   console.log('face', p.key, 'nose', nose.toArray().map(x => x.toFixed(3)).join(), 'meshes', (p.faceMeshes ?? []).length);
 }
