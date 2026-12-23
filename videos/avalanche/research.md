@@ -1,21 +1,19 @@
 # avalanche: research (checked 2026-12-23)
 
-AoM = https://www.artofmanliness.com/skills/survival/how-to-survive-an-avalanche/ (updated 2021)
+UAC = https://utahavalanchecenter.org/education/faq (Utah Avalanche Center; read as search extract)
+RMG = https://therockymountaingoat.com/2021/02/avalanche-myths/ (avalanche technician; search extract)
 PopSci = https://www.popsci.com/caught-in-an-avalanche/ (2017, expert interviews)
+AoM = https://www.artofmanliness.com/skills/survival/how-to-survive-an-avalanche/ (updated 2021)
+Eurac = https://www.eurekalert.org/news-releases/1059348 (2024, JAMA Network Open study, Swiss burials 1981-2020)
 
 | Claim as narrated | Source | What the source says / what is simplified |
 |---|---|---|
-| Spitting to find up won't save you | AoM | Very hard to do when entombed, and knowing the direction won't help |
-| The snow sets like concrete; you can't move | AoM; PopSci | AoM: sets like concrete. PopSci: like cement, you probably can't move at all |
-| Move before it stops; arm across the face, pocket of air | AoM; PopSci | Both; PopSci stresses doing it quickly because it may end before you expect |
-| Push your other hand toward the surface, best guess | PopSci; AoM | Toward the surface, wherever you think it is, so rescuers find you |
-| One big breath so your chest has room | AoM | Big breath as the snow sets, to expand the chest |
-| The first fifteen minutes matter most | AoM | About 90 % within 15 minutes if not killed by trauma, 45 % at 30. Figures vary by study, so no percentage is narrated |
-| Friends dig, and shouldn't leave to get help | AoM; PopSci | Don't go for help; your fate is in your partners' hands |
-
-## Weak point
-AoM is a general magazine and carries the spitting, breath and 15-minute claims alone. Utah Avalanche Center, AccuWeather and the
-medical paper refused automated reading. Check one avalanche centre page by hand before voicing.
+| Knowing which way is up does not get you out | UAC; AoM | It doesn't matter which way is up: you can't dig yourself out |
+| Can't move a finger; sets like concrete | RMG; PopSci; AoM | Debris consolidates like concrete; you probably can't move at all. Some people can move a little |
+| Arm across the face, pocket of air, before it stops | PopSci; AoM | Both: do it quickly |
+| Other hand at the surface, best guess | PopSci; AoM | So that rescuers can see it |
+| About ten minutes above ninety percent | Eurac | The window above 90 % shrank from 18 to about 10 minutes |
+| Friends don't leave to get help | AoM; PopSci; Eurac | Companions at once; survival about 3 times higher than when organised teams dig |
 
 ## Simplifications
-The rescue is shortened. The flag, doormat and lamp are jokes. Nobody is shown hurt.
+Rescue is shortened (no beacon or probe search shown in full). The flag and lamp are jokes. Calling for help is still right if a phone works; the point is not leaving. Nobody is shown hurt.

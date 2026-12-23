@@ -8,7 +8,7 @@
  "upload_title": "Fell Through Ice? Don't Climb Forward 🧊",
  "description": "",
  "idea_id": "thin_ice",
- "status": "draft 2026-12-23: waiting for the user's approval",
+ "status": "rewritten to the watch rules 2026-12-23: waiting for the user's approval",
  "target_seconds": [
   28,
   35
@@ -18,139 +18,381 @@
   {
    "index": 0,
    "label": "hook",
-   "narration": "If thin ice breaks under you, don't climb out the way you're facing. Turn around.",
-   "humour": "turn around",
+   "humour": "the way you were going",
+   "narration": "If the ice breaks under you, don't climb out the way you were going.",
+   "pause_after": 0.25,
    "shots": [
     {
-     "text": "If thin ice breaks under you, don't climb out the way you're facing.",
-     "visual_prompt": "Frame 1: close on his boot as the ice cracks white around it and gives way; he drops through, his red hat stays in the air.",
-     "world_cam": {
-      "target": "hole",
-      "size": 0.8,
-      "end_size": 0.95,
-      "dir": [
-       0.4,
-       -1,
-       0.3
-      ],
-      "in": "cut",
-      "lens": 45
-     }
+     "text": "If the ice breaks under you,",
+     "visual_prompt": "Frame 1: his face, already dropping, arms flying up, ice plates tipping around him, red hat in the air.",
+     "sfx": [
+      {
+       "sfx": "crack",
+       "at": 0.0,
+       "gain_db": -1
+      },
+      {
+       "sfx": "splash",
+       "at": 0.35,
+       "gain_db": -2
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
     },
     {
-     "text": "Turn around.",
-     "visual_prompt": "From above: his head pops up in the hole and he looks the wrong way, toward the open lake."
+     "text": "don't climb out the way you were going.",
+     "visual_prompt": "He surfaces and grabs the ice in front of him, toward the empty lake; it snaps off in his hands.",
+     "sfx": [
+      {
+       "sfx": "crack",
+       "word": "climb",
+       "gain_db": -3
+      },
+      {
+       "sfx": "splash",
+       "word": "going",
+       "gain_db": -6
+      }
+     ],
+     "face": true,
+     "transition_out": "hard_cut"
     }
    ]
   },
   {
    "index": 1,
    "label": "gasp",
+   "humour": "you just saw the bill",
    "narration": "First, the cold makes you gasp, like you just saw the bill. Keep your mouth above water, and blow out slowly.",
-   "humour": "gasping at the bill",
+   "pause_after": 0.35,
    "shots": [
     {
      "text": "First, the cold makes you gasp, like you just saw the bill.",
-     "visual_prompt": "Close on his face, huge gasp, breath cloud; chest glows icy blue in x-ray."
+     "visual_prompt": "Tight on his face at the waterline: a huge gasp, breath cloud, wide eyes, water lapping his chin.",
+     "sfx": [
+      {
+       "sfx": "suck",
+       "word": "gasp",
+       "gain_db": -3
+      },
+      {
+       "sfx": "heartbeat",
+       "word": "cold",
+       "gain_db": -8
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
     },
     {
      "text": "Keep your mouth above water, and blow out slowly.",
-     "visual_prompt": "Half-underwater view: slow breath out; the puffy coat holds bright bubbles of air and lifts him."
+     "visual_prompt": "Same face, lips round, one long slow plume of breath; the shaking eases.",
+     "sfx": [
+      {
+       "sfx": "hiss",
+       "word": "blow",
+       "gain_db": -6
+      },
+      {
+       "sfx": "bubbles",
+       "word": "water",
+       "gain_db": -9
+      }
+     ],
+     "face": true,
+     "transition_out": "hard_cut"
     }
    ]
   },
   {
    "index": 2,
-   "label": "back",
-   "narration": "Now face the way you came. That ice held you a second ago. The ice ahead has made no promises.",
-   "humour": "the ice ahead made no promises",
+   "label": "forward",
+   "humour": "not your friend",
+   "narration": "Your instinct says forward. Forward breaks. Forward breaks again. Forward is not your friend.",
+   "pause_after": 0.5,
    "shots": [
     {
-     "text": "Now face the way you came. That ice held you a second ago.",
-     "visual_prompt": "He turns; his own footprints glow yellow back to shore, where she is waving."
+     "text": "Your instinct says forward.",
+     "visual_prompt": "He lunges at the ice ahead with both arms.",
+     "sfx": [
+      {
+       "sfx": "splash",
+       "word": "forward",
+       "gain_db": -5
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
     },
     {
-     "text": "The ice ahead has made no promises.",
-     "visual_prompt": "He glances back over his shoulder; the ice ahead cracks by itself."
+     "text": "Forward breaks. Forward breaks again.",
+     "visual_prompt": "Two plates snap in a row; the hole gets longer, he goes under to the nose.",
+     "sfx": [
+      {
+       "sfx": "crack",
+       "word": "breaks",
+       "gain_db": -1
+      },
+      {
+       "sfx": "splash",
+       "word": "breaks",
+       "gain_db": -5
+      },
+      {
+       "sfx": "crack",
+       "word": "again",
+       "gain_db": -1
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "Forward is not your friend.",
+     "visual_prompt": "Silence. Slow look at a tiny broken bit of ice in his hand.",
+     "sfx": [],
+     "face": true,
+     "transition_out": "whip_pan"
     }
    ]
   },
   {
    "index": 3,
-   "label": "seal",
-   "narration": "Put your arms flat on it, get your legs up behind you, and kick. You're a seal now. Commit.",
-   "humour": "you're a seal now",
+   "label": "back",
+   "humour": "the ice has references",
+   "narration": "So turn around. The ice behind you held you a second ago. It has references.",
+   "pause_after": 0.35,
    "shots": [
     {
-     "text": "Put your arms flat on it, get your legs up behind you, and kick.",
-     "visual_prompt": "Side cutaway: arms flat, legs rise level, big kicks, he slides up onto the ice."
+     "text": "So turn around.",
+     "visual_prompt": "He spins; his own footprints lead back to shore, where she waves both arms.",
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "turn",
+       "gain_db": -6
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
     },
     {
-     "text": "You're a seal now. Commit.",
-     "visual_prompt": "A real seal pops up in the hole beside him and stares."
+     "text": "The ice behind you held you a second ago. It has references.",
+     "visual_prompt": "Low along the glowing footprints to the edge he fell from; he pats it.",
+     "sfx": [
+      {
+       "sfx": "shimmer",
+       "word": "behind",
+       "gain_db": -9
+      },
+      {
+       "sfx": "thump",
+       "word": "references",
+       "gain_db": -8
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
     }
    ]
   },
   {
    "index": 4,
-   "label": "roll",
-   "narration": "Once you're out, do not stand up. Roll away, like a very cold burrito, until the ice is thick again.",
-   "humour": "cold burrito",
+   "label": "clock",
+   "humour": "serious",
+   "narration": "And you have about ten minutes before your muscles quit.",
+   "pause_after": 0.0,
    "shots": [
     {
-     "text": "Once you're out, do not stand up.",
-     "visual_prompt": "He starts to stand; a crack races between his boots; he freezes."
-    },
-    {
-     "text": "Roll away, like a very cold burrito, until the ice is thick again.",
-     "visual_prompt": "Top view: he rolls along his footprints, collecting snow until he is wrapped in white."
+     "text": "And you have about ten minutes before your muscles quit.",
+     "visual_prompt": "His fingers claw the edge, stiff and slipping, frost creeping over the sleeve.",
+     "sfx": [
+      {
+       "sfx": "scratch",
+       "word": "ten",
+       "gain_db": -5
+      },
+      {
+       "sfx": "heartbeat",
+       "word": "muscles",
+       "gain_db": -5
+      }
+     ],
+     "face": true,
+     "transition_out": "push_through"
     }
    ]
   },
   {
    "index": 5,
-   "label": "help",
-   "narration": "Then get help, and get warm. That part isn't a joke.",
-   "humour": "serious",
+   "label": "seal",
+   "humour": "you're a seal now",
+   "narration": "Arms flat on top. Legs up behind you, and kick. You're a seal now.",
+   "pause_after": 0.55,
    "shots": [
     {
-     "text": "Then get help, and get warm. That part isn't a joke.",
-     "visual_prompt": "On shore she wraps him in a blanket, phone at her ear."
+     "text": "Arms flat on top. Legs up behind you, and kick.",
+     "visual_prompt": "Half under, half above water from the side: arms flat, legs float level, big kicks, he slides up.",
+     "sfx": [
+      {
+       "sfx": "thump",
+       "word": "flat",
+       "gain_db": -6
+      },
+      {
+       "sfx": "water_rush",
+       "word": "legs",
+       "gain_db": -7
+      },
+      {
+       "sfx": "splash",
+       "word": "kick",
+       "gain_db": -2
+      }
+     ],
+     "view": "cutaway",
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "You're a seal now.",
+     "visual_prompt": "A real seal pops up right beside him and stares.",
+     "sfx": [
+      {
+       "sfx": "splash",
+       "word": "seal",
+       "gain_db": -5
+      },
+      {
+       "sfx": "boing",
+       "word": "seal",
+       "gain_db": -9
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
     }
    ]
   },
   {
    "index": 6,
-   "label": "ending",
-   "narration": "Your hat stays in the lake. The seal looks better in it anyway.",
-   "humour": "callback: the hat",
+   "label": "roll",
+   "humour": "cold burrito",
+   "narration": "Out? Don't stand up. Roll away, like a very cold burrito, until the ice is thick.",
+   "pause_after": 0.4,
    "shots": [
     {
-     "text": "Your hat stays in the lake. The seal looks better in it anyway.",
-     "visual_prompt": "Push in on the hole: the seal rises wearing the red hat and sinks slowly."
+     "text": "Out? Don't stand up.",
+     "visual_prompt": "He starts to rise; a crack races between his boots; he freezes and drops flat.",
+     "sfx": [
+      {
+       "sfx": "crack",
+       "word": "stand",
+       "gain_db": -1
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "Roll away, like a very cold burrito, until the ice is thick.",
+     "visual_prompt": "Top view: he rolls along the footprints, wrapping himself in snow, right into her boots.",
+     "sfx": [
+      {
+       "sfx": "rustle",
+       "word": "roll",
+       "gain_db": -4
+      },
+      {
+       "sfx": "rustle",
+       "word": "burrito",
+       "gain_db": -5
+      },
+      {
+       "sfx": "thump",
+       "word": "thick",
+       "gain_db": -3
+      }
+     ],
+     "transition_out": "match_cut"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "label": "hat",
+   "humour": "the seal keeps the hat",
+   "narration": "The seal says you did great. It's keeping the hat.",
+   "pause_after": 0.5,
+   "shots": [
+    {
+     "text": "The seal says you did great. It's keeping the hat.",
+     "visual_prompt": "The seal rises in the hole wearing the red hat, sinks; the ice under the lens starts to crack.",
+     "sfx": [
+      {
+       "sfx": "splash",
+       "word": "seal",
+       "gain_db": -6
+      },
+      {
+       "sfx": "bubbles",
+       "word": "hat",
+       "gain_db": -6
+      },
+      {
+       "sfx": "crack",
+       "word": "hat",
+       "gain_db": -8
+      }
+     ],
+     "transition_out": "match_cut"
     }
    ]
   }
  ],
  "claims": [
-  "Cold water makes you gasp; blow out slowly to calm your breathing",
-  "Trapped air in winter clothes helps you float: keep them on",
+  "Cold water makes you gasp; keep the mouth clear and blow out slowly",
   "Go back the way you came: that ice held you",
-  "Arms flat on the ice, legs up behind you, kick",
-  "Do not stand; roll away until the ice is thick",
-  "Get help and get warm"
+  "About ten minutes of useful movement",
+  "Arms flat, legs up behind, kick",
+  "Do not stand; roll away until the ice is thick"
  ],
  "story": {
-  "situation": "thin ice breaks under you",
+  "situation": "the ice breaks under you",
   "object": "ice",
   "secret": "only the ice behind you is proven",
-  "instinct": "climb out the way you're facing",
-  "payoff_beat": 2,
-  "hook_anchor": "hole"
+  "instinct": "climb out the way you were going",
+  "payoff_beat": 6,
+  "hook_anchor": "face",
+  "rising": [
+   "he drops through",
+   "water at his chin, gasping",
+   "the ice ahead breaks twice and the hole grows",
+   "his hands stop working",
+   "a last crack chases him as he rolls out"
+  ],
+  "loop": "the hat sinks and the ice under the lens cracks, straight into the ice breaking in frame 1"
  },
  "roster": {
   "male": "nathan",
   "female": "sophia"
  },
- "renderer": "three"
+ "renderer": "three",
+ "sound": {
+  "bed": "tension",
+  "stops": [
+   {
+    "word": "friend",
+    "seconds": 1.0
+   }
+  ],
+  "bed_end": "thick"
+ },
+ "thumbnail": {
+  "lines": [
+   "DON'T GO",
+   "FORWARD"
+  ],
+  "end": 455
+ }
 }

@@ -39,6 +39,7 @@ Avoid: any "NonCommercial" or "NoDerivs" license; "Free Standard" only after rea
 
 | Asset | Source | License | Note |
 |---|---|---|---|
+| NASA Blue Marble Next Generation | https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/ | Free, CREDIT "NASA Earth Observatory" | Earth topics |
 | CMU motion capture (BVH conversion) | https://mocap.cs.cmu.edu/ | Free for research and commercial products, no resale | Walk/run cycles |
 | Sound effects library | to be chosen (CC0, no account) | - | Pops, whooshes, room tones |
 
@@ -151,6 +152,21 @@ floating blocks); assemble them before use.
 |---|---|---|---|---|---|
 | [downloaded] wooden_bowl_01, sweet_potato, wicker_basket_01, fishermans_hat, watering_can_metal_01, digital_wrist_watch, metal_toolbox, binder_notebook (glTF 2k) | https://polyhaven.com/models | CC0 | 61 MB | assets/models/polyhaven/<name>/ | salad bowl, picnic, ranger's hat, garden, metal gag (sweet_potato and binder_notebook: not used in the film) |
 | [downloaded] weathered_planks (texture 2k) | https://polyhaven.com/a/weathered_planks | CC0 | 10 MB | assets/textures/weathered_planks/ | picnic shelter |
+| [made locally] Big Leo (own billionaire-lion character): concept by Z-Image Turbo (renders/concepts/big_leo/seed33.png), 3D shape by Hunyuan3D 2.1 in ComfyUI (leo_raw_s7.glb, 592k faces, untextured) | local generation | own work (Hunyuan3D 2.1 Tencent community license: check before monetised use) | 10 MB | assets/characters/big_leo/ | main character of the billionaire-lion Short |
+| [downloaded] hunyuan_3d_v2.1.safetensors (tool weights, not an asset in the video) | https://huggingface.co/Comfy-Org/Hunyuan-3D-2.1 | Tencent Hunyuan 3D 2.1 Community License | 7.37 GB | D:/ComfyUI/ComfyUI/models/checkpoints/ | image-to-3D for own characters |
+| [downloaded] CMU mocap BVH: 08_07, 08_05, 07_12, 07_04, 02_01 (walks), 18_08, 18_10 (gestures, quarrel), 22_21 (pound + point), 14_24 (wave/point), 60_01 (salsa), 56_02 (fists up, stretch, grab) | https://github.com/sfd158/cmu-mocap (CMU Graphics Lab Motion Capture Database, BVH conversion by Bruce Hahne / cgspeed) | free for any use, no credit required (CMU: no restrictions; cgspeed: no added restrictions) | 11.3 MB | assets/mocap/cmu/ | Big Leo walks, gestures, dance (retargeted by scripts/characters/big_leo/retarget.py) |
 | [downloaded] pine_tree_01 (982 MB), fir_sapling_medium (88 MB), lifebuoy (9 MB), life_jacket (9 MB) (glTF 2k) | https://polyhaven.com/models | CC0 | 1.09 GB | assets/models/polyhaven/<name>/ | 2026-12-22 survival Shorts |
 | [downloaded] dikhololo_night, industrial_sunset_puresky, kloofendal_overcast_puresky (HDRI 2k) | https://polyhaven.com/hdris | CC0 | 16 MB | assets/hdri/<name>/ | 2026-12-22 survival Shorts |
 | [downloaded] Blue Marble land_shallow_topo, 3840x1920 as earth_day.jpg | https://visibleearth.nasa.gov/images/57752 (NASA; file from Wikimedia Commons) | public domain | <1 MB | assets/textures/earth_blue_marble/ | forest_floor globe |
+
+## Winter assets for thin_ice and avalanche (downloaded 2026-12-23; user: "download the 3d models if required"; Sketchfab via the user's logged-in Chrome)
+
+| Asset | Source | License | Folder | Use |
+|---|---|---|---|---|
+| [downloaded] Spotted Harbor Seal (c4rn4g3) (AI-generated with Meshy, glTF 20 MB) | https://sketchfab.com/3d-models/eff1b6181eca4a8aaca2cb0a19a1df38 | CC BY, CREDIT "Spotted Harbor Seal by c4rn4g3 (Sketchfab), CC BY 4.0" | assets/models/harbor_seal/ | thin_ice: the seal |
+| [downloaded] Beanie (oluwaphemi) (glTF 8 MB) | https://sketchfab.com/3d-models/ff6dc83c818c4e2aa722cb89e6ada577 | CC BY, CREDIT "Beanie by oluwaphemi (Sketchfab), CC BY 4.0" | assets/models/beanie/ | winter cast |
+| [downloaded] Puffer Jacket (oluwaphemi) (glTF 12 MB) | https://sketchfab.com/3d-models/7d95660645834760a0a638775e5fe4a7 | CC BY, CREDIT "Puffer Jacket by oluwaphemi (Sketchfab), CC BY 4.0" | assets/models/puffer_red/ | winter cast |
+| [downloaded] Open Puffer Jacket (Hancock) (glTF 18 MB, 1M faces) | https://sketchfab.com/3d-models/e3fb2b37fe9343f3bdd5083f99440fe4 | CC BY, CREDIT "Open Puffer Jacket by Hancock (Sketchfab), CC BY 4.0" | assets/models/puffer_open/ | winter cast |
+| [downloaded] Shovel snow (Klimuk Sergey) (glTF 0.5 MB) | https://sketchfab.com/3d-models/479ed5a0947b48d4b9c978f2f0082714 | CC BY, CREDIT "Shovel snow by Klimuk Sergey (Sketchfab), CC BY 4.0" | assets/models/snow_shovel/ | avalanche: digging |
+| [downloaded] Poly Haven HDRIs frozen_lake, winter_lake_01, snow_field, snowy_hillside_02, snowy_forest (2k, 32 MB) | https://polyhaven.com | CC0 | assets/hdri/ | winter_lake_01 and snow_field fit; the others are spare |
+| [downloaded] Poly Haven textures snow_01, snow_02, snow_03, snow_04, snow_field_aerial (2k, 50 MB) | https://polyhaven.com | CC0 | assets/textures/ | snow_02 = clean snow, snow_01 = footprints |

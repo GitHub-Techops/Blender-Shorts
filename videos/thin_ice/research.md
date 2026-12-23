@@ -2,24 +2,20 @@
 
 IFL = https://www.iflscience.com/how-to-survive-if-you-fall-through-thin-ice-51063 (2018)
 PopSci = https://www.popsci.com/story/diy/how-to-survive-on-ice/ (2020)
-MetOffice = https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/travel/out-and-about/winter-water-safety
 NWS = https://www.weather.gov/safety/coldwater
+Boreal = https://rescue.borealriver.com/blogs/blog/how-to-self-rescue-if-you-fall-through-ice (rescue school, Giesbrecht's 1-10-1 rule)
 
 | Claim as narrated | Source | What the source says / what is simplified |
 |---|---|---|
-| The cold makes you gasp | NWS; MetOffice; PopSci | NWS: gasping and rapid breathing in the first 2-3 minutes or more |
-| Keep your mouth above water, blow out slowly | IFL | Blowing out slowly through the lips helps calm you. "Mouth above water" is our wording |
-| (picture) the coat holds air and lifts him | PopSci | Don't undress; trapped air helps you stay afloat |
-| Face the way you came; that ice held you | PopSci; IFL | Face the direction you came from: that ice supported you until the thin spot |
-| Arms flat, legs up behind you, kick | IFL | Hands and arms flat on the ice, legs extended behind, kick softly at first, then hard |
-| Do not stand up; roll away until the ice is thick | IFL; PopSci | IFL: don't stand. PopSci: roll until on thick ice |
-| Get help, get warm | NWS | Call 911 or the local number; remove wet clothing and dry the person |
+| The cold makes you gasp | NWS; Boreal | Gasp, then fast breathing for the first minute or more |
+| Keep your mouth above water, blow out slowly | Boreal; IFL | Head above water, get breathing under control; IFL: blow out slowly through the lips |
+| Forward breaks; the ice behind held you | PopSci; IFL; Boreal | Exit on the side you came from: it carried you until the thin spot. The ice ahead is unproven, not certain to break |
+| About ten minutes before your muscles quit | Boreal | About 10 minutes of meaningful movement |
+| Arms flat, legs up behind you, kick | IFL; Boreal | Kick the body level, then pull and kick forward onto the ice |
+| Don't stand; roll away until the ice is thick | IFL; Boreal; PopSci | Roll along the entry path, then crawl, then walk |
 
 ## Sources disagree
-PopSci's ice-spike method says to try standing after several yards; its rolling method and IFL say stay flat. The script uses the safer one.
-
-## Not said
-No "minutes left" numbers: the pages that give them could not be opened (Minnesota DNR, CBC, Mass.gov refused automated reading).
+PopSci's ice-spike method allows standing after several yards; the script uses the safer advice.
 
 ## Simplifications
-The seal, its hat and the glowing footprints are jokes or illustrations. Lakes rarely have seals.
+The seal, its hat and the glowing footprints are jokes or illustrations. Lakes rarely have seals. After getting out: get help and get warm (not narrated).

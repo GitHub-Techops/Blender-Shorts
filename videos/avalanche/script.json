@@ -8,7 +8,7 @@
  "upload_title": "Spitting Won't Save You In An Avalanche 🏔️",
  "description": "",
  "idea_id": "avalanche",
- "status": "draft 2026-12-23: waiting for the user's approval",
+ "status": "rewritten to the watch rules 2026-12-23: waiting for the user's approval",
  "target_seconds": [
   28,
   35
@@ -18,135 +18,385 @@
   {
    "index": 0,
    "label": "hook",
-   "narration": "If an avalanche buries you, spitting to find which way is up won't save you.",
-   "humour": "spitting",
+   "humour": "spit and see",
+   "narration": "If an avalanche buries you, people say spit, and see which way is up.",
+   "pause_after": 0.25,
    "shots": [
     {
      "text": "If an avalanche buries you,",
-     "visual_prompt": "Frame 1: close on his goggles as a white wall slams over him; the screen goes to packed snow.",
-     "world_cam": {
-      "target": "buried_face",
-      "size": 0.8,
-      "end_size": 0.95,
-      "dir": [
-       0.4,
-       -1,
-       0.3
-      ],
-      "in": "cut",
-      "lens": 45
-     }
+     "visual_prompt": "Frame 1: his terrified face, already running at the lens, a white wall towering right behind him.",
+     "sfx": [
+      {
+       "sfx": "rumble",
+       "at": 0.0,
+       "gain_db": -1
+      },
+      {
+       "sfx": "impact",
+       "word": "avalanche",
+       "gain_db": -3
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
     },
     {
-     "text": "spitting to find which way is up won't save you.",
-     "visual_prompt": "Cutaway on light blue: he is upside down in the snow; the spit runs up his own nose."
+     "text": "people say spit, and see which way is up.",
+     "visual_prompt": "The wall hits; white. Then his face packed in snow, upside down: he spits, and it runs up his nose.",
+     "sfx": [
+      {
+       "sfx": "impact",
+       "word": "people",
+       "gain_db": -2
+      },
+      {
+       "sfx": "pop",
+       "word": "spit",
+       "gain_db": -4
+      },
+      {
+       "sfx": "drip",
+       "word": "up",
+       "gain_db": -6
+      }
+     ],
+     "face": true,
+     "transition_out": "hard_cut"
     }
    ]
   },
   {
    "index": 1,
-   "label": "concrete",
-   "narration": "When the snow stops, it sets like concrete. You can know exactly where up is, and still not scratch your nose.",
-   "humour": "can't scratch your nose",
+   "label": "finger",
+   "humour": "can't move a finger",
+   "narration": "Fine. Up is that way. And you still can't move a finger.",
+   "pause_after": 0.55,
    "shots": [
     {
-     "text": "When the snow stops, it sets like concrete.",
-     "visual_prompt": "The loose snow locks tight around him with a crunch; every finger stops."
+     "text": "Fine. Up is that way.",
+     "visual_prompt": "He looks down past his own chin, satisfied; a yellow arrow points there.",
+     "sfx": [
+      {
+       "sfx": "ding",
+       "word": "up",
+       "gain_db": -7
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
     },
     {
-     "text": "You can know exactly where up is, and still not scratch your nose.",
-     "visual_prompt": "A yellow arrow points up; his finger strains one centimetre from his nose."
+     "text": "And you still can't move a finger.",
+     "visual_prompt": "His hand locked in snow a centimetre from his nose; the finger strains and shakes; nothing.",
+     "sfx": [
+      {
+       "sfx": "scratch",
+       "word": "move",
+       "gain_db": -4
+      },
+      {
+       "sfx": "lock",
+       "word": "finger",
+       "gain_db": -3
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
     }
    ]
   },
   {
    "index": 2,
-   "label": "pocket",
-   "narration": "So move before it stops. Get an arm across your face, and make a pocket of air. It's the smallest apartment you'll ever rent.",
-   "humour": "smallest apartment",
+   "label": "concrete",
+   "humour": "you're installed",
+   "narration": "The second the slide stops, the snow sets like concrete. You're not buried. You're installed.",
+   "pause_after": 0.5,
    "shots": [
     {
-     "text": "So move before it stops. Get an arm across your face, and make a pocket of air.",
-     "visual_prompt": "Rewind: still tumbling, he throws his bent arm over his face; a pocket glows blue."
+     "text": "The second the slide stops, the snow sets like concrete.",
+     "visual_prompt": "Loose snow rushes round him and slams still; every gap closes with a crunch.",
+     "sfx": [
+      {
+       "sfx": "rumble",
+       "word": "slide",
+       "gain_db": -5
+      },
+      {
+       "sfx": "lock",
+       "word": "stops",
+       "gain_db": -1
+      },
+      {
+       "sfx": "crack",
+       "word": "concrete",
+       "gain_db": -4
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
     },
     {
-     "text": "It's the smallest apartment you'll ever rent.",
-     "visual_prompt": "Inside the pocket: a tiny doormat and a lamp for one second."
+     "text": "You're not buried. You're installed.",
+     "visual_prompt": "Silence. Only his eyes move.",
+     "sfx": [],
+     "face": true,
+     "transition_out": "whip_pan"
     }
    ]
   },
   {
    "index": 3,
-   "label": "hand",
-   "narration": "Push your other hand toward the surface. Best guess. Congratulations, you're a flag.",
-   "humour": "a flag with a glove",
+   "label": "pocket",
+   "humour": "smallest apartment",
+   "narration": "So do the work while you're still tumbling. Get an arm across your face, and save a pocket of air. It's the smallest apartment you'll ever rent.",
+   "pause_after": 0.35,
    "shots": [
     {
-     "text": "Push your other hand toward the surface. Best guess.",
-     "visual_prompt": "The other arm punches up through the snow."
+     "text": "So do the work while you're still tumbling.",
+     "visual_prompt": "Rewind: he tumbles inside the roaring white, limbs flying.",
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "work",
+       "gain_db": -5
+      },
+      {
+       "sfx": "rumble",
+       "word": "tumbling",
+       "gain_db": -3
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
     },
     {
-     "text": "Congratulations, you're a flag.",
-     "visual_prompt": "Surface view: one bright glove sticks out of a huge white slope and waves."
+     "text": "Get an arm across your face, and save a pocket of air.",
+     "visual_prompt": "He throws a bent arm over his face; the snow stops around it and a small space stays, glowing blue.",
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "arm",
+       "gain_db": -4
+      },
+      {
+       "sfx": "lock",
+       "word": "pocket",
+       "gain_db": -4
+      },
+      {
+       "sfx": "hiss",
+       "word": "air",
+       "gain_db": -7
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "It's the smallest apartment you'll ever rent.",
+     "visual_prompt": "Inside the pocket: his eyes look round, a tiny lamp clicks on.",
+     "sfx": [
+      {
+       "sfx": "tick",
+       "word": "apartment",
+       "gain_db": -3
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
     }
    ]
   },
   {
    "index": 4,
-   "label": "breath",
-   "narration": "Then take one big breath, so your chest has room when everything locks.",
-   "humour": "room for your chest",
+   "label": "flag",
+   "humour": "you're a flag",
+   "narration": "Shove the other hand at the surface. Best guess. Congratulations, you're a flag.",
+   "pause_after": 0.4,
    "shots": [
     {
-     "text": "Then take one big breath, so your chest has room when everything locks.",
-     "visual_prompt": "X-ray: lungs fill and glow, ribs widen, then the snow sets around them."
+     "text": "Shove the other hand at the surface. Best guess.",
+     "visual_prompt": "From the side, snow cut open: the arm punches upward through the white.",
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "shove",
+       "gain_db": -3
+      },
+      {
+       "sfx": "rustle",
+       "word": "surface",
+       "gain_db": -5
+      }
+     ],
+     "view": "cutaway",
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "Congratulations, you're a flag.",
+     "visual_prompt": "The huge silent slope: one hand sticks out and waves weakly.",
+     "sfx": [
+      {
+       "sfx": "pop",
+       "word": "congratulations",
+       "gain_db": -3
+      },
+      {
+       "sfx": "wind",
+       "word": "flag",
+       "gain_db": -8
+      }
+     ],
+     "transition_out": "match_cut"
     }
    ]
   },
   {
    "index": 5,
-   "label": "friends",
-   "narration": "Now your friends dig. The first fifteen minutes matter most, so they shouldn't leave to get help. That part isn't a joke.",
+   "label": "clock",
    "humour": "serious",
+   "narration": "For about ten minutes, your odds stay above ninety percent.",
+   "pause_after": 0.0,
    "shots": [
     {
-     "text": "Now your friends dig. The first fifteen minutes matter most, so they shouldn't leave to get help. That part isn't a joke.",
-     "visual_prompt": "She sweeps with a beacon, probes, then digs hard with a shovel; snow flies."
+     "text": "For about ten minutes, your odds stay above ninety percent.",
+     "visual_prompt": "Her face, searching; she sees the hand far up the slope and runs, falling, getting up.",
+     "sfx": [
+      {
+       "sfx": "heartbeat",
+       "word": "ten",
+       "gain_db": -5
+      },
+      {
+       "sfx": "rustle",
+       "word": "stay",
+       "gain_db": -6
+      },
+      {
+       "sfx": "heartbeat",
+       "word": "ninety",
+       "gain_db": -4
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
     }
    ]
   },
   {
    "index": 6,
-   "label": "ending",
-   "narration": "So be very nice to the friend with the shovel. And maybe stop spitting.",
-   "humour": "callback: be nice, stop spitting",
+   "label": "help",
+   "humour": "they are the help",
+   "narration": "So your friends don't leave to get help. They are the help.",
+   "pause_after": 0.45,
    "shots": [
     {
-     "text": "So be very nice to the friend with the shovel. And maybe stop spitting.",
-     "visual_prompt": "He is out, sitting up, grinning; he wipes his chin; she holds the shovel and looks at her sleeve."
+     "text": "So your friends don't leave to get help. They are the help.",
+     "visual_prompt": "She digs like mad, snow flying at the lens; his face breaks free and he gasps.",
+     "sfx": [
+      {
+       "sfx": "stamp",
+       "word": "friends",
+       "gain_db": -5
+      },
+      {
+       "sfx": "stamp",
+       "word": "leave",
+       "gain_db": -3
+      },
+      {
+       "sfx": "stamp",
+       "word": "help",
+       "gain_db": -3
+      },
+      {
+       "sfx": "suck",
+       "word": "are",
+       "gain_db": -1
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "label": "shovel",
+   "humour": "stop spitting",
+   "narration": "Be nice to the one with the shovel. And maybe stop spitting.",
+   "pause_after": 0.5,
+   "shots": [
+    {
+     "text": "Be nice to the one with the shovel. And maybe stop spitting.",
+     "visual_prompt": "He grins, spits out snow; it lands on her sleeve. She lifts the shovel; behind them the slope starts to rumble.",
+     "sfx": [
+      {
+       "sfx": "drip",
+       "word": "stop",
+       "gain_db": -4
+      },
+      {
+       "sfx": "thump",
+       "word": "spitting",
+       "gain_db": -4
+      },
+      {
+       "sfx": "rumble",
+       "word": "spitting",
+       "gain_db": -7
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
     }
    ]
   }
  ],
  "claims": [
-  "Spitting shows up but does not help: you cannot dig yourself out",
-  "Stopped snow sets like concrete",
+  "Knowing which way is up does not help: you cannot dig yourself out",
+  "Stopped avalanche snow sets like concrete",
   "Make an air pocket with an arm across the face before it stops",
   "Push a hand toward the surface",
-  "Take a big breath as the snow sets",
-  "Partners dig you out; first 15 minutes matter most; don't leave for help"
+  "Survival stays above 90 % for about 10 minutes",
+  "Partners dig at once instead of leaving for help"
  ],
  "story": {
   "situation": "an avalanche buries you",
   "object": "avalanche",
   "secret": "knowing which way is up doesn't help",
   "instinct": "spit to find which way is up",
-  "payoff_beat": 2,
-  "hook_anchor": "buried_face"
+  "payoff_beat": 6,
+  "hook_anchor": "face",
+  "rising": [
+   "a white wall at his back",
+   "upside down and locked in",
+   "the snow sets hard",
+   "one small pocket of air left",
+   "only a hand shows, and the ten minutes run"
+  ],
+  "loop": "the slope rumbles behind them again, straight into the wall behind his face in frame 1"
  },
  "roster": {
   "male": "manuel",
   "female": "carla"
  },
- "renderer": "three"
+ "renderer": "three",
+ "sound": {
+  "bed": "tension",
+  "stops": [
+   {
+    "word": "installed",
+    "seconds": 1.1
+   }
+  ],
+  "bed_end": "help#2"
+ },
+ "thumbnail": {
+  "lines": [
+   "SPITTING",
+   "WON'T HELP"
+  ],
+  "end": 455
+ }
 }
