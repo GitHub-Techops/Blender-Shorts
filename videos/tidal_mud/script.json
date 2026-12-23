@@ -8,7 +8,7 @@
  "upload_title": "The Beach In Alaska That Won't Let Go 🌊",
  "description": "",
  "idea_id": "tidal_mud",
- "status": "draft 2026-12-23: waiting for the user's approval",
+ "status": "built 2026-12-23 as the Three.js test Short",
  "target_seconds": [
   28,
   35
@@ -35,11 +35,13 @@
       ],
       "in": "cut",
       "lens": 45
-     }
+     },
+     "transition_out": "match_cut"
     },
     {
      "text": "And the tide is already on its way.",
-     "visual_prompt": "Pull up: wide grey flats, mountains, a thin silver line of water far behind her."
+     "visual_prompt": "Pull up: wide grey flats, mountains, a thin silver line of water far behind her.",
+     "transition_out": "hard_cut"
     }
    ]
   },
@@ -51,11 +53,13 @@
    "shots": [
     {
      "text": "It looks solid, so you keep walking.",
-     "visual_prompt": "Low tracking shot: confident steps, each one a little deeper."
+     "visual_prompt": "Low tracking shot: confident steps, each one a little deeper.",
+     "transition_out": "whip_pan"
     },
     {
      "text": "Then the mud packs tight around your foot.",
-     "visual_prompt": "Cutaway: grey grains rush in and squeeze around the boot, glowing magenta."
+     "visual_prompt": "Cutaway: grey grains rush in and squeeze around the boot, glowing magenta.",
+     "transition_out": "push_through"
     }
    ]
   },
@@ -67,7 +71,8 @@
    "shots": [
     {
      "text": "It's rock, ground to powder by glaciers. The jagged grains lock together. You're wearing a mountain.",
-     "visual_prompt": "Macro: jagged grains click together like teeth; reframe: a tiny snowy mountain sits on her boot."
+     "visual_prompt": "Macro: jagged grains click together like teeth; reframe: a tiny snowy mountain sits on her boot.",
+     "transition_out": "push_through"
     }
    ]
   },
@@ -79,11 +84,13 @@
    "shots": [
     {
      "text": "Pull straight up, and the suction pulls back. Rude.",
-     "visual_prompt": "She heaves; the mud stretches, then snaps her down again."
+     "visual_prompt": "She heaves; the mud stretches, then snaps her down again.",
+     "transition_out": "hard_cut"
     },
     {
      "text": "Lean forward, and lift your heel first to break it.",
-     "visual_prompt": "X-ray boot: heel lifts, a blue gap of air opens behind it, yellow arrow."
+     "visual_prompt": "X-ray boot: heel lifts, a blue gap of air opens behind it, yellow arrow.",
+     "transition_out": "whip_pan"
     }
    ]
   },
@@ -95,11 +102,13 @@
    "shots": [
     {
      "text": "Deeper than your knee? Call for rescue. One man's helpers pulled for about an hour.",
-     "visual_prompt": "He and another helper haul on a stuck man's arms; a clock spins; nothing moves."
+     "visual_prompt": "He and another helper haul on a stuck man's arms; a clock spins; nothing moves.",
+     "transition_out": "whip_pan"
     },
     {
      "text": "The crew pumped in air and water, and freed him in fourteen minutes.",
-     "visual_prompt": "A rescuer pushes a pipe into the mud; bubbles, the mud turns to soup, the leg slides out."
+     "visual_prompt": "A rescuer pushes a pipe into the mud; bubbles, the mud turns to soup, the leg slides out.",
+     "transition_out": "hard_cut"
     }
    ]
   },
@@ -111,7 +120,8 @@
    "shots": [
     {
      "text": "Call early, because people have drowned here. That part isn't a joke.",
-     "visual_prompt": "The silver water reaches the empty boot hole and fills it."
+     "visual_prompt": "The silver water reaches the empty boot hole and fills it.",
+     "transition_out": "dissolve"
     }
    ]
   },
@@ -123,7 +133,8 @@
    "shots": [
     {
      "text": "Next time, enjoy the view from the road. It has never eaten anybody.",
-     "visual_prompt": "Both sit on the car bonnet with coffee; she wears one boot and one sock; push in on the sock."
+     "visual_prompt": "Both sit on the car bonnet with coffee; she wears one boot and one sock; push in on the sock.",
+     "transition_out": "match_cut"
     }
    ]
   }
@@ -149,5 +160,7 @@
  "roster": {
   "male": "mike",
   "female": "claudia"
- }
+ },
+ "frames_dir": "frames_three",
+ "renderer": "three.js (three/topics/tidal_mud.js)"
 }

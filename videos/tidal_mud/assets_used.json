@@ -1,0 +1,61 @@
+{
+ "1": [
+  "characters/mike",
+  "hdri/kloofendal_48d_partly_cloudy_puresky",
+  "models/polyhaven"
+ ],
+ "2": [
+  "characters/mike",
+  "hdri/kloofendal_48d_partly_cloudy_puresky",
+  "models/polyhaven"
+ ],
+ "3": [
+  "characters/mike",
+  "hdri/kloofendal_48d_partly_cloudy_puresky",
+  "models/polyhaven"
+ ],
+ "4": [
+  "characters/mike",
+  "hdri/kloofendal_48d_partly_cloudy_puresky"
+ ],
+ "5": [
+  "characters/mike",
+  "hdri/kloofendal_48d_partly_cloudy_puresky",
+  "models/polyhaven"
+ ],
+ "6": [
+  "characters/mike",
+  "hdri/kloofendal_48d_partly_cloudy_puresky",
+  "models/polyhaven"
+ ],
+ "7": [
+  "characters/mike",
+  "hdri/kloofendal_48d_partly_cloudy_puresky"
+ ],
+ "8": [
+  "characters/mike",
+  "characters/claudia",
+  "characters/manuel",
+  "models/wall_clock",
+  "hdri/kloofendal_48d_partly_cloudy_puresky",
+  "models/polyhaven"
+ ],
+ "9": [
+  "characters/mike",
+  "characters/claudia",
+  "characters/nathan",
+  "hdri/kloofendal_48d_partly_cloudy_puresky",
+  "models/polyhaven"
+ ],
+ "10": [
+  "hdri/kloofendal_48d_partly_cloudy_puresky",
+  "models/polyhaven"
+ ],
+ "11": [
+  "characters/mike",
+  "characters/claudia",
+  "models/ace_11_car",
+  "textures/asphalt_02",
+  "hdri/kloofendal_48d_partly_cloudy_puresky"
+ ]
+}

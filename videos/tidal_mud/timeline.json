@@ -1,0 +1,866 @@
+{
+  "fps": 24,
+  "total_seconds": 34.965,
+  "total_frames": 839,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "If you step on this mud in Alaska, it won't let go.",
+      "start": 0.0,
+      "end": 2.8,
+      "frame_start": 0,
+      "frame_end": 67,
+      "frames": 67
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "And the tide is already on its way.",
+      "start": 2.8,
+      "end": 4.747,
+      "frame_start": 67,
+      "frame_end": 114,
+      "frames": 47
+    },
+    {
+      "shot": 3,
+      "beat": 1,
+      "text": "It looks solid, so you keep walking.",
+      "start": 4.747,
+      "end": 6.907,
+      "frame_start": 114,
+      "frame_end": 166,
+      "frames": 52
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "Then the mud packs tight around your foot.",
+      "start": 6.907,
+      "end": 9.023,
+      "frame_start": 166,
+      "frame_end": 217,
+      "frames": 51
+    },
+    {
+      "shot": 5,
+      "beat": 2,
+      "text": "It's rock, ground to powder by glaciers. The jagged grains lock together. You're wearing a mountain.",
+      "start": 9.023,
+      "end": 14.376,
+      "frame_start": 217,
+      "frame_end": 345,
+      "frames": 128
+    },
+    {
+      "shot": 6,
+      "beat": 3,
+      "text": "Pull straight up, and the suction pulls back. Rude.",
+      "start": 14.376,
+      "end": 17.036,
+      "frame_start": 345,
+      "frame_end": 409,
+      "frames": 64
+    },
+    {
+      "shot": 7,
+      "beat": 3,
+      "text": "Lean forward, and lift your heel first to break it.",
+      "start": 17.036,
+      "end": 19.691,
+      "frame_start": 409,
+      "frame_end": 473,
+      "frames": 64
+    },
+    {
+      "shot": 8,
+      "beat": 4,
+      "text": "Deeper than your knee? Call for rescue. One man's helpers pulled for about an hour.",
+      "start": 19.691,
+      "end": 24.111,
+      "frame_start": 473,
+      "frame_end": 579,
+      "frames": 106
+    },
+    {
+      "shot": 9,
+      "beat": 4,
+      "text": "The crew pumped in air and water, and freed him in fourteen minutes.",
+      "start": 24.111,
+      "end": 27.367,
+      "frame_start": 579,
+      "frame_end": 657,
+      "frames": 78
+    },
+    {
+      "shot": 10,
+      "beat": 5,
+      "text": "Call early, because people have drowned here. That part isn't a joke.",
+      "start": 27.367,
+      "end": 31.006,
+      "frame_start": 657,
+      "frame_end": 744,
+      "frames": 87
+    },
+    {
+      "shot": 11,
+      "beat": 6,
+      "text": "Next time, enjoy the view from the road. It has never eaten anybody.",
+      "start": 31.006,
+      "end": 34.965,
+      "frame_start": 744,
+      "frame_end": 839,
+      "frames": 95
+    }
+  ],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.18,
+      "beat": 0
+    },
+    {
+      "word": "you",
+      "start": 0.18,
+      "end": 0.26,
+      "beat": 0
+    },
+    {
+      "word": "step",
+      "start": 0.26,
+      "end": 0.48,
+      "beat": 0
+    },
+    {
+      "word": "on",
+      "start": 0.48,
+      "end": 0.64,
+      "beat": 0
+    },
+    {
+      "word": "this",
+      "start": 0.64,
+      "end": 0.8,
+      "beat": 0
+    },
+    {
+      "word": "mud",
+      "start": 0.8,
+      "end": 1.02,
+      "beat": 0
+    },
+    {
+      "word": "in",
+      "start": 1.02,
+      "end": 1.14,
+      "beat": 0
+    },
+    {
+      "word": "Alaska,",
+      "start": 1.14,
+      "end": 1.54,
+      "beat": 0
+    },
+    {
+      "word": "it",
+      "start": 1.82,
+      "end": 1.88,
+      "beat": 0
+    },
+    {
+      "word": "won't",
+      "start": 1.88,
+      "end": 2.16,
+      "beat": 0
+    },
+    {
+      "word": "let",
+      "start": 2.16,
+      "end": 2.3,
+      "beat": 0
+    },
+    {
+      "word": "go.",
+      "start": 2.3,
+      "end": 2.58,
+      "beat": 0
+    },
+    {
+      "word": "And",
+      "start": 2.8,
+      "end": 2.92,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 2.92,
+      "end": 3.04,
+      "beat": 0
+    },
+    {
+      "word": "tide",
+      "start": 3.04,
+      "end": 3.38,
+      "beat": 0
+    },
+    {
+      "word": "is",
+      "start": 3.38,
+      "end": 3.5,
+      "beat": 0
+    },
+    {
+      "word": "already",
+      "start": 3.5,
+      "end": 3.88,
+      "beat": 0
+    },
+    {
+      "word": "on",
+      "start": 3.88,
+      "end": 4.14,
+      "beat": 0
+    },
+    {
+      "word": "its",
+      "start": 4.14,
+      "end": 4.26,
+      "beat": 0
+    },
+    {
+      "word": "way.",
+      "start": 4.26,
+      "end": 4.5,
+      "beat": 0
+    },
+    {
+      "word": "It",
+      "start": 4.747,
+      "end": 4.907,
+      "beat": 1
+    },
+    {
+      "word": "looks",
+      "start": 4.907,
+      "end": 5.087,
+      "beat": 1
+    },
+    {
+      "word": "solid,",
+      "start": 5.087,
+      "end": 5.547,
+      "beat": 1
+    },
+    {
+      "word": "so",
+      "start": 5.727,
+      "end": 5.867,
+      "beat": 1
+    },
+    {
+      "word": "you",
+      "start": 5.867,
+      "end": 6.007,
+      "beat": 1
+    },
+    {
+      "word": "keep",
+      "start": 6.007,
+      "end": 6.227,
+      "beat": 1
+    },
+    {
+      "word": "walking.",
+      "start": 6.227,
+      "end": 6.607,
+      "beat": 1
+    },
+    {
+      "word": "Then",
+      "start": 6.907,
+      "end": 7.107,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 7.107,
+      "end": 7.227,
+      "beat": 1
+    },
+    {
+      "word": "mud",
+      "start": 7.227,
+      "end": 7.427,
+      "beat": 1
+    },
+    {
+      "word": "packs",
+      "start": 7.427,
+      "end": 7.727,
+      "beat": 1
+    },
+    {
+      "word": "tight",
+      "start": 7.727,
+      "end": 8.087,
+      "beat": 1
+    },
+    {
+      "word": "around",
+      "start": 8.087,
+      "end": 8.327,
+      "beat": 1
+    },
+    {
+      "word": "your",
+      "start": 8.327,
+      "end": 8.527,
+      "beat": 1
+    },
+    {
+      "word": "foot.",
+      "start": 8.527,
+      "end": 8.747,
+      "beat": 1
+    },
+    {
+      "word": "It's",
+      "start": 9.023,
+      "end": 9.243,
+      "beat": 2
+    },
+    {
+      "word": "rock,",
+      "start": 9.243,
+      "end": 9.543,
+      "beat": 2
+    },
+    {
+      "word": "ground",
+      "start": 9.783,
+      "end": 9.983,
+      "beat": 2
+    },
+    {
+      "word": "to",
+      "start": 9.983,
+      "end": 10.183,
+      "beat": 2
+    },
+    {
+      "word": "powder",
+      "start": 10.183,
+      "end": 10.463,
+      "beat": 2
+    },
+    {
+      "word": "by",
+      "start": 10.463,
+      "end": 10.663,
+      "beat": 2
+    },
+    {
+      "word": "glaciers.",
+      "start": 10.663,
+      "end": 11.203,
+      "beat": 2
+    },
+    {
+      "word": "The",
+      "start": 11.503,
+      "end": 11.603,
+      "beat": 2
+    },
+    {
+      "word": "jagged",
+      "start": 11.603,
+      "end": 12.003,
+      "beat": 2
+    },
+    {
+      "word": "grains",
+      "start": 12.003,
+      "end": 12.283,
+      "beat": 2
+    },
+    {
+      "word": "lock",
+      "start": 12.283,
+      "end": 12.563,
+      "beat": 2
+    },
+    {
+      "word": "together.",
+      "start": 12.563,
+      "end": 13.003,
+      "beat": 2
+    },
+    {
+      "word": "You're",
+      "start": 13.283,
+      "end": 13.423,
+      "beat": 2
+    },
+    {
+      "word": "wearing",
+      "start": 13.423,
+      "end": 13.683,
+      "beat": 2
+    },
+    {
+      "word": "a",
+      "start": 13.683,
+      "end": 13.863,
+      "beat": 2
+    },
+    {
+      "word": "mountain.",
+      "start": 13.863,
+      "end": 14.063,
+      "beat": 2
+    },
+    {
+      "word": "Pull",
+      "start": 14.376,
+      "end": 14.576,
+      "beat": 3
+    },
+    {
+      "word": "straight",
+      "start": 14.576,
+      "end": 14.856,
+      "beat": 3
+    },
+    {
+      "word": "up,",
+      "start": 14.856,
+      "end": 15.116,
+      "beat": 3
+    },
+    {
+      "word": "and",
+      "start": 15.296,
+      "end": 15.336,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 15.336,
+      "end": 15.416,
+      "beat": 3
+    },
+    {
+      "word": "suction",
+      "start": 15.416,
+      "end": 15.716,
+      "beat": 3
+    },
+    {
+      "word": "pulls",
+      "start": 15.716,
+      "end": 16.076,
+      "beat": 3
+    },
+    {
+      "word": "back.",
+      "start": 16.076,
+      "end": 16.376,
+      "beat": 3
+    },
+    {
+      "word": "Rude.",
+      "start": 16.616,
+      "end": 16.936,
+      "beat": 3
+    },
+    {
+      "word": "Lean",
+      "start": 17.036,
+      "end": 17.116,
+      "beat": 3
+    },
+    {
+      "word": "forward,",
+      "start": 17.116,
+      "end": 17.516,
+      "beat": 3
+    },
+    {
+      "word": "and",
+      "start": 17.896,
+      "end": 17.956,
+      "beat": 3
+    },
+    {
+      "word": "lift",
+      "start": 17.956,
+      "end": 18.136,
+      "beat": 3
+    },
+    {
+      "word": "your",
+      "start": 18.136,
+      "end": 18.336,
+      "beat": 3
+    },
+    {
+      "word": "heel",
+      "start": 18.336,
+      "end": 18.556,
+      "beat": 3
+    },
+    {
+      "word": "first",
+      "start": 18.556,
+      "end": 18.816,
+      "beat": 3
+    },
+    {
+      "word": "to",
+      "start": 18.816,
+      "end": 19.036,
+      "beat": 3
+    },
+    {
+      "word": "break",
+      "start": 19.036,
+      "end": 19.296,
+      "beat": 3
+    },
+    {
+      "word": "it.",
+      "start": 19.296,
+      "end": 19.476,
+      "beat": 3
+    },
+    {
+      "word": "Deeper",
+      "start": 19.691,
+      "end": 20.111,
+      "beat": 4
+    },
+    {
+      "word": "than",
+      "start": 20.111,
+      "end": 20.251,
+      "beat": 4
+    },
+    {
+      "word": "your",
+      "start": 20.251,
+      "end": 20.351,
+      "beat": 4
+    },
+    {
+      "word": "knee?",
+      "start": 20.351,
+      "end": 20.591,
+      "beat": 4
+    },
+    {
+      "word": "Call",
+      "start": 20.911,
+      "end": 21.051,
+      "beat": 4
+    },
+    {
+      "word": "for",
+      "start": 21.051,
+      "end": 21.211,
+      "beat": 4
+    },
+    {
+      "word": "rescue.",
+      "start": 21.211,
+      "end": 21.591,
+      "beat": 4
+    },
+    {
+      "word": "One",
+      "start": 21.871,
+      "end": 22.071,
+      "beat": 4
+    },
+    {
+      "word": "man's",
+      "start": 22.071,
+      "end": 22.411,
+      "beat": 4
+    },
+    {
+      "word": "helpers",
+      "start": 22.411,
+      "end": 22.731,
+      "beat": 4
+    },
+    {
+      "word": "pulled",
+      "start": 22.731,
+      "end": 22.951,
+      "beat": 4
+    },
+    {
+      "word": "for",
+      "start": 22.951,
+      "end": 23.171,
+      "beat": 4
+    },
+    {
+      "word": "about",
+      "start": 23.171,
+      "end": 23.371,
+      "beat": 4
+    },
+    {
+      "word": "an",
+      "start": 23.371,
+      "end": 23.551,
+      "beat": 4
+    },
+    {
+      "word": "hour.",
+      "start": 23.551,
+      "end": 23.771,
+      "beat": 4
+    },
+    {
+      "word": "The",
+      "start": 24.111,
+      "end": 24.131,
+      "beat": 4
+    },
+    {
+      "word": "crew",
+      "start": 24.131,
+      "end": 24.371,
+      "beat": 4
+    },
+    {
+      "word": "pumped",
+      "start": 24.371,
+      "end": 24.651,
+      "beat": 4
+    },
+    {
+      "word": "in",
+      "start": 24.651,
+      "end": 24.831,
+      "beat": 4
+    },
+    {
+      "word": "air",
+      "start": 24.831,
+      "end": 25.071,
+      "beat": 4
+    },
+    {
+      "word": "and",
+      "start": 25.071,
+      "end": 25.211,
+      "beat": 4
+    },
+    {
+      "word": "water,",
+      "start": 25.211,
+      "end": 25.491,
+      "beat": 4
+    },
+    {
+      "word": "and",
+      "start": 25.711,
+      "end": 25.771,
+      "beat": 4
+    },
+    {
+      "word": "freed",
+      "start": 25.771,
+      "end": 26.051,
+      "beat": 4
+    },
+    {
+      "word": "him",
+      "start": 26.051,
+      "end": 26.211,
+      "beat": 4
+    },
+    {
+      "word": "in",
+      "start": 26.211,
+      "end": 26.331,
+      "beat": 4
+    },
+    {
+      "word": "fourteen",
+      "start": 26.331,
+      "end": 26.671,
+      "beat": 4
+    },
+    {
+      "word": "minutes.",
+      "start": 26.671,
+      "end": 27.051,
+      "beat": 4
+    },
+    {
+      "word": "Call",
+      "start": 27.367,
+      "end": 27.607,
+      "beat": 5
+    },
+    {
+      "word": "early,",
+      "start": 27.607,
+      "end": 27.987,
+      "beat": 5
+    },
+    {
+      "word": "because",
+      "start": 28.187,
+      "end": 28.367,
+      "beat": 5
+    },
+    {
+      "word": "people",
+      "start": 28.367,
+      "end": 28.687,
+      "beat": 5
+    },
+    {
+      "word": "have",
+      "start": 28.687,
+      "end": 28.887,
+      "beat": 5
+    },
+    {
+      "word": "drowned",
+      "start": 28.887,
+      "end": 29.207,
+      "beat": 5
+    },
+    {
+      "word": "here.",
+      "start": 29.207,
+      "end": 29.467,
+      "beat": 5
+    },
+    {
+      "word": "That",
+      "start": 29.647,
+      "end": 29.787,
+      "beat": 5
+    },
+    {
+      "word": "part",
+      "start": 29.787,
+      "end": 30.027,
+      "beat": 5
+    },
+    {
+      "word": "isn't",
+      "start": 30.027,
+      "end": 30.427,
+      "beat": 5
+    },
+    {
+      "word": "a",
+      "start": 30.427,
+      "end": 30.467,
+      "beat": 5
+    },
+    {
+      "word": "joke.",
+      "start": 30.467,
+      "end": 30.687,
+      "beat": 5
+    },
+    {
+      "word": "Next",
+      "start": 31.006,
+      "end": 31.246,
+      "beat": 6
+    },
+    {
+      "word": "time,",
+      "start": 31.246,
+      "end": 31.586,
+      "beat": 6
+    },
+    {
+      "word": "enjoy",
+      "start": 31.726,
+      "end": 31.886,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 31.886,
+      "end": 32.246,
+      "beat": 6
+    },
+    {
+      "word": "view",
+      "start": 32.246,
+      "end": 32.466,
+      "beat": 6
+    },
+    {
+      "word": "from",
+      "start": 32.466,
+      "end": 32.666,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 32.666,
+      "end": 32.786,
+      "beat": 6
+    },
+    {
+      "word": "road.",
+      "start": 32.786,
+      "end": 33.046,
+      "beat": 6
+    },
+    {
+      "word": "It",
+      "start": 33.386,
+      "end": 33.486,
+      "beat": 6
+    },
+    {
+      "word": "has",
+      "start": 33.486,
+      "end": 33.646,
+      "beat": 6
+    },
+    {
+      "word": "never",
+      "start": 33.646,
+      "end": 33.926,
+      "beat": 6
+    },
+    {
+      "word": "eaten",
+      "start": 33.926,
+      "end": 34.226,
+      "beat": 6
+    },
+    {
+      "word": "anybody.",
+      "start": 34.226,
+      "end": 34.606,
+      "beat": 6
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "aligned"
+  }
+}

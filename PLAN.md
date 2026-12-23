@@ -596,3 +596,16 @@ Notes for next video:
 1. Check brightness on an assembled frame, not only on the render.
 2. A strike or splash seen for under half a second is missed: give the shot's main event 1.5 s.
 3. Seated legs: look under the car; shoes went through the floor.
+
+## tidal_mud: first Short rendered with Three.js (2026-12-23, user asked to see one)
+- `three/` (see three/README.md) renders the frames in headless Chrome; voice, captions, sound, encode and QC are the usual tools
+  (script.json `"frames_dir": "frames_three"`). All 839 frames at native 1080x1920, 96 samples: 3 min 24 s (6 pages) / 4 min 2 s
+  (5 pages, while test stills also ran). Reference: power_line_v2 in Blender, 1138 frames at 720p in 10 min 40 s.
+- One page left the graphics card at 31 %; six pages: 97 %. Spare power went into samples (48 -> 96).
+- Mike's download has no face shapes, so `three/lib/face.js` makes jaw, brows and smile in code; he does have teeth and a tongue.
+
+Notes for next video:
+1. Shadows and bounce light are approximations: contact under feet and inside the jacket is weaker than in Cycles.
+2. The jeans show a light patch between the legs in wide steps; the hair cap edge shows in close-ups.
+3. Mountains and forest are painted noise: fine out of focus, soft when sharp. Use real terrain or photo textures.
+4. A new topic needs its own scene code: the outdoor kit (grass, trees, street) is not ported.

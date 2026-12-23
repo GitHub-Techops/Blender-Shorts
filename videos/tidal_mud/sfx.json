@@ -1,0 +1,242 @@
+[
+{
+"sfx": "splash",
+"t": 0.14,
+"gain_db": -7
+},
+{
+"sfx": "suck",
+"t": 0.55,
+"gain_db": -10
+},
+{
+"sfx": "suck",
+"t": 1.95,
+"gain_db": -9
+},
+{
+"sfx": "splash",
+"t": 3.0,
+"gain_db": -20
+},
+{
+"sfx": "splash",
+"t": 5.0,
+"gain_db": -14
+},
+{
+"sfx": "thump",
+"t": 4.95,
+"gain_db": -14
+},
+{
+"sfx": "thump",
+"t": 5.5,
+"gain_db": -14
+},
+{
+"sfx": "thump",
+"t": 6.1,
+"gain_db": -13
+},
+{
+"sfx": "suck",
+"t": 6.4,
+"gain_db": -15
+},
+{
+"sfx": "crack",
+"t": 7.4,
+"gain_db": -8
+},
+{
+"sfx": "thump",
+"t": 7.75,
+"gain_db": -10
+},
+{
+"sfx": "shimmer",
+"t": 8.0,
+"gain_db": -17
+},
+{
+"sfx": "rumble",
+"t": 9.05,
+"gain_db": -11
+},
+{
+"sfx": "crack",
+"t": 9.6,
+"gain_db": -13
+},
+{
+"sfx": "crack",
+"t": 10.2,
+"gain_db": -11
+},
+{
+"sfx": "crack",
+"t": 10.7,
+"gain_db": -15
+},
+{
+"sfx": "clunk",
+"t": 12.32,
+"gain_db": -9
+},
+{
+"sfx": "thump",
+"t": 12.45,
+"gain_db": -10
+},
+{
+"sfx": "pop",
+"t": 13.8,
+"gain_db": -9
+},
+{
+"sfx": "thump",
+"t": 13.92,
+"gain_db": -8
+},
+{
+"sfx": "suck",
+"t": 15.3,
+"gain_db": -9
+},
+{
+"sfx": "boing",
+"t": 16.1,
+"gain_db": -10
+},
+{
+"sfx": "splash",
+"t": 16.12,
+"gain_db": -12
+},
+{
+"sfx": "whoosh",
+"t": 17.1,
+"gain_db": -18
+},
+{
+"sfx": "suck",
+"t": 17.98,
+"gain_db": -12
+},
+{
+"sfx": "pop",
+"t": 19.04,
+"gain_db": -8
+},
+{
+"sfx": "shimmer",
+"t": 19.1,
+"gain_db": -18
+},
+{
+"sfx": "ding",
+"t": 20.9,
+"gain_db": -16
+},
+{
+"sfx": "tick",
+"t": 22.6,
+"gain_db": -12
+},
+{
+"sfx": "tick",
+"t": 22.85,
+"gain_db": -12
+},
+{
+"sfx": "tick",
+"t": 23.1,
+"gain_db": -12
+},
+{
+"sfx": "tick",
+"t": 23.35,
+"gain_db": -12
+},
+{
+"sfx": "tick",
+"t": 23.6,
+"gain_db": -12
+},
+{
+"sfx": "ding",
+"t": 23.85,
+"gain_db": -13
+},
+{
+"sfx": "hiss",
+"t": 24.3,
+"gain_db": -16
+},
+{
+"sfx": "bloop",
+"t": 24.8,
+"gain_db": -12
+},
+{
+"sfx": "bloop",
+"t": 25.05,
+"gain_db": -13
+},
+{
+"sfx": "bloop",
+"t": 25.3,
+"gain_db": -12
+},
+{
+"sfx": "bloop",
+"t": 25.55,
+"gain_db": -14
+},
+{
+"sfx": "suck",
+"t": 25.72,
+"gain_db": -9
+},
+{
+"sfx": "pop",
+"t": 26.05,
+"gain_db": -9
+},
+{
+"sfx": "wind",
+"t": 27.4,
+"gain_db": -18
+},
+{
+"sfx": "splash",
+"t": 28.0,
+"gain_db": -20
+},
+{
+"sfx": "splash",
+"t": 29.6,
+"gain_db": -19
+},
+{
+"sfx": "drip",
+"t": 30.5,
+"gain_db": -13
+},
+{
+"sfx": "birds",
+"t": 31.1,
+"gain_db": -20
+},
+{
+"sfx": "thunder",
+"t": 33.7,
+"gain_db": -24
+},
+{
+"sfx": "rumble",
+"t": 33.85,
+"gain_db": -13
+}
+]

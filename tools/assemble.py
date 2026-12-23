@@ -372,6 +372,8 @@ def main(video_dir: str):
     side = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else None
     if (fdir == "frames") != (side is None):
         raise SystemExit("--frames-dir and --out go together")
+    if side is None:                                   # Three.js Shorts keep their frames in frames_three
+        fdir = json.loads((vdir / "script.json").read_text(encoding="utf-8")).get("frames_dir", "frames")
     work = vdir / ("work" if side is None else f"work_{fdir}")
     work.mkdir(exist_ok=True)
     if side:

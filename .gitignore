@@ -64,3 +64,7 @@ longs/*/joined/
 !longs/*/*/timeline.json
 !longs/*/*/assets_used.json
 !longs/*/*/render_log.jsonl
+
+# Three.js renderer test (three/)
+three/node_modules/
+three/out/
