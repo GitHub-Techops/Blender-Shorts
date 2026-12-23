@@ -1,0 +1,153 @@
+{
+ "youtube_title": "The Beach In Alaska That Won't Let Go 🌊",
+ "hashtags": [
+  "shorts",
+  "alaska",
+  "survival"
+ ],
+ "upload_title": "The Beach In Alaska That Won't Let Go 🌊",
+ "description": "",
+ "idea_id": "tidal_mud",
+ "status": "draft 2026-12-23: waiting for the user's approval",
+ "target_seconds": [
+  28,
+  35
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "If you step on this mud in Alaska, it won't let go. And the tide is already on its way.",
+   "humour": "the tide is coming",
+   "shots": [
+    {
+     "text": "If you step on this mud in Alaska, it won't let go.",
+     "visual_prompt": "Frame 1: close on her boot punching through shiny grey mud up to the shin; it jiggles and closes.",
+     "world_cam": {
+      "target": "boot",
+      "size": 0.8,
+      "end_size": 0.95,
+      "dir": [
+       0.4,
+       -1,
+       0.3
+      ],
+      "in": "cut",
+      "lens": 45
+     }
+    },
+    {
+     "text": "And the tide is already on its way.",
+     "visual_prompt": "Pull up: wide grey flats, mountains, a thin silver line of water far behind her."
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "pack",
+   "narration": "It looks solid, so you keep walking. Then the mud packs tight around your foot.",
+   "humour": "it looked so solid",
+   "shots": [
+    {
+     "text": "It looks solid, so you keep walking.",
+     "visual_prompt": "Low tracking shot: confident steps, each one a little deeper."
+    },
+    {
+     "text": "Then the mud packs tight around your foot.",
+     "visual_prompt": "Cutaway: grey grains rush in and squeeze around the boot, glowing magenta."
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "mountain",
+   "narration": "It's rock, ground to powder by glaciers. The jagged grains lock together. You're wearing a mountain.",
+   "humour": "wearing a mountain",
+   "shots": [
+    {
+     "text": "It's rock, ground to powder by glaciers. The jagged grains lock together. You're wearing a mountain.",
+     "visual_prompt": "Macro: jagged grains click together like teeth; reframe: a tiny snowy mountain sits on her boot."
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "heel",
+   "narration": "Pull straight up, and the suction pulls back. Rude. Lean forward, and lift your heel first to break it.",
+   "humour": "the mud pulls back",
+   "shots": [
+    {
+     "text": "Pull straight up, and the suction pulls back. Rude.",
+     "visual_prompt": "She heaves; the mud stretches, then snaps her down again."
+    },
+    {
+     "text": "Lean forward, and lift your heel first to break it.",
+     "visual_prompt": "X-ray boot: heel lifts, a blue gap of air opens behind it, yellow arrow."
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "crew",
+   "narration": "Deeper than your knee? Call for rescue. One man's helpers pulled for about an hour. The crew pumped in air and water, and freed him in fourteen minutes.",
+   "humour": "an hour against fourteen minutes",
+   "shots": [
+    {
+     "text": "Deeper than your knee? Call for rescue. One man's helpers pulled for about an hour.",
+     "visual_prompt": "He and another helper haul on a stuck man's arms; a clock spins; nothing moves."
+    },
+    {
+     "text": "The crew pumped in air and water, and freed him in fourteen minutes.",
+     "visual_prompt": "A rescuer pushes a pipe into the mud; bubbles, the mud turns to soup, the leg slides out."
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "tide",
+   "narration": "Call early, because people have drowned here. That part isn't a joke.",
+   "humour": "serious",
+   "shots": [
+    {
+     "text": "Call early, because people have drowned here. That part isn't a joke.",
+     "visual_prompt": "The silver water reaches the empty boot hole and fills it."
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "ending",
+   "narration": "Next time, enjoy the view from the road. It has never eaten anybody.",
+   "humour": "the road never ate anybody",
+   "shots": [
+    {
+     "text": "Next time, enjoy the view from the road. It has never eaten anybody.",
+     "visual_prompt": "Both sit on the car bonnet with coffee; she wears one boot and one sock; push in on the sock."
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "The mud looks solid but is not",
+  "It is glacier-ground rock; angular grains lock and pack around the foot",
+  "Lean forward and use the heel to break the suction",
+  "Deeper than the knee is very difficult: call early",
+  "2023 rescue: bystanders tried about an hour, the crew took 14 minutes with air and water"
+ ],
+ "story": {
+  "situation": "you step on this mud in Alaska",
+  "object": "mud",
+  "secret": "holds you until the tide arrives",
+  "instinct": "pull your leg straight up",
+  "payoff_beat": 3,
+  "hook_anchor": "boot"
+ },
+ "world": {
+  "set": "outdoor.build('beach') recoloured as grey mud flats with mountains; reuses the quicksand cutaway, grain stage and incoming tide sheet"
+ },
+ "roster": {
+  "male": "mike",
+  "female": "claudia"
+ }
+}

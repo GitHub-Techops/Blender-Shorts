@@ -1,0 +1,154 @@
+{
+ "youtube_title": "Spitting Won't Save You In An Avalanche 🏔️",
+ "hashtags": [
+  "shorts",
+  "avalanche",
+  "survival"
+ ],
+ "upload_title": "Spitting Won't Save You In An Avalanche 🏔️",
+ "description": "",
+ "idea_id": "avalanche",
+ "status": "draft 2026-12-23: waiting for the user's approval",
+ "target_seconds": [
+  28,
+  35
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "If an avalanche buries you, spitting to find which way is up won't save you.",
+   "humour": "spitting",
+   "shots": [
+    {
+     "text": "If an avalanche buries you,",
+     "visual_prompt": "Frame 1: close on his goggles as a white wall slams over him; the screen goes to packed snow.",
+     "world_cam": {
+      "target": "buried_face",
+      "size": 0.8,
+      "end_size": 0.95,
+      "dir": [
+       0.4,
+       -1,
+       0.3
+      ],
+      "in": "cut",
+      "lens": 45
+     }
+    },
+    {
+     "text": "spitting to find which way is up won't save you.",
+     "visual_prompt": "Cutaway on light blue: he is upside down in the snow; the spit runs up his own nose."
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "concrete",
+   "narration": "When the snow stops, it sets like concrete. You can know exactly where up is, and still not scratch your nose.",
+   "humour": "can't scratch your nose",
+   "shots": [
+    {
+     "text": "When the snow stops, it sets like concrete.",
+     "visual_prompt": "The loose snow locks tight around him with a crunch; every finger stops."
+    },
+    {
+     "text": "You can know exactly where up is, and still not scratch your nose.",
+     "visual_prompt": "A yellow arrow points up; his finger strains one centimetre from his nose."
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "pocket",
+   "narration": "So move before it stops. Get an arm across your face, and make a pocket of air. It's the smallest apartment you'll ever rent.",
+   "humour": "smallest apartment",
+   "shots": [
+    {
+     "text": "So move before it stops. Get an arm across your face, and make a pocket of air.",
+     "visual_prompt": "Rewind: still tumbling, he throws his bent arm over his face; a pocket glows blue."
+    },
+    {
+     "text": "It's the smallest apartment you'll ever rent.",
+     "visual_prompt": "Inside the pocket: a tiny doormat and a lamp for one second."
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "hand",
+   "narration": "Push your other hand toward the surface. Best guess. Congratulations, you're a flag.",
+   "humour": "a flag with a glove",
+   "shots": [
+    {
+     "text": "Push your other hand toward the surface. Best guess.",
+     "visual_prompt": "The other arm punches up through the snow."
+    },
+    {
+     "text": "Congratulations, you're a flag.",
+     "visual_prompt": "Surface view: one bright glove sticks out of a huge white slope and waves."
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "breath",
+   "narration": "Then take one big breath, so your chest has room when everything locks.",
+   "humour": "room for your chest",
+   "shots": [
+    {
+     "text": "Then take one big breath, so your chest has room when everything locks.",
+     "visual_prompt": "X-ray: lungs fill and glow, ribs widen, then the snow sets around them."
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "friends",
+   "narration": "Now your friends dig. The first fifteen minutes matter most, so they shouldn't leave to get help. That part isn't a joke.",
+   "humour": "serious",
+   "shots": [
+    {
+     "text": "Now your friends dig. The first fifteen minutes matter most, so they shouldn't leave to get help. That part isn't a joke.",
+     "visual_prompt": "She sweeps with a beacon, probes, then digs hard with a shovel; snow flies."
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "ending",
+   "narration": "So be very nice to the friend with the shovel. And maybe stop spitting.",
+   "humour": "callback: be nice, stop spitting",
+   "shots": [
+    {
+     "text": "So be very nice to the friend with the shovel. And maybe stop spitting.",
+     "visual_prompt": "He is out, sitting up, grinning; he wipes his chin; she holds the shovel and looks at her sleeve."
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "Spitting shows up but does not help: you cannot dig yourself out",
+  "Stopped snow sets like concrete",
+  "Make an air pocket with an arm across the face before it stops",
+  "Push a hand toward the surface",
+  "Take a big breath as the snow sets",
+  "Partners dig you out; first 15 minutes matter most; don't leave for help"
+ ],
+ "story": {
+  "situation": "an avalanche buries you",
+  "object": "avalanche",
+  "secret": "knowing which way is up doesn't help",
+  "instinct": "spit to find which way is up",
+  "payoff_beat": 2,
+  "hook_anchor": "buried_face"
+ },
+ "world": {
+  "set": "new snowy slope set with a sliced-open snow cutaway on signature light blue; moving snow is the hard part"
+ },
+ "roster": {
+  "male": "manuel",
+  "female": "carla"
+ }
+}

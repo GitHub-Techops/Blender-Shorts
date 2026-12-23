@@ -96,5 +96,26 @@
    "male": "mike",
    "female": "claudia"
   }
+ },
+ {
+  "topic": "thin_ice",
+  "cast": {
+   "male": "nathan",
+   "female": "sophia"
+  }
+ },
+ {
+  "topic": "avalanche",
+  "cast": {
+   "male": "manuel",
+   "female": "carla"
+  }
+ },
+ {
+  "topic": "tidal_mud",
+  "cast": {
+   "male": "mike",
+   "female": "claudia"
+  }
  }
 ]

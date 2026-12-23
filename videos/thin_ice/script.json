@@ -1,0 +1,158 @@
+{
+ "youtube_title": "Fell Through Ice? Don't Climb Forward 🧊",
+ "hashtags": [
+  "shorts",
+  "ice",
+  "survival"
+ ],
+ "upload_title": "Fell Through Ice? Don't Climb Forward 🧊",
+ "description": "",
+ "idea_id": "thin_ice",
+ "status": "draft 2026-12-23: waiting for the user's approval",
+ "target_seconds": [
+  28,
+  35
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "narration": "If thin ice breaks under you, don't climb out the way you're facing. Turn around.",
+   "humour": "turn around",
+   "shots": [
+    {
+     "text": "If thin ice breaks under you, don't climb out the way you're facing.",
+     "visual_prompt": "Frame 1: close on his boot as the ice cracks white around it and gives way; he drops through, his red hat stays in the air.",
+     "world_cam": {
+      "target": "hole",
+      "size": 0.8,
+      "end_size": 0.95,
+      "dir": [
+       0.4,
+       -1,
+       0.3
+      ],
+      "in": "cut",
+      "lens": 45
+     }
+    },
+    {
+     "text": "Turn around.",
+     "visual_prompt": "From above: his head pops up in the hole and he looks the wrong way, toward the open lake."
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "gasp",
+   "narration": "First, the cold makes you gasp, like you just saw the bill. Keep your mouth above water, and blow out slowly.",
+   "humour": "gasping at the bill",
+   "shots": [
+    {
+     "text": "First, the cold makes you gasp, like you just saw the bill.",
+     "visual_prompt": "Close on his face, huge gasp, breath cloud; chest glows icy blue in x-ray."
+    },
+    {
+     "text": "Keep your mouth above water, and blow out slowly.",
+     "visual_prompt": "Half-underwater view: slow breath out; the puffy coat holds bright bubbles of air and lifts him."
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "back",
+   "narration": "Now face the way you came. That ice held you a second ago. The ice ahead has made no promises.",
+   "humour": "the ice ahead made no promises",
+   "shots": [
+    {
+     "text": "Now face the way you came. That ice held you a second ago.",
+     "visual_prompt": "He turns; his own footprints glow yellow back to shore, where she is waving."
+    },
+    {
+     "text": "The ice ahead has made no promises.",
+     "visual_prompt": "He glances back over his shoulder; the ice ahead cracks by itself."
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "seal",
+   "narration": "Put your arms flat on it, get your legs up behind you, and kick. You're a seal now. Commit.",
+   "humour": "you're a seal now",
+   "shots": [
+    {
+     "text": "Put your arms flat on it, get your legs up behind you, and kick.",
+     "visual_prompt": "Side cutaway: arms flat, legs rise level, big kicks, he slides up onto the ice."
+    },
+    {
+     "text": "You're a seal now. Commit.",
+     "visual_prompt": "A real seal pops up in the hole beside him and stares."
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "roll",
+   "narration": "Once you're out, do not stand up. Roll away, like a very cold burrito, until the ice is thick again.",
+   "humour": "cold burrito",
+   "shots": [
+    {
+     "text": "Once you're out, do not stand up.",
+     "visual_prompt": "He starts to stand; a crack races between his boots; he freezes."
+    },
+    {
+     "text": "Roll away, like a very cold burrito, until the ice is thick again.",
+     "visual_prompt": "Top view: he rolls along his footprints, collecting snow until he is wrapped in white."
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "help",
+   "narration": "Then get help, and get warm. That part isn't a joke.",
+   "humour": "serious",
+   "shots": [
+    {
+     "text": "Then get help, and get warm. That part isn't a joke.",
+     "visual_prompt": "On shore she wraps him in a blanket, phone at her ear."
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "ending",
+   "narration": "Your hat stays in the lake. The seal looks better in it anyway.",
+   "humour": "callback: the hat",
+   "shots": [
+    {
+     "text": "Your hat stays in the lake. The seal looks better in it anyway.",
+     "visual_prompt": "Push in on the hole: the seal rises wearing the red hat and sinks slowly."
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "Cold water makes you gasp; blow out slowly to calm your breathing",
+  "Trapped air in winter clothes helps you float: keep them on",
+  "Go back the way you came: that ice held you",
+  "Arms flat on the ice, legs up behind you, kick",
+  "Do not stand; roll away until the ice is thick",
+  "Get help and get warm"
+ ],
+ "story": {
+  "situation": "thin ice breaks under you",
+  "object": "ice",
+  "secret": "only the ice behind you is proven",
+  "instinct": "climb out the way you're facing",
+  "payoff_beat": 2,
+  "hook_anchor": "hole"
+ },
+ "world": {
+  "set": "new frozen lake set (snowy shore, pines, a hole with loose slabs) plus an underwater view; no snow set exists in outdoor.py yet"
+ },
+ "roster": {
+  "male": "nathan",
+  "female": "sophia"
+ }
+}
