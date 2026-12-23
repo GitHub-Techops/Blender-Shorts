@@ -162,5 +162,9 @@
   "female": "claudia"
  },
  "frames_dir": "frames_three",
- "renderer": "three.js (three/topics/tidal_mud.js)"
+ "renderer": "three.js (three/topics/tidal_mud.js)",
+ "finish": {
+  "gamma": 1.08,
+  "vignette": "angle=PI/10"
+ }
 }
