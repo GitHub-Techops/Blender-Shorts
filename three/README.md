@@ -19,6 +19,9 @@ same (`tools/assemble.py`, `tools/qc.py`; frames in `videos/<topic>/frames_three
   cloud), `Pack` (snow wall round a buried person), `slope`, `snowOn(person)`, `snowy(trees)`, `straight` (long tool, grip at the origin).
 - `lib/smooth.js`: rounds the outline of every scanned head (applied to the whole cast when a page loads).
 - `lib/wardrobe.js`: a loose knitted hat. No added clothes on people.
+- `lib/terrain.js`: own landscapes: `terrain(H, ...)` (height function + PBR ground + painted second texture), `grow(id, spots, H)` (many plants, culled in chunks), `sky`, `road(R, z0, z1)` with lines, `rail` (steel guardrail).
+- `lib/gator.js`: `Gator` (alligator that walks, gallops, bites; `mouth()` gives the point between the jaws). Example: `topics/alligator_zigzag.js`.
+- `lib/car.js`: `Car` (open car: turning wheels and steering wheel, `seat(person, "driver" | "other")`, `rim(deg)` for hands, `w(x, y, z)` car space -> world, any paint colour). Cameras must look over the windscreen frame (y about 2.0-2.1) or the frame cuts the faces. Example: `topics/brake_failure.js`.
 - `lib/outdoor.js`: `build('park'|'backyard'|'street'|'city'|'forest'|'beach', engine, {sunAt, bare, seed, hdri})`; `bare: [[x, z, r]]` keeps grass away.
 - `render.py` records `assets_used.json` from what the page loaded, unless the file on disk already covers it.
 - Every cast member with a skeleton works (mike nathan manuel claudia carla sophia; not rosalynx). Strong `sad` + `brow` stretches the scans'

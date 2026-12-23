@@ -117,5 +117,19 @@
    "male": "mike",
    "female": "claudia"
   }
+ },
+ {
+  "topic": "alligator_zigzag",
+  "cast": {
+   "male": "nathan",
+   "female": "sophia"
+  }
+ },
+ {
+  "topic": "brake_failure",
+  "cast": {
+   "male": "manuel",
+   "female": "carla"
+  }
  }
 ]

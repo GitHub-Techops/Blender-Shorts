@@ -170,3 +170,11 @@ floating blocks); assemble them before use.
 | [downloaded] Shovel snow (Klimuk Sergey) (glTF 0.5 MB) | https://sketchfab.com/3d-models/479ed5a0947b48d4b9c978f2f0082714 | CC BY, CREDIT "Shovel snow by Klimuk Sergey (Sketchfab), CC BY 4.0" | assets/models/snow_shovel/ | avalanche: digging |
 | [downloaded] Poly Haven HDRIs frozen_lake, winter_lake_01, snow_field, snowy_hillside_02, snowy_forest (2k, 32 MB) | https://polyhaven.com | CC0 | assets/hdri/ | winter_lake_01 and snow_field fit; the others are spare |
 | [downloaded] Poly Haven textures snow_01, snow_02, snow_03, snow_04, snow_field_aerial (2k, 50 MB) | https://polyhaven.com | CC0 | assets/textures/ | snow_02 = clean snow, snow_01 = footprints |
+
+## Models for alligator_zigzag and brake_failure (downloaded 2026-12-23; user: "Approve both, download the models"; Sketchfab via the user's logged-in Chrome)
+
+| Asset | Source | License | Folder | Use |
+|---|---|---|---|---|
+| [downloaded] Mississippi Alligator, animated (Андрей / Andrey) (glTF 123 MB) | https://sketchfab.com/3d-models/mississippi-alligator-animated-downloadable-f0cc55fd5e4448e6bbd2ee65b2f1ea66 | CC BY 4.0, CREDIT (from license.txt) | assets/models/alligator/ | alligator_zigzag, posed by three/lib/gator.js |
+| [downloaded] 1965 Ford Mustang Convertible (Kristian LaGrange) (glTF 20 MB) | https://sketchfab.com/3d-models/1965-ford-mustang-convertible-05f2a294087541ab82f681136d134344 | CC BY 4.0, CREDIT (from license.txt) | assets/models/mustang_65/ | brake_failure, three/lib/car.js |
+| [downloaded] Poly Haven HDRIs limpopo_golf_course, alps_field; texture brown_mud_leaves_01 (2k) | https://polyhaven.com | CC0 | assets/hdri/, assets/textures/ | alligator bank, mountain road |

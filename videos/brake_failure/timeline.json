@@ -1,0 +1,770 @@
+{
+  "fps": 24,
+  "total_seconds": 32.113,
+  "total_frames": 771,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "If your brakes fail on a hill,",
+      "start": 0.0,
+      "end": 1.56,
+      "frame_start": 0,
+      "frame_end": 37,
+      "frames": 37
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "don't turn the engine off. You still need it.",
+      "start": 1.56,
+      "end": 4.039,
+      "frame_start": 37,
+      "frame_end": 97,
+      "frames": 60
+    },
+    {
+      "shot": 3,
+      "beat": 1,
+      "text": "Switch it off, and the steering goes heavy.",
+      "start": 4.039,
+      "end": 6.179,
+      "frame_start": 97,
+      "frame_end": 148,
+      "frames": 51
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "Now you have no brakes, and a gym membership.",
+      "start": 6.179,
+      "end": 9.12,
+      "frame_start": 148,
+      "frame_end": 219,
+      "frames": 71
+    },
+    {
+      "shot": 5,
+      "beat": 2,
+      "text": "First, pump the pedal, fast. Sometimes the pressure comes back.",
+      "start": 9.12,
+      "end": 12.92,
+      "frame_start": 219,
+      "frame_end": 310,
+      "frames": 91
+    },
+    {
+      "shot": 6,
+      "beat": 2,
+      "text": "Sometimes it's just leg day.",
+      "start": 12.92,
+      "end": 14.907,
+      "frame_start": 310,
+      "frame_end": 358,
+      "frames": 48
+    },
+    {
+      "shot": 7,
+      "beat": 3,
+      "text": "Then shift down, one gear at a time.",
+      "start": 14.907,
+      "end": 16.967,
+      "frame_start": 358,
+      "frame_end": 407,
+      "frames": 49
+    },
+    {
+      "shot": 8,
+      "beat": 3,
+      "text": "The engine drags the car back,",
+      "start": 16.967,
+      "end": 18.607,
+      "frame_start": 407,
+      "frame_end": 447,
+      "frames": 40
+    },
+    {
+      "shot": 9,
+      "beat": 3,
+      "text": "like a toddler leaving a toy store.",
+      "start": 18.607,
+      "end": 20.892,
+      "frame_start": 447,
+      "frame_end": 501,
+      "frames": 54
+    },
+    {
+      "shot": 10,
+      "beat": 4,
+      "text": "Now the parking brake. Slowly.",
+      "start": 20.892,
+      "end": 22.412,
+      "frame_start": 501,
+      "frame_end": 538,
+      "frames": 37
+    },
+    {
+      "shot": 11,
+      "beat": 4,
+      "text": "Yank it, and the back wheels lock.",
+      "start": 22.412,
+      "end": 24.392,
+      "frame_start": 538,
+      "frame_end": 585,
+      "frames": 47
+    },
+    {
+      "shot": 12,
+      "beat": 4,
+      "text": "Congratulations, you're drifting.",
+      "start": 24.392,
+      "end": 25.959,
+      "frame_start": 585,
+      "frame_end": 623,
+      "frames": 38
+    },
+    {
+      "shot": 13,
+      "beat": 5,
+      "text": "Still rolling? Turn uphill, and let the hill do the braking.",
+      "start": 25.959,
+      "end": 29.61,
+      "frame_start": 623,
+      "frame_end": 711,
+      "frames": 88
+    },
+    {
+      "shot": 14,
+      "beat": 6,
+      "text": "Gravity started this. Gravity can finish it.",
+      "start": 29.61,
+      "end": 32.113,
+      "frame_start": 711,
+      "frame_end": 771,
+      "frames": 60
+    }
+  ],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.18,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 0.18,
+      "end": 0.26,
+      "beat": 0
+    },
+    {
+      "word": "brakes",
+      "start": 0.26,
+      "end": 0.54,
+      "beat": 0
+    },
+    {
+      "word": "fail",
+      "start": 0.54,
+      "end": 0.86,
+      "beat": 0
+    },
+    {
+      "word": "on",
+      "start": 0.86,
+      "end": 1.0,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 1.0,
+      "end": 1.12,
+      "beat": 0
+    },
+    {
+      "word": "hill,",
+      "start": 1.12,
+      "end": 1.32,
+      "beat": 0
+    },
+    {
+      "word": "don't",
+      "start": 1.56,
+      "end": 1.78,
+      "beat": 0
+    },
+    {
+      "word": "turn",
+      "start": 1.78,
+      "end": 1.94,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 1.94,
+      "end": 2.1,
+      "beat": 0
+    },
+    {
+      "word": "engine",
+      "start": 2.1,
+      "end": 2.32,
+      "beat": 0
+    },
+    {
+      "word": "off.",
+      "start": 2.32,
+      "end": 2.56,
+      "beat": 0
+    },
+    {
+      "word": "You",
+      "start": 2.8,
+      "end": 2.88,
+      "beat": 0
+    },
+    {
+      "word": "still",
+      "start": 2.88,
+      "end": 3.14,
+      "beat": 0
+    },
+    {
+      "word": "need",
+      "start": 3.14,
+      "end": 3.4,
+      "beat": 0
+    },
+    {
+      "word": "it.",
+      "start": 3.4,
+      "end": 3.54,
+      "beat": 0
+    },
+    {
+      "word": "Switch",
+      "start": 4.039,
+      "end": 4.299,
+      "beat": 1
+    },
+    {
+      "word": "it",
+      "start": 4.299,
+      "end": 4.499,
+      "beat": 1
+    },
+    {
+      "word": "off,",
+      "start": 4.499,
+      "end": 4.719,
+      "beat": 1
+    },
+    {
+      "word": "and",
+      "start": 4.859,
+      "end": 4.939,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 4.939,
+      "end": 5.039,
+      "beat": 1
+    },
+    {
+      "word": "steering",
+      "start": 5.039,
+      "end": 5.339,
+      "beat": 1
+    },
+    {
+      "word": "goes",
+      "start": 5.339,
+      "end": 5.579,
+      "beat": 1
+    },
+    {
+      "word": "heavy.",
+      "start": 5.579,
+      "end": 5.839,
+      "beat": 1
+    },
+    {
+      "word": "Now",
+      "start": 6.179,
+      "end": 6.299,
+      "beat": 1
+    },
+    {
+      "word": "you",
+      "start": 6.299,
+      "end": 6.439,
+      "beat": 1
+    },
+    {
+      "word": "have",
+      "start": 6.439,
+      "end": 6.619,
+      "beat": 1
+    },
+    {
+      "word": "no",
+      "start": 6.619,
+      "end": 6.819,
+      "beat": 1
+    },
+    {
+      "word": "brakes,",
+      "start": 6.819,
+      "end": 7.119,
+      "beat": 1
+    },
+    {
+      "word": "and",
+      "start": 7.439,
+      "end": 7.619,
+      "beat": 1
+    },
+    {
+      "word": "a",
+      "start": 7.619,
+      "end": 7.699,
+      "beat": 1
+    },
+    {
+      "word": "gym",
+      "start": 7.699,
+      "end": 7.959,
+      "beat": 1
+    },
+    {
+      "word": "membership.",
+      "start": 7.959,
+      "end": 8.279,
+      "beat": 1
+    },
+    {
+      "word": "First,",
+      "start": 9.12,
+      "end": 9.42,
+      "beat": 2
+    },
+    {
+      "word": "pump",
+      "start": 9.76,
+      "end": 9.92,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 9.92,
+      "end": 10.1,
+      "beat": 2
+    },
+    {
+      "word": "pedal,",
+      "start": 10.1,
+      "end": 10.34,
+      "beat": 2
+    },
+    {
+      "word": "fast.",
+      "start": 10.6,
+      "end": 10.88,
+      "beat": 2
+    },
+    {
+      "word": "Sometimes",
+      "start": 11.28,
+      "end": 11.56,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 11.56,
+      "end": 11.86,
+      "beat": 2
+    },
+    {
+      "word": "pressure",
+      "start": 11.86,
+      "end": 12.12,
+      "beat": 2
+    },
+    {
+      "word": "comes",
+      "start": 12.12,
+      "end": 12.36,
+      "beat": 2
+    },
+    {
+      "word": "back.",
+      "start": 12.36,
+      "end": 12.64,
+      "beat": 2
+    },
+    {
+      "word": "Sometimes",
+      "start": 12.92,
+      "end": 13.22,
+      "beat": 2
+    },
+    {
+      "word": "it's",
+      "start": 13.22,
+      "end": 13.58,
+      "beat": 2
+    },
+    {
+      "word": "just",
+      "start": 13.58,
+      "end": 13.74,
+      "beat": 2
+    },
+    {
+      "word": "leg",
+      "start": 13.74,
+      "end": 14.06,
+      "beat": 2
+    },
+    {
+      "word": "day.",
+      "start": 14.06,
+      "end": 14.34,
+      "beat": 2
+    },
+    {
+      "word": "Then",
+      "start": 14.907,
+      "end": 15.087,
+      "beat": 3
+    },
+    {
+      "word": "shift",
+      "start": 15.087,
+      "end": 15.347,
+      "beat": 3
+    },
+    {
+      "word": "down,",
+      "start": 15.347,
+      "end": 15.667,
+      "beat": 3
+    },
+    {
+      "word": "one",
+      "start": 15.867,
+      "end": 16.047,
+      "beat": 3
+    },
+    {
+      "word": "gear",
+      "start": 16.047,
+      "end": 16.247,
+      "beat": 3
+    },
+    {
+      "word": "at",
+      "start": 16.247,
+      "end": 16.387,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 16.387,
+      "end": 16.467,
+      "beat": 3
+    },
+    {
+      "word": "time.",
+      "start": 16.467,
+      "end": 16.787,
+      "beat": 3
+    },
+    {
+      "word": "The",
+      "start": 16.967,
+      "end": 17.027,
+      "beat": 3
+    },
+    {
+      "word": "engine",
+      "start": 17.027,
+      "end": 17.287,
+      "beat": 3
+    },
+    {
+      "word": "drags",
+      "start": 17.287,
+      "end": 17.787,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 17.787,
+      "end": 17.867,
+      "beat": 3
+    },
+    {
+      "word": "car",
+      "start": 17.867,
+      "end": 18.067,
+      "beat": 3
+    },
+    {
+      "word": "back,",
+      "start": 18.067,
+      "end": 18.307,
+      "beat": 3
+    },
+    {
+      "word": "like",
+      "start": 18.607,
+      "end": 18.727,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 18.727,
+      "end": 18.827,
+      "beat": 3
+    },
+    {
+      "word": "toddler",
+      "start": 18.827,
+      "end": 19.247,
+      "beat": 3
+    },
+    {
+      "word": "leaving",
+      "start": 19.247,
+      "end": 19.507,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 19.507,
+      "end": 19.707,
+      "beat": 3
+    },
+    {
+      "word": "toy",
+      "start": 19.707,
+      "end": 19.947,
+      "beat": 3
+    },
+    {
+      "word": "store.",
+      "start": 19.947,
+      "end": 20.187,
+      "beat": 3
+    },
+    {
+      "word": "Now",
+      "start": 20.892,
+      "end": 21.112,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 21.112,
+      "end": 21.232,
+      "beat": 4
+    },
+    {
+      "word": "parking",
+      "start": 21.232,
+      "end": 21.552,
+      "beat": 4
+    },
+    {
+      "word": "brake.",
+      "start": 21.552,
+      "end": 21.812,
+      "beat": 4
+    },
+    {
+      "word": "Slowly.",
+      "start": 21.952,
+      "end": 22.212,
+      "beat": 4
+    },
+    {
+      "word": "Yank",
+      "start": 22.412,
+      "end": 22.572,
+      "beat": 4
+    },
+    {
+      "word": "it,",
+      "start": 22.572,
+      "end": 22.692,
+      "beat": 4
+    },
+    {
+      "word": "and",
+      "start": 22.812,
+      "end": 22.892,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 22.892,
+      "end": 22.972,
+      "beat": 4
+    },
+    {
+      "word": "back",
+      "start": 22.972,
+      "end": 23.172,
+      "beat": 4
+    },
+    {
+      "word": "wheels",
+      "start": 23.172,
+      "end": 23.412,
+      "beat": 4
+    },
+    {
+      "word": "lock.",
+      "start": 23.412,
+      "end": 23.752,
+      "beat": 4
+    },
+    {
+      "word": "Congratulations,",
+      "start": 24.392,
+      "end": 24.432,
+      "beat": 4
+    },
+    {
+      "word": "you're",
+      "start": 24.832,
+      "end": 24.932,
+      "beat": 4
+    },
+    {
+      "word": "drifting.",
+      "start": 24.932,
+      "end": 25.212,
+      "beat": 4
+    },
+    {
+      "word": "Still",
+      "start": 25.959,
+      "end": 26.259,
+      "beat": 5
+    },
+    {
+      "word": "rolling?",
+      "start": 26.259,
+      "end": 26.659,
+      "beat": 5
+    },
+    {
+      "word": "Turn",
+      "start": 26.939,
+      "end": 27.059,
+      "beat": 5
+    },
+    {
+      "word": "uphill,",
+      "start": 27.059,
+      "end": 27.299,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 27.639,
+      "end": 27.699,
+      "beat": 5
+    },
+    {
+      "word": "let",
+      "start": 27.699,
+      "end": 27.819,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 27.819,
+      "end": 27.979,
+      "beat": 5
+    },
+    {
+      "word": "hill",
+      "start": 27.979,
+      "end": 28.159,
+      "beat": 5
+    },
+    {
+      "word": "do",
+      "start": 28.159,
+      "end": 28.359,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 28.359,
+      "end": 28.479,
+      "beat": 5
+    },
+    {
+      "word": "braking.",
+      "start": 28.479,
+      "end": 28.739,
+      "beat": 5
+    },
+    {
+      "word": "Gravity",
+      "start": 29.61,
+      "end": 29.99,
+      "beat": 6
+    },
+    {
+      "word": "started",
+      "start": 29.99,
+      "end": 30.31,
+      "beat": 6
+    },
+    {
+      "word": "this.",
+      "start": 30.31,
+      "end": 30.63,
+      "beat": 6
+    },
+    {
+      "word": "Gravity",
+      "start": 30.89,
+      "end": 31.11,
+      "beat": 6
+    },
+    {
+      "word": "can",
+      "start": 31.11,
+      "end": 31.37,
+      "beat": 6
+    },
+    {
+      "word": "finish",
+      "start": 31.37,
+      "end": 31.69,
+      "beat": 6
+    },
+    {
+      "word": "it.",
+      "start": 31.69,
+      "end": 31.89,
+      "beat": 6
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "aligned"
+  }
+}

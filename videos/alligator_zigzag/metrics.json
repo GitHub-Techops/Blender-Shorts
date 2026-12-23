@@ -1,0 +1,58 @@
+{
+ "stages": [
+  {
+   "stage": "voice (batch of 2)",
+   "minutes": 2.18,
+   "at": "2026-12-23 17:04"
+  },
+  {
+   "stage": "render",
+   "minutes": 7.35,
+   "at": "2026-12-23 17:18"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 1.12,
+   "at": "2026-12-23 17:19"
+  },
+  {
+   "stage": "render",
+   "minutes": 0.51,
+   "at": "2026-12-23 17:21"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 0.71,
+   "at": "2026-12-23 17:22"
+  }
+ ],
+ "render": {
+  "final_minutes": 0.0,
+  "build_minutes": 0.0,
+  "frames": 0,
+  "s_per_frame": 0.0,
+  "rerendered_shots": []
+ },
+ "assets": {
+  "used": [
+   "characters/nathan",
+   "characters/sophia",
+   "hdri/limpopo_golf_course",
+   "models/alligator",
+   "models/polyhaven",
+   "textures/brown_mud_leaves_01",
+   "textures/leafy_grass"
+  ],
+  "reused": [
+   "characters/nathan",
+   "characters/sophia",
+   "models/polyhaven",
+   "textures/leafy_grass"
+  ],
+  "new": [
+   "hdri/limpopo_golf_course",
+   "models/alligator",
+   "textures/brown_mud_leaves_01"
+  ]
+ }
+}

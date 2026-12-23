@@ -1,0 +1,383 @@
+{
+ "youtube_title": "Brakes Failed? Don't Turn Off The Engine 🚗",
+ "hashtags": [
+  "shorts",
+  "car",
+  "survival"
+ ],
+ "upload_title": "Brakes Failed? Don't Turn Off The Engine 🚗",
+ "description": "",
+ "idea_id": "brake_failure",
+ "status": "approved by the user 2026-12-23",
+ "target_seconds": [
+  28,
+  35
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "humour": "serious",
+   "narration": "If your brakes fail on a hill, don't turn the engine off. You still need it.",
+   "pause_after": 0.25,
+   "shots": [
+    {
+     "text": "If your brakes fail on a hill,",
+     "visual_prompt": "Frame 1: both faces screaming through the windscreen of an open red convertible, already flying downhill, hair and trees streaking.",
+     "sfx": [
+      {
+       "sfx": "whir",
+       "at": 0.0,
+       "gain_db": -3
+      },
+      {
+       "sfx": "wind",
+       "at": 0.2,
+       "gain_db": -6
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "don't turn the engine off. You still need it.",
+     "visual_prompt": "His hand jumps to the key; she slaps it away.",
+     "sfx": [
+      {
+       "sfx": "swipe",
+       "word": "turn",
+       "gain_db": -3
+      },
+      {
+       "sfx": "clunk",
+       "word": "off",
+       "gain_db": -4
+      }
+     ],
+     "face": true,
+     "transition_out": "hard_cut"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "steering",
+   "humour": "a gym membership",
+   "narration": "Switch it off, and the steering goes heavy. Now you have no brakes, and a gym membership.",
+   "pause_after": 0.4,
+   "shots": [
+    {
+     "text": "Switch it off, and the steering goes heavy.",
+     "visual_prompt": "The what-if: engine dies, he hangs on a wheel that barely moves as a bend rushes closer.",
+     "sfx": [
+      {
+       "sfx": "clunk",
+       "word": "switch",
+       "gain_db": -2
+      },
+      {
+       "sfx": "grind",
+       "word": "heavy",
+       "gain_db": -4
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "Now you have no brakes, and a gym membership.",
+     "visual_prompt": "He pulls the wheel like a weight machine, neck veins out; the car scrapes past the guardrail, sparks.",
+     "sfx": [
+      {
+       "sfx": "scratch",
+       "word": "brakes",
+       "gain_db": -3
+      },
+      {
+       "sfx": "ding",
+       "word": "gym",
+       "gain_db": -7
+      }
+     ],
+     "face": true,
+     "transition_out": "hard_cut"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "pump",
+   "humour": "just leg day",
+   "narration": "First, pump the pedal, fast. Sometimes the pressure comes back. Sometimes it's just leg day.",
+   "pause_after": 0.35,
+   "shots": [
+    {
+     "text": "First, pump the pedal, fast. Sometimes the pressure comes back.",
+     "visual_prompt": "Down by the pedals: his shoe stamps the brake again and again, it sinks to the floor each time.",
+     "sfx": [
+      {
+       "sfx": "stamp",
+       "word": "pump",
+       "gain_db": -2
+      },
+      {
+       "sfx": "stamp",
+       "word": "pedal",
+       "gain_db": -2
+      },
+      {
+       "sfx": "stamp",
+       "word": "fast",
+       "gain_db": -2
+      },
+      {
+       "sfx": "hiss",
+       "word": "pressure",
+       "gain_db": -7
+      }
+     ],
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "Sometimes it's just leg day.",
+     "visual_prompt": "Silence. His sweating face, bouncing up and down; the speed needle still climbs.",
+     "sfx": [
+      {
+       "sfx": "boing",
+       "word": "leg",
+       "gain_db": -9
+      }
+     ],
+     "face": true,
+     "transition_out": "whip_pan"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "gears",
+   "humour": "leaving a toy store",
+   "narration": "Then shift down, one gear at a time. The engine drags the car back, like a toddler leaving a toy store.",
+   "pause_after": 0.4,
+   "shots": [
+    {
+     "text": "Then shift down, one gear at a time.",
+     "visual_prompt": "His hand pulls the lever down one notch; both heads nod forward.",
+     "sfx": [
+      {
+       "sfx": "lock",
+       "word": "shift",
+       "gain_db": -2
+      },
+      {
+       "sfx": "whir",
+       "word": "gear",
+       "gain_db": -3
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "The engine drags the car back,",
+     "visual_prompt": "The car goes see-through with both people inside: the engine glows and holds back the turning driveshaft and rear wheels.",
+     "sfx": [
+      {
+       "sfx": "rumble",
+       "word": "engine",
+       "gain_db": -3
+      },
+      {
+       "sfx": "shimmer",
+       "word": "drags",
+       "gain_db": -8
+      }
+     ],
+     "view": "cutaway",
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "like a toddler leaving a toy store.",
+     "visual_prompt": "Outside again: the car leans back, tyres straining, nose down, a truck looming ahead in the lane.",
+     "sfx": [
+      {
+       "sfx": "grind",
+       "word": "toddler",
+       "gain_db": -6
+      },
+      {
+       "sfx": "impact",
+       "word": "store",
+       "gain_db": -6
+      }
+     ],
+     "face": true,
+     "transition_out": "hard_cut"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "handbrake",
+   "humour": "you're drifting",
+   "narration": "Now the parking brake. Slowly. Yank it, and the back wheels lock. Congratulations, you're drifting.",
+   "pause_after": 0.4,
+   "shots": [
+    {
+     "text": "Now the parking brake. Slowly.",
+     "visual_prompt": "His fingers close on the lever and lift it click by click.",
+     "sfx": [
+      {
+       "sfx": "tick",
+       "word": "parking",
+       "gain_db": -3
+      },
+      {
+       "sfx": "tick",
+       "word": "slowly",
+       "gain_db": -4
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "Yank it, and the back wheels lock.",
+     "visual_prompt": "He yanks; the rear wheels stop dead, smoke; the back of the car swings out past the truck.",
+     "sfx": [
+      {
+       "sfx": "lock",
+       "word": "yank",
+       "gain_db": 0
+      },
+      {
+       "sfx": "scratch",
+       "word": "wheels",
+       "gain_db": -1
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "Congratulations, you're drifting.",
+     "visual_prompt": "From above: one full slow slide round the bend, both arms up, two perfect black curves behind.",
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "drifting",
+       "gain_db": -3
+      }
+     ],
+     "face": true,
+     "transition_out": "hard_cut"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "payoff",
+   "humour": "let gravity do the brakes' job",
+   "narration": "Still rolling? Turn uphill, and let the hill do the braking.",
+   "pause_after": 0.55,
+   "shots": [
+    {
+     "text": "Still rolling? Turn uphill, and let the hill do the braking.",
+     "visual_prompt": "He steers into a side road that climbs; the car slows, slows, stops a finger from a mailbox.",
+     "sfx": [
+      {
+       "sfx": "rustle",
+       "word": "uphill",
+       "gain_db": -5
+      },
+      {
+       "sfx": "whir",
+       "word": "hill",
+       "gain_db": -6
+      },
+      {
+       "sfx": "ding",
+       "word": "braking",
+       "gain_db": -5
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "gag",
+   "humour": "gravity owes you",
+   "narration": "Gravity started this. Gravity can finish it.",
+   "pause_after": 0.0,
+   "shots": [
+    {
+     "text": "Gravity started this. Gravity can finish it.",
+     "visual_prompt": "They breathe out, hands up. The car very slowly starts to roll backward. Two faces turn to the camera, into frame 1.",
+     "sfx": [
+      {
+       "sfx": "clunk",
+       "word": "started",
+       "gain_db": -6
+      },
+      {
+       "sfx": "whir",
+       "word": "finish",
+       "gain_db": -5
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "Do not switch the engine off while moving: power steering goes and the wheel can lock",
+  "Pump the pedal: pressure sometimes comes back",
+  "Shift down one gear at a time: the engine slows the car",
+  "Apply the parking brake gradually: yanking it locks the rear wheels",
+  "Turning uphill is a good way to slow and stop"
+ ],
+ "story": {
+  "situation": "your brakes fail on a hill",
+  "object": "brakes",
+  "secret": "the hill can stop you",
+  "instinct": "turn the engine off",
+  "payoff_beat": 5,
+  "hook_anchor": "face",
+  "rising": [
+   "flying downhill",
+   "a bend and a stiff wheel, sparks on the rail",
+   "the pedal sinks and the needle climbs",
+   "a truck looms ahead",
+   "the back of the car swings out"
+  ],
+  "loop": "the car starts rolling again, both faces turn to the camera and scream, frame 1"
+ },
+ "render_jobs": 4,
+ "renderer": "three",
+ "sound": {
+  "bed": "tension",
+  "stops": [
+   {
+    "word": "leg",
+    "seconds": 1.0
+   }
+  ],
+  "bed_end": "braking"
+ },
+ "thumbnail": {
+  "lines": [
+   "DON'T TURN",
+   "IT OFF!"
+  ]
+ },
+ "roster": {
+  "male": "manuel",
+  "female": "carla"
+ }
+}

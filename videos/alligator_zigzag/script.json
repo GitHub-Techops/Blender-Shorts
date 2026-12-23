@@ -1,0 +1,375 @@
+{
+ "youtube_title": "Never Run Zigzag From An Alligator 🐊",
+ "hashtags": [
+  "shorts",
+  "alligator",
+  "survival"
+ ],
+ "upload_title": "Never Run Zigzag From An Alligator 🐊",
+ "description": "",
+ "idea_id": "alligator_zigzag",
+ "status": "approved by the user 2026-12-23",
+ "target_seconds": [
+  28,
+  35
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "humour": "the alligator loves that advice",
+   "narration": "If an alligator charges you, everyone says run in a zigzag. The alligator loves that advice.",
+   "pause_after": 0.25,
+   "shots": [
+    {
+     "text": "If an alligator charges you,",
+     "visual_prompt": "Frame 1: his terrified face, already running at the camera, open jaws lunging out of the lake right behind his legs.",
+     "sfx": [
+      {
+       "sfx": "splash",
+       "at": 0.0,
+       "gain_db": -1
+      },
+      {
+       "sfx": "rumble",
+       "at": 0.3,
+       "gain_db": -4
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "everyone says run in a zigzag.",
+     "visual_prompt": "Low chase from the side: he swerves hard left, grass flying, the alligator galloping behind.",
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "run",
+       "gain_db": -5
+      },
+      {
+       "sfx": "rustle",
+       "word": "zigzag",
+       "gain_db": -4
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "The alligator loves that advice.",
+     "visual_prompt": "Close on the alligator's eye and grinning jaw, slowing for a second as if pleased.",
+     "sfx": [
+      {
+       "sfx": "shimmer",
+       "word": "loves",
+       "gain_db": -8
+      },
+      {
+       "sfx": "thump",
+       "word": "advice",
+       "gain_db": -5
+      }
+     ],
+     "transition_out": "hard_cut"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "zigzag",
+   "humour": "it paid for the shortcut",
+   "narration": "Zig, and you're still next to its teeth. Zag, same teeth. You run twice as far. It just goes straight, like it paid for the shortcut.",
+   "pause_after": 0.4,
+   "shots": [
+    {
+     "text": "Zig, and you're still next to its teeth.",
+     "visual_prompt": "He cuts left; the snout is right there; jaws snap shut a hand from his hip.",
+     "sfx": [
+      {
+       "sfx": "swipe",
+       "word": "zig",
+       "gain_db": -4
+      },
+      {
+       "sfx": "stamp",
+       "word": "teeth",
+       "gain_db": -1
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "Zag, same teeth.",
+     "visual_prompt": "He cuts right; the same jaws, closer; he yelps.",
+     "sfx": [
+      {
+       "sfx": "swipe",
+       "word": "zag",
+       "gain_db": -4
+      },
+      {
+       "sfx": "stamp",
+       "word": "teeth",
+       "gain_db": -1
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "You run twice as far. It just goes straight, like it paid for the shortcut.",
+     "visual_prompt": "From above: his long zigzag trail of footprints glows yellow, the alligator trots down the short middle line and is waiting at the end.",
+     "sfx": [
+      {
+       "sfx": "tick",
+       "word": "twice",
+       "gain_db": -6
+      },
+      {
+       "sfx": "rustle",
+       "word": "straight",
+       "gain_db": -6
+      },
+      {
+       "sfx": "ding",
+       "word": "paid",
+       "gain_db": -6
+      }
+     ],
+     "face": true,
+     "transition_out": "hard_cut"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "bite",
+   "humour": "worst lunch it ever ordered",
+   "narration": "If it grabs on, don't pry the jaws. You'll lose that one. Go for the eyes and the snout. Be the worst lunch it ever ordered.",
+   "pause_after": 0.45,
+   "shots": [
+    {
+     "text": "If it grabs on, don't pry the jaws. You'll lose that one.",
+     "visual_prompt": "It has the heel of his shoe; he sits on the grass pulling the jaws with both hands, red-faced, nothing moves.",
+     "sfx": [
+      {
+       "sfx": "lock",
+       "word": "grabs",
+       "gain_db": -1
+      },
+      {
+       "sfx": "scratch",
+       "word": "pry",
+       "gain_db": -5
+      },
+      {
+       "sfx": "heartbeat",
+       "word": "lose",
+       "gain_db": -6
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "Go for the eyes and the snout.",
+     "visual_prompt": "She runs in yelling; he thumps the end of the snout with his palm, the alligator blinks.",
+     "sfx": [
+      {
+       "sfx": "thump",
+       "word": "eyes",
+       "gain_db": -3
+      },
+      {
+       "sfx": "thump",
+       "word": "snout",
+       "gain_db": -1
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "Be the worst lunch it ever ordered.",
+     "visual_prompt": "The jaws open, it spits out the shoe and shakes its head in disgust.",
+     "sfx": [
+      {
+       "sfx": "suction_pop",
+       "word": "worst",
+       "gain_db": -3
+      },
+      {
+       "sfx": "boing",
+       "word": "ordered",
+       "gain_db": -8
+      }
+     ],
+     "transition_out": "whip_pan"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "run",
+   "humour": "no style points",
+   "narration": "Then run. One straight line, directly away. No style points.",
+   "pause_after": 0.35,
+   "shots": [
+    {
+     "text": "Then run. One straight line, directly away.",
+     "visual_prompt": "One shoe on, he sprints straight at the camera away from the lake, she runs ahead, the alligator lunges after them again.",
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "run",
+       "gain_db": -4
+      },
+      {
+       "sfx": "stamp",
+       "word": "straight",
+       "gain_db": -5
+      },
+      {
+       "sfx": "rumble",
+       "word": "away",
+       "gain_db": -5
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "No style points.",
+     "visual_prompt": "He starts to swerve out of habit; she grabs his arm and yanks him straight.",
+     "sfx": [
+      {
+       "sfx": "swipe",
+       "word": "style",
+       "gain_db": -4
+      }
+     ],
+     "face": true,
+     "transition_out": "hard_cut"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "payoff",
+   "humour": "one parking space",
+   "narration": "Because on land, a gator is all sprint and no marathon. It usually quits after about twenty feet. That's one parking space.",
+   "pause_after": 0.5,
+   "shots": [
+    {
+     "text": "Because on land, a gator is all sprint and no marathon.",
+     "visual_prompt": "Low beside the alligator: gallop turns into a trot, a wobble, belly flops into the grass, panting.",
+     "sfx": [
+      {
+       "sfx": "rumble",
+       "word": "sprint",
+       "gain_db": -4
+      },
+      {
+       "sfx": "thump",
+       "word": "marathon",
+       "gain_db": -3
+      }
+     ],
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "It usually quits after about twenty feet. That's one parking space.",
+     "visual_prompt": "From above: a glowing yellow line runs from the shore to the flopped alligator, then white parking lines draw themselves around it, a perfect fit.",
+     "sfx": [
+      {
+       "sfx": "tick",
+       "word": "twenty",
+       "gain_db": -5
+      },
+      {
+       "sfx": "ding",
+       "word": "parking",
+       "gain_db": -4
+      }
+     ],
+     "transition_out": "match_cut"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "gag",
+   "humour": "out-park it",
+   "narration": "So you don't have to outrun it. Just out-park it.",
+   "pause_after": 0.0,
+   "shots": [
+    {
+     "text": "So you don't have to outrun it. Just out-park it.",
+     "visual_prompt": "Both lean over, hands on knees, one step outside the painted lines. The alligator lifts its head and one eye opens; they bolt, back into frame 1.",
+     "sfx": [
+      {
+       "sfx": "clunk",
+       "word": "outrun",
+       "gain_db": -7
+      },
+      {
+       "sfx": "splash",
+       "word": "outpark",
+       "gain_db": -5
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "Do not run zigzag, run in a straight line directly away",
+  "Zigzagging keeps you inside its reach longer",
+  "Do not try to pry the jaws open; hit the eyes and the snout",
+  "Alligators tire quickly on land and usually give up after 15-20 feet"
+ ],
+ "story": {
+  "situation": "an alligator charges you",
+  "object": "alligator",
+  "secret": "quits after about twenty feet",
+  "instinct": "run in a zigzag",
+  "payoff_beat": 4,
+  "hook_anchor": "face",
+  "rising": [
+   "jaws open behind his legs",
+   "a snap a hand away",
+   "closer on the other side",
+   "it has his shoe",
+   "it lunges a second time"
+  ],
+  "loop": "one eye opens, they bolt with the alligator behind them, straight into frame 1"
+ },
+ "render_jobs": 4,
+ "renderer": "three",
+ "sound": {
+  "bed": "tension",
+  "stops": [
+   {
+    "word": "ordered",
+    "seconds": 1.0
+   }
+  ],
+  "bed_end": "parking"
+ },
+ "thumbnail": {
+  "lines": [
+   "DON'T",
+   "ZIGZAG!"
+  ]
+ },
+ "roster": {
+  "male": "nathan",
+  "female": "sophia"
+ }
+}

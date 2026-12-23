@@ -642,3 +642,14 @@ Notes for next video:
 2. An open mouth with raised corners looks happy: use smile -1, sad .6-.7, jaw 12-17 for fear.
 3. A face without neck and shoulders looks like a mask: always show some of the body.
 4. T-shirts in winter are a compromise: for cold topics offer the user people scanned in winter clothes first.
+
+## alligator_zigzag and brake_failure, both Three.js (2026-12-23, user: "Approve both, download the models and build the videos")
+- New: lib/terrain.js (own landscapes, roads, guardrail), lib/gator.js (alligator with walk, gallop, bite), lib/car.js (open car, wheels and steering
+  wheel cut out of a single-mesh download, people seated with hands on the wheel). alligator_zigzag: 14 shots, 34.5 s. brake_failure: 14 shots, 32.1 s.
+- Single-mesh downloads can still move: weld the points, split into connected parts, group them by place (car.js does this in the browser).
+- A car's camera must look over the windscreen frame (y about 2.0) and the sun visors are left out, or they cover the faces.
+
+Notes for next video:
+1. Fast effects (sparks) look like flat confetti in the check frames (few motion-blur samples): judge them in a full-quality frame.
+2. When the camera must change side around a moving car, use a cut (two camera keys 0.04 s apart); a sweep passes too close and crops the car.
+3. Screams: smile -.25 (smile -1 closes Manuel's lips), jaw at most 18 for Manuel and 13 for Carla: wider shows her side teeth as fangs.

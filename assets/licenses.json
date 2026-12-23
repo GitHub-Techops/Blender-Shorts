@@ -306,5 +306,23 @@
   "title": "snow_02",
   "author": "Poly Haven",
   "url": "https://polyhaven.com/a/snow_02"
+ },
+ "hdri/limpopo_golf_course": {
+  "license": "CC0",
+  "title": "limpopo_golf_course HDRI",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/limpopo_golf_course"
+ },
+ "hdri/alps_field": {
+  "license": "CC0",
+  "title": "alps_field HDRI",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/alps_field"
+ },
+ "textures/brown_mud_leaves_01": {
+  "license": "CC0",
+  "title": "brown_mud_leaves_01",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/brown_mud_leaves_01"
  }
 }
