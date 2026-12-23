@@ -98,3 +98,5 @@ Lessons from the first world (sneeze):
   meshes with `mesh.transform(Matrix.Diagonal(...))`.
 - `speed.screen_fill` must sample the whole video (a subject far away most of the time can have one close-up).
 - A raised MPFB arm pulls the tee sleeve off the shoulder: keep held objects low.
+
+Close-ups: captions sit at 69 % of the frame height, so keep the chin above that line (tidal_mud, 2026-12-23).

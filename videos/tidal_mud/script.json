@@ -8,7 +8,7 @@
  "upload_title": "The Beach In Alaska That Won't Let Go 🌊",
  "description": "",
  "idea_id": "tidal_mud",
- "status": "built 2026-12-23 as the Three.js test Short",
+ "status": "rebuilt 2026-12-23 after the review (user: fix all of the above)",
  "target_seconds": [
   28,
   35
@@ -18,122 +18,414 @@
   {
    "index": 0,
    "label": "hook",
-   "narration": "If you step on this mud in Alaska, it won't let go. And the tide is already on its way.",
-   "humour": "the tide is coming",
+   "humour": "the beach keeps you",
+   "narration": "This beach in Alaska can hold your foot until the tide comes in.",
+   "pause_after": 0.25,
    "shots": [
     {
-     "text": "If you step on this mud in Alaska, it won't let go.",
-     "visual_prompt": "Frame 1: close on her boot punching through shiny grey mud up to the shin; it jiggles and closes.",
-     "world_cam": {
-      "target": "boot",
-      "size": 0.8,
-      "end_size": 0.95,
-      "dir": [
-       0.4,
-       -1,
-       0.3
-      ],
-      "in": "cut",
-      "lens": 45
-     },
+     "text": "This beach in Alaska",
+     "visual_prompt": "Frame 1: his panicked face close to the lens, already yanking, tide water moving right behind him.",
+     "sfx": [
+      {
+       "sfx": "impact",
+       "at": 0.0,
+       "gain_db": -1
+      },
+      {
+       "sfx": "water_rush",
+       "at": 0.1,
+       "gain_db": -9
+      }
+     ],
+     "face": true,
      "transition_out": "match_cut"
     },
     {
-     "text": "And the tide is already on its way.",
-     "visual_prompt": "Pull up: wide grey flats, mountains, a thin silver line of water far behind her.",
+     "text": "can hold your foot",
+     "visual_prompt": "Drop down his body to the leg stuck in the mud; both hands yank it; it does not move.",
+     "sfx": [
+      {
+       "sfx": "suction",
+       "word": "hold",
+       "gain_db": -3
+      }
+     ],
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "until the tide comes in.",
+     "visual_prompt": "Low over the mud: the foaming tide sheet runs at the lens, Mike stuck behind it.",
+     "sfx": [
+      {
+       "sfx": "water_rush",
+       "word": "until",
+       "gain_db": -3
+      },
+      {
+       "sfx": "riser",
+       "word": "comes",
+       "gain_db": -8
+      }
+     ],
+     "face": true,
      "transition_out": "hard_cut"
     }
    ]
   },
   {
    "index": 1,
-   "label": "pack",
-   "narration": "It looks solid, so you keep walking. Then the mud packs tight around your foot.",
+   "label": "solid",
    "humour": "it looked so solid",
+   "narration": "It looks solid. One step, and it has you.",
+   "pause_after": 0.5,
    "shots": [
     {
-     "text": "It looks solid, so you keep walking.",
-     "visual_prompt": "Low tracking shot: confident steps, each one a little deeper.",
-     "transition_out": "whip_pan"
+     "text": "It looks solid.",
+     "visual_prompt": "Mike strolls along with a cocky smile, sparkling flat mud.",
+     "sfx": [
+      {
+       "sfx": "mud_step",
+       "at": 0.05,
+       "gain_db": -8
+      },
+      {
+       "sfx": "mud_step",
+       "at": 0.75,
+       "gain_db": -6
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
     },
     {
-     "text": "Then the mud packs tight around your foot.",
-     "visual_prompt": "Cutaway: grey grains rush in and squeeze around the boot, glowing magenta.",
-     "transition_out": "push_through"
+     "text": "One step, and it has you.",
+     "visual_prompt": "The foot punches in to the shin, mud sprays, he pitches forward onto his hands.",
+     "sfx": [
+      {
+       "sfx": "squelch",
+       "word": "step",
+       "gain_db": 0
+      },
+      {
+       "sfx": "impact",
+       "word": "step",
+       "gain_db": -5
+      },
+      {
+       "sfx": "squelch",
+       "word": "you",
+       "gain_db": -6
+      }
+     ],
+     "face": true,
+     "transition_out": "hard_cut"
     }
    ]
   },
   {
    "index": 2,
-   "label": "mountain",
-   "narration": "It's rock, ground to powder by glaciers. The jagged grains lock together. You're wearing a mountain.",
-   "humour": "wearing a mountain",
+   "label": "pull",
+   "humour": "the mud pulls back",
+   "narration": "So you pull straight up, and the suction pulls back. Rude.",
+   "pause_after": 0.55,
    "shots": [
     {
-     "text": "It's rock, ground to powder by glaciers. The jagged grains lock together. You're wearing a mountain.",
-     "visual_prompt": "Macro: jagged grains click together like teeth; reframe: a tiny snowy mountain sits on her boot.",
-     "transition_out": "push_through"
+     "text": "So you pull straight up, and the suction pulls back.",
+     "visual_prompt": "He grabs his own knee and heaves; the mud stretches up like dough and slams him back down.",
+     "sfx": [
+      {
+       "sfx": "suction",
+       "word": "pull",
+       "gain_db": -3
+      },
+      {
+       "sfx": "suction",
+       "word": "suction",
+       "gain_db": -5
+      },
+      {
+       "sfx": "squelch",
+       "word": "back",
+       "gain_db": -1
+      },
+      {
+       "sfx": "boing",
+       "word": "back",
+       "gain_db": -8,
+       "offset": 0.12
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "Rude.",
+     "visual_prompt": "Total silence. A slow, offended look at the mud, then at us.",
+     "sfx": [],
+     "face": true,
+     "transition_out": "whip_pan"
     }
    ]
   },
   {
    "index": 3,
-   "label": "heel",
-   "narration": "Pull straight up, and the suction pulls back. Rude. Lean forward, and lift your heel first to break it.",
-   "humour": "the mud pulls back",
+   "label": "mountain",
+   "humour": "wearing a mountain",
+   "narration": "That's because this mud is rock, ground to powder by glaciers. Step in, and the jagged grains lock around your foot. You're wearing a mountain.",
+   "pause_after": 0.35,
    "shots": [
     {
-     "text": "Pull straight up, and the suction pulls back. Rude.",
-     "visual_prompt": "She heaves; the mud stretches, then snaps her down again.",
+     "text": "That's because this mud is rock,",
+     "visual_prompt": "His muddy hand lifts a scoop; it drips and falls apart into grains.",
+     "sfx": [
+      {
+       "sfx": "mud_step",
+       "at": 0.1,
+       "gain_db": -6
+      },
+      {
+       "sfx": "bubbles",
+       "word": "mud",
+       "gain_db": -9
+      }
+     ],
      "transition_out": "hard_cut"
     },
     {
-     "text": "Lean forward, and lift your heel first to break it.",
-     "visual_prompt": "X-ray boot: heel lifts, a blue gap of air opens behind it, yellow arrow.",
-     "transition_out": "whip_pan"
+     "text": "ground to powder by glaciers.",
+     "visual_prompt": "Cracked blue glacier ice grinds over boulders: rock in, grey powder out.",
+     "sfx": [
+      {
+       "sfx": "grind",
+       "word": "ground",
+       "gain_db": -3
+      }
+     ],
+     "view": "cutaway",
+     "transition_out": "push_through"
+    },
+    {
+     "text": "Step in, and the jagged grains lock around your foot.",
+     "visual_prompt": "Cutaway: grains rush in round the leg and glow magenta as they lock.",
+     "sfx": [
+      {
+       "sfx": "squelch",
+       "word": "step",
+       "gain_db": -5
+      },
+      {
+       "sfx": "lock",
+       "word": "lock",
+       "gain_db": -1
+      },
+      {
+       "sfx": "impact",
+       "word": "lock",
+       "gain_db": -5
+      }
+     ],
+     "view": "cutaway",
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "You're wearing a mountain.",
+     "visual_prompt": "A tiny snowy mountain pops up round his shin; he stares at it.",
+     "sfx": [
+      {
+       "sfx": "pop",
+       "word": "mountain",
+       "gain_db": -2
+      },
+      {
+       "sfx": "impact",
+       "word": "mountain",
+       "gain_db": -6
+      }
+     ],
+     "face": true,
+     "transition_out": "hard_cut"
     }
    ]
   },
   {
    "index": 4,
-   "label": "crew",
-   "narration": "Deeper than your knee? Call for rescue. One man's helpers pulled for about an hour. The crew pumped in air and water, and freed him in fourteen minutes.",
-   "humour": "an hour against fourteen minutes",
+   "label": "heel",
+   "humour": "a trick that looks like tripping",
+   "narration": "The trick is to lean forward, and lift your heel first.",
+   "pause_after": 0.3,
    "shots": [
     {
-     "text": "Deeper than your knee? Call for rescue. One man's helpers pulled for about an hour.",
-     "visual_prompt": "He and another helper haul on a stuck man's arms; a clock spins; nothing moves.",
+     "text": "The trick is to lean forward, and lift your heel first.",
+     "visual_prompt": "Cutaway: his whole body leans, then the heel peels up and a blue gap opens.",
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "lean",
+       "gain_db": -8
+      },
+      {
+       "sfx": "suction",
+       "word": "lift",
+       "gain_db": -5
+      },
+      {
+       "sfx": "pop",
+       "word": "heel",
+       "gain_db": -2
+      }
+     ],
+     "view": "cutaway",
      "transition_out": "whip_pan"
-    },
-    {
-     "text": "The crew pumped in air and water, and freed him in fourteen minutes.",
-     "visual_prompt": "A rescuer pushes a pipe into the mud; bubbles, the mud turns to soup, the leg slides out.",
-     "transition_out": "hard_cut"
     }
    ]
   },
   {
    "index": 5,
-   "label": "tide",
-   "narration": "Call early, because people have drowned here. That part isn't a joke.",
-   "humour": "serious",
+   "label": "crew",
+   "humour": "an hour against fourteen minutes",
+   "narration": "Past your knee? Call for rescue. One man's helpers pulled for about an hour. Then a crew pumped in air and water, and freed him in fourteen minutes.",
+   "pause_after": 0.45,
    "shots": [
     {
-     "text": "Call early, because people have drowned here. That part isn't a joke.",
-     "visual_prompt": "The silver water reaches the empty boot hole and fills it.",
-     "transition_out": "dissolve"
+     "text": "Past your knee? Call for rescue.",
+     "visual_prompt": "Both legs deep, the tide foams at his back; Claudia shouts into the phone.",
+     "sfx": [
+      {
+       "sfx": "water_rush",
+       "at": 0.0,
+       "gain_db": -6
+      },
+      {
+       "sfx": "squelch",
+       "word": "knee",
+       "gain_db": -6
+      },
+      {
+       "sfx": "ding",
+       "word": "call",
+       "gain_db": -11
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "One man's helpers pulled for about an hour.",
+     "visual_prompt": "Two people haul on his arms, slip and heave; the clock spins; water slides round his legs.",
+     "sfx": [
+      {
+       "sfx": "suction",
+       "word": "helpers",
+       "gain_db": -5
+      },
+      {
+       "sfx": "tick",
+       "word": "for",
+       "gain_db": -7
+      },
+      {
+       "sfx": "tick",
+       "word": "about",
+       "gain_db": -7
+      },
+      {
+       "sfx": "tick",
+       "word": "an",
+       "gain_db": -7
+      },
+      {
+       "sfx": "ding",
+       "word": "hour",
+       "gain_db": -9
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "Then a crew pumped in air and water,",
+     "visual_prompt": "The rescuer drives the lance in; the mud boils into soup.",
+     "sfx": [
+      {
+       "sfx": "hiss",
+       "word": "pumped",
+       "gain_db": -6
+      },
+      {
+       "sfx": "bubbles",
+       "word": "air",
+       "gain_db": -3
+      },
+      {
+       "sfx": "bubbles",
+       "word": "water",
+       "gain_db": -4
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "and freed him in fourteen minutes.",
+     "visual_prompt": "He shoots up out of the soup, arms high; Claudia jumps.",
+     "sfx": [
+      {
+       "sfx": "suction_pop",
+       "word": "freed",
+       "gain_db": 0,
+       "offset": -0.4
+      },
+      {
+       "sfx": "impact",
+       "word": "freed",
+       "gain_db": -6
+      }
+     ],
+     "face": true,
+     "transition_out": "hard_cut"
     }
    ]
   },
   {
    "index": 6,
-   "label": "ending",
-   "narration": "Next time, enjoy the view from the road. It has never eaten anybody.",
-   "humour": "the road never ate anybody",
+   "label": "shoe",
+   "humour": "the beach keeps the shoe",
+   "narration": "Your shoe, though? That lives here now.",
+   "pause_after": 0.5,
    "shots": [
     {
-     "text": "Next time, enjoy the view from the road. It has never eaten anybody.",
-     "visual_prompt": "Both sit on the car bonnet with coffee; she wears one boot and one sock; push in on the sock.",
+     "text": "Your shoe, though?",
+     "visual_prompt": "On the road by the car: one muddy shoe, one striped sock. He looks down; his face falls.",
+     "sfx": [
+      {
+       "sfx": "mud_step",
+       "at": 0.1,
+       "gain_db": -9
+      },
+      {
+       "sfx": "drip",
+       "word": "shoe",
+       "gain_db": -7
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "That lives here now.",
+     "visual_prompt": "The lost shoe sits in its hole; the tide closes over it and bubbles come up.",
+     "sfx": [
+      {
+       "sfx": "water_rush",
+       "word": "that",
+       "gain_db": -4
+      },
+      {
+       "sfx": "bubbles",
+       "word": "now",
+       "gain_db": -5
+      }
+     ],
      "transition_out": "match_cut"
     }
    ]
@@ -147,12 +439,20 @@
   "2023 rescue: bystanders tried about an hour, the crew took 14 minutes with air and water"
  ],
  "story": {
-  "situation": "you step on this mud in Alaska",
-  "object": "mud",
-  "secret": "holds you until the tide arrives",
+  "situation": "you step on this beach",
+  "object": "this beach",
+  "secret": "holds your foot until the tide comes in",
   "instinct": "pull your leg straight up",
-  "payoff_beat": 3,
-  "hook_anchor": "boot"
+  "payoff_beat": 5,
+  "hook_anchor": "face",
+  "rising": [
+   "one foot in, tide far out",
+   "he falls on his hands, the tide line is closer",
+   "both legs in past the knee, water at his back",
+   "water round his thighs while they pull",
+   "free, and the tide takes the hole and the shoe"
+  ],
+  "loop": "the tide closes over his shoe; the same water is right behind his face in frame 1"
  },
  "world": {
   "set": "outdoor.build('beach') recoloured as grey mud flats with mountains; reuses the quicksand cutaway, grain stage and incoming tide sheet"
@@ -162,9 +462,26 @@
   "female": "claudia"
  },
  "frames_dir": "frames_three",
- "renderer": "three.js (three/topics/tidal_mud.js)",
+ "renderer": "three",
  "finish": {
   "gamma": 1.08,
   "vignette": "angle=PI/10"
+ },
+ "sound": {
+  "bed": "tension",
+  "stops": [
+   {
+    "word": "Rude",
+    "seconds": 1.15
+   }
+  ],
+  "bed_end": "freed"
+ },
+ "thumbnail": {
+  "lines": [
+   "IT WON'T",
+   "LET GO"
+  ],
+  "end": 455
  }
 }

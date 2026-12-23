@@ -144,6 +144,8 @@ def make_sfx(work: Path):
         if not out.exists():
             ff(["-f", "lavfi", "-i", src, "-af", f"{chain},aformat=sample_rates=48000:channel_layouts=stereo",
                 "-t", f"{dur}", out], cwd=work)
+    import sound_design
+    sound_design.make_extra(sfx_dir)
     room = sfx_dir / "roomtone.wav"
     if not room.exists():
         ff(["-f", "lavfi", "-i", "anoisesrc=d=60:c=brown:a=0.5", "-af",
@@ -210,11 +212,15 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             groups.append(cur)
             cur = []
         cur.append(w)
-        if re.search(r"[.!?,]$", w["word"]) and len(cur) >= 2:
+        # a sentence end always closes the caption ("Rude." never joins the next line, user 2026-12-23)
+        if re.search(r"[.!?]$", w["word"]) or (w["word"].endswith(",") and len(cur) >= 2):
             groups.append(cur)
             cur = []
     if cur:
         groups.append(cur)
+    for p, g in zip(groups, groups[1:]):                # no lone last word: "the tide comes | in." -> "the tide | comes in."
+        if len(g) == 1 and len(p) >= 3 and p[-1]["beat"] == g[0]["beat"] and not re.search(r"[.!?,]$", p[-1]["word"]):
+            g.insert(0, p.pop())
     ev = []
     for gi, g in enumerate(groups):
         end = g[-1]["end"] if gi == len(groups) - 1 else min(groups[gi + 1][0]["start"], g[-1]["end"] + 0.25)
@@ -275,9 +281,11 @@ def sound(vdir: Path, work: Path, script: dict, tl: dict) -> str:
     -14 LUFS (no loudnorm: it resamples to 192 kHz and back), plus a limiter only if a true peak would pass the
     limit. The audio stays lossless (user, 2026-12-11)."""
     total = tl["total_seconds"]
+    import sound_design
     beats = [f"../audio/beat{b['index']}.wav" for b in script["beats"]]
+    pads = [b.get("pause_after", 0) for b in script["beats"]]
     ins = sum((["-i", b] for b in beats), [])
-    fc = "".join(f"[{i}:a]" for i in range(len(beats))) + f"concat=n={len(beats)}:v=0:a=1,aformat=channel_layouts=stereo[a]"
+    fc = "".join(f"[{i}:a]apad=pad_dur={p}[p{i}];" for i, p in enumerate(pads) if p) + "".join(f"[p{i}]" if p else f"[{i}:a]" for i, p in enumerate(pads)) + f"concat=n={len(beats)}:v=0:a=1,aformat=channel_layouts=stereo[a]"
     ff([*ins, "-filter_complex", fc, "-map", "[a]", "-c:a", "pcm_f32le", "voice.wav"], cwd=work)
     make_sfx(work)
     cues = json.loads((vdir / "sfx.json").read_text()) if (vdir / "sfx.json").exists() else []
@@ -289,8 +297,22 @@ def sound(vdir: Path, work: Path, script: dict, tl: dict) -> str:
     elif AUD["whoosh_on_every_cut"]:                   # legacy videos: a whoosh on every cut
         cues = cues + [{"sfx": "whoosh", "t": max(s["start"] - 0.2, 0), "gain_db": AUD["whoosh_gain_db"]}
                        for s in tl["shots"][1:]]
-    sfx_mix(vdir, work, cues, total)
-    fc = ("[0:a]asplit=2[vo][sc];[1:a][sc]sidechaincompress=threshold=0.05:ratio=3:attack=20:release=300[fx];"
+    design = script.get("sound")                         # new Shorts: levels relative to the voice + a bed (tools/sound_design.py)
+    if design:
+        ref = sound_design.voice_level(work / "voice.wav")
+        fixed = sound_design.relative_gains(cues, work / "sfx", ref)
+        sfx_mix(vdir, work, fixed, total)
+        ok, n, bad = sound_design.audit(work, cues, ref)
+        (work / "sound_audit.json").write_text(json.dumps({"heard": ok, "cues": n, "bad": bad}))
+        if design.get("bed"):
+            sound_design.bed(work / "bed.wav", total, tl["words"], design, ref, AUD["design"])
+            ff(["-i", "sfx_mix.wav", "-i", "bed.wav", "-filter_complex", "[0:a][1:a]amix=inputs=2:duration=first:normalize=0[a]", "-map", "[a]", "-c:a", "pcm_f32le",
+                "fx_bed.wav"], cwd=work)
+            os.replace(work / "fx_bed.wav", work / "sfx_mix.wav")
+    else:
+        sfx_mix(vdir, work, cues, total)
+    duck = AUD["design"]["duck"] if design else "threshold=0.05:ratio=3:attack=20:release=300"
+    fc = (f"[0:a]asplit=2[vo][sc];[1:a][sc]sidechaincompress={duck}[fx];"
           "[vo][fx]amix=inputs=2:duration=first:normalize=0[a]")
     ff(["-i", "voice.wav", "-i", "sfx_mix.wav", "-filter_complex", fc, "-map", "[a]", "-c:a", "pcm_f32le",
         "mix.wav"], cwd=work)

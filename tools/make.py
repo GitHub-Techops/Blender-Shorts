@@ -36,7 +36,14 @@ def run(cmd, log: Path):
         raise SystemExit(f"failed: {' '.join(map(str, cmd))} (see {log})")
 
 
+def script_of(topic: str) -> dict:
+    return json.loads((ROOT / "videos" / topic / "script.json").read_text(encoding="utf-8"))
+
+
 def render(topic: str, log: Path):
+    if script_of(topic).get("renderer") == "three":
+        run([sys.executable, "three/render.py", topic, "--jobs", "5", "--n", "96"], log)
+        return
     import render_parallel
     render_parallel.render(f"videos/{topic}", log)
 
@@ -54,6 +61,13 @@ def thumb(topic: str, log: Path):
     """Thumbnail before assembly: scripts/thumbs/<topic>_hero.py renders the hero frame from blend/world.blend,
     <topic>_design.py grades it and adds text; the result is copied to videos/<topic>/thumbnail.jpg."""
     import shutil
+    s = script_of(topic)
+    if s.get("renderer") == "three":                     # the topic's own thumbnail scene: frame(<shots + 1>, 1)
+        n, th = sum(len(b["shots"]) for b in s["beats"]) + 1, s["thumbnail"]
+        run([sys.executable, "three/stills.py", topic, f"{n}@0.01", "--n", "128"], log)
+        run([sys.executable, "scripts/thumbs/big_text.py", f"three/out/still_{n:02}_001.png", f"videos/{topic}/thumbnail.jpg", *th["lines"], "--end", th.get("end", 455)], log)
+        print(f"{topic}: thumbnail videos/{topic}/thumbnail.jpg")
+        return
     hero, design = ROOT / f"scripts/thumbs/{topic}_hero.py", ROOT / f"scripts/thumbs/{topic}_design.py"
     blend = ROOT / f"videos/{topic}/blend/world.blend"
     if not (hero.exists() and design.exists()):

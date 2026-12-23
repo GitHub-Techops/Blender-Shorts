@@ -444,10 +444,30 @@
    "enabled": true,
    "every_s": 1.3,
    "min_part_s": 0.8,
-   "size_mult": [1.0, 1.28, 0.82, 1.15],
-   "yaw_deg": [0, 22, -18, 12],
-   "tilt": [0, 0.1, -0.06, 0.05],
-   "move": ["push", "pull", "push", "pull"],
+   "size_mult": [
+    1.0,
+    1.28,
+    0.82,
+    1.15
+   ],
+   "yaw_deg": [
+    0,
+    22,
+    -18,
+    12
+   ],
+   "tilt": [
+    0,
+    0.1,
+    -0.06,
+    0.05
+   ],
+   "move": [
+    "push",
+    "pull",
+    "push",
+    "pull"
+   ],
    "in_frames": 9
   },
   "lens_mm": 50,
@@ -480,8 +500,9 @@
   },
   "grade": "format=yuv420p",
   "_grade_doc": "Natural colour, exactly as rendered (user, 2026-12-15: no vibrant grade). Was vibrance=intensity=0.4,eq=saturation=1.22:contrast=1.07:gamma=1.02 (2026-12-09).",
-  "vignette": "angle=PI/5",
-  "grain": 4
+  "vignette": "angle=PI/10",
+  "grain": 4,
+  "_vignette_doc": "PI/10 since 2026-12-23: PI/5 darkened grey and overcast scenes (tidal_mud, lightning_hair)."
  },
  "captions": {
   "font": "Montserrat ExtraBold",
@@ -503,7 +524,13 @@
   "room_tone_db": -30,
   "whoosh_on_every_cut": true,
   "whoosh_gain_db": -16,
-  "music": null
+  "music": null,
+  "design": {
+   "_doc": "Used when script.json has a 'sound' block (every new Short): tools/sound_design.py. dB relative to the narrator.",
+   "bed_start_db": -19,
+   "bed_end_db": -10,
+   "duck": "threshold=0.08:ratio=1.8:attack=15:release=220"
+  }
  },
  "encode": {
   "crf": 18,

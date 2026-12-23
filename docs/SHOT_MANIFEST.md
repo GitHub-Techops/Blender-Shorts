@@ -53,3 +53,17 @@ The director writes camera/framing check results per shot to `videos/<topic>/che
   `license_key`) and its row in `assets/ASSETS.md`. Procedural: a function in `director.PROCEDURAL`.
 - New environment: a function in `director.ENVIRONMENTS` + catalog entry with `license_key`.
 - New lighting: a preset in `config/style_profile.json` `lighting`.
+
+## Watch and sound fields (2026-12-23, required for new Shorts)
+
+| Field | Where | Meaning |
+|---|---|---|
+| `face` | shot | true when a readable face is on screen (one needed within 3 s) |
+| `view` | shot | `action` (default) or `cutaway` (diagram, x-ray, macro) |
+| `pause_after` | beat | seconds of silence after the line; the last shot of the beat runs on |
+| `story.rising`, `story.loop`, `story.no_face` | script | danger steps; last picture into frame 1; why there is no face |
+| `sound` | script | `{"bed": "tension", "stops": [{"word": "Rude", "seconds": 1.1}], "bed_end": "freed"}`; `word#2` = second use |
+| `sfx[].gain_db` | shot | with a `sound` block: relative to the voice (0 = as loud) |
+| `renderer`, `frames_dir`, `thumbnail` | script | Three.js videos only |
+
+Sounds made for this: squelch, suction, suction_pop, water_rush, bubbles, impact, riser, mud_step, grind, lock.

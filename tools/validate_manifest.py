@@ -86,6 +86,9 @@ def check_style(topic: str, script: dict) -> list[str]:
     if topic not in style.get("written_before_hooks", []):
         import hook
         out += hook.check(script)
+    if topic not in style["written_before_watch"]:
+        import watch_rules
+        out += watch_rules.check(script, style)
     return out
 
 
@@ -126,6 +129,8 @@ def validate(vdir: Path) -> tuple[list[str], list[str]]:
     moves = _dict_keys(ROOT / "scripts" / "lib" / "camera.py", "MOVES")
     presets = _dict_keys(ROOT / "scripts" / "lib" / "motion.py", "PRESETS")
     from assemble import SFX
+    import sound_design
+    SFX = {**SFX, **sound_design.EXTRA}
     lights = {k for k in config.style()["lighting"] if not k.startswith("_")}
     custom = _custom_shots(vdir.name)
 
@@ -139,7 +144,11 @@ def validate(vdir: Path) -> tuple[list[str], list[str]]:
     for n, b, s in flat_shots(script):
         tag = f"shot {n}"
         has_build = any(k in s for k in BUILD_FIELDS)
-        if script.get("world"):                        # single-set mode: build_world() + world_cam per shot
+        three = script.get("renderer") == "three"       # Three.js: three/topics/<topic>.js builds every shot
+        if three:
+            if n == 1 and not (ROOT / "three" / "topics" / f"{vdir.name}.js").exists():
+                warns.append(f"three/topics/{vdir.name}.js not written yet")
+        elif script.get("world"):                      # single-set mode: build_world() + world_cam per shot
             if "world_cam" not in s:
                 errors.append(f"{tag}: single-set video ('world' in script.json) but the shot has no world_cam")
             elif s["world_cam"].get("move") == "travel" and not s["world_cam"].get("to"):
@@ -154,7 +163,7 @@ def validate(vdir: Path) -> tuple[list[str], list[str]]:
                 (errors if s.get("custom") else warns).append(
                     f"{tag}: {'custom' if s.get('custom') else 'no director fields'} but scripts/shots/{vdir.name}.py has no builder for it")
             continue
-        if script.get("world"):
+        if three or script.get("world"):
             for fx in s.get("sfx", []):
                 if fx["sfx"] not in SFX:
                     errors.append(f"{tag}: unknown sound effect '{fx['sfx']}' (known: {sorted(SFX)})")

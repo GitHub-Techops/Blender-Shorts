@@ -95,6 +95,10 @@ def checks(vdir: Path) -> tuple[list[dict], dict]:
     ass = vdir / "work" / "captions.ass"
     if ass.exists():
         add("captions safe area", *caption_check(ass))
+    audit = vdir / "work" / "sound_audit.json"
+    if script.get("sound") and audit.exists():
+        q = json.loads(audit.read_text())
+        add("effects audible", q["heard"] >= .85 * q["cues"], f"{q['heard']}/{q['cues']} within -15..+5 dB of the voice" + (f"; check {', '.join(q['bad'][:4])}" if q["bad"] else ""))
     add("research notes", (vdir / "research.md").exists(),
         "research.md present" if (vdir / "research.md").exists() else "no research.md (sources for the claims)")
     add("size", video.stat().st_size < 256e6, f"{video.stat().st_size / 1e6:.0f} MB")

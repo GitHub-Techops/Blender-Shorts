@@ -609,3 +609,12 @@ Notes for next video:
 2. The jeans show a light patch between the legs in wide steps; the hair cap edge shows in close-ups.
 3. Mountains and forest are painted noise: fine out of focus, soft when sharp. Use real terrain or photo textures.
 4. A new topic needs its own scene code: the outdoor kit (grass, trees, street) is not ported.
+
+## tidal_mud rebuilt, and its rules wired into every new Short (2026-12-23, user: "fix all of the above and wire all these setting")
+- New script (104 words, 32.1 s, 18 shots). Rules: tools/watch_rules.py (validator); sound: tools/sound_design.py; make.py knows Three.js.
+- Three.js library gained hair strands, a real treeline, glacier ice, sock, lost shoe, normal repair. 771 frames at 96 samples, 5 pages.
+- Shader patches are chained .replace() calls: one misplaced bracket makes a fix silently do nothing. Print raw values early.
+
+Notes for next video:
+1. Captions sit at 69 % of the height: frame close-up faces so the chin stays above that.
+2. thin_ice and avalanche need faces, rising, loop, sound and sfx fields before the validator lets them through.

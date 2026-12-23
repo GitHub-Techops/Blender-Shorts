@@ -1,4 +1,4 @@
-# Three.js renderer (test, 2026-12-23)
+# Three.js renderer (2026-12-23)
 
 Renders a Short's frames in headless Chrome on the graphics card instead of Blender; voice, captions, sound, encode and QC stay the
 same (`tools/assemble.py`, `tools/qc.py`; script.json `"frames_dir": "frames_three"`).
@@ -10,4 +10,6 @@ same (`tools/assemble.py`, `tools/qc.py`; script.json `"frames_dir": "frames_thr
 - `lib/engine.js`: every frame is the average of `--n` renders with jittered time, lens, pixel, sun and sky light, which gives motion
   blur, depth of field, edge smoothing and soft shadows; planar reflections for wet ground.
 - `lib/people.js`: poses the project's .glb people; `lib/face.js`: face shapes (jaw, brows, smile) for people without any (Mike).
-- `lib/world.js`: mud, water, mountains, grains. By hand: `assets_used.json` (credits).
+- `lib/hair.js`: real strands over a hard hair cap (Mike). `lib/people.js` also repairs broken normals and names each mesh
+  (`userData.part`): the loader renames meshes, so match parts by that, never by mesh name.
+- `lib/world.js`: mud, water (`edge` = shoreline), mountains, forest, glacier ice, grains, clothes (mud, sock, shirt print). By hand: `assets_used.json` (credits).

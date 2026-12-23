@@ -52,7 +52,7 @@ def aligned(vdir: Path, index: int, key: str, words: list[str]):
 
 
 def has_renders(vdir: Path) -> bool:
-    fr = vdir / "frames"
+    fr = vdir / json.loads((vdir / "script.json").read_text(encoding="utf-8")).get("frames_dir", "frames")
     return fr.exists() and any(fr.glob("shot*/f_*.png"))
 
 
@@ -78,14 +78,14 @@ def main(video_dir: str) -> None:
         for k, s in enumerate(b["shots"]):
             cnt = len(s["text"].split())
             start = 0.0 if k == 0 else times[i][0]
-            end = dur if k == len(texts) - 1 else times[i + cnt][0]
+            end = dur + b.get("pause_after", 0) if k == len(texts) - 1 else times[i + cnt][0]
             n += 1
             shots.append({"shot": n, "beat": b["index"], "text": s["text"], "start": round(t0 + start, 3),
                           "end": round(t0 + end, 3)})
             i += cnt
         for w, (a, e) in zip(words, times):
             words_out.append({"word": w, "start": round(t0 + a, 3), "end": round(t0 + e, 3), "beat": b["index"]})
-        t0 += dur
+        t0 += dur + b.get("pause_after", 0)               # silence after the line: the shot runs on, the action lands
     # Frames: cut on whole frames, from the cumulative timeline so nothing drifts.
     for s in shots:
         s["frame_start"] = round(s["start"] * FPS)

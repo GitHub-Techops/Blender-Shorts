@@ -2,14 +2,17 @@
  "_doc": "The channel's narration and humour style (user, 2026-12-12: the bee_attack script 'was amazing', every new video must get it). Read this BEFORE writing a script. tools/validate_manifest.py enforces the 'check' block and `make.py voice` refuses a script that fails it. Code checks the structure; whether a joke is funny is the writer's and the user's call.",
  "voice": "Calm soft narrator reading jokes completely dry (voice settings unchanged). Humour comes from the words and the picture.",
  "shape": [
-  "Hook: second person, 'If...' or 'When...', a real situation, then a cheeky twist ('Your brain is not helping.').",
+  "Hook: a real situation in second person ('If...', 'When...', 'This beach... can hold your foot', 'Don't pull...'): one danger, one open question, no joke before it.",
   "Each following beat: one true, useful fact, then one joke about it (comparison, aside or deadpan verdict).",
   "Short punchline sentences after the facts ('Eventually.', 'which is incredibly petty.').",
-  "Exactly one straight safety beat where it matters, and it says so ('That part isn't a joke.').",
+  "At most one straight safety beat, inside the story. Never put the closing gag right after a line about people dying.",
   "Ending: a callback gag or cheeky question that pays off something shown earlier ('So, who brought a banana?').",
-  "Length 28-35 s, 100-125 words (user, 2026-12-23, a test over the next 8-10 Shorts).",
+  "Length 28-35 s including the pauses, 95-120 words (user, 2026-12-23, a test over the next 8-10 Shorts).",
   "0:04-0:12 stays in the action: no numbers, diagrams or physics lecture there (this is where Power Line fell 103 -> 71 % and Saw 98 -> 44 %).",
-  "Stop right after the answer: one closing gag, no list of extra safety tips (Bees held 73 % to 0:31, then fell to 45 %)."
+  "Stop right after the answer: one closing gag, no list of extra safety tips (Bees held 73 % to 0:31, then fell to 45 %).",
+  "Danger climbs: every action shot shows it closer or worse than the last (story.rising).",
+  "The explanation comes after ~10 s, as short as possible, with the person's body in the picture.",
+  "Payoff near the end, one gag, and a last picture that leads back into frame 1 (story.loop)."
  ],
  "devices": [
   "everyday comparison (like a landlord on rent day)",
@@ -25,8 +28,8 @@
  "example": "git show old-videos:videos/bee_attack/script.json",
  "check": {
   "words": [
-   100,
-   125
+   95,
+   120
   ],
   "words_45s_plus": [
    145,
@@ -34,7 +37,10 @@
   ],
   "hook_openers": [
    "If",
-   "When"
+   "When",
+   "This",
+   "Don't",
+   "Never"
   ],
   "max_sentence_words": 24,
   "max_serious_beats": 1
@@ -65,5 +71,31 @@
  "written_before_hooks": [
   "bee_attack",
   "stuck_ring"
+ ],
+ "watch": {
+  "_doc": "Checked by tools/watch_rules.py for every new Short (user, 2026-12-23: 'wire all these settings so every new video comes up with the same').",
+  "words_per_second": 3.6,
+  "face_by_s": 3,
+  "rising_steps": 3,
+  "no_cutaway_before_s": 10,
+  "max_cutaway_run_s": 6,
+  "max_words_after_payoff": 14,
+  "min_pauses": 2,
+  "min_cues_per_s": 0.6
+ },
+ "written_before_watch": [
+  "bear_play_dead",
+  "domino_chain",
+  "forest_floor",
+  "grease_fire",
+  "lightning_hair",
+  "medieval_armor",
+  "nuclear_flash",
+  "power_line",
+  "power_line_v2",
+  "quicksand",
+  "rip_current",
+  "sinking_car",
+  "wildfire_car"
  ]
 }

@@ -8,15 +8,26 @@ for (const [s, S] of [['l', 'Left'], ['r', 'Right']]) {
     [`upperleg_${s}`]: S + 'UpLeg', [`lowerleg_${s}`]: S + 'Leg', [`foot_${s}`]: S + 'Foot', [`ball_${s}`]: S + 'ToeBase' });
   for (const f of ['index', 'middle', 'ring', 'pinky', 'thumb']) for (const k of [1, 2, 3]) MIX[`${f}_0${k}_${s}`] = `${S}Hand${f[0].toUpperCase() + f.slice(1)}${k}`;
 }
+// what each mesh of a many-part character is (the loader renames the meshes, the materials keep their names)
+const PART = Object.fromEntries(['body', 'bracelet', 'sweatshirt', 'pants', 'hair', 'shirt', 'shoes'].map((k, i) => ['MikeAlger_Material' + (i ? '.' + i : ''), k]));
 const D = Math.PI / 180, Y = new THREE.Vector3(0, 1, 0);
 export const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
 export const Q = (x = 0, y = 0, z = 0) => new THREE.Quaternion().setFromEuler(new THREE.Euler(x * D, y * D, z * D, 'YXZ'));
 
+/** some downloads carry broken normals on a few triangles (Mike's inner jeans seam glowed): where a vertex normal is empty or
+    points against its own faces, use the faces' normal */
+function fixNormals(m) {
+  const g = m.geometry, P = g.attributes.position, N = g.attributes.normal, I = g.index.array, n = P.count, key = new Map(), id = new Int32Array(n), F = Array.from({ length: n }, () => V()), a = V(), b = V(), c = V(), f = V(); let bad = 0; g.computeBoundingSphere(); const q = 2e4 / g.boundingSphere.radius;
+  for (let i = 0; i < n; i++) { const k = [P.getX(i), P.getY(i), P.getZ(i)].map(x => Math.round(x * q)).join(); if (!key.has(k)) key.set(k, i); id[i] = key.get(k); }
+  for (let i = 0; i < I.length; i += 3) { a.fromBufferAttribute(P, I[i]); b.fromBufferAttribute(P, I[i + 1]); c.fromBufferAttribute(P, I[i + 2]); f.crossVectors(b.sub(a), c.sub(a)); for (let k = 0; k < 3; k++) F[id[I[i + k]]].add(f); }
+  for (let i = 0; i < n; i++) { const w = F[id[i]]; if (w.lengthSq() === 0) continue; f.copy(w).normalize(); a.fromBufferAttribute(N, i); const l = a.length(); if (l > .5 && a.dot(f) / l > .1) continue; bad++; N.setXYZ(i, f.x, f.y, f.z); }
+  if (bad) console.log('normals repaired', m.userData.part || m.name, bad, 'of', n);
+}
 export class Person {
   static async load(key, height, opt = {}) {
     const g = await new GLTFLoader().loadAsync(`/assets/characters/${key}/${key}.glb`);
     const p = new Person(); p.key = key; p.group = new THREE.Group(); p.inner = new THREE.Group(); p.group.add(p.inner); p.inner.add(g.scene);
-    p.meshes = []; g.scene.traverse(o => { if (o.isSkinnedMesh) { p.meshes.push(o); o.castShadow = o.receiveShadow = true; o.frustumCulled = false; } else if (o.isMesh) o.visible = false; });
+    p.meshes = []; g.scene.traverse(o => { if (o.isSkinnedMesh) { p.meshes.push(o); o.userData.part = PART[o.material.name] ?? ''; o.castShadow = o.receiveShadow = true; o.frustumCulled = false; } else if (o.isMesh) o.visible = false; });
     p.bones = []; g.scene.traverse(o => { if (o.isBone) p.bones.push(o); });
     // bind pose: each bone's world matrix from its inverse bind matrix
     g.scene.updateMatrixWorld(true);
@@ -29,7 +40,7 @@ export class Person {
     p.inner.position.set(-(box.min.x + box.max.x) / 2 * s, -box.min.y * s, 0); p.group.updateMatrixWorld(true);
     p.rest = new Map(); for (const b of p.bones) p.rest.set(b, { q: b.quaternion.clone(), p: b.position.clone(), w: b.getWorldQuaternion(new THREE.Quaternion()), at: b.getWorldPosition(V()), s: b.scale.clone() });
     p.map = {}; const hz = p.at0('hip').z; p.inner.position.z = -hz; p.group.updateMatrixWorld(true); for (const b of p.bones) p.rest.get(b).at = b.getWorldPosition(V());
-    p.height = height; return p;
+    p.meshes.forEach(fixNormals); p.height = height; return p;
   }
   box() { const b = new THREE.Box3(), v = V(); for (const m of this.meshes) { m.skeleton.update(); const n = m.geometry.attributes.position.count; for (let i = 0; i < n; i += 7) { m.getVertexPosition(i, v); v.applyMatrix4(m.matrixWorld); b.expandByPoint(v); } } return b; }
   bone(n) { if (this.map[n]) return this.map[n]; for (const c of [n, MIX[n]]) { if (!c) continue; const re = new RegExp(`(^|_)${c}(_\\d+)?$`); const b = this.bones.find(x => re.test(x.name)); if (b) return this.map[n] = b; } return null; }

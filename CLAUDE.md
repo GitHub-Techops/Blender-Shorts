@@ -74,8 +74,11 @@ videos/) into temp dirs or worktrees: a junction + `git worktree remove --force`
 - Signature light-blue background for cutaways; bright daylight sets.
 - X-ray: skin or object turns translucent, the part that matters glows magenta, red or blue; yellow arrows.
 - Camera finish: soft lens, bloom on bright spots, vignette, light grain, motion blur on fast moves.
-- Narration at the voice's own pace (about 3.6 words per second, no slowing down); captions small white sentence-case, 2-3 words, lower-middle.
-- Dense sound: room tone everywhere, effects landing on key words.
+- Narration at the voice's own pace (about 3.6 words per second, no slowing down); captions small white sentence-case, 2-3 words, lower-middle,
+  never joining two sentences.
+- Dense sound: room tone everywhere, effects landing on key words. Every new script has a `"sound"` block (`tools/sound_design.py`):
+  effects are levelled against the voice (gain_db 0 = as loud as the narrator, -6 clear, -12 background), a tension bed climbs, goes
+  dead silent on the best joke (`stops`) and resolves at `bed_end`. QC fails if effects cannot be heard.
 
 ## Making a new video (the working pipeline, 2026-12-09)
 
@@ -98,6 +101,14 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
    **Length and shape** (user, 2026-12-23, from Studio retention; a test over the next 8-10 Shorts, then compare views and
    % viewed with the 45-50 s ones): danger visible in the first 2 s; 0:04-0:12 stays in the action (no numbers or diagrams);
    end right after the answer with one gag, no extra safety tips. Older scripts keep their own `target_seconds`.
+   **Watch rules** (user, 2026-12-23: "every new video comes up with the same"; checked by `tools/watch_rules.py` inside the
+   validator, numbers in config/narration_style.json "watch"; template: `videos/tidal_mud/script.json`). 95-120 words plus pauses.
+   - A readable, frightened face within 3 s (`"face": true` on the shot); frame 1 is already moving.
+   - The danger climbs in every action shot (`story.rising`, 3+ steps), e.g. the tide comes closer each time.
+   - No diagram, x-ray or macro before 10 s (`"view": "cutaway"`), never more than 6 s of them in a row, a body part in the picture.
+   - People act: they fall, grab, pull, shout; bystanders react too. Never just stand.
+   - After the payoff beat at most 14 words: one gag. No gag straight after a line about people dying.
+   - The last picture leads back into frame 1 (`story.loop`). `pause_after` (0.35-0.9 s) on 2+ beats lets the action land.
    **Hook from the story** (2026-12-15, from the channel's Studio analytics: explainers stall at ~1K views because
    only ~50-60 % stay past the swipe and retention falls hard from 0:04 to 0:17): give script.json a `story` block
    (situation, object, secret / instinct, payoff_beat, hook_anchor), run `python tools/hook.py videos/<topic>` for
@@ -150,6 +161,12 @@ one exception the user chose on 2026-12-11: every Short renders at 720x1280 and 
 1080x1920 output, about 30 % faster),
 natural colour (no grade, user 2026-12-15), captions and x264 in `config/style_profile.json` (read by `tools/assemble.py`), credits from `tools/credits.py` (CC BY lines only; an unknown license stops the build).
 Free ComfyUI (`POST http://127.0.0.1:8188/free`) or stop it before voice or Blender work.
+
+## Three.js renderer (second renderer, 2026-12-23)
+
+`"renderer": "three"` + `"frames_dir": "frames_three"` in script.json: scenes live in `three/topics/<topic>.js`, `make.py final` and `thumb`
+use `three/render.py` (thumbnail = shot number <last + 1>, text from script.json `thumbnail`). Read `three/README.md`. Only the mud beach,
+the road and the cutaway stage exist there; other outdoor sets are still Blender only.
 
 ## Channel and posting
 
