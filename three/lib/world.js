@@ -50,17 +50,17 @@ export class Mud {
 export class Water {
   constructor(refl) {
     const g = new THREE.PlaneGeometry(1, 1, 1, 1); g.rotateX(-Math.PI / 2);
-    const u = this.u = { tm: { value: 0 }, edge: { value: -60 }, sc: { value: 1 }, tR: refl.tex, mR: refl.mat };
+    const u = this.u = { tm: { value: 0 }, edge: { value: -60 }, sc: { value: 1 }, deep: { value: new THREE.Vector3(.105, .12, .118) }, calm: { value: 1 }, tR: refl.tex, mR: refl.mat };
     const m = this.mat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: .08, transparent: true });
     m.onBeforeCompile = s => { Object.assign(s.uniforms, u);
       s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vP;varying vec4 vR;uniform mat4 mR;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvP=(modelMatrix*vec4(position,1.)).xyz;vR=mR*vec4(vP.x,0.,vP.z,1.);');
-      s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vP;varying vec4 vR;uniform sampler2D tR;uniform float tm,edge,sc;vec3 gN;float gF,gA;' + GLSL + `
+      s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vP;varying vec4 vR;uniform sampler2D tR;uniform float tm,edge,sc,calm;uniform vec3 deep;vec3 gN;float gF,gA;' + GLSL + `
         float wh(vec2 p){return .5*vn(p*3.1+vec2(tm*.7,-tm*1.1))+.3*vn(p*7.3-vec2(tm*1.3,tm*.6))+.12*vn(p*19.+tm*2.);}`)
         .replace('#include <color_fragment>', `vec2 p=vP.xz;float ed=edge+sc*(1.6*(vn(vec2(p.x*.9/sc,tm*.25))-.5)+.5*(vn(vec2(p.x*4./sc,tm*.6))-.5));float d=(ed-p.y)/sc;if(d<0.)discard;
           float lace=vn(p*26./sc+tm*.8)*.6+vn(p*60./sc-tm)*.4;gF=smoothstep(.16,.0,d)*smoothstep(.25,.5,lace)+smoothstep(.9,.1,d)*smoothstep(.62,.72,lace)*.7;gF=clamp(gF,0.,1.);
-          gA=mix(.45,.93,smoothstep(.0,2.2,d));diffuseColor=vec4(mix(vec3(.105,.12,.118),vec3(.75,.76,.75),gF),mix(gA,1.,gF));`)
-        .replace('#include <normal_fragment_maps>', `{float px=length(fwidth(p));float a=.10/(1.+px*30.);float e=.01+px;gN=normalize(vec3(-(wh(p+vec2(e,0.))-wh(p))/e*a,1.,-(wh(p+vec2(0.,e))-wh(p))/e*a));normal=normalize((viewMatrix*vec4(gN,0.)).xyz);}`)
-        .replace('#include <opaque_fragment>', `{vec3 vd=normalize(cameraPosition-vP);float fr=.04+.96*pow(1.-max(dot(vd,gN),0.),5.);vec2 ruv=vR.xy/vR.w*.5+.5;ruv+=gN.xz*.35;vec3 rc=min(texture2D(tR,ruv).rgb,vec3(3.));outgoingLight=mix(outgoingLight,totalDiffuse*(1.-fr)+rc*fr,.95*(1.-gF));}\n#include <opaque_fragment>`); };
+          gA=mix(.45,.93,smoothstep(.0,2.2,d));diffuseColor=vec4(mix(deep,vec3(.75,.76,.75),gF),mix(gA,1.,gF));`)
+        .replace('#include <normal_fragment_maps>', `{float px=length(fwidth(p));float a=.10*calm/(1.+px*30.);float e=.01+px;gN=normalize(vec3(-(wh(p+vec2(e,0.))-wh(p))/e*a,1.,-(wh(p+vec2(0.,e))-wh(p))/e*a));normal=normalize((viewMatrix*vec4(gN,0.)).xyz);}`)
+        .replace('#include <opaque_fragment>', `{vec3 vd=normalize(cameraPosition-vP);float fr=.04+.96*pow(1.-max(dot(vd,gN),0.),5.);vec2 ruv=vR.xy/vR.w*.5+.5;ruv+=gN.xz*.35;vec3 rc=min(texture2D(tR,ruv).rgb,vec3(3.));outgoingLight=mix(outgoingLight,totalDiffuse*(1.-fr)+rc*fr*mix(vec3(1.),vec3(.55,.80,.92),step(calm,.99)),.95*(1.-gF));}\n#include <opaque_fragment>`); };
     this.mesh = new THREE.Mesh(g, m); this.mesh.receiveShadow = true; this.mesh.frustumCulled = false;
   }
 }

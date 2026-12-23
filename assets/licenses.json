@@ -288,5 +288,23 @@
   "title": "Blue Marble: Land Surface, Shallow Water, and Shaded Topography",
   "author": "NASA Goddard Space Flight Center",
   "url": "https://visibleearth.nasa.gov/images/57752"
+ },
+ "hdri/winter_lake_01": {
+  "license": "CC0",
+  "title": "winter_lake_01 HDRI",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/winter_lake_01"
+ },
+ "hdri/snow_field": {
+  "license": "CC0",
+  "title": "snow_field HDRI",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/snow_field"
+ },
+ "textures/snow_02": {
+  "license": "CC0",
+  "title": "snow_02",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/snow_02"
  }
 }

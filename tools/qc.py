@@ -36,6 +36,19 @@ def probe(video: Path) -> dict:
     return json.loads(p.stdout)
 
 
+def edge_bars(video, dur: float) -> list[str]:
+    """A dark strip along an edge in most of 5 sampled frames (a colour conversion once blacked out the last 8 columns)."""
+    import numpy as np
+    hits = {"left": 0, "right": 0, "top": 0, "bottom": 0}
+    for i in range(5):
+        r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{dur * (i + .5) / 5:.2f}", "-i", str(video), "-frames:v", "1", "-f", "image2pipe",
+                            "-c:v", "ppm", "-"], capture_output=True).stdout
+        w, h = map(int, r.split(b"\n", 2)[1].split()); a = np.frombuffer(r[-w * h * 3:], np.uint8).reshape(h, w, 3).mean(2)
+        for k, b in {"left": a, "right": a[:, ::-1], "top": a.T, "bottom": a[::-1].T}.items():
+            hits[k] += bool(b[:, :4].mean() < 14 and b[:, 20:28].mean() > 30)
+    return [k for k, n in hits.items() if n >= 3]
+
+
 def checks(vdir: Path) -> tuple[list[dict], dict]:
     from assemble import video_file
     script = json.loads((vdir / "script.json").read_text(encoding="utf-8"))
@@ -79,6 +92,8 @@ def checks(vdir: Path) -> tuple[list[dict], dict]:
     add("long silences", not inner, "none" if not inner else ", ".join(inner))
     blacks = re.findall(r"black_start:([\d.]+)", p.stderr)
     add("black frames", not blacks, "none" if not blacks else f"at {blacks}")
+    bars = edge_bars(video, dur)
+    add("black edges", not bars, "none" if not bars else ", ".join(bars))
 
     d = _run(["ffmpeg", "-v", "error", "-i", video, "-f", "null", "-"])
     errs = [ln for ln in d.stderr.splitlines() if ln.strip()]

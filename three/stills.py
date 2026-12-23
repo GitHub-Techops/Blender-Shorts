@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 from PIL import Image
 import serve, shot
 if __name__ == "__main__":
-    sys.path.insert(0, str(serve.ROOT / "tools")); import three_lite; three_lite.ensure()
+    sys.path.insert(0, str(serve.ROOT / "tools")); import three_lite, three_wear; three_lite.ensure(); three_wear.ensure()
     a = sys.argv[2:]; N = 32
     if "--n" in a: i = a.index("--n"); N = int(a[i + 1]); del a[i:i + 2]
     srv, port = serve.start(); out = []

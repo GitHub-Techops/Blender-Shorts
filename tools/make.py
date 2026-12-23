@@ -49,7 +49,7 @@ def renderer_of(topic: str) -> str:
 
 def render(topic: str, log: Path):
     if renderer_of(topic) == "three":
-        run([sys.executable, "three/render.py", topic, "--jobs", "5", "--n", "96"], log)
+        run([sys.executable, "three/render.py", topic, "--jobs", str(script_of(topic).get("render_jobs", 5)), "--n", "96"], log)
         return
     import render_parallel
     render_parallel.render(f"videos/{topic}", log)

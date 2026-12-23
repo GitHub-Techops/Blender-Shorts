@@ -15,7 +15,7 @@ class H(http.server.SimpleHTTPRequestHandler):
         ok = p.suffix == ".png" and (p.is_relative_to(ROOT / "three" / "out") or (p.is_relative_to(ROOT / "videos") and "frames_three" in p.parts))
         data = s.rfile.read(int(s.headers["Content-Length"]))
         if ok:
-            p.parent.mkdir(parents=True, exist_ok=True); p.write_bytes(data)
+            p.parent.mkdir(parents=True, exist_ok=True); q = p.with_suffix(".part"); q.write_bytes(data); q.replace(p)   # never a half-written frame
         s.send_response(200 if ok else 403); s.send_header("Content-Length", "0"); s.end_headers()
 
 class S(socketserver.ThreadingMixIn, http.server.HTTPServer):

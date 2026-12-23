@@ -1,0 +1,63 @@
+{
+ "stages": [
+  {
+   "stage": "voice (batch of 2)",
+   "minutes": 2.29,
+   "at": "2026-12-23 15:16"
+  },
+  {
+   "stage": "render",
+   "minutes": 5.86,
+   "at": "2026-12-23 15:31"
+  },
+  {
+   "stage": "render",
+   "minutes": 6.33,
+   "at": "2026-12-23 15:39"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 4.27,
+   "at": "2026-12-23 15:44"
+  },
+  {
+   "stage": "render",
+   "minutes": 0.44,
+   "at": "2026-12-23 15:47"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 2.99,
+   "at": "2026-12-23 15:51"
+  }
+ ],
+ "render": {
+  "final_minutes": 0.0,
+  "build_minutes": 0.0,
+  "frames": 0,
+  "s_per_frame": 0.0,
+  "rerendered_shots": []
+ },
+ "assets": {
+  "used": [
+   "characters/nathan",
+   "characters/sophia",
+   "hdri/winter_lake_01",
+   "models/beanie",
+   "models/harbor_seal",
+   "models/polyhaven",
+   "textures/snow_02"
+  ],
+  "reused": [
+   "characters/nathan",
+   "characters/sophia",
+   "models/polyhaven"
+  ],
+  "new": [
+   "hdri/winter_lake_01",
+   "models/beanie",
+   "models/harbor_seal",
+   "textures/snow_02"
+  ]
+ }
+}

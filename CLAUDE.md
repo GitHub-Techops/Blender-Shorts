@@ -179,6 +179,7 @@ for older Shorts, long 16:9 videos, or an explicit `"renderer": "blender"` the u
   Plants are light copies made by `tools/three_lite.py` (`three/lite/`, made again when missing; add new plants to its `KIT`).
 - Check frames: `python three/stills.py <topic> 1 5@.8` (seconds; look at `three/out/sheet.png`). Kit + cast test: topic `_kit_test`.
 - Credits (`assets_used.json`) are recorded by the render from what the page loads.
+- **No added clothes** (user, 2026-12-23): people wear what they were scanned in; never fit separate jackets or caps onto them.
 - Example of a finished one: `three/topics/tidal_mud.js` + `videos/tidal_mud/script.json`.
 
 ## Channel and posting

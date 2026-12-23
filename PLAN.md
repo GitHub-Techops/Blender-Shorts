@@ -628,3 +628,17 @@ Notes for next video:
 Notes for next video:
 1. The forest HDRI shows a football goal behind the trees: use close trees or another HDRI. The beach set is plain: add rocks, driftwood.
 2. Six sets on one page need 10 GB of video memory: one or two sets per topic.
+
+## thin_ice and avalanche, both Three.js (2026-12-23)
+- New: lib/winter.js (lake ice with a growing hole, avalanche cloud, packed snow, snow on people), lib/smooth.js (round head outlines for the whole
+  cast), boot prints, real seal. thin_ice: 15 shots, 35.6 s. avalanche: 14 shots, 35.4 s.
+- **No added clothes** (user: "it looks like a cheap creator has built this"): fitted jackets and caps were removed; people wear their scanned clothes.
+- Black strip, 8 px, right edge of every earlier video: FFmpeg 8.1 yuv420p -> gbrp at width 1080. Fixed in tools/assemble.py; QC has "black edges".
+- A page that runs out of video memory saved black frames, then hung. Now: no black frame is saved, a stalled render stops after 150 s, frames are
+  written whole; heavy scenes set `"render_jobs": 3` in script.json.
+
+Notes for next video:
+1. Look at the finished thumbnail at full size before the long render: fake-looking joins (face in snow, spit) only show there.
+2. An open mouth with raised corners looks happy: use smile -1, sad .6-.7, jaw 12-17 for fear.
+3. A face without neck and shoulders looks like a mask: always show some of the body.
+4. T-shirts in winter are a compromise: for cold topics offer the user people scanned in winter clothes first.

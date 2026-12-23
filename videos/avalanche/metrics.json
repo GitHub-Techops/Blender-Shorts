@@ -1,0 +1,56 @@
+{
+ "stages": [
+  {
+   "stage": "voice (batch of 2)",
+   "minutes": 2.29,
+   "at": "2026-12-23 15:16"
+  },
+  {
+   "stage": "render",
+   "minutes": 1.61,
+   "at": "2026-12-23 16:12"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 1.11,
+   "at": "2026-12-23 16:13"
+  },
+  {
+   "stage": "render",
+   "minutes": 4.76,
+   "at": "2026-12-23 16:21"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 0.99,
+   "at": "2026-12-23 16:22"
+  }
+ ],
+ "render": {
+  "final_minutes": 0.0,
+  "build_minutes": 0.0,
+  "frames": 0,
+  "s_per_frame": 0.0,
+  "rerendered_shots": []
+ },
+ "assets": {
+  "used": [
+   "characters/carla",
+   "characters/manuel",
+   "hdri/kloofendal_48d_partly_cloudy_puresky",
+   "models/polyhaven",
+   "models/snow_shovel",
+   "textures/snow_02"
+  ],
+  "reused": [
+   "characters/carla",
+   "characters/manuel",
+   "hdri/kloofendal_48d_partly_cloudy_puresky",
+   "models/polyhaven",
+   "textures/snow_02"
+  ],
+  "new": [
+   "models/snow_shovel"
+  ]
+ }
+}

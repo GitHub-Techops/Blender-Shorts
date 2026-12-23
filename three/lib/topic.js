@@ -1,7 +1,7 @@
 // Everything a new Short needs besides its own shots: acting, camera moves, word timing, cast, sets, the light-blue cutaway stage, x-ray people
 // and the frame function render.py calls. A topic file only lists its shots: see topics/_starter.js (python tools/make.py scene <topic>).
 import * as THREE from 'three';
-import { Engine } from './engine.js'; import { Person, Q } from './people.js'; import { addFace } from './face.js'; import { addHair } from './hair.js';
+import { Engine } from './engine.js'; import { Person, Q } from './people.js'; import { smoothHead } from './smooth.js'; import { addFace } from './face.js'; import { addHair } from './hair.js';
 import { V, kf, ss, mix, clamp, rng, dress, grains, gltf } from './world.js'; import * as outdoor from './outdoor.js';
 export { THREE, V, Q, kf, ss, mix, clamp, rng, grains, gltf, outdoor };
 export const C = (r, g, b) => new THREE.Color(r, g, b), FPS = 24, MAGENTA = C(.80, .008, .20), RED = C(.75, .03, .015), BLUE = C(.03, .25, .95), YELLOW = C(1, .72, .02), STAGE = C(.36, .62, .86);
@@ -10,9 +10,9 @@ const PRINT = { mike: [-.021, 1.33, .100, .0157] };                             
 
 // ---------------------------------------------------------------- acting
 /** a: at (Vector3 on the ground), yaw deg, hipY, hipX/Z, lean, twist, sway, feet {l,r:[x,y,z,pitch,yaw]} (person space ankle), hands {l,r: Vector3 world,
-    function(person) or null}, pole {l,r}, curl {l,r}, head [pitch,yaw,roll], jaw 0-15, face {brow,sad,smile} (negative sad = angry), lid, knee, armZ */
+    function(person) or null}, pole {l,r}, curl {l,r}, head [pitch,yaw,roll], jaw 0-15, rot (Quaternion: lying, rolling, upside down), face {brow,sad,smile} (negative sad = angry), lid, knee, armZ */
 export function pose(p, a) {
-  p.reset(); const g = p.group; g.position.copy(a.at); g.rotation.set(0, (a.yaw ?? 0) * Math.PI / 180, 0); g.updateMatrixWorld(true);
+  p.reset(); const g = p.group; g.position.copy(a.at); g.rotation.set(0, (a.yaw ?? 0) * Math.PI / 180, 0); if (a.rot) g.quaternion.multiply(a.rot); g.updateMatrixWorld(true);
   const h0 = p.at0('hip'), hip = V((a.hipX ?? 0), a.hipY ?? h0.y - .015, h0.z + (a.hipZ ?? 0)); p.hip(hip, Q((a.lean ?? 0) * .35, a.twist ?? 0, a.sway ?? 0));
   const L = a.lean ?? 0; p.turn('spine_01', Q(L * .55, (a.twist ?? 0) * 1.1, (a.sway ?? 0) * .5)); p.turn('spine_02', Q(L * .8, (a.twist ?? 0) * 1.3, 0)); p.turn('spine_03', Q(L, (a.twist ?? 0) * 1.4, 0));
   const hd = a.head ?? [0, 0, 0]; p.turn('neck', Q(L * .5 + hd[0] * .5, hd[1] * .5, hd[2] * .5)); p.turn('head', Q(hd[0], hd[1], hd[2]));
@@ -58,9 +58,9 @@ export async function start(def) {
   for (const [k, v] of Object.entries(def.sets ?? { main: 'park' })) { const s = typeof v === 'function' ? await v(t) : await outdoor.build(...(Array.isArray(v) ? [v[0], t.e, v[1]] : [v, t.e])); t.sets[k] = s; t.scenes[k] = s.scene; }
   { const s = t.scenes.stage = new THREE.Scene(), f = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), new THREE.MeshStandardMaterial({ color: STAGE.clone().multiplyScalar(.9), roughness: .9 })); s.background = STAGE; s.environment = Object.values(t.scenes)[0].environment; s.fog = new THREE.Fog(STAGE, 5, 14); f.rotation.x = -Math.PI / 2; f.receiveShadow = true; s.add(f); t.stageFloor = f; t.sets.stage = { look: Lk(V(-.45, .75, .75), 2.6, 2.6, { exposure: .95 }) }; }
   const ro = t.script?.roster ?? {}, keys = [...new Set([ro.male, ro.female, ...(def.extras ?? [])].filter(Boolean))];
-  await Promise.all(keys.map(async k => { if (!HEIGHT[k]) throw Error(`${k} cannot act here (no skeleton)`); const p = t.people[k] = await Person.load(k, HEIGHT[k]); addFace(p); if (k === 'mike') addHair(p); dress(p, k === ro.male ? PRINT[k] : null); })); t.male = t.people[ro.male]; t.female = t.people[ro.female];
+  await Promise.all(keys.map(async k => { if (!HEIGHT[k]) throw Error(`${k} cannot act here (no skeleton)`); const p = t.people[k] = await Person.load(k, HEIGHT[k]); smoothHead(p); addFace(p); if (k === 'mike') addHair(p); dress(p, k === ro.male ? PRINT[k] : null); })); t.male = t.people[ro.male]; t.female = t.people[ro.female];
   t.own = (name, obj) => { t.o[name] = obj; return obj; };
   t.show = (set, ...xs) => { const sc = t.scenes[set]; for (const x of [...Object.values(t.people), ...Object.values(t.o)]) (x.group ?? x).visible = false; for (const x of xs) { const g = x.group ?? x; g.visible = true; if (g.parent !== sc) sc.add(g); } };
   await def.load?.(t); const main = Object.keys(t.scenes)[0], setOf = n => def.sceneOf?.[n] ?? main; window.count = n => t.tl.shots[n - 1]?.frames ?? 24;
-  window.frame = async (n, f, out, N = 48) => { const s = (f - 1) / FPS, T = t.T(n), set = setOf(n), look = { ...t.sets[set].look, ...def.looks?.[n] }; if (!def.shots[n]) throw Error(`no shot ${n}`); def.before?.(t, n); const up = x => def.shots[n](clamp(x, 0, T), t); t.e.render(t.scenes[set], up, s, .5 / FPS, look, N); await t.e.save(out); return 1; };
+  window.frame = async (n, f, out, N = 48) => { const s = (f - 1) / FPS, T = t.T(n), set = setOf(n), look = { ...t.sets[set].look, ...def.looks?.[n] }; if (!def.shots[n]) throw Error(`no shot ${n}`); def.before?.(t, n); const up = x => def.shots[n](clamp(x, 0, T), t); t.e.render(t.scenes[set], up, s, .5 / FPS, look, N); { const gl = t.e.r?.getContext?.() ?? t.e.renderer?.getContext?.(); if (!gl) throw Error('no gl context to check'); if (gl.isContextLost()) throw Error(`graphics context lost at shot ${n} frame ${f} (video memory?): frame not saved`); } await t.e.save(out); return 1; };
   return t; }

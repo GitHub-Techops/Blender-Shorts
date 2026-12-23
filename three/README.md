@@ -15,6 +15,10 @@ same (`tools/assemble.py`, `tools/qc.py`; frames in `videos/<topic>/frames_three
 - `lib/world.js`: mud, water (`edge` = shoreline), mountains, forest, glacier ice, grains, clothes (mud, sock, shirt print).
 - `lib/topic.js`: `start({topic, sets, extras, sceneOf, load, shots})` loads fonts, cast (script.json `roster`), sets and the cutaway stage;
   `pose`, `walk(person, t)`, `cam`, `wob`, `xray(person, k)`, `glow`, `arrow`, `t.word(shot, 'word')`, `t.show(set, ...people and props)`.
+- `lib/winter.js`: `winterSky` (HDRI + matching sun), `Ice` (sheet with a hole that grows, cracks), `plates`, `drops`, `lumps`, `Puffs` (breath, avalanche
+  cloud), `Pack` (snow wall round a buried person), `slope`, `snowOn(person)`, `snowy(trees)`, `straight` (long tool, grip at the origin).
+- `lib/smooth.js`: rounds the outline of every scanned head (applied to the whole cast when a page loads).
+- `lib/wardrobe.js`: a loose knitted hat. No added clothes on people.
 - `lib/outdoor.js`: `build('park'|'backyard'|'street'|'city'|'forest'|'beach', engine, {sunAt, bare, seed, hdri})`; `bare: [[x, z, r]]` keeps grass away.
 - `render.py` records `assets_used.json` from what the page loaded, unless the file on disk already covers it.
 - Every cast member with a skeleton works (mike nathan manuel claudia carla sophia; not rosalynx). Strong `sad` + `brow` stretches the scans'

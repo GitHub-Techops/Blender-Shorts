@@ -241,9 +241,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 # ------------------------------------------------------------------ look
 # Camera finish: soft bloom on highlights (blended in RGB), the studio colour grade, vignette, fine grain.
+# yuv444p first: FFmpeg 8.1 leaves the last 8 columns black in a direct yuv420p -> gbrp conversion at width 1080.
 # GRADE: natural, as rendered (user, 2026-12-15); was "vibrant" (2026-12-09).
 GRADE = FIN["grade"]
-BLOOM = ("format=gbrp,split[base][glow];[glow]curves=all='0/0 " + str(FIN["bloom"]["threshold"]) + "/0 1/1',gblur=sigma={sigma}[bl];"
+BLOOM = ("format=yuv444p,format=gbrp,split[base][glow];[glow]curves=all='0/0 " + str(FIN["bloom"]["threshold"]) + "/0 1/1',gblur=sigma={sigma}[bl];"
          "[base][bl]blend=all_mode=screen:all_opacity=" + str(FIN["bloom"]["opacity"]))
 
 
