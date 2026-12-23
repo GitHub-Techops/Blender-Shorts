@@ -6,7 +6,10 @@
   "Each following beat: one true, useful fact, then one joke about it (comparison, aside or deadpan verdict).",
   "Short punchline sentences after the facts ('Eventually.', 'which is incredibly petty.').",
   "Exactly one straight safety beat where it matters, and it says so ('That part isn't a joke.').",
-  "Ending: a callback gag or cheeky question that pays off something shown earlier ('So, who brought a banana?')."
+  "Ending: a callback gag or cheeky question that pays off something shown earlier ('So, who brought a banana?').",
+  "Length 28-35 s, 100-125 words (user, 2026-12-23, a test over the next 8-10 Shorts).",
+  "0:04-0:12 stays in the action: no numbers, diagrams or physics lecture there (this is where Power Line fell 103 -> 71 % and Saw 98 -> 44 %).",
+  "Stop right after the answer: one closing gag, no list of extra safety tips (Bees held 73 % to 0:31, then fell to 45 %)."
  ],
  "devices": [
   "everyday comparison (like a landlord on rent day)",
@@ -22,6 +25,10 @@
  "example": "git show old-videos:videos/bee_attack/script.json",
  "check": {
   "words": [
+   100,
+   125
+  ],
+  "words_45s_plus": [
    145,
    180
   ],
@@ -51,6 +58,7 @@
    "Frame 1 shows the story object close, already moving (no establishing shot, no title card, no slow push-in from wide).",
    "The hook line names that object and opens a gap the video pays off (a hidden job, a wrong instinct, a number).",
    "At most one short joke in the hook beat; the first fact starts by ~6 s.",
+   "The danger is visible within the first 2 seconds.",
    "Beat 1 is a fact, not another gag."
   ]
  },

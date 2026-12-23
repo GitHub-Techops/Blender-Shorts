@@ -1,6 +1,6 @@
 # Blender Shorts
 
-Automated pipeline for original 45-50 s science explainer Shorts: our own script, narration in the user's
+Automated pipeline for original 28-35 s science explainer Shorts: our own script, narration in the user's
 cloned voice (VoxCPM2), real 3D shots built with Blender's Python API (Cycles, OptiX), FFmpeg finishing.
 Rules and conventions: `CLAUDE.md`. Progress log and video review notes: `PLAN.md`.
 Audit and roadmap against `improvement.md`: `PROJECT_AUDIT.md`.

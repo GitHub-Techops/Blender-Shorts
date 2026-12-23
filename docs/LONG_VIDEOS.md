@@ -6,7 +6,7 @@ camera path, resumable frames), in landscape. `tools/make_long.py` runs the stag
 | | Shorts | Long |
 |---|---|---|
 | Folder | `videos/<topic>/` | `longs/<episode>/<episode>_chNN/` |
-| Format | 1080x1920, 45-50 s | 1920x1080, 480-570 s |
+| Format | 1080x1920, 28-35 s | 1920x1080, 480-570 s |
 | Settings | `style_profile.json`, `render_profiles.json` | the same + `config/format_long.json` on top (automatic for any `longs/` path) |
 | Narration rules | `narration_style.json` | `narration_style_long.json` |
 | Captions | burned in | `subtitles.srt`, uploaded in Studio |

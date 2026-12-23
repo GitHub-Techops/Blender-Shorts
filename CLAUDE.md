@@ -32,7 +32,7 @@ copying, never by importing.
   crisp treble of `voice/treble_target.wav` (the user's recording) is restored by one EQ (`tools/voice_match.py`).
   The user approved exactly this sound (2026-12-11, `voiceover_soft_voice_EQ_only.wav` = the voice.py defaults);
   `tools/voice_crisp.py` (heavier treble/sibilant matching) is NOT used unless asked.
-  It speaks ~3.6 words/s: a 45-50 s video needs ~160-175 words. Old voice: `voice/reference_old.wav`.
+  It speaks ~3.6 words/s: a 28-35 s video needs ~100-125 words. Old voice: `voice/reference_old.wav`.
 - FFmpeg 8.1 on PATH. Python 3.11.
 
 ## Layout
@@ -88,13 +88,16 @@ reusing `scripts/lib/*`: hand, joint, room, skin, xray, character, anim, stage, 
 0. **Review the last video** (user rule): watch the newest finished video (`videos/<topic>/<YouTube title>.mp4`) (contact sheet + key frames), read the
    latest "notes for next video" in PLAN.md, and make the new video fix them. After each video, log its own notes.
 1. **Script**: first read `config/narration_style.json` (the channel's funny narration style, user, 2026-12-12; every new
-   video uses it, `make.py voice` checks it). Then write `videos/<topic>/script.json` (45-50 s from 2026-12-10, our own words) and `research.md`
+   video uses it, `make.py voice` checks it). Then write `videos/<topic>/script.json` (28-35 s, 100-125 words from 2026-12-23, our own words) and `research.md`
    (each claim, its source URL, what is simplified). Show both; wait for the user's approval.
    Several scripts can be approved as one batch (the channel posts 4 a day).
    **Cast** (user, 2026-12-15): run `python tools/cast.py videos/<topic>`: one man and one woman at random from the
    downloaded roster (`scripts/lib/people.py`: nathan, manuel, mike / carla, claudia, sophia, rosalynx; never the previous
    Short's pair) into script.json `roster`; topic modules load them with `people.load(key)`. Character downloads only
    after the user picks them.
+   **Length and shape** (user, 2026-12-23, from Studio retention; a test over the next 8-10 Shorts, then compare views and
+   % viewed with the 45-50 s ones): danger visible in the first 2 s; 0:04-0:12 stays in the action (no numbers or diagrams);
+   end right after the answer with one gag, no extra safety tips. Older scripts keep their own `target_seconds`.
    **Hook from the story** (2026-12-15, from the channel's Studio analytics: explainers stall at ~1K views because
    only ~50-60 % stay past the swipe and retention falls hard from 0:04 to 0:17): give script.json a `story` block
    (situation, object, secret / instinct, payoff_beat, hook_anchor), run `python tools/hook.py videos/<topic>` for

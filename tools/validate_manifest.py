@@ -67,8 +67,8 @@ def check_style(topic: str, script: dict) -> list[str]:
     text = " ".join(b["narration"] for b in beats)
     lo, hi = c["words"]
     t = script.get("target_seconds")
-    if t and t[1] < 45:                     # shorter videos asked for: same pace, about 3.6 words/s
-        lo, hi = round(t[0] * 3.6), round(t[1] * 3.6)
+    if t and t[1] >= 45:                    # scripts written for the old 45-50 s target keep its word range
+        lo, hi = c["words_45s_plus"]
     if not lo <= len(text.split()) <= hi:
         out.append(f"style: {len(text.split())} words (want {lo}-{hi})")
     if beats[0]["narration"].split()[0] not in c["hook_openers"]:

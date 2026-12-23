@@ -63,7 +63,7 @@ def checks(vdir: Path) -> tuple[list[dict], dict]:
     tail = STYLE.get("thumbnail_tail", {}).get("seconds", 0) if (vdir / "thumbnail.jpg").exists() else 0
     add("duration", abs(dur - tl["total_seconds"] - tail) < 0.15,
         f"{dur:.2f} s (voice {tl['total_seconds']:.2f} s" + (f" + {tail:g} s thumbnail tail)" if tail else ")"))
-    lo, hi = script.get("target_seconds", OUT["target_seconds"]) if config.is_long() else OUT["target_seconds"]
+    lo, hi = script.get("target_seconds", OUT["target_seconds"])
     add("target length", lo - 0.5 <= dur <= hi + 0.5, f"{dur:.1f} s (target {lo}-{hi} s; videos before 2026-12-10 were shorter)")
 
     p = _run(["ffmpeg", "-hide_banner", "-nostats", "-i", video, "-af", "ebur128=peak=true,silencedetect=n=-45dB:d="
