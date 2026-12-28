@@ -178,3 +178,11 @@ floating blocks); assemble them before use.
 | [downloaded] Mississippi Alligator, animated (Андрей / Andrey) (glTF 123 MB) | https://sketchfab.com/3d-models/mississippi-alligator-animated-downloadable-f0cc55fd5e4448e6bbd2ee65b2f1ea66 | CC BY 4.0, CREDIT (from license.txt) | assets/models/alligator/ | alligator_zigzag, posed by three/lib/gator.js |
 | [downloaded] 1965 Ford Mustang Convertible (Kristian LaGrange) (glTF 20 MB) | https://sketchfab.com/3d-models/1965-ford-mustang-convertible-05f2a294087541ab82f681136d134344 | CC BY 4.0, CREDIT (from license.txt) | assets/models/mustang_65/ | brake_failure, three/lib/car.js |
 | [downloaded] Poly Haven HDRIs limpopo_golf_course, alps_field; texture brown_mud_leaves_01 (2k) | https://polyhaven.com | CC0 | assets/hdri/, assets/textures/ | alligator bank, mountain road |
+
+## Filmed effects and recorded runs (downloaded 2026-12-28; user approved these eight files)
+
+| Asset | Source | License | Size | Folder | Use |
+|---|---|---|---|---|---|
+| [downloaded] 51806-1080.mp4 (dust burst on black) | https://assets.mixkit.co/videos/51806/51806-1080.mp4 | Mixkit Stock Video Free License (YouTube + commercial OK, no credit needed; never pass the clip itself on) | 34 MB | assets/footage/mixkit/ | _vfx_test: dust plumes, cut by tools/footage_cut.py |
+| [downloaded] 51821-1080.mp4 (orange crumbs), 1967-1080.mp4 (smoke wisps) | https://assets.mixkit.co/videos/<id>/<id>-1080.mp4 | same | 41 + 71 MB | assets/footage/mixkit/ | NOT used: crumbs look like blotches near the lens, smoke is cigarette-like |
+| [downloaded] CMU mocap BVH 09_01, 35_22 (used), 09_02, 09_03, 35_17 (spare): runs | https://github.com/sfd158/cmu-mocap | CMU: free to use, also commercially | 0.6 MB | assets/mocap/cmu/ | three/lib/mocap.js |
