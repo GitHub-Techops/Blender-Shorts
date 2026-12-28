@@ -1,0 +1,371 @@
+{
+ "youtube_title": "Earthquake? Don't Run To The Doorway 🏢",
+ "hashtags": [
+  "shorts",
+  "earthquake",
+  "survival"
+ ],
+ "upload_title": "Earthquake? Don't Run To The Doorway 🏢",
+ "description": "",
+ "idea_id": "earthquake_doorway",
+ "status": "script waiting for approval",
+ "target_seconds": [
+  28,
+  35
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "humour": "serious",
+   "narration": "If an earthquake hits while you're on the street, don't run for the doorway. The building is aiming at it.",
+   "pause_after": 0.25,
+   "shots": [
+    {
+     "text": "If an earthquake hits while you're on the street,",
+     "visual_prompt": "Frame 1: his terrified face close, arms out, the street jolting, windows bursting behind him.",
+     "sfx": [
+      {
+       "sfx": "rumble",
+       "at": 0.0,
+       "gain_db": -1
+      },
+      {
+       "sfx": "crack",
+       "at": 0.5,
+       "gain_db": -3
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "don't run for the doorway. The building is aiming at it.",
+     "visual_prompt": "Both sprint at a grand apartment door; camera tilts up: a stone ledge cracks loose right above it.",
+     "sfx": [
+      {
+       "sfx": "stamp",
+       "word": "run",
+       "gain_db": -4
+      },
+      {
+       "sfx": "crack",
+       "word": "building",
+       "gain_db": -2
+      },
+      {
+       "sfx": "riser",
+       "word": "aiming",
+       "gain_db": -6
+      }
+     ],
+     "face": true,
+     "transition_out": "hard_cut"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "dropzone",
+   "humour": "the building's delivery zone",
+   "narration": "Bricks and glass land right outside the door. It's basically the building's delivery zone.",
+   "pause_after": 0.5,
+   "shots": [
+    {
+     "text": "Bricks and glass land right outside the door.",
+     "visual_prompt": "She yanks him back by the shirt; bricks and glass smash onto the doorstep where he stood. Slow motion on the first hit.",
+     "sfx": [
+      {
+       "sfx": "impact",
+       "word": "bricks",
+       "gain_db": 0
+      },
+      {
+       "sfx": "shimmer",
+       "word": "glass",
+       "gain_db": -4
+      },
+      {
+       "sfx": "rumble",
+       "word": "outside",
+       "gain_db": -5
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "It's basically the building's delivery zone.",
+     "visual_prompt": "Dust clears; a doormat, a pile of bricks, a parcel flattened under it. He stares.",
+     "sfx": [
+      {
+       "sfx": "thump",
+       "word": "delivery",
+       "gain_db": -6
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "fancy",
+   "humour": "somebody paid extra",
+   "narration": "And the fancy decorations often fall first. Somebody paid extra for those.",
+   "pause_after": 0.35,
+   "shots": [
+    {
+     "text": "And the fancy decorations often fall first.",
+     "visual_prompt": "Up the wall: carved ledge pieces peel off one after another and drop past the lens.",
+     "sfx": [
+      {
+       "sfx": "crack",
+       "word": "fancy",
+       "gain_db": -2
+      },
+      {
+       "sfx": "whoosh",
+       "word": "fall",
+       "gain_db": -3
+      }
+     ],
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "Somebody paid extra for those.",
+     "visual_prompt": "A carved block lands on a parked car's roof; both flinch.",
+     "sfx": [
+      {
+       "sfx": "impact",
+       "word": "extra",
+       "gain_db": -1
+      }
+     ],
+     "face": true,
+     "transition_out": "hard_cut"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "frame",
+   "humour": "a hole with good publicity",
+   "narration": "In a modern house, the door frame isn't any stronger. It's just a hole with good publicity.",
+   "pause_after": 0.45,
+   "shots": [
+    {
+     "text": "In a modern house, the door frame isn't any stronger.",
+     "visual_prompt": "Cutaway: a see-through house shakes; the door frame glows the same as every other wall; she stands in it, holding on.",
+     "sfx": [
+      {
+       "sfx": "rumble",
+       "word": "modern",
+       "gain_db": -6
+      },
+      {
+       "sfx": "shimmer",
+       "word": "frame",
+       "gain_db": -8
+      }
+     ],
+     "view": "cutaway",
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "It's just a hole with good publicity.",
+     "visual_prompt": "A ceiling lamp swings in and boops her forehead. She lets go of the frame.",
+     "sfx": [
+      {
+       "sfx": "boing",
+       "word": "hole",
+       "gain_db": -9
+      }
+     ],
+     "face": true,
+     "transition_out": "whip_pan"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "waterbed",
+   "humour": "jogging on a waterbed",
+   "narration": "And don't sprint. The ground is moving, so you're basically jogging on a waterbed.",
+   "pause_after": 0.4,
+   "shots": [
+    {
+     "text": "And don't sprint. The ground is moving,",
+     "visual_prompt": "Low on the road: asphalt ripples, cracks race under their feet, a street lamp whips.",
+     "sfx": [
+      {
+       "sfx": "rumble",
+       "word": "ground",
+       "gain_db": -2
+      },
+      {
+       "sfx": "crack",
+       "word": "moving",
+       "gain_db": -3
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "so you're basically jogging on a waterbed.",
+     "visual_prompt": "His legs go everywhere; he falls flat; she lands on her hands beside him.",
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "jogging",
+       "gain_db": -5
+      },
+      {
+       "sfx": "thump",
+       "word": "waterbed",
+       "gain_db": -2
+      }
+     ],
+     "face": true,
+     "transition_out": "hard_cut"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "payoff",
+   "humour": "serious get-low beat, with a shopping bag as helmet",
+   "narration": "So get into the open, away from walls, trees, and wires. Then drop, and cover your head.",
+   "pause_after": 0.6,
+   "shots": [
+    {
+     "text": "So get into the open, away from walls, trees, and wires.",
+     "visual_prompt": "From above: they scramble to the middle of an empty square; the whole ledge comes down behind them in slow motion, then the dust wave.",
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "open",
+       "gain_db": -5
+      },
+      {
+       "sfx": "impact",
+       "word": "walls",
+       "gain_db": 0
+      },
+      {
+       "sfx": "rustle",
+       "word": "wires",
+       "gain_db": -6
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "Then drop, and cover your head.",
+     "visual_prompt": "Both on their knees, arms over heads, dust rolling past; he shelters under a tiny shopping bag.",
+     "sfx": [
+      {
+       "sfx": "thump",
+       "word": "drop",
+       "gain_db": -4
+      },
+      {
+       "sfx": "heartbeat",
+       "word": "cover",
+       "gain_db": -7
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "gag",
+   "humour": "an encore",
+   "narration": "When it stops, don't relax. Earthquakes love an encore.",
+   "pause_after": 0.0,
+   "shots": [
+    {
+     "text": "When it stops, don't relax.",
+     "visual_prompt": "Silence. They lower their arms and grin, grey with dust.",
+     "sfx": [
+      {
+       "sfx": "ding",
+       "word": "stops",
+       "gain_db": -9
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "Earthquakes love an encore.",
+     "visual_prompt": "A pebble starts to hop. The street jolts; his face comes at the lens, into frame 1.",
+     "sfx": [
+      {
+       "sfx": "rumble",
+       "word": "encore",
+       "gain_db": -1
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "Outdoors, move to an open area away from buildings, trees, streetlights and power lines",
+  "The greatest danger from falling debris is just outside doorways and close to outer walls",
+  "Facades and decorations are often the first parts to come down",
+  "In modern houses doorways are no stronger",
+  "You can easily be knocked over while the ground moves",
+  "Get low and cover head and neck",
+  "Expect aftershocks"
+ ],
+ "story": {
+  "situation": "an earthquake hits while you're on the street",
+  "object": "doorway",
+  "secret": "debris lands right outside the door",
+  "instinct": "run for the doorway",
+  "payoff_beat": 5,
+  "hook_anchor": "face",
+  "rising": [
+   "windows burst behind them",
+   "a ledge cracks loose above the door",
+   "bricks smash onto the doorstep",
+   "the road itself ripples and throws them down",
+   "the whole ledge comes down in a dust wave"
+  ],
+  "loop": "the aftershock jolts the street and his face comes at the lens, frame 1"
+ },
+ "renderer": "three",
+ "render_jobs": 4,
+ "sound": {
+  "bed": "tension",
+  "stops": [
+   {
+    "word": "hole",
+    "seconds": 1.0
+   }
+  ],
+  "bed_end": "stops"
+ },
+ "thumbnail": {
+  "lines": [
+   "NOT THE",
+   "DOOR!"
+  ]
+ },
+ "roster": {
+  "male": "nathan",
+  "female": "sophia"
+ }
+}
