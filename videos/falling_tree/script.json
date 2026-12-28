@@ -1,0 +1,388 @@
+{
+ "youtube_title": "Tree Falling? Don't Run This Way 🌲",
+ "hashtags": [
+  "shorts",
+  "forest",
+  "survival"
+ ],
+ "upload_title": "Tree Falling? Don't Run This Way 🌲",
+ "description": "",
+ "idea_id": "falling_tree",
+ "status": "script waiting for approval",
+ "target_seconds": [
+  28,
+  35
+ ],
+ "voice_tempo": 1.0,
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "humour": "serious",
+   "narration": "If a tree falls toward you, don't run directly away from it. That's exactly where it's going.",
+   "pause_after": 0.25,
+   "shots": [
+    {
+     "text": "If a tree falls toward you,",
+     "visual_prompt": "Frame 1: her terrified face close to the lens, already sprinting; the huge fir behind her is tipping at us.",
+     "sfx": [
+      {
+       "sfx": "crack",
+       "at": 0.0,
+       "gain_db": -1
+      },
+      {
+       "sfx": "rumble",
+       "at": 0.3,
+       "gain_db": -6
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "don't run directly away from it.",
+     "visual_prompt": "From the side, low: both sprint in a line, the tree's shadow racing along the ground between them.",
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "run",
+       "gain_db": -4
+      },
+      {
+       "sfx": "stamp",
+       "word": "away",
+       "gain_db": -5
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "That's exactly where it's going.",
+     "visual_prompt": "High from the tree top, looking down the trunk: two tiny runners exactly in line with it.",
+     "sfx": [
+      {
+       "sfx": "riser",
+       "word": "exactly",
+       "gain_db": -6
+      }
+     ],
+     "transition_out": "hard_cut"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "outrun",
+   "humour": "it trained its whole life",
+   "narration": "Run straight, and you have to outrun the entire tree. And it's been growing its whole life for this.",
+   "pause_after": 0.35,
+   "shots": [
+    {
+     "text": "Run straight, and you have to outrun the entire tree.",
+     "visual_prompt": "Tracking beside them: he looks back over his shoulder, the crown now fills the sky, needles rain down.",
+     "sfx": [
+      {
+       "sfx": "stamp",
+       "word": "straight",
+       "gain_db": -4
+      },
+      {
+       "sfx": "wind",
+       "word": "outrun",
+       "gain_db": -6
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "And it's been growing its whole life for this.",
+     "visual_prompt": "Up the enormous trunk from the ground; it leans further, a bird leaves in a hurry.",
+     "sfx": [
+      {
+       "sfx": "crack",
+       "word": "growing",
+       "gain_db": -3
+      },
+      {
+       "sfx": "rustle",
+       "word": "life",
+       "gain_db": -6
+      }
+     ],
+     "transition_out": "hard_cut"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "cardio",
+   "humour": "your cardio is not helping",
+   "narration": "Worse, the top moves the fastest. So the farther you run, the harder it lands. Your cardio is not helping.",
+   "pause_after": 0.5,
+   "shots": [
+    {
+     "text": "Worse, the top moves the fastest.",
+     "visual_prompt": "The tree top whips down through the air toward the lens.",
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "word": "top",
+       "gain_db": -2
+      }
+     ],
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "So the farther you run, the harder it lands.",
+     "visual_prompt": "He sprints ahead of her, proud; the shadow of the tip slides over him; he looks up.",
+     "sfx": [
+      {
+       "sfx": "stamp",
+       "word": "farther",
+       "gain_db": -4
+      },
+      {
+       "sfx": "impact",
+       "word": "lands",
+       "gain_db": 0
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "Your cardio is not helping.",
+     "visual_prompt": "Silence. He jogs on the spot in the shadow, out of breath, face falling.",
+     "sfx": [
+      {
+       "sfx": "boing",
+       "word": "cardio",
+       "gain_db": -9
+      }
+     ],
+     "face": true,
+     "transition_out": "whip_pan"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "crack",
+   "humour": "a polite cough",
+   "narration": "That cracking sound? Wood tearing apart inside the trunk. It's the tree's version of a polite cough.",
+   "pause_after": 0.4,
+   "shots": [
+    {
+     "text": "That cracking sound? Wood tearing apart inside the trunk.",
+     "visual_prompt": "Cutaway: the trunk goes see-through, her hand on the bark; fibres glow red and snap one after another.",
+     "sfx": [
+      {
+       "sfx": "crack",
+       "word": "cracking",
+       "gain_db": -2
+      },
+      {
+       "sfx": "crack",
+       "word": "tearing",
+       "gain_db": -3
+      },
+      {
+       "sfx": "shimmer",
+       "word": "inside",
+       "gain_db": -8
+      }
+     ],
+     "view": "cutaway",
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "It's the tree's version of a polite cough.",
+     "visual_prompt": "Both freeze, ears toward the trunk; a puff of dust pops out of the crack.",
+     "sfx": [
+      {
+       "sfx": "pop",
+       "word": "polite",
+       "gain_db": -6
+      }
+     ],
+     "face": true,
+     "transition_out": "hard_cut"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "behind",
+   "humour": "a horse made of wood",
+   "narration": "Hiding behind it is no better. The bottom can kick backward, like a horse made of wood.",
+   "pause_after": 0.45,
+   "shots": [
+    {
+     "text": "Hiding behind it is no better.",
+     "visual_prompt": "He crouches behind the trunk, smug; she shakes her head and pulls his arm.",
+     "sfx": [
+      {
+       "sfx": "rustle",
+       "word": "hiding",
+       "gain_db": -5
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "The bottom can kick backward, like a horse made of wood.",
+     "visual_prompt": "The trunk breaks off and its bottom end shoots back over the stump; he drops flat, it passes over his hair.",
+     "sfx": [
+      {
+       "sfx": "crack",
+       "word": "bottom",
+       "gain_db": -1
+      },
+      {
+       "sfx": "whoosh",
+       "word": "kick",
+       "gain_db": -1
+      },
+      {
+       "sfx": "thump",
+       "word": "horse",
+       "gain_db": -4
+      }
+     ],
+     "face": true,
+     "transition_out": "hard_cut"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "payoff",
+   "humour": "very long, not very wide",
+   "narration": "So run sideways. The tree is very long, but it's not very wide.",
+   "pause_after": 0.6,
+   "shots": [
+    {
+     "text": "So run sideways.",
+     "visual_prompt": "She grabs his shirt and yanks him out of the shadow, straight across the frame; yellow arrow sideways.",
+     "sfx": [
+      {
+       "sfx": "swipe",
+       "word": "sideways",
+       "gain_db": -2
+      },
+      {
+       "sfx": "ding",
+       "word": "sideways",
+       "gain_db": -8
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "The tree is very long, but it's not very wide.",
+     "visual_prompt": "From above: they dive clear, the fir smashes down right beside them; ground shakes, dust and needles.",
+     "sfx": [
+      {
+       "sfx": "impact",
+       "word": "long",
+       "gain_db": 0
+      },
+      {
+       "sfx": "rustle",
+       "word": "wide",
+       "gain_db": -4
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "gag",
+   "humour": "it brings a friend",
+   "narration": "And keep looking up. Sometimes it brings a friend.",
+   "pause_after": 0.0,
+   "shots": [
+    {
+     "text": "And keep looking up.",
+     "visual_prompt": "Lying in the needles they breathe out and grin.",
+     "sfx": [
+      {
+       "sfx": "birds",
+       "word": "looking",
+       "gain_db": -9
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "Sometimes it brings a friend.",
+     "visual_prompt": "A crack. A second fir's shadow slides over them; both faces drop, she jumps up and sprints at the lens, into frame 1.",
+     "sfx": [
+      {
+       "sfx": "crack",
+       "word": "friend",
+       "gain_db": -1
+      }
+     ],
+     "face": true,
+     "transition_out": "match_cut"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  "A tree lands along the line it falls in, so directly away stays in its path",
+  "The top of a toppling tree moves fastest",
+  "Cracking or snapping is a warning sign",
+  "The butt can kick back, never go directly behind",
+  "Move off to the side and look up",
+  "Hung or loosened limbs and nearby trees can come down too"
+ ],
+ "story": {
+  "situation": "a tree falls toward you",
+  "object": "tree",
+  "secret": "it is long but not wide",
+  "instinct": "run directly away from it",
+  "payoff_beat": 5,
+  "hook_anchor": "face",
+  "rising": [
+   "the tree starts to lean",
+   "the crown fills the sky",
+   "the tip's shadow covers him",
+   "the trunk kicks back over his head",
+   "the tree smashes down beside them"
+  ],
+  "loop": "a second tree cracks; she jumps up and sprints at the lens, frame 1"
+ },
+ "renderer": "three",
+ "render_jobs": 4,
+ "sound": {
+  "bed": "tension",
+  "stops": [
+   {
+    "word": "cardio",
+    "seconds": 1.0
+   }
+  ],
+  "bed_end": "wide"
+ },
+ "thumbnail": {
+  "lines": [
+   "WRONG",
+   "WAY!"
+  ]
+ },
+ "roster": {
+  "male": "mike",
+  "female": "claudia"
+ }
+}
