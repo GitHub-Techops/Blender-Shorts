@@ -90,7 +90,27 @@ def lock():         # stones locking tight
     return _norm(x)
 
 
-EXTRA = {f.__name__: f for f in (squelch, suction, suction_pop, water_rush, bubbles, impact, riser, mud_step, grind, lock)}
+def glass_smash():  # a window breaking: the crack, then shards ringing as they land
+    d = 1.3; t = _t(d); r = np.random.default_rng(31); x = 1.0 * _norm(_noise(d, 1800, 12000, 31)) * _env(t, .002, .05)
+    for _ in range(70):
+        at = min(d - .16, r.exponential(.26)); L = r.uniform(.04, .15); q = _t(L); f = r.uniform(2300, 8200); k = int(at * SR)
+        x[k:k + len(q)] += r.uniform(.08, .42) * (np.sin(2 * np.pi * f * q) + .5 * np.sin(2 * np.pi * f * 1.51 * q)) * np.exp(-q * r.uniform(25, 70))
+    return _norm(x)
+
+
+def debris():       # bricks and stone tumbling to a stop
+    d = 1.8; x = np.zeros(int(d * SR)); r = np.random.default_rng(32)
+    for _ in range(46):
+        at = min(d - .2, r.exponential(.42)); q = _t(.18); k = int(at * SR); a = r.uniform(.2, 1) * np.exp(-at * 1.1); lo = r.uniform(150, 600)
+        x[k:k + len(q)] += a * (_norm(_noise(.18, lo, lo * 6, int(r.integers(1e6)))) * _env(q, .001, r.uniform(.012, .04)) + .5 * np.sin(2 * np.pi * r.uniform(90, 260) * q) * np.exp(-q * 40))
+    return _norm(x + .10 * _norm(_noise(d, 900, 5000, 33)) * _env(_t(d), .05, .5))
+
+
+def boom():         # tonnes hitting the street: a sinking low hit and its rolling tail
+    d = 2.0; t = _t(d); return _norm(np.sin(2 * np.pi * (62 * t - 9 * t * t)) * _env(t, .004, .35) + .8 * _norm(_noise(d, 40, 320, 34)) * _env(t, .006, .5) + .35 * _norm(_noise(d, 300, 2600, 35)) * _env(t, .003, .09))
+
+
+EXTRA = {f.__name__: f for f in (squelch, suction, suction_pop, water_rush, bubbles, impact, riser, mud_step, grind, lock, glass_smash, debris, boom)}
 
 
 def make_extra(sfx_dir: Path) -> None:

@@ -324,5 +324,19 @@
   "title": "brown_mud_leaves_01",
   "author": "Poly Haven",
   "url": "https://polyhaven.com/a/brown_mud_leaves_01"
+ },
+ "footage/cut": {
+  "license": "Mixkit Stock Video Free License",
+  "title": "dust burst on black, clip 51806",
+  "author": "Mixkit",
+  "url": "mixkit.co/license",
+  "note": "YouTube and commercial use allowed, no credit required; never pass the clip itself on. Cut by tools/footage_cut.py"
+ },
+ "mocap/cmu": {
+  "license": "CMU mocap (free for all uses)",
+  "title": "CMU Graphics Lab Motion Capture Database",
+  "author": "Carnegie Mellon University",
+  "url": "mocap.cs.cmu.edu",
+  "note": "may be used in commercial products, no direct resale of the data; no credit line required"
  }
 }

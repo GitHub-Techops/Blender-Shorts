@@ -1,0 +1,56 @@
+{
+ "stages": [
+  {
+   "stage": "render",
+   "minutes": 2.93,
+   "at": "2026-12-29 00:09"
+  },
+  {
+   "stage": "render",
+   "minutes": 0.28,
+   "at": "2026-12-29 00:10"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 3.48,
+   "at": "2026-12-29 00:14"
+  }
+ ],
+ "render": {
+  "final_minutes": 0.0,
+  "build_minutes": 0.0,
+  "frames": 0,
+  "s_per_frame": 0.0,
+  "rerendered_shots": []
+ },
+ "assets": {
+  "used": [
+   "characters/nathan",
+   "characters/sophia",
+   "footage/cut",
+   "hdri/clarens_midday",
+   "mocap/cmu",
+   "models/car_pack",
+   "models/polyhaven",
+   "textures/asphalt_02",
+   "textures/concrete_pavement",
+   "textures/hexagonal_concrete_paving",
+   "textures/red_brick_03"
+  ],
+  "reused": [
+   "characters/nathan",
+   "characters/sophia",
+   "hdri/clarens_midday",
+   "models/car_pack",
+   "models/polyhaven",
+   "textures/asphalt_02",
+   "textures/concrete_pavement",
+   "textures/hexagonal_concrete_paving",
+   "textures/red_brick_03"
+  ],
+  "new": [
+   "footage/cut",
+   "mocap/cmu"
+  ]
+ }
+}

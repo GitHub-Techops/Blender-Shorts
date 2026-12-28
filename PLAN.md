@@ -678,3 +678,13 @@ Notes for next video:
 1. Shake above ~.4 blurs faces: strong shake only where no face matters, or as one short hit.
 2. Hands moving from low to overhead pass through the face: send them outward on the way.
 3. Place falling things for the thumbnail below the text (top quarter).
+
+## 2026-12-29: earthquake_doorway_v2 (upgraded version, the first file stays until the user picks one)
+
+Filmed dust (lib/footage.js), breaking panes, torn plaster and rubble that stay (lib/damage.js), recorded runs in shots 2, 9, 10, 11 (lib/mocap.js), dust building up on the people, new sounds glass_smash, debris, boom (tools/sound_design.py). 712 frames in 175 s with 4 pages, 9.9 GB video memory. `past(st)` in the topic = what is already broken at each point of the story.
+
+Notes for next video:
+1. Plan light that reacts (dust dimming the sun), slight lens dirt/flare and recorded falls/ducking from the start.
+2. The ledge falls in shot 3, 5 and 11 although it is gone after 5: write destruction so each piece falls once.
+3. Two or three big effect moments per Short, one main one.
+4. Dark hair greys much faster than cloth: keep dust under .25 until the big crash.
