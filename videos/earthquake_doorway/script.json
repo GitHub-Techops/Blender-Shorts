@@ -8,7 +8,7 @@
  "upload_title": "Earthquake? Don't Run To The Doorway 🏢",
  "description": "",
  "idea_id": "earthquake_doorway",
- "status": "script waiting for approval",
+ "status": "finished 2026-12-28",
  "target_seconds": [
   28,
   35
@@ -222,7 +222,7 @@
       {
        "sfx": "whoosh",
        "word": "jogging",
-       "gain_db": -5
+       "gain_db": -3
       },
       {
        "sfx": "thump",
@@ -238,7 +238,7 @@
   {
    "index": 5,
    "label": "payoff",
-   "humour": "serious get-low beat, with a shopping bag as helmet",
+   "humour": "serious get-low beat, with the parcel as helmet",
    "narration": "So get into the open, away from walls, trees, and wires. Then drop, and cover your head.",
    "pause_after": 0.6,
    "shots": [
@@ -267,7 +267,7 @@
     },
     {
      "text": "Then drop, and cover your head.",
-     "visual_prompt": "Both on their knees, arms over heads, dust rolling past; he shelters under a tiny shopping bag.",
+     "visual_prompt": "Both on their knees, arms over heads, dust rolling past; he shelters under the flattened delivery box.",
      "sfx": [
       {
        "sfx": "thump",

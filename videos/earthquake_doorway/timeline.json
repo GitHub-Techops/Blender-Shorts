@@ -1,0 +1,776 @@
+{
+  "fps": 24,
+  "total_seconds": 34.597,
+  "total_frames": 830,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "If an earthquake hits while you're on the street,",
+      "start": 0.0,
+      "end": 2.26,
+      "frame_start": 0,
+      "frame_end": 54,
+      "frames": 54
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "don't run for the doorway. The building is aiming at it.",
+      "start": 2.26,
+      "end": 5.34,
+      "frame_start": 54,
+      "frame_end": 128,
+      "frames": 74
+    },
+    {
+      "shot": 3,
+      "beat": 1,
+      "text": "Bricks and glass land right outside the door.",
+      "start": 5.34,
+      "end": 7.96,
+      "frame_start": 128,
+      "frame_end": 191,
+      "frames": 63
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "It's basically the building's delivery zone.",
+      "start": 7.96,
+      "end": 10.724,
+      "frame_start": 191,
+      "frame_end": 257,
+      "frames": 66
+    },
+    {
+      "shot": 5,
+      "beat": 2,
+      "text": "And the fancy decorations often fall first.",
+      "start": 10.724,
+      "end": 13.384,
+      "frame_start": 257,
+      "frame_end": 321,
+      "frames": 64
+    },
+    {
+      "shot": 6,
+      "beat": 2,
+      "text": "Somebody paid extra for those.",
+      "start": 13.384,
+      "end": 15.479,
+      "frame_start": 321,
+      "frame_end": 371,
+      "frames": 50
+    },
+    {
+      "shot": 7,
+      "beat": 3,
+      "text": "In a modern house, the door frame isn't any stronger.",
+      "start": 15.479,
+      "end": 18.119,
+      "frame_start": 371,
+      "frame_end": 435,
+      "frames": 64
+    },
+    {
+      "shot": 8,
+      "beat": 3,
+      "text": "It's just a hole with good publicity.",
+      "start": 18.119,
+      "end": 20.377,
+      "frame_start": 435,
+      "frame_end": 489,
+      "frames": 54
+    },
+    {
+      "shot": 9,
+      "beat": 4,
+      "text": "And don't sprint. The ground is moving,",
+      "start": 20.377,
+      "end": 22.577,
+      "frame_start": 489,
+      "frame_end": 542,
+      "frames": 53
+    },
+    {
+      "shot": 10,
+      "beat": 4,
+      "text": "so you're basically jogging on a waterbed.",
+      "start": 22.577,
+      "end": 25.098,
+      "frame_start": 542,
+      "frame_end": 602,
+      "frames": 60
+    },
+    {
+      "shot": 11,
+      "beat": 5,
+      "text": "So get into the open, away from walls, trees, and wires.",
+      "start": 25.098,
+      "end": 28.658,
+      "frame_start": 602,
+      "frame_end": 688,
+      "frames": 86
+    },
+    {
+      "shot": 12,
+      "beat": 5,
+      "text": "Then drop, and cover your head.",
+      "start": 28.658,
+      "end": 31.046,
+      "frame_start": 688,
+      "frame_end": 745,
+      "frames": 57
+    },
+    {
+      "shot": 13,
+      "beat": 6,
+      "text": "When it stops, don't relax.",
+      "start": 31.046,
+      "end": 32.926,
+      "frame_start": 745,
+      "frame_end": 790,
+      "frames": 45
+    },
+    {
+      "shot": 14,
+      "beat": 6,
+      "text": "Earthquakes love an encore.",
+      "start": 32.926,
+      "end": 34.597,
+      "frame_start": 790,
+      "frame_end": 830,
+      "frames": 40
+    }
+  ],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.16,
+      "beat": 0
+    },
+    {
+      "word": "an",
+      "start": 0.16,
+      "end": 0.24,
+      "beat": 0
+    },
+    {
+      "word": "earthquake",
+      "start": 0.24,
+      "end": 0.58,
+      "beat": 0
+    },
+    {
+      "word": "hits",
+      "start": 0.58,
+      "end": 0.96,
+      "beat": 0
+    },
+    {
+      "word": "while",
+      "start": 0.96,
+      "end": 1.2,
+      "beat": 0
+    },
+    {
+      "word": "you're",
+      "start": 1.2,
+      "end": 1.38,
+      "beat": 0
+    },
+    {
+      "word": "on",
+      "start": 1.38,
+      "end": 1.52,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 1.52,
+      "end": 1.66,
+      "beat": 0
+    },
+    {
+      "word": "street,",
+      "start": 1.66,
+      "end": 1.92,
+      "beat": 0
+    },
+    {
+      "word": "don't",
+      "start": 2.26,
+      "end": 2.52,
+      "beat": 0
+    },
+    {
+      "word": "run",
+      "start": 2.52,
+      "end": 2.68,
+      "beat": 0
+    },
+    {
+      "word": "for",
+      "start": 2.68,
+      "end": 2.82,
+      "beat": 0
+    },
+    {
+      "word": "the",
+      "start": 2.82,
+      "end": 2.94,
+      "beat": 0
+    },
+    {
+      "word": "doorway.",
+      "start": 2.94,
+      "end": 3.26,
+      "beat": 0
+    },
+    {
+      "word": "The",
+      "start": 3.6,
+      "end": 3.7,
+      "beat": 0
+    },
+    {
+      "word": "building",
+      "start": 3.7,
+      "end": 3.98,
+      "beat": 0
+    },
+    {
+      "word": "is",
+      "start": 3.98,
+      "end": 4.22,
+      "beat": 0
+    },
+    {
+      "word": "aiming",
+      "start": 4.22,
+      "end": 4.52,
+      "beat": 0
+    },
+    {
+      "word": "at",
+      "start": 4.52,
+      "end": 4.78,
+      "beat": 0
+    },
+    {
+      "word": "it.",
+      "start": 4.78,
+      "end": 4.9,
+      "beat": 0
+    },
+    {
+      "word": "Bricks",
+      "start": 5.34,
+      "end": 5.68,
+      "beat": 1
+    },
+    {
+      "word": "and",
+      "start": 5.68,
+      "end": 5.9,
+      "beat": 1
+    },
+    {
+      "word": "glass",
+      "start": 5.9,
+      "end": 6.18,
+      "beat": 1
+    },
+    {
+      "word": "land",
+      "start": 6.18,
+      "end": 6.58,
+      "beat": 1
+    },
+    {
+      "word": "right",
+      "start": 6.58,
+      "end": 6.86,
+      "beat": 1
+    },
+    {
+      "word": "outside",
+      "start": 6.86,
+      "end": 7.06,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 7.06,
+      "end": 7.44,
+      "beat": 1
+    },
+    {
+      "word": "door.",
+      "start": 7.44,
+      "end": 7.68,
+      "beat": 1
+    },
+    {
+      "word": "It's",
+      "start": 7.96,
+      "end": 8.14,
+      "beat": 1
+    },
+    {
+      "word": "basically",
+      "start": 8.14,
+      "end": 8.5,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 8.5,
+      "end": 8.76,
+      "beat": 1
+    },
+    {
+      "word": "building's",
+      "start": 8.76,
+      "end": 9.24,
+      "beat": 1
+    },
+    {
+      "word": "delivery",
+      "start": 9.24,
+      "end": 9.58,
+      "beat": 1
+    },
+    {
+      "word": "zone.",
+      "start": 9.58,
+      "end": 9.9,
+      "beat": 1
+    },
+    {
+      "word": "And",
+      "start": 10.724,
+      "end": 10.884,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 10.884,
+      "end": 11.004,
+      "beat": 2
+    },
+    {
+      "word": "fancy",
+      "start": 11.004,
+      "end": 11.304,
+      "beat": 2
+    },
+    {
+      "word": "decorations",
+      "start": 11.304,
+      "end": 11.924,
+      "beat": 2
+    },
+    {
+      "word": "often",
+      "start": 11.924,
+      "end": 12.364,
+      "beat": 2
+    },
+    {
+      "word": "fall",
+      "start": 12.364,
+      "end": 12.664,
+      "beat": 2
+    },
+    {
+      "word": "first.",
+      "start": 12.664,
+      "end": 13.004,
+      "beat": 2
+    },
+    {
+      "word": "Somebody",
+      "start": 13.384,
+      "end": 13.724,
+      "beat": 2
+    },
+    {
+      "word": "paid",
+      "start": 13.724,
+      "end": 14.024,
+      "beat": 2
+    },
+    {
+      "word": "extra",
+      "start": 14.024,
+      "end": 14.384,
+      "beat": 2
+    },
+    {
+      "word": "for",
+      "start": 14.384,
+      "end": 14.624,
+      "beat": 2
+    },
+    {
+      "word": "those.",
+      "start": 14.624,
+      "end": 14.784,
+      "beat": 2
+    },
+    {
+      "word": "In",
+      "start": 15.479,
+      "end": 15.639,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 15.639,
+      "end": 15.679,
+      "beat": 3
+    },
+    {
+      "word": "modern",
+      "start": 15.679,
+      "end": 15.959,
+      "beat": 3
+    },
+    {
+      "word": "house,",
+      "start": 15.959,
+      "end": 16.259,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 16.499,
+      "end": 16.539,
+      "beat": 3
+    },
+    {
+      "word": "door",
+      "start": 16.539,
+      "end": 16.699,
+      "beat": 3
+    },
+    {
+      "word": "frame",
+      "start": 16.699,
+      "end": 16.939,
+      "beat": 3
+    },
+    {
+      "word": "isn't",
+      "start": 16.939,
+      "end": 17.339,
+      "beat": 3
+    },
+    {
+      "word": "any",
+      "start": 17.339,
+      "end": 17.439,
+      "beat": 3
+    },
+    {
+      "word": "stronger.",
+      "start": 17.439,
+      "end": 17.779,
+      "beat": 3
+    },
+    {
+      "word": "It's",
+      "start": 18.119,
+      "end": 18.259,
+      "beat": 3
+    },
+    {
+      "word": "just",
+      "start": 18.259,
+      "end": 18.399,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 18.399,
+      "end": 18.559,
+      "beat": 3
+    },
+    {
+      "word": "hole",
+      "start": 18.559,
+      "end": 18.799,
+      "beat": 3
+    },
+    {
+      "word": "with",
+      "start": 18.799,
+      "end": 18.999,
+      "beat": 3
+    },
+    {
+      "word": "good",
+      "start": 18.999,
+      "end": 19.159,
+      "beat": 3
+    },
+    {
+      "word": "publicity.",
+      "start": 19.159,
+      "end": 19.519,
+      "beat": 3
+    },
+    {
+      "word": "And",
+      "start": 20.377,
+      "end": 20.537,
+      "beat": 4
+    },
+    {
+      "word": "don't",
+      "start": 20.537,
+      "end": 20.817,
+      "beat": 4
+    },
+    {
+      "word": "sprint.",
+      "start": 20.817,
+      "end": 21.097,
+      "beat": 4
+    },
+    {
+      "word": "The",
+      "start": 21.517,
+      "end": 21.617,
+      "beat": 4
+    },
+    {
+      "word": "ground",
+      "start": 21.617,
+      "end": 21.877,
+      "beat": 4
+    },
+    {
+      "word": "is",
+      "start": 21.877,
+      "end": 22.077,
+      "beat": 4
+    },
+    {
+      "word": "moving,",
+      "start": 22.077,
+      "end": 22.397,
+      "beat": 4
+    },
+    {
+      "word": "so",
+      "start": 22.577,
+      "end": 22.717,
+      "beat": 4
+    },
+    {
+      "word": "you're",
+      "start": 22.717,
+      "end": 22.877,
+      "beat": 4
+    },
+    {
+      "word": "basically",
+      "start": 22.877,
+      "end": 23.217,
+      "beat": 4
+    },
+    {
+      "word": "jogging",
+      "start": 23.217,
+      "end": 23.757,
+      "beat": 4
+    },
+    {
+      "word": "on",
+      "start": 23.757,
+      "end": 23.897,
+      "beat": 4
+    },
+    {
+      "word": "a",
+      "start": 23.897,
+      "end": 23.977,
+      "beat": 4
+    },
+    {
+      "word": "waterbed.",
+      "start": 23.977,
+      "end": 24.417,
+      "beat": 4
+    },
+    {
+      "word": "So",
+      "start": 25.098,
+      "end": 25.258,
+      "beat": 5
+    },
+    {
+      "word": "get",
+      "start": 25.258,
+      "end": 25.418,
+      "beat": 5
+    },
+    {
+      "word": "into",
+      "start": 25.418,
+      "end": 25.578,
+      "beat": 5
+    },
+    {
+      "word": "the",
+      "start": 25.578,
+      "end": 25.738,
+      "beat": 5
+    },
+    {
+      "word": "open,",
+      "start": 25.738,
+      "end": 26.038,
+      "beat": 5
+    },
+    {
+      "word": "away",
+      "start": 26.318,
+      "end": 26.498,
+      "beat": 5
+    },
+    {
+      "word": "from",
+      "start": 26.498,
+      "end": 26.758,
+      "beat": 5
+    },
+    {
+      "word": "walls,",
+      "start": 26.758,
+      "end": 27.138,
+      "beat": 5
+    },
+    {
+      "word": "trees,",
+      "start": 27.358,
+      "end": 27.598,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 27.858,
+      "end": 27.878,
+      "beat": 5
+    },
+    {
+      "word": "wires.",
+      "start": 27.878,
+      "end": 28.218,
+      "beat": 5
+    },
+    {
+      "word": "Then",
+      "start": 28.658,
+      "end": 28.898,
+      "beat": 5
+    },
+    {
+      "word": "drop,",
+      "start": 28.898,
+      "end": 29.158,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 29.418,
+      "end": 29.518,
+      "beat": 5
+    },
+    {
+      "word": "cover",
+      "start": 29.518,
+      "end": 29.778,
+      "beat": 5
+    },
+    {
+      "word": "your",
+      "start": 29.778,
+      "end": 29.958,
+      "beat": 5
+    },
+    {
+      "word": "head.",
+      "start": 29.958,
+      "end": 30.198,
+      "beat": 5
+    },
+    {
+      "word": "When",
+      "start": 31.046,
+      "end": 31.206,
+      "beat": 6
+    },
+    {
+      "word": "it",
+      "start": 31.206,
+      "end": 31.326,
+      "beat": 6
+    },
+    {
+      "word": "stops,",
+      "start": 31.326,
+      "end": 31.626,
+      "beat": 6
+    },
+    {
+      "word": "don't",
+      "start": 31.966,
+      "end": 32.206,
+      "beat": 6
+    },
+    {
+      "word": "relax.",
+      "start": 32.206,
+      "end": 32.626,
+      "beat": 6
+    },
+    {
+      "word": "Earthquakes",
+      "start": 32.926,
+      "end": 33.466,
+      "beat": 6
+    },
+    {
+      "word": "love",
+      "start": 33.466,
+      "end": 33.726,
+      "beat": 6
+    },
+    {
+      "word": "an",
+      "start": 33.726,
+      "end": 33.886,
+      "beat": 6
+    },
+    {
+      "word": "encore.",
+      "start": 33.886,
+      "end": 34.186,
+      "beat": 6
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "aligned"
+  }
+}

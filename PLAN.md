@@ -665,3 +665,16 @@ Notes for next video:
 0. Check caption height on an assembled frame of every running shot: small distant faces sank onto the caption line (69 %) in shots 6 and 16.
 1. Sitting people crease at the hip and shirts stretch: frame them from the chest up, or let them lean back on their hands.
 2. Sweeping dust needs small, bright puffs: big brown ones look like a flat band.
+
+## earthquake_doorway, Three.js (2026-12-28, user approved the script; techniques from the ErikDoesVFX video)
+- New: lib/impact.js (three sizes of rubble, dust near the lens, building shake, slow motion, skin pores and plaster dust), lib/facade.js (apartment
+  front from the Poly Haven kit with a ledge that falls), a road that ripples, growing cracks, a car roof that dents. 14 shots, 34.6 s.
+- Nathan's and Sophia's stored arm normals were 38-81 degrees off (dark patches): repaired at load (people.js), like Manuel's.
+- Sophia's chin smudges came from face.js darkening the inside of the mouth, not from her scan: fixed.
+- Shader derivatives (dFdx) inside an `if` give stitch-like dots along collars and beards: compute them outside the `if`.
+
+Notes for next video:
+0. Look at a face crop at full size before the long render: the stitch dots and white eyes did not show in the small sheets.
+1. Shake above ~.4 blurs faces: strong shake only where no face matters, or as one short hit.
+2. Hands moving from low to overhead pass through the face: send them outward on the way.
+3. Place falling things for the thumbnail below the text (top quarter).

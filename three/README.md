@@ -23,7 +23,7 @@ same (`tools/assemble.py`, `tools/qc.py`; frames in `videos/<topic>/frames_three
 - `lib/gator.js`: `Gator` (alligator that walks, gallops, bites; `mouth()` gives the point between the jaws). Example: `topics/alligator_zigzag.js`.
 - `lib/car.js`: `Car` (open car: turning wheels and steering wheel, `seat(person, "driver" | "other")`, `rim(deg)` for hands, `w(x, y, z)` car space -> world, any paint colour). Cameras must look over the windscreen frame (y about 2.0-2.1) or the frame cuts the faces. Example: `topics/brake_failure.js`.
 - `lib/impact.js`: heavy destruction: `Rubble` (three sizes, bounces, settles), `Dust` (bursts + thin haze at the lens), `shake` (rumble that builds, hits), `slow` (slow motion), `skin(person)`
-  (pores for close-ups). `lib/facade.js`: apartment front from the Poly Haven kit, its carved ledge can fall. Test page: `_impact_test`.
+  (pores for close-ups, `.dust` = plaster dust). `lib/facade.js`: apartment front from the Poly Haven kit, its carved ledge can fall. Test page: `_impact_test`.
 - `lib/timber.js`: `Tree` (a real fir that breaks: stump, splinters, falling top; `set({at, yaw, tilt, slide})`, `only` + `mat` for a glass trunk). Uses `fir_tree_01_hd`,
   the close-up copy made by `tools/three_lite.py` (`HD`); the normal light copy's needles look like bamboo near the camera. Example: `topics/falling_tree.js`.
 - `lib/outdoor.js`: `build('park'|'backyard'|'street'|'city'|'forest'|'beach', engine, {sunAt, bare, seed, hdri})`; `bare: [[x, z, r]]` keeps grass away.

@@ -40,7 +40,7 @@ export class Person {
     p.inner.position.set(-(box.min.x + box.max.x) / 2 * s, -box.min.y * s, 0); p.group.updateMatrixWorld(true);
     p.rest = new Map(); for (const b of p.bones) p.rest.set(b, { q: b.quaternion.clone(), p: b.position.clone(), w: b.getWorldQuaternion(new THREE.Quaternion()), at: b.getWorldPosition(V()), s: b.scale.clone() });
     p.map = {}; const hz = p.at0('hip').z; p.inner.position.z = -hz; p.group.updateMatrixWorld(true); for (const b of p.bones) p.rest.get(b).at = b.getWorldPosition(V());
-    p.meshes.forEach(m => fixNormals(m, key === 'manuel'));   // Manuel's stored head normals point about 45 degrees off: dark face
+    p.meshes.forEach(m => fixNormals(m, ['manuel', 'nathan', 'sophia'].includes(key)));   // stored normals 40-80 degrees off: Manuel's face, the arms of all three (dark patches)
     p.height = height; return p;
   }
   box() { const b = new THREE.Box3(), v = V(); for (const m of this.meshes) { m.skeleton.update(); const n = m.geometry.attributes.position.count; for (let i = 0; i < n; i += 7) { m.getVertexPosition(i, v); v.applyMatrix4(m.matrixWorld); b.expandByPoint(v); } } return b; }
