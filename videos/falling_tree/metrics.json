@@ -1,0 +1,56 @@
+{
+ "stages": [
+  {
+   "stage": "voice (batch of 1)",
+   "minutes": 1.8,
+   "at": "2026-12-28 22:33"
+  },
+  {
+   "stage": "render",
+   "minutes": 8.31,
+   "at": "2026-12-28 22:51"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 1.91,
+   "at": "2026-12-28 22:53"
+  },
+  {
+   "stage": "render",
+   "minutes": 0.28,
+   "at": "2026-12-28 22:56"
+  },
+  {
+   "stage": "assemble",
+   "minutes": 1.56,
+   "at": "2026-12-28 22:58"
+  }
+ ],
+ "render": {
+  "final_minutes": 0.0,
+  "build_minutes": 0.0,
+  "frames": 0,
+  "s_per_frame": 0.0,
+  "rerendered_shots": []
+ },
+ "assets": {
+  "used": [
+   "characters/claudia",
+   "characters/mike",
+   "hdri/clarens_midday",
+   "models/polyhaven",
+   "textures/forest_ground_04",
+   "textures/forest_leaves_02"
+  ],
+  "reused": [
+   "characters/claudia",
+   "characters/mike",
+   "models/polyhaven",
+   "textures/forest_ground_04",
+   "textures/forest_leaves_02"
+  ],
+  "new": [
+   "hdri/clarens_midday"
+  ]
+ }
+}

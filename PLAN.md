@@ -653,3 +653,15 @@ Notes for next video:
 1. Fast effects (sparks) look like flat confetti in the check frames (few motion-blur samples): judge them in a full-quality frame.
 2. When the camera must change side around a moving car, use a cut (two camera keys 0.04 s apart); a sweep passes too close and crops the car.
 3. Screams: smile -.25 (smile -1 closes Manuel's lips), jaw at most 18 for Manuel and 13 for Carla: wider shows her side teeth as fangs.
+
+## falling_tree, Three.js (2026-12-28, user approved the script)
+- New: lib/timber.js (fir with a real break, stump, splinters, glass trunk with snapping fibres), close-up plant copies (`HD` in tools/three_lite.py),
+  a forest lane with two sizes of fir. 16 shots, 34.5 s.
+- A tree falling straight at the lens looks upright: put its base 3-5 m to one side and turn it 14-19 degrees, people 15 m out, crown above them.
+- HDRIs je_gray_park and autumn_park give a dark sky; clarens_midday is bright with clouds and has no buildings.
+- Five pages of this scene peak at 11.3 of 12.3 GB: four pages (`render_jobs` 4).
+
+Notes for next video:
+0. Check caption height on an assembled frame of every running shot: small distant faces sank onto the caption line (69 %) in shots 6 and 16.
+1. Sitting people crease at the hip and shirts stretch: frame them from the chest up, or let them lean back on their hands.
+2. Sweeping dust needs small, bright puffs: big brown ones look like a flat band.

@@ -1,0 +1,850 @@
+{
+  "fps": 24,
+  "total_seconds": 34.544,
+  "total_frames": 829,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "If a tree falls toward you,",
+      "start": 0.0,
+      "end": 1.46,
+      "frame_start": 0,
+      "frame_end": 35,
+      "frames": 35
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "don't run directly away from it.",
+      "start": 1.46,
+      "end": 3.16,
+      "frame_start": 35,
+      "frame_end": 76,
+      "frames": 41
+    },
+    {
+      "shot": 3,
+      "beat": 0,
+      "text": "That's exactly where it's going.",
+      "start": 3.16,
+      "end": 4.92,
+      "frame_start": 76,
+      "frame_end": 118,
+      "frames": 42
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "Run straight, and you have to outrun the entire tree.",
+      "start": 4.92,
+      "end": 7.8,
+      "frame_start": 118,
+      "frame_end": 187,
+      "frames": 69
+    },
+    {
+      "shot": 5,
+      "beat": 1,
+      "text": "And it's been growing its whole life for this.",
+      "start": 7.8,
+      "end": 10.28,
+      "frame_start": 187,
+      "frame_end": 247,
+      "frames": 60
+    },
+    {
+      "shot": 6,
+      "beat": 2,
+      "text": "Worse, the top moves the fastest.",
+      "start": 10.28,
+      "end": 12.44,
+      "frame_start": 247,
+      "frame_end": 299,
+      "frames": 52
+    },
+    {
+      "shot": 7,
+      "beat": 2,
+      "text": "So the farther you run, the harder it lands.",
+      "start": 12.44,
+      "end": 14.78,
+      "frame_start": 299,
+      "frame_end": 355,
+      "frames": 56
+    },
+    {
+      "shot": 8,
+      "beat": 2,
+      "text": "Your cardio is not helping.",
+      "start": 14.78,
+      "end": 16.721,
+      "frame_start": 355,
+      "frame_end": 401,
+      "frames": 46
+    },
+    {
+      "shot": 9,
+      "beat": 3,
+      "text": "That cracking sound? Wood tearing apart inside the trunk.",
+      "start": 16.721,
+      "end": 19.841,
+      "frame_start": 401,
+      "frame_end": 476,
+      "frames": 75
+    },
+    {
+      "shot": 10,
+      "beat": 3,
+      "text": "It's the tree's version of a polite cough.",
+      "start": 19.841,
+      "end": 22.584,
+      "frame_start": 476,
+      "frame_end": 542,
+      "frames": 66
+    },
+    {
+      "shot": 11,
+      "beat": 4,
+      "text": "Hiding behind it is no better.",
+      "start": 22.584,
+      "end": 24.364,
+      "frame_start": 542,
+      "frame_end": 585,
+      "frames": 43
+    },
+    {
+      "shot": 12,
+      "beat": 4,
+      "text": "The bottom can kick backward, like a horse made of wood.",
+      "start": 24.364,
+      "end": 27.587,
+      "frame_start": 585,
+      "frame_end": 662,
+      "frames": 77
+    },
+    {
+      "shot": 13,
+      "beat": 5,
+      "text": "So run sideways.",
+      "start": 27.587,
+      "end": 28.987,
+      "frame_start": 662,
+      "frame_end": 696,
+      "frames": 34
+    },
+    {
+      "shot": 14,
+      "beat": 5,
+      "text": "The tree is very long, but it's not very wide.",
+      "start": 28.987,
+      "end": 32.177,
+      "frame_start": 696,
+      "frame_end": 772,
+      "frames": 76
+    },
+    {
+      "shot": 15,
+      "beat": 6,
+      "text": "And keep looking up.",
+      "start": 32.177,
+      "end": 33.217,
+      "frame_start": 772,
+      "frame_end": 797,
+      "frames": 25
+    },
+    {
+      "shot": 16,
+      "beat": 6,
+      "text": "Sometimes it brings a friend.",
+      "start": 33.217,
+      "end": 34.544,
+      "frame_start": 797,
+      "frame_end": 829,
+      "frames": 32
+    }
+  ],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.16,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 0.16,
+      "end": 0.24,
+      "beat": 0
+    },
+    {
+      "word": "tree",
+      "start": 0.24,
+      "end": 0.48,
+      "beat": 0
+    },
+    {
+      "word": "falls",
+      "start": 0.48,
+      "end": 0.74,
+      "beat": 0
+    },
+    {
+      "word": "toward",
+      "start": 0.74,
+      "end": 1.16,
+      "beat": 0
+    },
+    {
+      "word": "you,",
+      "start": 1.16,
+      "end": 1.28,
+      "beat": 0
+    },
+    {
+      "word": "don't",
+      "start": 1.46,
+      "end": 1.72,
+      "beat": 0
+    },
+    {
+      "word": "run",
+      "start": 1.72,
+      "end": 1.88,
+      "beat": 0
+    },
+    {
+      "word": "directly",
+      "start": 1.88,
+      "end": 2.3,
+      "beat": 0
+    },
+    {
+      "word": "away",
+      "start": 2.3,
+      "end": 2.58,
+      "beat": 0
+    },
+    {
+      "word": "from",
+      "start": 2.58,
+      "end": 2.84,
+      "beat": 0
+    },
+    {
+      "word": "it.",
+      "start": 2.84,
+      "end": 2.98,
+      "beat": 0
+    },
+    {
+      "word": "That's",
+      "start": 3.16,
+      "end": 3.42,
+      "beat": 0
+    },
+    {
+      "word": "exactly",
+      "start": 3.42,
+      "end": 3.82,
+      "beat": 0
+    },
+    {
+      "word": "where",
+      "start": 3.82,
+      "end": 4.06,
+      "beat": 0
+    },
+    {
+      "word": "it's",
+      "start": 4.06,
+      "end": 4.24,
+      "beat": 0
+    },
+    {
+      "word": "going.",
+      "start": 4.24,
+      "end": 4.44,
+      "beat": 0
+    },
+    {
+      "word": "Run",
+      "start": 4.92,
+      "end": 5.16,
+      "beat": 1
+    },
+    {
+      "word": "straight,",
+      "start": 5.16,
+      "end": 5.52,
+      "beat": 1
+    },
+    {
+      "word": "and",
+      "start": 5.84,
+      "end": 5.98,
+      "beat": 1
+    },
+    {
+      "word": "you",
+      "start": 5.98,
+      "end": 6.1,
+      "beat": 1
+    },
+    {
+      "word": "have",
+      "start": 6.1,
+      "end": 6.26,
+      "beat": 1
+    },
+    {
+      "word": "to",
+      "start": 6.26,
+      "end": 6.38,
+      "beat": 1
+    },
+    {
+      "word": "outrun",
+      "start": 6.38,
+      "end": 6.74,
+      "beat": 1
+    },
+    {
+      "word": "the",
+      "start": 6.74,
+      "end": 6.9,
+      "beat": 1
+    },
+    {
+      "word": "entire",
+      "start": 6.9,
+      "end": 7.12,
+      "beat": 1
+    },
+    {
+      "word": "tree.",
+      "start": 7.12,
+      "end": 7.66,
+      "beat": 1
+    },
+    {
+      "word": "And",
+      "start": 7.8,
+      "end": 7.9,
+      "beat": 1
+    },
+    {
+      "word": "it's",
+      "start": 7.9,
+      "end": 8.08,
+      "beat": 1
+    },
+    {
+      "word": "been",
+      "start": 8.08,
+      "end": 8.2,
+      "beat": 1
+    },
+    {
+      "word": "growing",
+      "start": 8.2,
+      "end": 8.54,
+      "beat": 1
+    },
+    {
+      "word": "its",
+      "start": 8.54,
+      "end": 8.76,
+      "beat": 1
+    },
+    {
+      "word": "whole",
+      "start": 8.76,
+      "end": 9.06,
+      "beat": 1
+    },
+    {
+      "word": "life",
+      "start": 9.06,
+      "end": 9.34,
+      "beat": 1
+    },
+    {
+      "word": "for",
+      "start": 9.34,
+      "end": 9.52,
+      "beat": 1
+    },
+    {
+      "word": "this.",
+      "start": 9.52,
+      "end": 9.66,
+      "beat": 1
+    },
+    {
+      "word": "Worse,",
+      "start": 10.28,
+      "end": 10.68,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 10.9,
+      "end": 10.98,
+      "beat": 2
+    },
+    {
+      "word": "top",
+      "start": 10.98,
+      "end": 11.22,
+      "beat": 2
+    },
+    {
+      "word": "moves",
+      "start": 11.22,
+      "end": 11.48,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 11.48,
+      "end": 11.68,
+      "beat": 2
+    },
+    {
+      "word": "fastest.",
+      "start": 11.68,
+      "end": 12.08,
+      "beat": 2
+    },
+    {
+      "word": "So",
+      "start": 12.44,
+      "end": 12.6,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 12.6,
+      "end": 12.72,
+      "beat": 2
+    },
+    {
+      "word": "farther",
+      "start": 12.72,
+      "end": 13.0,
+      "beat": 2
+    },
+    {
+      "word": "you",
+      "start": 13.0,
+      "end": 13.24,
+      "beat": 2
+    },
+    {
+      "word": "run,",
+      "start": 13.24,
+      "end": 13.52,
+      "beat": 2
+    },
+    {
+      "word": "the",
+      "start": 13.66,
+      "end": 13.76,
+      "beat": 2
+    },
+    {
+      "word": "harder",
+      "start": 13.76,
+      "end": 14.04,
+      "beat": 2
+    },
+    {
+      "word": "it",
+      "start": 14.04,
+      "end": 14.2,
+      "beat": 2
+    },
+    {
+      "word": "lands.",
+      "start": 14.2,
+      "end": 14.48,
+      "beat": 2
+    },
+    {
+      "word": "Your",
+      "start": 14.78,
+      "end": 14.86,
+      "beat": 2
+    },
+    {
+      "word": "cardio",
+      "start": 14.86,
+      "end": 15.24,
+      "beat": 2
+    },
+    {
+      "word": "is",
+      "start": 15.24,
+      "end": 15.48,
+      "beat": 2
+    },
+    {
+      "word": "not",
+      "start": 15.48,
+      "end": 15.66,
+      "beat": 2
+    },
+    {
+      "word": "helping.",
+      "start": 15.66,
+      "end": 15.94,
+      "beat": 2
+    },
+    {
+      "word": "That",
+      "start": 16.721,
+      "end": 16.881,
+      "beat": 3
+    },
+    {
+      "word": "cracking",
+      "start": 16.881,
+      "end": 17.301,
+      "beat": 3
+    },
+    {
+      "word": "sound?",
+      "start": 17.301,
+      "end": 17.721,
+      "beat": 3
+    },
+    {
+      "word": "Wood",
+      "start": 17.981,
+      "end": 18.081,
+      "beat": 3
+    },
+    {
+      "word": "tearing",
+      "start": 18.081,
+      "end": 18.501,
+      "beat": 3
+    },
+    {
+      "word": "apart",
+      "start": 18.501,
+      "end": 18.761,
+      "beat": 3
+    },
+    {
+      "word": "inside",
+      "start": 18.761,
+      "end": 19.081,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 19.081,
+      "end": 19.381,
+      "beat": 3
+    },
+    {
+      "word": "trunk.",
+      "start": 19.381,
+      "end": 19.721,
+      "beat": 3
+    },
+    {
+      "word": "It's",
+      "start": 19.841,
+      "end": 20.121,
+      "beat": 3
+    },
+    {
+      "word": "the",
+      "start": 20.121,
+      "end": 20.221,
+      "beat": 3
+    },
+    {
+      "word": "tree's",
+      "start": 20.221,
+      "end": 20.661,
+      "beat": 3
+    },
+    {
+      "word": "version",
+      "start": 20.661,
+      "end": 20.941,
+      "beat": 3
+    },
+    {
+      "word": "of",
+      "start": 20.941,
+      "end": 21.161,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 21.161,
+      "end": 21.261,
+      "beat": 3
+    },
+    {
+      "word": "polite",
+      "start": 21.261,
+      "end": 21.501,
+      "beat": 3
+    },
+    {
+      "word": "cough.",
+      "start": 21.501,
+      "end": 21.801,
+      "beat": 3
+    },
+    {
+      "word": "Hiding",
+      "start": 22.584,
+      "end": 22.904,
+      "beat": 4
+    },
+    {
+      "word": "behind",
+      "start": 22.904,
+      "end": 23.184,
+      "beat": 4
+    },
+    {
+      "word": "it",
+      "start": 23.184,
+      "end": 23.424,
+      "beat": 4
+    },
+    {
+      "word": "is",
+      "start": 23.424,
+      "end": 23.604,
+      "beat": 4
+    },
+    {
+      "word": "no",
+      "start": 23.604,
+      "end": 23.844,
+      "beat": 4
+    },
+    {
+      "word": "better.",
+      "start": 23.844,
+      "end": 24.144,
+      "beat": 4
+    },
+    {
+      "word": "The",
+      "start": 24.364,
+      "end": 24.424,
+      "beat": 4
+    },
+    {
+      "word": "bottom",
+      "start": 24.424,
+      "end": 24.704,
+      "beat": 4
+    },
+    {
+      "word": "can",
+      "start": 24.704,
+      "end": 24.944,
+      "beat": 4
+    },
+    {
+      "word": "kick",
+      "start": 24.944,
+      "end": 25.164,
+      "beat": 4
+    },
+    {
+      "word": "backward,",
+      "start": 25.164,
+      "end": 25.584,
+      "beat": 4
+    },
+    {
+      "word": "like",
+      "start": 25.844,
+      "end": 25.964,
+      "beat": 4
+    },
+    {
+      "word": "a",
+      "start": 25.964,
+      "end": 26.064,
+      "beat": 4
+    },
+    {
+      "word": "horse",
+      "start": 26.064,
+      "end": 26.304,
+      "beat": 4
+    },
+    {
+      "word": "made",
+      "start": 26.304,
+      "end": 26.524,
+      "beat": 4
+    },
+    {
+      "word": "of",
+      "start": 26.524,
+      "end": 26.644,
+      "beat": 4
+    },
+    {
+      "word": "wood.",
+      "start": 26.644,
+      "end": 26.864,
+      "beat": 4
+    },
+    {
+      "word": "So",
+      "start": 27.587,
+      "end": 27.807,
+      "beat": 5
+    },
+    {
+      "word": "run",
+      "start": 27.807,
+      "end": 28.047,
+      "beat": 5
+    },
+    {
+      "word": "sideways.",
+      "start": 28.047,
+      "end": 28.447,
+      "beat": 5
+    },
+    {
+      "word": "The",
+      "start": 28.987,
+      "end": 29.067,
+      "beat": 5
+    },
+    {
+      "word": "tree",
+      "start": 29.067,
+      "end": 29.327,
+      "beat": 5
+    },
+    {
+      "word": "is",
+      "start": 29.327,
+      "end": 29.467,
+      "beat": 5
+    },
+    {
+      "word": "very",
+      "start": 29.467,
+      "end": 29.707,
+      "beat": 5
+    },
+    {
+      "word": "long,",
+      "start": 29.707,
+      "end": 30.047,
+      "beat": 5
+    },
+    {
+      "word": "but",
+      "start": 30.267,
+      "end": 30.367,
+      "beat": 5
+    },
+    {
+      "word": "it's",
+      "start": 30.367,
+      "end": 30.507,
+      "beat": 5
+    },
+    {
+      "word": "not",
+      "start": 30.507,
+      "end": 30.667,
+      "beat": 5
+    },
+    {
+      "word": "very",
+      "start": 30.667,
+      "end": 30.947,
+      "beat": 5
+    },
+    {
+      "word": "wide.",
+      "start": 30.947,
+      "end": 31.267,
+      "beat": 5
+    },
+    {
+      "word": "And",
+      "start": 32.177,
+      "end": 32.337,
+      "beat": 6
+    },
+    {
+      "word": "keep",
+      "start": 32.337,
+      "end": 32.577,
+      "beat": 6
+    },
+    {
+      "word": "looking",
+      "start": 32.577,
+      "end": 32.817,
+      "beat": 6
+    },
+    {
+      "word": "up.",
+      "start": 32.817,
+      "end": 33.077,
+      "beat": 6
+    },
+    {
+      "word": "Sometimes",
+      "start": 33.217,
+      "end": 33.437,
+      "beat": 6
+    },
+    {
+      "word": "it",
+      "start": 33.437,
+      "end": 33.657,
+      "beat": 6
+    },
+    {
+      "word": "brings",
+      "start": 33.657,
+      "end": 33.857,
+      "beat": 6
+    },
+    {
+      "word": "a",
+      "start": 33.857,
+      "end": 33.997,
+      "beat": 6
+    },
+    {
+      "word": "friend.",
+      "start": 33.997,
+      "end": 34.237,
+      "beat": 6
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "aligned"
+  }
+}
