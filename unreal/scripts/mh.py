@@ -63,9 +63,9 @@ def colour(m, n, who):
             else: hit = [x for x in sc if x.lower() in (k.lower(), "hair" + k.lower())]; [ML.set_material_instance_scalar_parameter_value(m, x, v) for x in hit]
             log("colour", n, k, hit or [x for x in sc + ve if any(q in x.lower() for q in ("melan", "red", "color", "primary", "second"))])
         if any(k in n for k in ("Eyebrows", "Mustache", "Beard")):   # short hairs go grey from their own shine
-            if "Eyebrows" in n: ML.set_material_instance_vector_parameter_value(m, "hairDye", unreal.LinearColor(.16, .10, .065))
+            if "Eyebrows" in n: ML.set_material_instance_vector_parameter_value(m, "hairDye", unreal.LinearColor(.012, .007, .005)); [ML.set_material_instance_scalar_parameter_value(m, x, v) for x, v in dict(hairMelanin=1, OpacityNear=2, OpacityFar=1.6, RootFade=.15, WhiteMelaninVariation=0, MelaninVariationFine=.2).items() if x in sc]
             old = {x: round(ML.get_material_instance_scalar_parameter_value(m, x), 3) for x in ("Intensity", "RIntensity", "TRTIntensity", "Roughness", "RoughnessOverall") if x in sc}
-            for x, v in dict(RIntensity=.12, TRTIntensity=.12, Intensity=.12).items(): x in sc and ML.set_material_instance_scalar_parameter_value(m, x, v)
+            for x, v in dict(RIntensity=0, TRTIntensity=0, Intensity=.03).items(): x in sc and ML.set_material_instance_scalar_parameter_value(m, x, v)
             log("shine", n, old)
         if n.endswith('Short'): [ML.set_material_instance_vector_parameter_value(m, x, unreal.LinearColor(.018, .028, .05)) for x in ('diffuse_color_1', 'diffuse_color_2') if x in ve]
         ML.update_material_instance(m); unreal.EditorAssetLibrary.save_loaded_asset(m)

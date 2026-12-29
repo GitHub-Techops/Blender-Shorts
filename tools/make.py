@@ -51,6 +51,9 @@ def render(topic: str, log: Path):
     if renderer_of(topic) == "three":
         run([sys.executable, "three/render.py", topic, "--jobs", str(script_of(topic).get("render_jobs", 5)), "--n", "96"], log)
         return
+    if renderer_of(topic) == "unreal":                    # unreal/scripts/<topic>.py: one run per place (script.json "sets"), one after the other
+        run([sys.executable, "unreal/render.py", topic], log)
+        return
     import render_parallel
     render_parallel.render(f"videos/{topic}", log)
 
@@ -73,6 +76,11 @@ def thumb(topic: str, log: Path):
         n, th = sum(len(b["shots"]) for b in s["beats"]) + 1, s["thumbnail"]
         run([sys.executable, "three/stills.py", topic, f"{n}@0.01", "--n", "128"], log)
         run([sys.executable, "scripts/thumbs/big_text.py", f"three/out/still_{n:02}_001.png", f"videos/{topic}/thumbnail.jpg", *th["lines"], "--end", th.get("end", 455)], log)
+        print(f"{topic}: thumbnail videos/{topic}/thumbnail.jpg")
+        return
+    if renderer_of(topic) == "unreal":                    # the extra shot after the last one is the thumbnail picture
+        n, th = sum(len(b["shots"]) for b in s["beats"]) + 1, s["thumbnail"]
+        run([sys.executable, "scripts/thumbs/big_text.py", f"videos/{topic}/frames_unreal/shot{n:02}/f_0000.png", f"videos/{topic}/thumbnail.jpg", *th["lines"], "--end", th.get("end", 455)], log)
         print(f"{topic}: thumbnail videos/{topic}/thumbnail.jpg")
         return
     hero, design = ROOT / f"scripts/thumbs/{topic}_hero.py", ROOT / f"scripts/thumbs/{topic}_design.py"

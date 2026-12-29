@@ -688,3 +688,15 @@ Notes for next video:
 2. The ledge falls in shot 3, 5 and 11 although it is gone after 5: write destruction so each piece falls once.
 3. Two or three big effect moments per Short, one main one.
 4. Dark hair greys much faster than cloth: keep dust under .25 until the big crash.
+
+## 2026-12-30: dust_wall, the first whole Short in Unreal Engine 5.9 (MetaHuman people, Downtown West town, own desert)
+
+- One file per film: `unreal/scripts/<topic>.py` (people, move, face, camera, dust per shot; `SET` = place), run by `python unreal/render.py <topic>` or `make.py final` (script.json `"renderer": "unreal"`, `"unreal": {sets, assets}`).
+- New: `pose.py` (bend, twist, reach with a hand on top of a recorded move), eight more faces, `dustfx.py` (dust wall, storm cloud, cold air), clothes that follow, mud splats, movement memory (`Saved/py/bakes.json`: an unchanged shot is ready in 0.2 s instead of 15 s).
+- Speed, measured: 0.6 s per full-quality picture when the frames run on (skipping frames for a check is 3 times slower); motion check of a shot: `CHECK=1 RES=720x1280 TS=4 SHOTS=5` = 0.15-0.25 s per picture. The graphics memory is full (11.8 of 12.3 GB): never two Unreals.
+
+Notes for next video:
+1. Keep people out of tree shade (x 1700-2300, y -600..-350 on the town square is clear): faces look twice as good in sun.
+2. Exposure in `camera()` : a HIGHER number is BRIGHTER. Walks from the crowd pack travel by the root (244 cm/s him, 207 her); actor scale must be keyed when a scale matters.
+3. Place people at ground level before a shot, never below the ground: hair reacts to the jump. Calm shots: `r.HairStrands.Simulation 0`.
+4. A far dust wall needs big soft billows (Wild 2-5, low Dens), or it looks like bushes.

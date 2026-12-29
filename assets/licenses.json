@@ -338,5 +338,26 @@
   "author": "Carnegie Mellon University",
   "url": "mocap.cs.cmu.edu",
   "note": "may be used in commercial products, no direct resale of the data; no credit line required"
+ },
+ "unreal/downtown_west": {
+  "license": "Fab Standard License",
+  "title": "Downtown West Modular Pack",
+  "author": "Fab seller",
+  "url": "fab.com/listings/0faf8b5d-7a5f-4fee-a297-7a8efaba8896",
+  "note": "use in rendered videos allowed, no credit line required; never pass the files on"
+ },
+ "unreal/city_sample_crowds": {
+  "license": "Fab licence (Epic Games)",
+  "title": "City Sample Crowds",
+  "author": "Epic Games",
+  "url": "fab.com/listings/903037e9-e1ac-4f41-96e8-1683c6fa7ad4",
+  "note": "use in rendered videos allowed"
+ },
+ "unreal/metahuman": {
+  "license": "Unreal Engine EULA",
+  "title": "MetaHuman people, moves and clothes",
+  "author": "Epic Games",
+  "url": "unrealengine.com/eula",
+  "note": "use in rendered videos allowed"
  }
 }

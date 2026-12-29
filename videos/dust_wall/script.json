@@ -80,6 +80,11 @@
        "sfx": "whoosh",
        "gain_db": -4,
        "word": "wall"
+      },
+      {
+       "sfx": "wind",
+       "gain_db": -8,
+       "at": 0.0
       }
      ],
      "transition_out": "match_cut",
@@ -125,6 +130,11 @@
        "sfx": "rumble",
        "gain_db": -4,
        "word": "keep"
+      },
+      {
+       "sfx": "wind",
+       "gain_db": -6,
+       "at": 0.0
       }
      ],
      "transition_out": "match_cut"
@@ -137,6 +147,11 @@
        "sfx": "thump",
        "gain_db": -7,
        "word": "bus"
+      },
+      {
+       "sfx": "stamp",
+       "gain_db": -9,
+       "word": "winded"
       }
      ],
      "transition_out": "hard_cut",
@@ -177,6 +192,11 @@
        "sfx": "impact",
        "gain_db": -3,
        "word": "suitcases"
+      },
+      {
+       "sfx": "wind",
+       "gain_db": -3,
+       "at": 0.1
       }
      ],
      "transition_out": "match_cut",
@@ -204,6 +224,11 @@
        "sfx": "heartbeat",
        "gain_db": -8,
        "word": "see"
+      },
+      {
+       "sfx": "wind",
+       "gain_db": -7,
+       "at": 0.0
       }
      ],
      "transition_out": "match_cut",
@@ -239,6 +264,11 @@
        "sfx": "rumble",
        "gain_db": -4,
        "word": "thunderstorm"
+      },
+      {
+       "sfx": "thunder",
+       "gain_db": -3,
+       "at": 0.12
       }
      ],
      "transition_out": "match_cut",
@@ -275,6 +305,11 @@
        "sfx": "thump",
        "gain_db": -5,
        "word": "meltdown"
+      },
+      {
+       "sfx": "wind",
+       "gain_db": -3,
+       "at": 0.0
       }
      ],
      "transition_out": "whip_pan",
@@ -302,6 +337,16 @@
        "sfx": "impact",
        "gain_db": -1,
        "word": "shut"
+      },
+      {
+       "sfx": "clunk",
+       "gain_db": -3,
+       "word": "shut"
+      },
+      {
+       "sfx": "wind",
+       "gain_db": -5,
+       "word": "shut"
       }
      ],
      "transition_out": "match_cut",
@@ -320,6 +365,16 @@
        "sfx": "rustle",
        "gain_db": -5,
        "word": "cover"
+      },
+      {
+       "sfx": "wind",
+       "gain_db": -9,
+       "at": 0.0
+      },
+      {
+       "sfx": "clunk",
+       "gain_db": -4,
+       "at": 0.66
       }
      ],
      "transition_out": "hard_cut",
@@ -342,6 +397,11 @@
        "sfx": "shimmer",
        "gain_db": -8,
        "word": "rain"
+      },
+      {
+       "sfx": "wind",
+       "gain_db": -14,
+       "at": 0.0
       }
      ],
      "transition_out": "match_cut",
@@ -360,6 +420,26 @@
        "sfx": "rumble",
        "gain_db": -3,
        "word": "mud"
+      },
+      {
+       "sfx": "squelch",
+       "gain_db": -1,
+       "at": 0.03
+      },
+      {
+       "sfx": "squelch",
+       "gain_db": -5,
+       "at": 0.28
+      },
+      {
+       "sfx": "splash",
+       "gain_db": -9,
+       "at": 0.45
+      },
+      {
+       "sfx": "squelch",
+       "gain_db": -6,
+       "at": 0.55
       }
      ],
      "transition_out": "match_cut",
@@ -367,5 +447,16 @@
     }
    ]
   }
- ]
+ ],
+ "unreal": {
+  "sets": [
+   "town",
+   "desert"
+  ],
+  "assets": [
+   "unreal/downtown_west",
+   "unreal/city_sample_crowds",
+   "unreal/metahuman"
+  ]
+ }
 }

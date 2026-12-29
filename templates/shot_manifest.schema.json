@@ -202,6 +202,10 @@
       "description": "Free note on how the video is made, e.g. the LTX hybrid (2026-12-21)"
     },
     "render_jobs": {"type": "integer", "minimum": 1, "maximum": 5, "description": "Three.js pages at once (default 5); lower it when a heavy scene fills the video memory"},
+    "unreal": {
+      "type": "object",
+      "description": "Unreal Shorts: sets (places, one run each), assets (licence keys in assets/licenses.json)"
+    },
     "renderer": {
       "enum": [
         "blender",

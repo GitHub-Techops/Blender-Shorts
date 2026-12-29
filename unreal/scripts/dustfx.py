@@ -4,7 +4,7 @@ import sys; sys.path.insert(0, r"D:/AI/Blender-Shorts/unreal/scripts")
 import unreal, mh
 A = unreal.EditorAssetLibrary; ML = unreal.MaterialEditingLibrary; D = "/Game/Street"; MAT, MPC = D + "/M_DustPP", D + "/MPC_Dust"
 # Front: x of the wall's foot (dust lies on the +x side, rolls to -x); Rad: how curved it is; Height; Dens: 1/cm; Edge: softness; Depth: how far light gets in; Warm: orange light outside; Lum: brightness; Wild: size of the big billows
-S = dict(T=0, Front=1e6, Rad=4e5, CenY=0, Height=42000, Dens=.0022, Depth=2600, Warm=0, Lum=1, Wild=1, SkyDist=60000, Haze=0, Storm=0, Down=0, Flash=0, Gloom=1, Far=1, StormX=800000)
+S = dict(T=0, Front=1e6, Rad=4e5, CenY=0, Height=42000, Dens=.0022, Depth=2600, Warm=0, Lum=1, Wild=1, SkyDist=60000, Haze=0, Storm=0, Down=0, Flash=0, Gloom=1, Far=1, StormX=800000, HandX=0, HandK=0)
 CODE = r"""
 struct F{
  Texture3D N; SamplerState S; float T,Front,Rad,CenY,Height,Wild,Storm,Down,StormX;
@@ -31,6 +31,7 @@ struct F{
 };
 F f; f.N=Tex; f.S=TexSampler; f.T=T; f.Front=Front; f.Rad=Rad; f.CenY=CenY; f.Height=Height; f.Wild=Wild; f.Storm=Storm; f.Down=Down; f.StormX=StormX;
 float3 ro=Cam, rd=-normalize(CamV); float len=distance(WP,Cam); if(len>SkyDist)len=9e6*Far;
+float z0=Depth0.r; if(z0<900){float zm=z0; float2 uv0=GetDefaultSceneTextureUV(Parameters,1); [loop] for(int n0=0;n0<8;n0++){float a0=n0*.7854; zm=max(zm,SceneTextureLookup(uv0+float2(cos(a0),sin(a0))*2.2*View.BufferSizeAndInvSize.zw*View.ViewSizeAndInvSize.x/1080,1,false).r);} if(zm>z0*1.6)len*=zm/z0;}   // hair edges take the dust behind them: no bright outline
 float j=InterleavedGradientNoise(Parameters.SvPosition.xy,View.StateFrameIndexMod8); float3 L=normalize(float3(-.90,.19,.39));
 float3 scene=Scene.rgb;
 float3 tan1=float3(.375,.195,.080),sunC=float3(1,.86,.66),amb=float3(.30,.33,.38);
@@ -51,10 +52,10 @@ if(Storm>.5&&len>1e6)scene*=float3(.42,.46,.55); float3 far=scene*tr+col; col=0;
  float2 c=float2(Front+Rad,CenY); float2 oc=ro.xy-c; float RR=Rad+16500*Wild; float A_=max(dot(rd.xy,rd.xy),1e-6),B_=dot(oc,rd.xy),C_=dot(oc,oc)-RR*RR; float dis=B_*B_-A_*C_;
  float t0=0; bool hit=true; if(C_>0){hit=dis>0&&B_<0; t0=hit?(-B_-sqrt(max(dis,0)))/A_:0;}
  float tg=max(0,(-5200-f.inside(ro))/max(1e-4,rd.x)); 
- if(hit&&t0<len){ float ds=max(14,t0*.010); float t=t0; float grow=1.05; float cap=max(260*Wild,t0*.010); float st0=ds;
+ if(hit&&t0<len){ float ds=max(14,t0*.010); float t=t0; float grow=1.05; float cap=max(260*Wild,t0*.010); float st0=ds; if(HandK>0)cap=9;
   [loop] for(int i=0;i<170&&tr>.012&&t<len;i++){ float tt=t+ds*j; if(tt>len)break; float3 p=ro+rd*tt; if(p.z>Height*1.35&&rd.z>0)break; if(p.z<-3000)break; float st=min(ds,len-t);
    float d=f.inside(p); float w=f.wall(p,d,ds<2600); float g=f.gust(p,d)*.28*(1-w); float dn=(w+g);
-   if(dn>.002){ float big=saturate(d/600); float dd=dn*Dens; float grain=.72+.56*f.n(p/310+float3(T*.32,0,-T*.1)).b; dd*=lerp(1,grain,saturate(1-tt/5000));
+   if(dn>.002){ float big=saturate(d/600); float dd=dn*Dens; float grain=.72+.56*f.n(p/310+float3(T*.32,0,-T*.1)).b; dd*=lerp(1,grain,saturate(1-tt/5000)); dd*=1+HandK*smoothstep(0,26,HandX-p.x);
     float o=0,s=700*Wild*(.7+.6*j); [loop] for(int m=0;m<4;m++){float3 q=p+L*s;o+=f.wall(q,f.inside(q),false)*s;s*=2.3;} o*=.0022/Wild;
     float lit=exp(-o)*.86+exp(-o*.22)*.14; float deep=exp(-max(d-300,0)/Depth);
     float cv=f.n(float3(p.x-Front-T*420,p.y+7000,p.z-T*620)/(7600*Wild)).g, cb=f.n(float3(p.x-Front-T*500,p.y,p.z-T*900)/(26000*Wild)).r; float ao=lerp(.16,1.2,smoothstep(.12,.8,cv))*lerp(.42,1.15,smoothstep(.2,.85,cb)); float3 out1=tan1*(sunC*.88*lit*ao+amb*ao*(.22+.45*saturate(p.z/Height+.2))); float3 in1=lerp(float3(.070,.032,.013),float3(.46,.215,.078),deep);
@@ -82,11 +83,11 @@ def make():
     m = T.create_asset("M_DustPP", D, unreal.Material, unreal.MaterialFactoryNew()); m.set_editor_property("material_domain", unreal.MaterialDomain.MD_POST_PROCESS); m.set_editor_property("blendable_location", unreal.BlendableLocation.BL_SCENE_COLOR_BEFORE_DOF)
     def ex(cls, **k): e = ML.create_material_expression(m, cls); [e.set_editor_property(a, b) for a, b in k.items()]; return e
     def cut(e): t = ex(unreal.MaterialExpressionTruncateLWC); ML.connect_material_expressions(e, "", t, ""); return t
-    I = dict(Scene=ex(unreal.MaterialExpressionSceneTexture, scene_texture_id=unreal.SceneTextureId.PPI_POST_PROCESS_INPUT0), WP=cut(ex(unreal.MaterialExpressionWorldPosition)), Cam=cut(ex(unreal.MaterialExpressionCameraPositionWS)), CamV=ex(unreal.MaterialExpressionCameraVectorWS), Tex=ex(unreal.MaterialExpressionTextureObject, texture=unreal.load_asset(D + "/tex/VT_noise"), sampler_type=unreal.MaterialSamplerType.SAMPLERTYPE_LINEAR_COLOR))
+    I = dict(Depth0=ex(unreal.MaterialExpressionSceneTexture, scene_texture_id=unreal.SceneTextureId.PPI_SCENE_DEPTH), Scene=ex(unreal.MaterialExpressionSceneTexture, scene_texture_id=unreal.SceneTextureId.PPI_POST_PROCESS_INPUT0), WP=cut(ex(unreal.MaterialExpressionWorldPosition)), Cam=cut(ex(unreal.MaterialExpressionCameraPositionWS)), CamV=ex(unreal.MaterialExpressionCameraVectorWS), Tex=ex(unreal.MaterialExpressionTextureObject, texture=unreal.load_asset(D + "/tex/VT_noise"), sampler_type=unreal.MaterialSamplerType.SAMPLERTYPE_LINEAR_COLOR))
     for n in S: I[n] = ex(unreal.MaterialExpressionCollectionParameter, collection=pc, parameter_name=n)
     cu = ex(unreal.MaterialExpressionCustom, output_type=unreal.CustomMaterialOutputType.CMOT_FLOAT3, code=CODE); ins = []
     for n in I: i = unreal.CustomInput(); i.set_editor_property("input_name", n); ins.append(i)
-    cu.set_editor_property("inputs", ins); bad = [n for n, e in I.items() if not ML.connect_material_expressions(e, "Color" if n == "Scene" else "", cu, n)]
+    cu.set_editor_property("inputs", ins); bad = [n for n, e in I.items() if not ML.connect_material_expressions(e, "Color" if n in ("Scene", "Depth0") else "", cu, n)]
     ML.connect_material_property(cu, "", unreal.MaterialProperty.MP_EMISSIVE_COLOR); ML.recompile_material(m); A.save_loaded_asset(m); mh.log("dust material", "not wired:", bad, ML.get_statistics(m).num_pixel_shader_instructions)
 def put(k):
     """on a cine camera component"""

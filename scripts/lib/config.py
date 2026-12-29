@@ -53,10 +53,10 @@ def renderer(script, topic):
 
 
 def frames_dir(vdir):
-    """Folder of a video's finished frames: frames_three (Three.js) or frames (Blender)."""
+    """Folder of a video's finished frames: frames_three (Three.js), frames_unreal (Unreal) or frames (Blender)."""
     with open(os.path.join(str(vdir), "script.json"), encoding="utf-8") as fh:
         s = json.load(fh)
-    return s.get("frames_dir") or ("frames_three" if renderer(s, os.path.basename(str(vdir))) == "three" else "frames")
+    return s.get("frames_dir") or {"three": "frames_three", "unreal": "frames_unreal"}.get(renderer(s, os.path.basename(str(vdir))), "frames")
 
 
 def color(name):
