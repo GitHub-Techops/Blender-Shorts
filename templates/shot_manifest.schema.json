@@ -181,7 +181,8 @@
           "enum": [
             "nathan",
             "manuel",
-            "mike"
+            "mike",
+            "hero"
           ]
         },
         "female": {
@@ -190,7 +191,8 @@
             "carla",
             "claudia",
             "sophia",
-            "rosalynx"
+            "rosalynx",
+            "heroine"
           ]
         }
       }
@@ -203,7 +205,8 @@
     "renderer": {
       "enum": [
         "blender",
-        "three"
+        "three",
+        "unreal"
       ]
     },
     "frames_dir": {

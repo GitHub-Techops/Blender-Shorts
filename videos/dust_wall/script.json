@@ -1,0 +1,371 @@
+{
+ "youtube_title": "Never Try To Outrun A Wall Of Dust 🌪️",
+ "hashtags": [
+  "shorts",
+  "duststorm",
+  "survival"
+ ],
+ "upload_title": "Never Try To Outrun A Wall Of Dust 🌪️",
+ "description": "",
+ "idea_id": "dust_wall",
+ "status": "script waiting for the user's approval (2026-12-29)",
+ "target_seconds": [
+  28,
+  35
+ ],
+ "voice_tempo": 1.0,
+ "renderer": "unreal",
+ "claims": [
+  "A haboob's dust wall can be several thousand feet high",
+  "It can advance at up to about 45 mph",
+  "It strikes with little warning",
+  "Dust quickly cuts visibility",
+  "It forms when cold air rushes down out of a thunderstorm",
+  "Go indoors, close doors and windows; outside, cover nose and mouth and protect the eyes",
+  "Rain can follow and carry the dust down as mud"
+ ],
+ "story": {
+  "situation": "a mile-high wall of dust rolls down your street",
+  "object": "wall of dust",
+  "secret": "is as fast as city traffic",
+  "instinct": "try to outrun it",
+  "payoff_beat": 5,
+  "hook_anchor": "face",
+  "rising": [
+   "the wall stands over the rooftops at the end of the street",
+   "it swallows the last building",
+   "it swallows the street lamp behind them",
+   "it takes them, and the light goes orange, then brown"
+  ],
+  "loop": "a mud drop hits his face, he looks up in fright: frame 1"
+ },
+ "sound": {
+  "bed": "tension",
+  "stops": [
+   {
+    "word": "rumor",
+    "seconds": 1.0
+   }
+  ],
+  "bed_end": "indoors"
+ },
+ "thumbnail": {
+  "lines": [
+   "DON'T",
+   "RUN!"
+  ]
+ },
+ "roster": {
+  "male": "hero",
+  "female": "heroine"
+ },
+ "beats": [
+  {
+   "index": 0,
+   "label": "hook",
+   "humour": "serious",
+   "narration": "If a mile-high wall of dust rolls down your street, don't try to outrun it.",
+   "pause_after": 0.3,
+   "shots": [
+    {
+     "text": "If a mile-high wall of dust rolls down your street,",
+     "visual_prompt": "Frame 1: his frightened face close, turning; behind him the brown wall already stands over the rooftops and moves.",
+     "sfx": [
+      {
+       "sfx": "rumble",
+       "gain_db": -3,
+       "at": 0.0
+      },
+      {
+       "sfx": "whoosh",
+       "gain_db": -4,
+       "word": "wall"
+      }
+     ],
+     "transition_out": "match_cut",
+     "face": true
+    },
+    {
+     "text": "don't try to outrun it.",
+     "visual_prompt": "Both sprint at the lens, the wall eating the street behind them.",
+     "sfx": [
+      {
+       "sfx": "stamp",
+       "gain_db": -4,
+       "word": "outrun"
+      },
+      {
+       "sfx": "riser",
+       "gain_db": -6,
+       "word": "try"
+      }
+     ],
+     "transition_out": "hard_cut",
+     "face": true
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "label": "traffic",
+   "humour": "you can't even catch a bus",
+   "narration": "It can keep up with city traffic. You get winded chasing a bus.",
+   "pause_after": 0.4,
+   "shots": [
+    {
+     "text": "It can keep up with city traffic.",
+     "visual_prompt": "The wall swallows the far building, then a parked barrier, one after another, faster than they run.",
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "gain_db": -2,
+       "word": "traffic"
+      },
+      {
+       "sfx": "rumble",
+       "gain_db": -4,
+       "word": "keep"
+      }
+     ],
+     "transition_out": "match_cut"
+    },
+    {
+     "text": "You get winded chasing a bus.",
+     "visual_prompt": "He clutches his side, gasping; she grabs his arm and drags him on.",
+     "sfx": [
+      {
+       "sfx": "thump",
+       "gain_db": -7,
+       "word": "bus"
+      }
+     ],
+     "transition_out": "hard_cut",
+     "face": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "warning",
+   "humour": "relatives with suitcases",
+   "narration": "And it hits with almost no warning, like relatives with suitcases.",
+   "pause_after": 0.35,
+   "shots": [
+    {
+     "text": "And it hits with almost no warning,",
+     "visual_prompt": "The street lamp behind them vanishes; the sunlight turns orange on their faces.",
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "gain_db": -1,
+       "word": "hits"
+      },
+      {
+       "sfx": "rumble",
+       "gain_db": -4,
+       "word": "warning"
+      }
+     ],
+     "transition_out": "match_cut",
+     "face": true
+    },
+    {
+     "text": "like relatives with suitcases.",
+     "visual_prompt": "She looks over her shoulder and screams; the dust closes over them.",
+     "sfx": [
+      {
+       "sfx": "impact",
+       "gain_db": -3,
+       "word": "suitcases"
+      }
+     ],
+     "transition_out": "match_cut",
+     "face": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "inside",
+   "humour": "your hand becomes a rumor",
+   "narration": "Inside, you can barely see. Your own hand becomes a rumor.",
+   "pause_after": 0.7,
+   "shots": [
+    {
+     "text": "Inside, you can barely see.",
+     "visual_prompt": "Brown gloom. He coughs, eyes narrowed; she is a shadow one step away.",
+     "sfx": [
+      {
+       "sfx": "rumble",
+       "gain_db": -3,
+       "word": "inside"
+      },
+      {
+       "sfx": "heartbeat",
+       "gain_db": -8,
+       "word": "see"
+      }
+     ],
+     "transition_out": "match_cut",
+     "face": true
+    },
+    {
+     "text": "Your own hand becomes a rumor.",
+     "visual_prompt": "He stretches his arm out; the hand fades into the dust. He squints at where it should be. Silence.",
+     "sfx": [
+      {
+       "sfx": "ding",
+       "gain_db": -9,
+       "word": "rumor"
+      }
+     ],
+     "transition_out": "hard_cut",
+     "face": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "cause",
+   "humour": "a cloud had a meltdown",
+   "narration": "It began as a thunderstorm falling apart. Its cold air crashed down, hit the ground, and shoved the desert at you. Basically, a cloud had a meltdown.",
+   "pause_after": 0.35,
+   "shots": [
+    {
+     "text": "It began as a thunderstorm falling apart.",
+     "visual_prompt": "Cutaway: a towering storm cloud over a small desert town, our two people standing in front of it.",
+     "sfx": [
+      {
+       "sfx": "rumble",
+       "gain_db": -4,
+       "word": "thunderstorm"
+      }
+     ],
+     "transition_out": "match_cut",
+     "view": "cutaway"
+    },
+    {
+     "text": "Its cold air crashed down, hit the ground, and shoved the desert at you.",
+     "visual_prompt": "Blue air drops out of the cloud, hits the ground, spreads and pushes up a brown wall toward the lens.",
+     "sfx": [
+      {
+       "sfx": "whoosh",
+       "gain_db": -3,
+       "word": "crashed"
+      },
+      {
+       "sfx": "impact",
+       "gain_db": -1,
+       "word": "hit"
+      },
+      {
+       "sfx": "rumble",
+       "gain_db": -4,
+       "word": "shoved"
+      }
+     ],
+     "transition_out": "match_cut",
+     "view": "cutaway"
+    },
+    {
+     "text": "Basically, a cloud had a meltdown.",
+     "visual_prompt": "The wall runs over both of them; only their startled faces show, grey with dust.",
+     "sfx": [
+      {
+       "sfx": "thump",
+       "gain_db": -5,
+       "word": "meltdown"
+      }
+     ],
+     "transition_out": "whip_pan",
+     "face": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "label": "payoff",
+   "humour": "serious",
+   "narration": "So get indoors fast, and shut every door and window. Stuck outside? Cover your nose, mouth, and eyes.",
+   "pause_after": 0.6,
+   "shots": [
+    {
+     "text": "So get indoors fast, and shut every door and window.",
+     "visual_prompt": "They stumble out of the dust to the apartment door and pull it open; dust slams against it behind them.",
+     "sfx": [
+      {
+       "sfx": "stamp",
+       "gain_db": -4,
+       "word": "fast"
+      },
+      {
+       "sfx": "impact",
+       "gain_db": -1,
+       "word": "shut"
+      }
+     ],
+     "transition_out": "match_cut",
+     "face": true
+    },
+    {
+     "text": "Stuck outside? Cover your nose, mouth, and eyes.",
+     "visual_prompt": "She pulls her shirt collar over her nose, eyes shut, an arm across his face too.",
+     "sfx": [
+      {
+       "sfx": "heartbeat",
+       "gain_db": -7,
+       "word": "outside"
+      },
+      {
+       "sfx": "rustle",
+       "gain_db": -5,
+       "word": "cover"
+      }
+     ],
+     "transition_out": "hard_cut",
+     "face": true
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "gag",
+   "humour": "raining mud",
+   "narration": "Then it might rain, straight through the dust. Congratulations. It's raining mud.",
+   "pause_after": 0.0,
+   "shots": [
+    {
+     "text": "Then it might rain, straight through the dust.",
+     "visual_prompt": "The dust thins, warm light. Both lift their faces and smile, relieved.",
+     "sfx": [
+      {
+       "sfx": "shimmer",
+       "gain_db": -8,
+       "word": "rain"
+      }
+     ],
+     "transition_out": "match_cut",
+     "face": true
+    },
+    {
+     "text": "Congratulations. It's raining mud.",
+     "visual_prompt": "A brown splat on his forehead, then ten more. His smile dies; he looks up, frightened: frame 1.",
+     "sfx": [
+      {
+       "sfx": "thump",
+       "gain_db": -5,
+       "word": "congratulations"
+      },
+      {
+       "sfx": "rumble",
+       "gain_db": -3,
+       "word": "mud"
+      }
+     ],
+     "transition_out": "match_cut",
+     "face": true
+    }
+   ]
+  }
+ ]
+}
