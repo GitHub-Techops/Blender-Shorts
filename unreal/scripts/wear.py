@@ -23,10 +23,15 @@ def dress(actor, who):
     for i, n in enumerate(out.get_material_slot_names()):
         if "short" in str(n).lower() and "shirt" not in str(n).lower(): out.set_material(i, invisible())
     body.set_skinned_asset_and_update(unreal.load_asset(CUT.format(who)))
-    sub = unreal.get_engine_subsystem(unreal.SubobjectDataSubsystem); new = []
-    for part in (legs, "oxfords"):
-        h = sub.k2_gather_subobject_data_for_instance(actor)[0]; p = unreal.AddNewSubobjectParams(); p.parent_handle = h; p.new_class = unreal.SkeletalMeshComponent; hh, why = sub.add_new_subobject(p); c = unreal.SubobjectDataBlueprintFunctionLibrary.get_object(sub.k2_find_subobject_data_from_handle(hh))
-        c.attach_to_component(body, "", unreal.AttachmentRule.SNAP_TO_TARGET, unreal.AttachmentRule.SNAP_TO_TARGET, unreal.AttachmentRule.SNAP_TO_TARGET, False); c.set_skinned_asset_and_update(unreal.load_asset(C + base + part)); c.set_leader_pose_component(body, True); new.append(c)
-        for i, n in enumerate(c.get_material_slot_names()):
-            if str(n) == 'M_Body': c.set_material(i, body.get_material(0))   # bare ankles: our own skin
+    E = unreal.get_editor_subsystem(unreal.EditorActorSubsystem); new = []
+    for part in (legs, "oxfords"):   # own actors: parts added to the person's blueprint in the editor are lost at render time
+        g = E.spawn_actor_from_class(unreal.SkeletalMeshActor, actor.get_actor_location()); c = g.skeletal_mesh_component; c.set_skinned_asset_and_update(unreal.load_asset(C + base + part)); g.set_actor_label(f"{who}_{part}"); T = unreal.AttachmentRule.SNAP_TO_TARGET; c.set_mobility(unreal.ComponentMobility.MOVABLE); g.attach_to_component(body, "", T, T, T, False)
+        for k, n in enumerate(c.get_material_slot_names()):
+            if str(n) == 'M_Body': c.set_material(k, body.get_material(0))   # bare ankles: our own skin
+        new.append(g)
     return new
+def follow(q, who, clothes, name, move, seconds, n, **k):
+    """the same movement for the clothes, made for their own skeleton (same bone names). q = sequence, n = frames; k as in moves.bake"""
+    import moves
+    m = clothes[0].skeletal_mesh_component.get_skeletal_mesh_asset(); a = moves.bake(name + "_wear", move, m, m, seconds, [(0, None, 0), (seconds + 2, None, 0)], only="body", **k)[0]
+    for g in clothes: s = q.add_possessable(g.skeletal_mesh_component).add_track(unreal.MovieSceneSkeletalAnimationTrack).add_section(); s.set_range(-30, n + 12); pa = s.params; pa.animation = a; pa.force_custom_mode = True; s.params = pa

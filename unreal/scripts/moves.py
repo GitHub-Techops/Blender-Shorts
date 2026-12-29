@@ -8,7 +8,7 @@ def _new(name, mesh, seconds):
     p = f"/Game/Anim/{name}"; unreal.EditorAssetLibrary.does_asset_exist(p) and unreal.EditorAssetLibrary.delete_asset(p)
     f = unreal.AnimSequenceFactory(); f.target_skeleton = mesh.skeleton; f.preview_skeletal_mesh = mesh; a = unreal.AssetToolsHelpers.get_asset_tools().create_asset(name, "/Game/Anim", unreal.AnimSequence, f); c = a.controller
     c.set_frame_rate(unreal.FrameRate(FPS, 1), False); c.set_number_of_frames(unreal.FrameNumber(round(seconds * FPS)), False); return a, c
-def bake(name, move, body, face, seconds, beats, phase=0.0, rate=1.0, look=None, lean=0.0):
+def bake(name, move, body, face, seconds, beats, phase=0.0, rate=1.0, look=None, lean=0.0, only=None):
     """look = [(t, yaw degrees)] turns the head; lean = extra forward lean in degrees. Returns (body animation, face animation)"""
     t_ = time.time(); seconds += LEAD; beats = [(0, *beats[0][1:])] + [(t + LEAD, *r) for t, *r in beats]; look = look and [(0, look[0][1])] + [(t + LEAD, y) for t, y in look]
     n = round(seconds * FPS) + 1; D = move.get_play_length(); ts = [round((phase + (i / FPS - LEAD) * rate) % D * FPS) / FPS % D for i in range(n)]; bones = [b for b in map(str, L.get_animation_track_names(move)) if MAIN.match(b)]; p0, p1 = (L.get_bone_pose_for_time(move, 'pelvis', t, False).translation for t in (0, D)); go = p1 - p0; unreal.log_warning(f'>> {name}: forward movement inside the recording {go.x:.0f} {go.y:.0f} cm (taken out), start {p0.x:.0f} {p0.y:.0f}'); tr = {b: [] for b in bones}
@@ -21,6 +21,7 @@ def bake(name, move, body, face, seconds, beats, phase=0.0, rate=1.0, look=None,
         a = [k for k in look if k[0] <= t][-1]; z = next((k for k in look if k[0] > t), a); k = 0 if z is a else (t - a[0]) / (z[0] - a[0]); k = k * k * (3 - 2 * k); return a[1] + (z[1] - a[1]) * k
     out = []; tm = [time.time()]
     for kind, mesh in (("body", body), ("face", face)):
+        if only and kind != only: continue
         a, c = _new(f"{name}_{kind}", mesh, seconds); c.open_bracket("bake", False)
         for b in bones:
             if kind == "face" and not (b == "root" or b == "pelvis" or b.startswith(("spine", "neck", "head", "clavicle", "upperarm"))): continue
