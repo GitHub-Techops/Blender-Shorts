@@ -285,8 +285,8 @@
   {
    "index": 5,
    "label": "payoff",
-   "humour": "serious",
-   "narration": "So get indoors fast, and shut every door and window. Stuck outside? Cover your nose, mouth, and eyes.",
+   "humour": "your dignity is on its own",
+   "narration": "So get indoors fast, and shut every door and window. Stuck outside? Cover your nose, mouth, and eyes. Your dignity is on its own.",
    "pause_after": 0.6,
    "shots": [
     {
@@ -308,8 +308,8 @@
      "face": true
     },
     {
-     "text": "Stuck outside? Cover your nose, mouth, and eyes.",
-     "visual_prompt": "She pulls her shirt collar over her nose, eyes shut, an arm across his face too.",
+     "text": "Stuck outside? Cover your nose, mouth, and eyes. Your dignity is on its own.",
+     "visual_prompt": "She pulls her shirt collar over her nose, eyes shut; he does the same, bumps into the lamp post, and pats it as an apology.",
      "sfx": [
       {
        "sfx": "heartbeat",
