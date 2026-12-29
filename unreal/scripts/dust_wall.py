@@ -148,7 +148,7 @@ def go():
                 bb = st['bb']; W = bb.max.x - bb.min.x; vis = q.add_possessable(st['old']).add_track(unreal.MovieSceneVisibilityTrack); vis.set_property_name_and_path("bHidden", "bHidden"); vs = vis.add_section(); vs.set_range(-60, N + 24); vs.get_all_channels()[0].add_key(FN(-60), False)
                 for a, sd in zip(st['door'], (-1, 1)):
                     hx = 4747 + sd * 127; 
-                    def leaf(s, sd=sd, hx=hx): g = ease(s, (.55, 0), (.92, 82), (1.38, 82), (1.60, 0)); yaw = (90 + g) if sd < 0 else (90 - g); c_, s_ = math.cos(math.radians(yaw)), math.sin(math.radians(yaw)); ox, oy = -(bb.min.x + bb.max.x) / 2, (-bb.max.y if sd < 0 else -bb.min.y); return hx + ox * c_ - oy * s_, 1598 + ox * s_ + oy * c_, 0, 0, 0, yaw
+                    def leaf(s, sd=sd, hx=hx): g = ease(s, (.55, 0), (.92, 82), (1.38, 82), (1.60, 0)); yaw = -90 + g if sd < 0 else -90 - g; c_, s_ = math.cos(math.radians(yaw)), math.sin(math.radians(yaw)); ox, oy = -(bb.min.x + bb.max.x) / 2, (-bb.min.y if sd < 0 else -bb.max.y); return hx + ox * c_ - oy * s_, 1598 + ox * s_ + oy * c_, 0, 0, 0, yaw
                     mover(q, a, leaf, N)
             t0 = f.get("rain")
             if t0 is not None: [mover(q, a, lambda s, x=x + f.get('x', 0), y=y, d=d: (x, y, (430 - 900 * ((s - t0 - d) % .5)) if s > t0 + d else -4000, 0, 0, 0, k_, k_, k_ * 3), N) for a, x, y, d, k_ in st['drops'][: (12 if t0 else 46)]]

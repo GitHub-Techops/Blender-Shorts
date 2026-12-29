@@ -700,3 +700,4 @@ Notes for next video:
 2. Exposure in `camera()` : a HIGHER number is BRIGHTER. Walks from the crowd pack travel by the root (244 cm/s him, 207 her); actor scale must be keyed when a scale matters.
 3. Place people at ground level before a shot, never below the ground: hair reacts to the jump. Calm shots: `r.HairStrands.Simulation 0`.
 4. A far dust wall needs big soft billows (Wild 2-5, low Dens), or it looks like bushes.
+5. Times of the whole film: town 605 s, desert about 2 min (15 shots, 851 pictures, full quality), assembly 5 min (3 of them the last encode: next thing to speed up; clips could be encoded while the next shot renders), voice 2.8 min.
