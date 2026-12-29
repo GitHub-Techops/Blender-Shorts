@@ -1,6 +1,6 @@
 """Studio portraits of the people named in env MH_PEOPLE -> renders/metahuman/<name>.png (needs ue.sh -r)."""
 import sys, os, time; sys.path.insert(0, r"D:/AI/Blender-Shorts/unreal/scripts")
-import unreal, mh, people
+import unreal, mh, people, faces
 NAMES = os.environ.get("MH_PEOPLE", "man_a").split(","); OUT = "D:/AI/Blender-Shorts/renders/metahuman"; V, R = unreal.Vector, unreal.Rotator
 WAIT = float(os.environ.get("MH_WAIT", "25")); E = unreal.get_editor_subsystem(unreal.EditorActorSubsystem); unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).new_level("/Game/Tmp/Studio" + str(int(time.time())))
 def cmd(c): unreal.SystemLibrary.execute_console_command(None, c)
@@ -8,6 +8,7 @@ for c in ("r.HairStrands.Strands 1", "r.SkinCache.Mode 1", "r.Streaming.PoolSize
 def light(pos, aim, w, h, i, k):
     a = E.spawn_actor_from_class(unreal.RectLight, pos, unreal.MathLibrary.find_look_at_rotation(pos, aim)); l = a.get_component_by_class(unreal.RectLightComponent); l.set_mobility(unreal.ComponentMobility.MOVABLE)
     for n, v in dict(source_width=w, source_height=h, intensity_units=unreal.LightUnits.LUMENS, intensity=i, use_temperature=True, temperature=k, attenuation_radius=1500.0, barn_door_length=0.0).items(): l.set_editor_property(n, v)
+FACES = [x for x in os.environ.get('MH_FACES', '').split(',') if x]   # finished people from /Game/Cast with these expressions
 TEX = [int(x) for x in os.environ.get('MH_TEX', '').split(',') if x]   # try these skins on the first person
 EVS = [float(x) for x in os.environ.get('MH_EV', '-5').split(',')]
 st = dict(i=0, e=0, phase="load", t=0.0, actor=None, char=None, cam=None)
@@ -24,6 +25,9 @@ def setup(h):
     fo = k.focus_settings; fo.focus_method = unreal.CameraFocusMethod.MANUAL; fo.manual_focus_distance = 125.0; k.focus_settings = fo; pp = k.post_process_settings
     for n, v in dict(auto_exposure_method=unreal.AutoExposureMethod.AEM_MANUAL, auto_exposure_bias=EVS[0], auto_exposure_apply_physical_camera_exposure=False, vignette_intensity=.2, bloom_intensity=.15).items(): pp.set_editor_property("override_" + n, True); pp.set_editor_property(n, v)
     k.post_process_settings = pp; st['cam'] = c; unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).pilot_level_actor(c)
+def act(x):
+    face = next(c for c in st['actor'].get_components_by_class(unreal.SkeletalMeshComponent) if c.get_name() == "Face"); m = face.get_skeletal_mesh_asset()
+    a = faces.sequence(f"{x}_{NAMES[st['i']]}", m.skeleton, [(0, faces.FEAR[x]), (1, faces.FEAR[x])], 1, mesh=m); face.set_update_animation_in_editor(True); face.set_animation_mode(unreal.AnimationMode.ANIMATION_SINGLE_NODE); face.play_animation(a, True); st['x_name'] = x
 def skin(t):
     c = st['char']
     if t >= 1000:   # 1000 + 10 * hue + value (each 0-9): an iris colour instead of a skin
@@ -39,25 +43,31 @@ def tick(dt):
         now = time.time()
         if st['phase'] == "load":
             if st['i'] >= len(NAMES): unreal.unregister_slate_post_tick_callback(H); mh.log("done"); unreal.SystemLibrary.quit_editor(); return
-            n = NAMES[st['i']]; c = unreal.load_asset(f"{mh.ROOT}/{n}"); mh.edit(c); st['char'] = c; mh.S.assemble_for_preview(character=c); st['actor'] = mh.S.spawn_meta_human_actor(character=c); st.update(phase="aim", t=now)
+            n = NAMES[st['i']]
+            if FACES:
+                bp = next(a for a in unreal.EditorAssetLibrary.list_assets(f"/Game/Cast/{n}", True) if a.split('.')[-1] == f"BP_{n}"); st['actor'] = E.spawn_actor_from_object(unreal.load_asset(bp), V()); st['k'] = 0; st.update(phase="aim", t=now); return
+            c = unreal.load_asset(f"{mh.ROOT}/{n}"); mh.edit(c); st['char'] = c; mh.S.assemble_for_preview(character=c); st['actor'] = mh.S.spawn_meta_human_actor(character=c); st.update(phase="aim", t=now)
         elif st['phase'] == "aim" and now - st['t'] > 8:
-            mh.dress(st['char'], people.SPECS[NAMES[st['i']]]()); mh.S.on_edit_preview_collection(st['char']); h = head(st['actor'])
+            if FACES: act(FACES[0])
+            else: mh.dress(st['char'], people.SPECS[NAMES[st['i']]]()); mh.S.on_edit_preview_collection(st['char'])
+            h = head(st['actor'])
             if st['i'] == 0: mh.log("head", h, [c.get_name() for c in st['actor'].get_components_by_class(unreal.PrimitiveComponent)]); b4 = E.get_all_level_actors(); setup(h); st['h0'] = h; st['set'] = [a for a in E.get_all_level_actors() if a not in b4]
             else:   # move the studio, not the person: hair does not follow a moved person
                 for a in st['set']: a.add_actor_world_offset(h - st['h0'], False, True)
                 st['h0'] = h
             st.update(phase="wait", t=now)
         elif st['phase'] == "wait" and now - st['t'] > WAIT:
-            ev = EVS[st['e']]; f = f"{OUT}/{NAMES[st['i']]}{'' if len(EVS) == 1 else '_ev%g' % ev}{'_t%d' % TEX[st['x']] if 'x' in st and not st.get('tdone') else ''}.png"; os.path.exists(f) and os.remove(f); unreal.AutomationLibrary.take_high_res_screenshot(1080, 1350, f, st['cam']); st.update(phase="shot", t=now, f=f)
+            ev = EVS[st['e']]; f = f"{OUT}/{NAMES[st['i']]}{'_' + st['x_name'] if FACES else ''}{'' if len(EVS) == 1 else '_ev%g' % ev}{'_t%d' % TEX[st['x']] if 'x' in st and not st.get('tdone') else ''}.png"; os.path.exists(f) and os.remove(f); unreal.AutomationLibrary.take_high_res_screenshot(1080, 1350, f, st['cam']); st.update(phase="shot", t=now, f=f)
         elif st['phase'] == "shot" and (os.path.exists(st['f']) or now - st['t'] > 40):
             if now - st['t'] < 3: return
             mh.log("shot", st['f'], os.path.exists(st['f']))
             if st['e'] + 1 < len(EVS): st['e'] += 1; expose(EVS[st['e']]); st.update(phase="wait", t=now - WAIT + 4); return
+            if FACES and st['k'] + 1 < len(FACES): st['k'] += 1; act(FACES[st['k']]); st.update(phase="wait", t=now - WAIT + 4); return
             if TEX and st['i'] == 0 and not st.get('tdone'):
                 st['x'] = st.get('x', -1) + 1
                 if st['x'] < len(TEX): skin(TEX[st['x']]); st.update(phase="wait", t=now - WAIT + 5); return
                 st['tdone'] = True
-            st['e'] = 0; expose(EVS[0]); mh.S.remove_object_to_edit(st['char']); E.destroy_actor(st['actor']) if st['actor'] else None; st.update(phase="load", i=st['i'] + 1)
+            st['e'] = 0; expose(EVS[0]); FACES or mh.S.remove_object_to_edit(st['char']); E.destroy_actor(st['actor']) if st['actor'] else None; st.update(phase="load", i=st['i'] + 1)
     except Exception as e:
         import traceback; unreal.log_error(traceback.format_exc()); unreal.unregister_slate_post_tick_callback(H); unreal.SystemLibrary.quit_editor()
 H = unreal.register_slate_post_tick_callback(tick)
