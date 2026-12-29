@@ -2,6 +2,7 @@
 import unreal, os, traceback
 BOX = "D:/AI/Blender-Shorts/unreal/Saved/py/inbox"; KEEP = globals().setdefault("KEEP", {})
 def tick(dt):
+    os.makedirs(BOX, exist_ok=True)   # a Fab install clears empty folders in the project
     for f in sorted(os.listdir(BOX)):
         if f.endswith(".py"):
             p = f"{BOX}/{f}"; src = open(p, encoding="utf-8").read(); os.remove(p)
