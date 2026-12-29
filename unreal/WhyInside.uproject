@@ -1,13 +1,36 @@
 {
-	"FileVersion": 3,
-	"EngineAssociation": "5.9",
-	"Category": "",
-	"Description": "Realistic people test for the Shorts (MetaHuman)",
-	"Plugins": [
-		{ "Name": "PythonScriptPlugin", "Enabled": true },
-		{ "Name": "EditorScriptingUtilities", "Enabled": true },
-		{ "Name": "MetaHumanCharacter", "Enabled": true },
-		{ "Name": "HairStrands", "Enabled": true },
-		{ "Name": "MovieRenderPipeline", "Enabled": true }
-	]
+ "FileVersion": 3,
+ "EngineAssociation": "5.9",
+ "Category": "",
+ "Description": "Realistic people test for the Shorts (MetaHuman)",
+ "Plugins": [
+  {
+   "Name": "PythonScriptPlugin",
+   "Enabled": true
+  },
+  {
+   "Name": "EditorScriptingUtilities",
+   "Enabled": true
+  },
+  {
+   "Name": "MetaHumanCharacter",
+   "Enabled": true
+  },
+  {
+   "Name": "HairStrands",
+   "Enabled": true
+  },
+  {
+   "Name": "MovieRenderPipeline",
+   "Enabled": true
+  },
+  {
+   "Name": "IKRig",
+   "Enabled": true
+  },
+  {
+   "Name": "MoverExamples",
+   "Enabled": true
+  }
+ ]
 }

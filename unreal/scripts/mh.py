@@ -52,3 +52,26 @@ def make(name, sp):
         S.commit_eyes_settings(c, e); [wear(c, slot, p, **pr) for slot, p, pr in sp['wear']]
     finally: S.remove_object_to_edit(c)
     unreal.EditorAssetLibrary.save_loaded_asset(c); log("made", name); return c
+def colour(m, n, who):
+    import people
+    ML = unreal.MaterialEditingLibrary; sc = [str(x) for x in ML.get_scalar_parameter_names(m)]; ve = [str(x) for x in ML.get_vector_parameter_names(m)]
+    spec = {}; [spec.update({pth.split("/WI_")[-1]: (slot, pr)}) for slot, pth, pr in people.SPECS[who]()['wear']]
+    for key, (slot, pr) in spec.items():
+        if key not in n: continue
+        for k, v in pr.items():
+            if isinstance(v, unreal.LinearColor): hit = [x for x in ve if x.replace(" ", "").replace("_", "").lower() == k.lower() or (k == "PrimaryColorShirt" and x in ("diffuse_color_1", "diffuse_color_2")) or (k == "SecondaryColorShirt" and x in ("B_diffuse_color_1", "C_color"))] if n.endswith("Shirt") else []; [ML.set_material_instance_vector_parameter_value(m, x, v) for x in hit]
+            else: hit = [x for x in sc if x.lower() in (k.lower(), "hair" + k.lower())]; [ML.set_material_instance_scalar_parameter_value(m, x, v) for x in hit]
+            log("colour", n, k, hit or [x for x in sc + ve if any(q in x.lower() for q in ("melan", "red", "color", "primary", "second"))])
+        if any(k in n for k in ("Eyebrows", "Mustache", "Beard")):   # short hairs go grey from their own shine
+            if "Eyebrows" in n: ML.set_material_instance_vector_parameter_value(m, "hairDye", unreal.LinearColor(.16, .10, .065))
+            old = {x: round(ML.get_material_instance_scalar_parameter_value(m, x), 3) for x in ("Intensity", "RIntensity", "TRTIntensity", "Roughness", "RoughnessOverall") if x in sc}
+            for x, v in dict(RIntensity=.12, TRTIntensity=.12, Intensity=.12).items(): x in sc and ML.set_material_instance_scalar_parameter_value(m, x, v)
+            log("shine", n, old)
+        if n.endswith('Short'): [ML.set_material_instance_vector_parameter_value(m, x, unreal.LinearColor(.018, .028, .05)) for x in ('diffuse_color_1', 'diffuse_color_2') if x in ve]
+        ML.update_material_instance(m); unreal.EditorAssetLibrary.save_loaded_asset(m)
+def finish(who):
+    """hair and cloth colours that a build loses; once is enough, they are saved"""
+    for a in unreal.EditorAssetLibrary.list_assets(f"/Game/Cast/{who}", True):
+        if any(k in a for k in ("Groom", "Hair", "Brow", "Beard", "Mustache", "Outfit", "Cloth", "Shirt")):
+            m = unreal.load_asset(a)
+            if isinstance(m, unreal.MaterialInstanceConstant): colour(m, a.split("/")[-1].split(".")[0], who)
