@@ -13,6 +13,8 @@ copying, never by importing.
 - Build step by step. Do not build everything at once: one topic, the assets it needs, one video, then review.
 - Only free assets with a clear license (CC0 preferred; CC BY needs credit in the video description).
   Record every asset in `assets/ASSETS.md` (source URL, license, size, used in). No account-only or paid assets.
+- **Everything goes on D:, never on C:** (user, 2026-12-29): downloads, caches, temp files, installs and projects. Before a tool downloads, check
+  where it saves (Epic launcher vault, Fab cache, Hugging Face, pip, browser) and point it to D: first; if that is not possible, ask.
 - **Ask before every download**, with file name, source and size. Ask before installing Blender extensions.
 - Same topics as the genre leader are fine; scripts, characters and look are our own (no copying his wording,
   fiction plots, characters or branding). Entertainment first; fiction gets "(fiction)" in the title.

@@ -1,0 +1,846 @@
+{
+  "fps": 24,
+  "total_seconds": 35.45,
+  "total_frames": 851,
+  "shots": [
+    {
+      "shot": 1,
+      "beat": 0,
+      "text": "If a mile-high wall of dust rolls down your street,",
+      "start": 0.0,
+      "end": 3.04,
+      "frame_start": 0,
+      "frame_end": 73,
+      "frames": 73
+    },
+    {
+      "shot": 2,
+      "beat": 0,
+      "text": "don't try to outrun it.",
+      "start": 3.04,
+      "end": 4.289,
+      "frame_start": 73,
+      "frame_end": 103,
+      "frames": 30
+    },
+    {
+      "shot": 3,
+      "beat": 1,
+      "text": "It can keep up with city traffic.",
+      "start": 4.289,
+      "end": 6.089,
+      "frame_start": 103,
+      "frame_end": 146,
+      "frames": 43
+    },
+    {
+      "shot": 4,
+      "beat": 1,
+      "text": "You get winded chasing a bus.",
+      "start": 6.089,
+      "end": 7.986,
+      "frame_start": 146,
+      "frame_end": 192,
+      "frames": 46
+    },
+    {
+      "shot": 5,
+      "beat": 2,
+      "text": "And it hits with almost no warning,",
+      "start": 7.986,
+      "end": 9.866,
+      "frame_start": 192,
+      "frame_end": 237,
+      "frames": 45
+    },
+    {
+      "shot": 6,
+      "beat": 2,
+      "text": "like relatives with suitcases.",
+      "start": 9.866,
+      "end": 11.748,
+      "frame_start": 237,
+      "frame_end": 282,
+      "frames": 45
+    },
+    {
+      "shot": 7,
+      "beat": 3,
+      "text": "Inside, you can barely see.",
+      "start": 11.748,
+      "end": 13.628,
+      "frame_start": 282,
+      "frame_end": 327,
+      "frames": 45
+    },
+    {
+      "shot": 8,
+      "beat": 3,
+      "text": "Your own hand becomes a rumor.",
+      "start": 13.628,
+      "end": 15.708,
+      "frame_start": 327,
+      "frame_end": 377,
+      "frames": 50
+    },
+    {
+      "shot": 9,
+      "beat": 4,
+      "text": "It began as a thunderstorm falling apart.",
+      "start": 15.708,
+      "end": 18.048,
+      "frame_start": 377,
+      "frame_end": 433,
+      "frames": 56
+    },
+    {
+      "shot": 10,
+      "beat": 4,
+      "text": "Its cold air crashed down, hit the ground, and shoved the desert at you.",
+      "start": 18.048,
+      "end": 21.788,
+      "frame_start": 433,
+      "frame_end": 523,
+      "frames": 90
+    },
+    {
+      "shot": 11,
+      "beat": 4,
+      "text": "Basically, a cloud had a meltdown.",
+      "start": 21.788,
+      "end": 23.982,
+      "frame_start": 523,
+      "frame_end": 576,
+      "frames": 53
+    },
+    {
+      "shot": 12,
+      "beat": 5,
+      "text": "So get indoors fast, and shut every door and window.",
+      "start": 23.982,
+      "end": 26.762,
+      "frame_start": 576,
+      "frame_end": 642,
+      "frames": 66
+    },
+    {
+      "shot": 13,
+      "beat": 5,
+      "text": "Stuck outside? Cover your nose, mouth, and eyes. Your dignity is on its own.",
+      "start": 26.762,
+      "end": 31.324,
+      "frame_start": 642,
+      "frame_end": 752,
+      "frames": 110
+    },
+    {
+      "shot": 14,
+      "beat": 6,
+      "text": "Then it might rain, straight through the dust.",
+      "start": 31.324,
+      "end": 33.324,
+      "frame_start": 752,
+      "frame_end": 800,
+      "frames": 48
+    },
+    {
+      "shot": 15,
+      "beat": 6,
+      "text": "Congratulations. It's raining mud.",
+      "start": 33.324,
+      "end": 35.45,
+      "frame_start": 800,
+      "frame_end": 851,
+      "frames": 51
+    }
+  ],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.16,
+      "beat": 0
+    },
+    {
+      "word": "a",
+      "start": 0.16,
+      "end": 0.24,
+      "beat": 0
+    },
+    {
+      "word": "mile-high",
+      "start": 0.24,
+      "end": 0.8,
+      "beat": 0
+    },
+    {
+      "word": "wall",
+      "start": 0.8,
+      "end": 1.12,
+      "beat": 0
+    },
+    {
+      "word": "of",
+      "start": 1.12,
+      "end": 1.28,
+      "beat": 0
+    },
+    {
+      "word": "dust",
+      "start": 1.28,
+      "end": 1.6,
+      "beat": 0
+    },
+    {
+      "word": "rolls",
+      "start": 1.6,
+      "end": 1.92,
+      "beat": 0
+    },
+    {
+      "word": "down",
+      "start": 1.92,
+      "end": 2.18,
+      "beat": 0
+    },
+    {
+      "word": "your",
+      "start": 2.18,
+      "end": 2.34,
+      "beat": 0
+    },
+    {
+      "word": "street,",
+      "start": 2.34,
+      "end": 2.68,
+      "beat": 0
+    },
+    {
+      "word": "don't",
+      "start": 3.04,
+      "end": 3.3,
+      "beat": 0
+    },
+    {
+      "word": "try",
+      "start": 3.3,
+      "end": 3.46,
+      "beat": 0
+    },
+    {
+      "word": "to",
+      "start": 3.46,
+      "end": 3.58,
+      "beat": 0
+    },
+    {
+      "word": "outrun",
+      "start": 3.58,
+      "end": 3.96,
+      "beat": 0
+    },
+    {
+      "word": "it.",
+      "start": 3.96,
+      "end": 4.08,
+      "beat": 0
+    },
+    {
+      "word": "It",
+      "start": 4.289,
+      "end": 4.429,
+      "beat": 1
+    },
+    {
+      "word": "can",
+      "start": 4.429,
+      "end": 4.549,
+      "beat": 1
+    },
+    {
+      "word": "keep",
+      "start": 4.549,
+      "end": 4.749,
+      "beat": 1
+    },
+    {
+      "word": "up",
+      "start": 4.749,
+      "end": 4.929,
+      "beat": 1
+    },
+    {
+      "word": "with",
+      "start": 4.929,
+      "end": 5.089,
+      "beat": 1
+    },
+    {
+      "word": "city",
+      "start": 5.089,
+      "end": 5.329,
+      "beat": 1
+    },
+    {
+      "word": "traffic.",
+      "start": 5.329,
+      "end": 5.829,
+      "beat": 1
+    },
+    {
+      "word": "You",
+      "start": 6.089,
+      "end": 6.169,
+      "beat": 1
+    },
+    {
+      "word": "get",
+      "start": 6.169,
+      "end": 6.309,
+      "beat": 1
+    },
+    {
+      "word": "winded",
+      "start": 6.309,
+      "end": 6.649,
+      "beat": 1
+    },
+    {
+      "word": "chasing",
+      "start": 6.649,
+      "end": 6.969,
+      "beat": 1
+    },
+    {
+      "word": "a",
+      "start": 6.969,
+      "end": 7.169,
+      "beat": 1
+    },
+    {
+      "word": "bus.",
+      "start": 7.169,
+      "end": 7.389,
+      "beat": 1
+    },
+    {
+      "word": "And",
+      "start": 7.986,
+      "end": 8.146,
+      "beat": 2
+    },
+    {
+      "word": "it",
+      "start": 8.146,
+      "end": 8.266,
+      "beat": 2
+    },
+    {
+      "word": "hits",
+      "start": 8.266,
+      "end": 8.466,
+      "beat": 2
+    },
+    {
+      "word": "with",
+      "start": 8.466,
+      "end": 8.666,
+      "beat": 2
+    },
+    {
+      "word": "almost",
+      "start": 8.666,
+      "end": 8.926,
+      "beat": 2
+    },
+    {
+      "word": "no",
+      "start": 8.926,
+      "end": 9.306,
+      "beat": 2
+    },
+    {
+      "word": "warning,",
+      "start": 9.306,
+      "end": 9.666,
+      "beat": 2
+    },
+    {
+      "word": "like",
+      "start": 9.866,
+      "end": 9.986,
+      "beat": 2
+    },
+    {
+      "word": "relatives",
+      "start": 9.986,
+      "end": 10.466,
+      "beat": 2
+    },
+    {
+      "word": "with",
+      "start": 10.466,
+      "end": 10.726,
+      "beat": 2
+    },
+    {
+      "word": "suitcases.",
+      "start": 10.726,
+      "end": 11.246,
+      "beat": 2
+    },
+    {
+      "word": "Inside,",
+      "start": 11.748,
+      "end": 12.188,
+      "beat": 3
+    },
+    {
+      "word": "you",
+      "start": 12.468,
+      "end": 12.528,
+      "beat": 3
+    },
+    {
+      "word": "can",
+      "start": 12.528,
+      "end": 12.688,
+      "beat": 3
+    },
+    {
+      "word": "barely",
+      "start": 12.688,
+      "end": 12.988,
+      "beat": 3
+    },
+    {
+      "word": "see.",
+      "start": 12.988,
+      "end": 13.388,
+      "beat": 3
+    },
+    {
+      "word": "Your",
+      "start": 13.628,
+      "end": 13.748,
+      "beat": 3
+    },
+    {
+      "word": "own",
+      "start": 13.748,
+      "end": 13.988,
+      "beat": 3
+    },
+    {
+      "word": "hand",
+      "start": 13.988,
+      "end": 14.248,
+      "beat": 3
+    },
+    {
+      "word": "becomes",
+      "start": 14.248,
+      "end": 14.588,
+      "beat": 3
+    },
+    {
+      "word": "a",
+      "start": 14.588,
+      "end": 14.788,
+      "beat": 3
+    },
+    {
+      "word": "rumor.",
+      "start": 14.788,
+      "end": 14.988,
+      "beat": 3
+    },
+    {
+      "word": "It",
+      "start": 15.708,
+      "end": 15.848,
+      "beat": 4
+    },
+    {
+      "word": "began",
+      "start": 15.848,
+      "end": 16.128,
+      "beat": 4
+    },
+    {
+      "word": "as",
+      "start": 16.128,
+      "end": 16.288,
+      "beat": 4
+    },
+    {
+      "word": "a",
+      "start": 16.288,
+      "end": 16.388,
+      "beat": 4
+    },
+    {
+      "word": "thunderstorm",
+      "start": 16.388,
+      "end": 16.948,
+      "beat": 4
+    },
+    {
+      "word": "falling",
+      "start": 16.948,
+      "end": 17.328,
+      "beat": 4
+    },
+    {
+      "word": "apart.",
+      "start": 17.328,
+      "end": 17.688,
+      "beat": 4
+    },
+    {
+      "word": "Its",
+      "start": 18.048,
+      "end": 18.128,
+      "beat": 4
+    },
+    {
+      "word": "cold",
+      "start": 18.128,
+      "end": 18.408,
+      "beat": 4
+    },
+    {
+      "word": "air",
+      "start": 18.408,
+      "end": 18.648,
+      "beat": 4
+    },
+    {
+      "word": "crashed",
+      "start": 18.648,
+      "end": 19.028,
+      "beat": 4
+    },
+    {
+      "word": "down,",
+      "start": 19.028,
+      "end": 19.368,
+      "beat": 4
+    },
+    {
+      "word": "hit",
+      "start": 19.568,
+      "end": 19.668,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 19.668,
+      "end": 19.808,
+      "beat": 4
+    },
+    {
+      "word": "ground,",
+      "start": 19.808,
+      "end": 20.068,
+      "beat": 4
+    },
+    {
+      "word": "and",
+      "start": 20.308,
+      "end": 20.348,
+      "beat": 4
+    },
+    {
+      "word": "shoved",
+      "start": 20.348,
+      "end": 20.728,
+      "beat": 4
+    },
+    {
+      "word": "the",
+      "start": 20.728,
+      "end": 20.828,
+      "beat": 4
+    },
+    {
+      "word": "desert",
+      "start": 20.828,
+      "end": 21.068,
+      "beat": 4
+    },
+    {
+      "word": "at",
+      "start": 21.068,
+      "end": 21.248,
+      "beat": 4
+    },
+    {
+      "word": "you.",
+      "start": 21.248,
+      "end": 21.428,
+      "beat": 4
+    },
+    {
+      "word": "Basically,",
+      "start": 21.788,
+      "end": 22.168,
+      "beat": 4
+    },
+    {
+      "word": "a",
+      "start": 22.508,
+      "end": 22.588,
+      "beat": 4
+    },
+    {
+      "word": "cloud",
+      "start": 22.588,
+      "end": 22.888,
+      "beat": 4
+    },
+    {
+      "word": "had",
+      "start": 22.888,
+      "end": 23.108,
+      "beat": 4
+    },
+    {
+      "word": "a",
+      "start": 23.108,
+      "end": 23.188,
+      "beat": 4
+    },
+    {
+      "word": "meltdown.",
+      "start": 23.188,
+      "end": 23.608,
+      "beat": 4
+    },
+    {
+      "word": "So",
+      "start": 23.982,
+      "end": 24.142,
+      "beat": 5
+    },
+    {
+      "word": "get",
+      "start": 24.142,
+      "end": 24.302,
+      "beat": 5
+    },
+    {
+      "word": "indoors",
+      "start": 24.302,
+      "end": 24.562,
+      "beat": 5
+    },
+    {
+      "word": "fast,",
+      "start": 24.562,
+      "end": 24.982,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 25.282,
+      "end": 25.342,
+      "beat": 5
+    },
+    {
+      "word": "shut",
+      "start": 25.342,
+      "end": 25.562,
+      "beat": 5
+    },
+    {
+      "word": "every",
+      "start": 25.562,
+      "end": 25.822,
+      "beat": 5
+    },
+    {
+      "word": "door",
+      "start": 25.822,
+      "end": 26.062,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 26.062,
+      "end": 26.222,
+      "beat": 5
+    },
+    {
+      "word": "window.",
+      "start": 26.222,
+      "end": 26.522,
+      "beat": 5
+    },
+    {
+      "word": "Stuck",
+      "start": 26.762,
+      "end": 27.062,
+      "beat": 5
+    },
+    {
+      "word": "outside?",
+      "start": 27.062,
+      "end": 27.402,
+      "beat": 5
+    },
+    {
+      "word": "Cover",
+      "start": 27.782,
+      "end": 28.022,
+      "beat": 5
+    },
+    {
+      "word": "your",
+      "start": 28.022,
+      "end": 28.182,
+      "beat": 5
+    },
+    {
+      "word": "nose,",
+      "start": 28.182,
+      "end": 28.442,
+      "beat": 5
+    },
+    {
+      "word": "mouth,",
+      "start": 28.682,
+      "end": 28.882,
+      "beat": 5
+    },
+    {
+      "word": "and",
+      "start": 29.022,
+      "end": 29.102,
+      "beat": 5
+    },
+    {
+      "word": "eyes.",
+      "start": 29.102,
+      "end": 29.362,
+      "beat": 5
+    },
+    {
+      "word": "Your",
+      "start": 29.562,
+      "end": 29.642,
+      "beat": 5
+    },
+    {
+      "word": "dignity",
+      "start": 29.642,
+      "end": 30.002,
+      "beat": 5
+    },
+    {
+      "word": "is",
+      "start": 30.002,
+      "end": 30.262,
+      "beat": 5
+    },
+    {
+      "word": "on",
+      "start": 30.262,
+      "end": 30.402,
+      "beat": 5
+    },
+    {
+      "word": "its",
+      "start": 30.402,
+      "end": 30.542,
+      "beat": 5
+    },
+    {
+      "word": "own.",
+      "start": 30.542,
+      "end": 30.722,
+      "beat": 5
+    },
+    {
+      "word": "Then",
+      "start": 31.324,
+      "end": 31.504,
+      "beat": 6
+    },
+    {
+      "word": "it",
+      "start": 31.504,
+      "end": 31.604,
+      "beat": 6
+    },
+    {
+      "word": "might",
+      "start": 31.604,
+      "end": 31.784,
+      "beat": 6
+    },
+    {
+      "word": "rain,",
+      "start": 31.784,
+      "end": 32.104,
+      "beat": 6
+    },
+    {
+      "word": "straight",
+      "start": 32.244,
+      "end": 32.484,
+      "beat": 6
+    },
+    {
+      "word": "through",
+      "start": 32.484,
+      "end": 32.744,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start": 32.744,
+      "end": 32.864,
+      "beat": 6
+    },
+    {
+      "word": "dust.",
+      "start": 32.864,
+      "end": 33.144,
+      "beat": 6
+    },
+    {
+      "word": "Congratulations.",
+      "start": 33.324,
+      "end": 33.824,
+      "beat": 6
+    },
+    {
+      "word": "It's",
+      "start": 34.404,
+      "end": 34.584,
+      "beat": 6
+    },
+    {
+      "word": "raining",
+      "start": 34.584,
+      "end": 34.844,
+      "beat": 6
+    },
+    {
+      "word": "mud.",
+      "start": 34.844,
+      "end": 35.144,
+      "beat": 6
+    }
+  ],
+  "word_timing": {
+    "0": "aligned",
+    "1": "aligned",
+    "2": "aligned",
+    "3": "aligned",
+    "4": "aligned",
+    "5": "aligned",
+    "6": "aligned"
+  }
+}

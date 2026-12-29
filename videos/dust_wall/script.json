@@ -8,7 +8,7 @@
  "upload_title": "Never Try To Outrun A Wall Of Dust 🌪️",
  "description": "",
  "idea_id": "dust_wall",
- "status": "script waiting for the user's approval (2026-12-29)",
+ "status": "script approved by the user 2026-12-29",
  "target_seconds": [
   28,
   35
@@ -65,7 +65,7 @@
    "label": "hook",
    "humour": "serious",
    "narration": "If a mile-high wall of dust rolls down your street, don't try to outrun it.",
-   "pause_after": 0.3,
+   "pause_after": 0.05,
    "shots": [
     {
      "text": "If a mile-high wall of dust rolls down your street,",
@@ -110,7 +110,7 @@
    "label": "traffic",
    "humour": "you can't even catch a bus",
    "narration": "It can keep up with city traffic. You get winded chasing a bus.",
-   "pause_after": 0.4,
+   "pause_after": 0.25,
    "shots": [
     {
      "text": "It can keep up with city traffic.",
@@ -149,7 +149,7 @@
    "label": "warning",
    "humour": "relatives with suitcases",
    "narration": "And it hits with almost no warning, like relatives with suitcases.",
-   "pause_after": 0.35,
+   "pause_after": 0.1,
    "shots": [
     {
      "text": "And it hits with almost no warning,",
@@ -189,7 +189,7 @@
    "label": "inside",
    "humour": "your hand becomes a rumor",
    "narration": "Inside, you can barely see. Your own hand becomes a rumor.",
-   "pause_after": 0.7,
+   "pause_after": 0.4,
    "shots": [
     {
      "text": "Inside, you can barely see.",
@@ -229,7 +229,7 @@
    "label": "cause",
    "humour": "a cloud had a meltdown",
    "narration": "It began as a thunderstorm falling apart. Its cold air crashed down, hit the ground, and shoved the desert at you. Basically, a cloud had a meltdown.",
-   "pause_after": 0.35,
+   "pause_after": 0.1,
    "shots": [
     {
      "text": "It began as a thunderstorm falling apart.",
@@ -287,7 +287,7 @@
    "label": "payoff",
    "humour": "your dignity is on its own",
    "narration": "So get indoors fast, and shut every door and window. Stuck outside? Cover your nose, mouth, and eyes. Your dignity is on its own.",
-   "pause_after": 0.6,
+   "pause_after": 0.35,
    "shots": [
     {
      "text": "So get indoors fast, and shut every door and window.",
