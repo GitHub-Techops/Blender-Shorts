@@ -51,6 +51,7 @@ scripts/    render_shots.py, shots/<topic>.py, lib/ helpers (config, anim, commo
 videos/     <topic>/ script.json, research.md, timeline.json, frames/, blend/, audio/, "<YouTube title>.mp4",
             qc.json, contact_sheet.png, metrics.json
 three/      Three.js renderer: lib/ (engine, topic, outdoor, people, face, hair, world), topics/<topic>.js, render.py, stills.py
+unreal/     Unreal 5.9 + MetaHuman renderer (first film: dust_wall): read unreal/README.md; only with "renderer": "unreal"
 tools/      make.py (stages), new_scene.py (make.py scene), three_lite.py (light plants), render_parallel.py (up to 3 Blenders at once), voice.py, timeline.py + align.py (word timing), assemble.py, qc.py, credits.py
             validate_manifest.py, test_sheet.py, stills.py (full-quality check frames of chosen shots, ~1.5 min)
             shared acting, fire, smoke, signs, clouds: scripts/lib/story.py; thumbnail hero for any topic: scripts/thumbs/scene_hero.py
