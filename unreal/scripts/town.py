@@ -6,6 +6,31 @@ def load(light=True):
     for n in ("Demo_Environment",) + (("Sub-Levels/Daytime_Lighting",) if light else ()):
         s = unreal.EditorLevelUtils.add_level_to_world(W, M + n, unreal.LevelStreamingAlwaysLoaded); mh.log("town part", n, bool(s))
     LV.set_current_level_by_name(st['lvl'].split("/")[-1]); return W
+def desert():
+    """flat sand, a road to the horizon, blue sky: the stage for the storm cloud. Same brightness as the town"""
+    A, ML = unreal.EditorAssetLibrary, unreal.MaterialEditingLibrary; D = "/Game/Street"; T = unreal.AssetToolsHelpers.get_asset_tools(); C = unreal.TextureCompressionSettings; ST = unreal.MaterialSamplerType
+    if not A.does_asset_exist(D + "/M_Sand"):
+        ts = []
+        for k in ("diff", "nor_gl", "rough"):
+            f = next(f"D:/AI/Blender-Shorts/assets/textures/sand_01/{x}" for x in os.listdir("D:/AI/Blender-Shorts/assets/textures/sand_01") if k in x); t = unreal.AssetImportTask(); t.filename = f; t.destination_path = D + "/tex"; t.destination_name = "sand_" + k; t.automated = True; t.save = True; ts.append(t)
+        T.import_asset_tasks(ts); m = T.create_asset("M_Sand", D, unreal.Material, unreal.MaterialFactoryNew()); ex = lambda c, **k: (lambda e: ([e.set_editor_property(a, b) for a, b in k.items()], e)[1])(ML.create_material_expression(m, c))
+        w = ex(unreal.MaterialExpressionWorldPosition); xy = ex(unreal.MaterialExpressionComponentMask, r=True, g=True, b=False, a=False); ML.connect_material_expressions(w, "", xy, "")
+        def smp(k, st, tile, srgb, comp=None):
+            x = unreal.load_asset(D + "/tex/sand_" + k); x.set_editor_property("srgb", srgb); comp and x.set_editor_property("compression_settings", comp); k == "nor_gl" and x.set_editor_property("flip_green_channel", True); A.save_loaded_asset(x); d = ex(unreal.MaterialExpressionDivide, const_b=tile); ML.connect_material_expressions(xy, "", d, "A"); e = ex(unreal.MaterialExpressionTextureSample, texture=x, sampler_type=st); ML.connect_material_expressions(d, "", e, "UVs"); return e
+        a, b = smp("diff", ST.SAMPLERTYPE_COLOR, 350.0, True), smp("diff", ST.SAMPLERTYPE_COLOR, 5300.0, True); mix = ex(unreal.MaterialExpressionLinearInterpolate, const_alpha=.5); ML.connect_material_expressions(a, "RGB", mix, "A"); ML.connect_material_expressions(b, "RGB", mix, "B"); ML.connect_material_property(mix, "", unreal.MaterialProperty.MP_BASE_COLOR)
+        ML.connect_material_property(smp("nor_gl", ST.SAMPLERTYPE_NORMAL, 350.0, False, C.TC_NORMALMAP), "RGB", unreal.MaterialProperty.MP_NORMAL); ML.connect_material_property(smp("rough", ST.SAMPLERTYPE_LINEAR_COLOR, 350.0, False), "R", unreal.MaterialProperty.MP_ROUGHNESS); ML.recompile_material(m); A.save_loaded_asset(m)
+    if not A.does_asset_exist(D + "/M_SkyDim"):
+        m = A.duplicate_asset(D + "/M_Sky", D + "/M_SkyDim")
+    if 1:
+        m = unreal.load_asset(D + "/M_SkyDim"); e = ML.get_material_property_input_node(m, unreal.MaterialProperty.MP_EMISSIVE_COLOR); e.set_editor_property("const_b", .30); ML.recompile_material(m); A.save_loaded_asset(m)
+    st['lvl'] = f"/Game/Tmp/Desert{int(time.time())}"; LV.new_level(st['lvl']); cube = unreal.load_asset("/Engine/BasicShapes/Cube")
+    def box(m, x, y, w, d, top): a = E.spawn_actor_from_object(cube, V(x, y, top - 10)); a.set_actor_scale3d(V(w / 100, d / 100, .2)); a.static_mesh_component.set_material(0, unreal.load_asset(f"{D}/{m}")); return a
+    box("M_Sand", 150000, 0, 700000, 700000, 0); box("M_asphalt_02", 100000, 0, 220000, 760, 3)
+    lamp = unreal.load_asset(next(a for a in A.list_assets(D + "/street_lamp_02", True) if "StaticMeshes" in a))
+    for i in range(14): E.spawn_actor_from_object(lamp, V(900 + i * 2600, 470, 0))
+    ball = E.spawn_actor_from_object(unreal.load_asset("/Engine/BasicShapes/Sphere"), V()); ball.set_actor_scale3d(V(16000, 16000, 16000)); ball.static_mesh_component.set_material(0, unreal.load_asset(D + "/M_SkyDim")); ball.static_mesh_component.set_cast_shadow(False)
+    l = E.spawn_actor_from_class(unreal.DirectionalLight, V(0, 0, 900), R(roll=0, pitch=-23, yaw=-12)).get_component_by_class(unreal.DirectionalLightComponent); l.set_mobility(unreal.ComponentMobility.MOVABLE); [l.set_editor_property(a, b) for a, b in dict(intensity=3.0, use_temperature=True, temperature=5000.0, light_source_angle=1.0).items()]
+    k = E.spawn_actor_from_class(unreal.SkyLight, V()).get_component_by_class(unreal.SkyLightComponent); k.set_mobility(unreal.ComponentMobility.MOVABLE); [k.set_editor_property(a, b) for a, b in dict(source_type=unreal.SkyLightSourceType.SLS_SPECIFIED_CUBEMAP, cubemap=unreal.load_asset(D + "/tex/kloofendal_48d_partly_cloudy_puresky_2k"), intensity=.42, lower_hemisphere_is_black=False).items()]
 def camera(pos, rot, focal, stop=5.6, ev=None, focus=None):
     c = E.spawn_actor_from_class(unreal.CineCameraActor, pos, rot); k = c.get_cine_camera_component(); fb = k.filmback; fb.sensor_width = 18.0; fb.sensor_height = 32.0; k.filmback = fb; k.current_focal_length = focal; k.current_aperture = stop; fo = k.focus_settings
     if focus: fo.focus_method = unreal.CameraFocusMethod.MANUAL; fo.manual_focus_distance = focus
